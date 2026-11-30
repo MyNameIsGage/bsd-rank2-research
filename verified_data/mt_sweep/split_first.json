@@ -1,0 +1,416 @@
+[
+  {
+    "q": 5,
+    "a_q": -3,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 13001,
+        "trace": -73,
+        "invariant_factors": [
+          2615,
+          5
+        ],
+        "progression_primes_tested": 80,
+        "cardinality_candidates": 3,
+        "trace_checksum": 997259098
+      }
+    ]
+  },
+  {
+    "q": 7,
+    "a_q": -5,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 38711,
+        "trace": -194,
+        "invariant_factors": [
+          5558,
+          7
+        ],
+        "progression_primes_tested": 94,
+        "cardinality_candidates": 3,
+        "trace_checksum": 1882950665
+      }
+    ]
+  },
+  {
+    "q": 11,
+    "a_q": -4,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 2678941,
+        "trace": 1575,
+        "invariant_factors": [
+          243397,
+          11
+        ],
+        "progression_primes_tested": 1764,
+        "cardinality_candidates": 14,
+        "trace_checksum": 1133708184
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "a_q": -3,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 6016063,
+        "trace": 171,
+        "invariant_factors": [
+          462761,
+          13
+        ],
+        "progression_primes_tested": 2631,
+        "cardinality_candidates": 17,
+        "trace_checksum": 2015906605
+      }
+    ]
+  },
+  {
+    "q": 17,
+    "a_q": -6,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 8080441,
+        "trace": -1154,
+        "invariant_factors": [
+          237694,
+          34
+        ],
+        "progression_primes_tested": 2001,
+        "cardinality_candidates": 10,
+        "trace_checksum": 1755980169
+      }
+    ]
+  },
+  {
+    "q": 19,
+    "a_q": 5,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 38078281,
+        "trace": 724,
+        "invariant_factors": [
+          2004082,
+          19
+        ],
+        "progression_primes_tested": 6781,
+        "cardinality_candidates": 11,
+        "trace_checksum": 111088521
+      }
+    ]
+  },
+  {
+    "q": 23,
+    "a_q": -4,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 32884757,
+        "trace": 1060,
+        "invariant_factors": [
+          1429726,
+          23
+        ],
+        "progression_primes_tested": 3988,
+        "cardinality_candidates": 5,
+        "trace_checksum": 2144921883
+      }
+    ]
+  },
+  {
+    "q": 29,
+    "a_q": -6,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 564252131,
+        "trace": 33642,
+        "invariant_factors": [
+          19455810,
+          29
+        ],
+        "progression_primes_tested": 36380,
+        "cardinality_candidates": 44,
+        "trace_checksum": 1575658010
+      }
+    ]
+  },
+  {
+    "q": 31,
+    "a_q": 4,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 280446709,
+        "trace": -5764,
+        "invariant_factors": [
+          9046854,
+          31
+        ],
+        "progression_primes_tested": 16406,
+        "cardinality_candidates": 25,
+        "trace_checksum": 1724879324
+      }
+    ]
+  },
+  {
+    "q": 37,
+    "a_q": -8,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 1606157347,
+        "trace": -34223,
+        "invariant_factors": [
+          43410583,
+          37
+        ],
+        "progression_primes_tested": 59838,
+        "cardinality_candidates": 51,
+        "trace_checksum": 1789614380
+      }
+    ]
+  },
+  {
+    "q": 41,
+    "a_q": -3,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 872469259,
+        "trace": -23532,
+        "invariant_factors": [
+          10640156,
+          82
+        ],
+        "progression_primes_tested": 27275,
+        "cardinality_candidates": 23,
+        "trace_checksum": 142132232
+      }
+    ]
+  },
+  {
+    "q": 43,
+    "a_q": 12,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 547307699,
+        "trace": -3696,
+        "invariant_factors": [
+          12728172,
+          43
+        ],
+        "progression_primes_tested": 15832,
+        "cardinality_candidates": 10,
+        "trace_checksum": 1821876724
+      }
+    ]
+  },
+  {
+    "q": 47,
+    "a_q": -2,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 3051583289,
+        "trace": -28715,
+        "invariant_factors": [
+          64927915,
+          47
+        ],
+        "progression_primes_tested": 68124,
+        "cardinality_candidates": 27,
+        "trace_checksum": 1591688734
+      }
+    ]
+  },
+  {
+    "q": 53,
+    "a_q": -6,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 954604943,
+        "trace": -5616,
+        "invariant_factors": [
+          18011520,
+          53
+        ],
+        "progression_primes_tested": 17549,
+        "cardinality_candidates": 7,
+        "trace_checksum": 484273417
+      }
+    ]
+  },
+  {
+    "q": 59,
+    "a_q": 3,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 7945758449,
+        "trace": 76584,
+        "invariant_factors": [
+          134672574,
+          59
+        ],
+        "progression_primes_tested": 106827,
+        "cardinality_candidates": 29,
+        "trace_checksum": 2039375474
+      }
+    ]
+  },
+  {
+    "q": 61,
+    "a_q": -8,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 7922269471,
+        "trace": -122791,
+        "invariant_factors": [
+          129875283,
+          61
+        ],
+        "progression_primes_tested": 99715,
+        "cardinality_candidates": 27,
+        "trace_checksum": 2135563307
+      }
+    ]
+  },
+  {
+    "q": 67,
+    "a_q": -5,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 5986862587,
+        "trace": 94271,
+        "invariant_factors": [
+          89354751,
+          67
+        ],
+        "progression_primes_tested": 63002,
+        "cardinality_candidates": 18,
+        "trace_checksum": 1362202851
+      }
+    ]
+  },
+  {
+    "q": 71,
+    "a_q": -10,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 28881149251,
+        "trace": 151232,
+        "invariant_factors": [
+          406774620,
+          71
+        ],
+        "progression_primes_tested": 252093,
+        "cardinality_candidates": 39,
+        "trace_checksum": 66869718
+      }
+    ]
+  },
+  {
+    "q": 73,
+    "a_q": -7,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 454927052537,
+        "trace": 170530,
+        "invariant_factors": [
+          6231875096,
+          73
+        ],
+        "progression_primes_tested": 3353633,
+        "cardinality_candidates": 676,
+        "trace_checksum": 1692306794
+      }
+    ]
+  },
+  {
+    "q": 79,
+    "a_q": -13,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 43820919379,
+        "trace": -31203,
+        "invariant_factors": [
+          554695577,
+          79
+        ],
+        "progression_primes_tested": 302885,
+        "cardinality_candidates": 60,
+        "trace_checksum": 254417203
+      }
+    ]
+  },
+  {
+    "q": 83,
+    "a_q": -12,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 38817999421,
+        "trace": 117115,
+        "invariant_factors": [
+          467685329,
+          83
+        ],
+        "progression_primes_tested": 244345,
+        "cardinality_candidates": 37,
+        "trace_checksum": 135107405
+      }
+    ]
+  },
+  {
+    "q": 89,
+    "a_q": -8,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 30489117151,
+        "trace": 198027,
+        "invariant_factors": [
+          342572125,
+          89
+        ],
+        "progression_primes_tested": 168566,
+        "cardinality_candidates": 20,
+        "trace_checksum": 1965604587
+      }
+    ]
+  },
+  {
+    "q": 97,
+    "a_q": -9,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 469024668227,
+        "trace": -931489,
+        "invariant_factors": [
+          4835315461,
+          97
+        ],
+        "progression_primes_tested": 1950506,
+        "cardinality_candidates": 210,
+        "trace_checksum": 594615570
+      }
+    ]
+  }
+]

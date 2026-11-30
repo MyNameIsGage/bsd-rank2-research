@@ -1,0 +1,20 @@
+[
+  {
+    "q": 107,
+    "a_q": 0,
+    "after_r": 1,
+    "hits": [
+      {
+        "r": 354132545293,
+        "trace": 125941,
+        "invariant_factors": [
+          3309648779,
+          107
+        ],
+        "progression_primes_tested": 1221526,
+        "cardinality_candidates": 93,
+        "trace_checksum": 1066122438
+      }
+    ]
+  }
+]

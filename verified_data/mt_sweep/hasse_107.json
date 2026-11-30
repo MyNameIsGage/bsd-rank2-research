@@ -1,0 +1,38 @@
+{
+  "q": 107,
+  "exclusive_lower": 0,
+  "inclusive_upper": 354132545293,
+  "progression_primes": 1221526,
+  "passed_first_point": 1,
+  "survivors": 1,
+  "groups": [
+    [
+      354132545293,
+      [
+        3309648779,
+        107
+      ]
+    ]
+  ],
+  "split_primes": [
+    354132545293
+  ],
+  "survivor_certificates": [
+    {
+      "r": 354132545293,
+      "independent_torsion_points": [
+        [
+          9870839585,
+          270059198546
+        ],
+        [
+          145208528111,
+          14061708580
+        ]
+      ]
+    }
+  ],
+  "seconds": 1.525,
+  "compiler": "clang version 23.1.1",
+  "workers": 4
+}

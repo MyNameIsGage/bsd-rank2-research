@@ -1,0 +1,49 @@
+{
+  "q": 97,
+  "exclusive_lower": 0,
+  "inclusive_upper": 469024668227,
+  "progression_primes": 1950506,
+  "passed_first_point": 4,
+  "survivors": 2,
+  "groups": [
+    [
+      112909,
+      [
+        112331
+      ]
+    ],
+    [
+      469024668227,
+      [
+        4835315461,
+        97
+      ]
+    ]
+  ],
+  "split_primes": [
+    469024668227
+  ],
+  "survivor_certificates": [
+    {
+      "r": 112909,
+      "enumerated_order": 112331,
+      "excludes_split": true
+    },
+    {
+      "r": 469024668227,
+      "independent_torsion_points": [
+        [
+          368262459518,
+          116067492215
+        ],
+        [
+          59372466791,
+          253436823438
+        ]
+      ]
+    }
+  ],
+  "seconds": 2.332,
+  "compiler": "clang version 23.1.1",
+  "workers": 4
+}
