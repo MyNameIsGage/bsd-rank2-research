@@ -1,0 +1,707 @@
+{
+  "pari_version": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "census_sha256_lf": "0649bbdaf18c001391e1a3a1d442ed9c8288ad7d44a78382feb92178d4e81d00",
+  "independent_exact_point_count_primes": 17982,
+  "ordinary_canonical_regulator_controls": [
+    {
+      "q": 5,
+      "v_reg_gamma": 0,
+      "unit_mod_q_to_k": 16,
+      "k": 2,
+      "absolute_working_precision": 5
+    },
+    {
+      "q": 13,
+      "v_reg_gamma": 0,
+      "unit_mod_q_to_k": 113,
+      "k": 2,
+      "absolute_working_precision": 5
+    },
+    {
+      "q": 859,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 68879,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 1213,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 1336558,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 1493,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 290236,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 1951,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 2466226,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 2521,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 1214591,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 12697,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 125185035,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 16231,
+      "v_reg_gamma": 1,
+      "unit_mod_q_to_k": 64617541,
+      "k": 2,
+      "absolute_working_precision": 5
+    },
+    {
+      "q": 26821,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 305727727,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 38747,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 873367261,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 50021,
+      "v_reg_gamma": 0,
+      "unit_mod_q_to_k": 2094896017,
+      "k": 2,
+      "absolute_working_precision": 5
+    },
+    {
+      "q": 78787,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 4942677234,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 100003,
+      "v_reg_gamma": 0,
+      "unit_mod_q_to_k": 7783476078,
+      "k": 2,
+      "absolute_working_precision": 5
+    },
+    {
+      "q": 119033,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 2590986824,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 137791,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 16665835395,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 150001,
+      "v_reg_gamma": 0,
+      "unit_mod_q_to_k": 21318738747,
+      "k": 2,
+      "absolute_working_precision": 5
+    },
+    {
+      "q": 155521,
+      "v_reg_gamma": -2,
+      "unit_mod_q_to_k": 4583414611,
+      "k": 2,
+      "absolute_working_precision": 1
+    },
+    {
+      "q": 199999,
+      "v_reg_gamma": 0,
+      "unit_mod_q_to_k": 5095000176,
+      "k": 2,
+      "absolute_working_precision": 5
+    }
+  ],
+  "supersingular_integral_basis_regulator": [
+    {
+      "q": 107,
+      "omega": {
+        "v": 0,
+        "unit": 3681,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 9415,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": true
+    },
+    {
+      "q": 599,
+      "omega": {
+        "v": 0,
+        "unit": 253349,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 148160,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": true
+    },
+    {
+      "q": 1049,
+      "omega": {
+        "v": 0,
+        "unit": 369349,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 514784,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 2957,
+      "omega": {
+        "v": 0,
+        "unit": 2877366,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 4665772,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 6661,
+      "omega": {
+        "v": 0,
+        "unit": 20520708,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 3384423,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 8263,
+      "omega": {
+        "v": 0,
+        "unit": 36723139,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 60282349,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 9397,
+      "omega": {
+        "v": 0,
+        "unit": 32529112,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 68941360,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 9551,
+      "omega": {
+        "v": 0,
+        "unit": 49835989,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 27105801,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 14633,
+      "omega": {
+        "v": 0,
+        "unit": 179154899,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 48320624,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 15101,
+      "omega": {
+        "v": 0,
+        "unit": 46946788,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 8437566,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 28591,
+      "omega": {
+        "v": 0,
+        "unit": 570267700,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 4465974,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 30671,
+      "omega": {
+        "v": 0,
+        "unit": 679759838,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 859152684,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 30869,
+      "omega": {
+        "v": 0,
+        "unit": 853276346,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 746746771,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 31799,
+      "omega": {
+        "v": 0,
+        "unit": 438843562,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 711202526,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 34781,
+      "omega": {
+        "v": 0,
+        "unit": 301085647,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 74917859,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 36263,
+      "omega": {
+        "v": 0,
+        "unit": 332542175,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 17892638,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 45161,
+      "omega": {
+        "v": 0,
+        "unit": 588039924,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 1234772404,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 58631,
+      "omega": {
+        "v": 0,
+        "unit": 463190408,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 1438646919,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 61751,
+      "omega": {
+        "v": 0,
+        "unit": 2181423426,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 2393549166,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 62801,
+      "omega": {
+        "v": 0,
+        "unit": 2026200222,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 3776017474,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 65003,
+      "omega": {
+        "v": 0,
+        "unit": 2778930550,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 208628002,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 66571,
+      "omega": {
+        "v": 0,
+        "unit": 3735234623,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 289497104,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 66851,
+      "omega": {
+        "v": 0,
+        "unit": 522455376,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 1980944278,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 75431,
+      "omega": {
+        "v": 0,
+        "unit": 5150861322,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 337141008,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 79979,
+      "omega": {
+        "v": 0,
+        "unit": 5679582284,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 721530836,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 88651,
+      "omega": {
+        "v": 0,
+        "unit": 6450673,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 6871184930,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 90227,
+      "omega": {
+        "v": 0,
+        "unit": 6321240779,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 2885983817,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 94343,
+      "omega": {
+        "v": 0,
+        "unit": 7540251654,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 1919567351,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 100333,
+      "omega": {
+        "v": 0,
+        "unit": 220241331,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 8954779832,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 132439,
+      "omega": {
+        "v": 0,
+        "unit": 11984604517,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 6735060698,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 136709,
+      "omega": {
+        "v": 0,
+        "unit": 7295144705,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 7709824759,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 137453,
+      "omega": {
+        "v": 0,
+        "unit": 13797755249,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 677596838,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 137947,
+      "omega": {
+        "v": 0,
+        "unit": 13233227040,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 9105747795,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 139487,
+      "omega": {
+        "v": 0,
+        "unit": 16466983375,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 3081735859,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 150193,
+      "omega": {
+        "v": 0,
+        "unit": 2039195393,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 11964730018,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 161807,
+      "omega": {
+        "v": 0,
+        "unit": 24818804545,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 26113888035,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 164599,
+      "omega": {
+        "v": 0,
+        "unit": 6626149419,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 6996379995,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 179849,
+      "omega": {
+        "v": 0,
+        "unit": 1277852677,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 28778057880,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 194683,
+      "omega": {
+        "v": 0,
+        "unit": 1746710394,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 4398038398,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    },
+    {
+      "q": 198859,
+      "omega": {
+        "v": 0,
+        "unit": 28915260195,
+        "k": 2
+      },
+      "x_omega": {
+        "v": 1,
+        "unit": 14459201521,
+        "k": 2
+      },
+      "pari_frobenius_basis_control": false
+    }
+  ]
+}

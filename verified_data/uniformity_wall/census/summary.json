@@ -1,0 +1,149 @@
+{
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "basis": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "prime_interval_inclusive": [
+    5,
+    200000
+  ],
+  "generator": "1+p",
+  "pari_version": [
+    2,
+    19,
+    1
+  ],
+  "p_lt_50000_reused_csv_sha256_lf": "c33b088ba22e2a016433d03f5d07eec9d10ce7604338426d69eef18f2d4e459a",
+  "prime_count": 17982,
+  "ordinary_count": 17941,
+  "bad_primes": [
+    389
+  ],
+  "supersingular_primes": [
+    107,
+    599,
+    1049,
+    2957,
+    6661,
+    8263,
+    9397,
+    9551,
+    14633,
+    15101,
+    28591,
+    30671,
+    30869,
+    31799,
+    34781,
+    36263,
+    45161,
+    58631,
+    61751,
+    62801,
+    65003,
+    66571,
+    66851,
+    75431,
+    79979,
+    88651,
+    90227,
+    94343,
+    100333,
+    132439,
+    136709,
+    137453,
+    137947,
+    139487,
+    150193,
+    161807,
+    164599,
+    179849,
+    194683,
+    198859
+  ],
+  "ordinary_valuation_counts": {
+    "-2": 12,
+    "0": 17928,
+    "1": 1
+  },
+  "anomalous_valuation_counts": {
+    "-2": 12
+  },
+  "positive_ordinary": [
+    {
+      "p": "16231",
+      "ap": "128",
+      "method": "direct_2",
+      "valuation": "1",
+      "leading_digit": "1930",
+      "absolute_error_exponent": "2"
+    }
+  ],
+  "heuristics": {
+    "all_primes": {
+      "count": 17982,
+      "sum_one_over_q": 1.930280799049907,
+      "reciprocal_sum_interval_numerators": [
+        19302807990499069714769,
+        19302807990499069732751
+      ],
+      "interval_denominator": 10000000000000000000000,
+      "independent_variance": 1.839144870288966,
+      "independent_probability_zero": 0.1379698486577559,
+      "independent_probability_one": 0.2810129067722551,
+      "observed_positive": 1
+    },
+    "ordinary": {
+      "count": 17941,
+      "sum_one_over_q": 1.914342246664081,
+      "reciprocal_sum_interval_numerators": [
+        19143422466640808776668,
+        19143422466640808794609
+      ],
+      "interval_denominator": 10000000000000000000000,
+      "independent_variance": 1.823304158114941,
+      "independent_probability_zero": 0.14019340412949963,
+      "independent_probability_one": 0.28329346363037966,
+      "observed_positive": 1
+    },
+    "ordinary_nonanomalous": {
+      "count": 17929,
+      "sum_one_over_q": 1.9105980497079091,
+      "reciprocal_sum_interval_numerators": [
+        19105980497079091205332,
+        19105980497079091223261
+      ],
+      "interval_denominator": 10000000000000000000000,
+      "independent_variance": 1.8195628732974958,
+      "independent_probability_zero": 0.14071950478150105,
+      "independent_probability_one": 0.28382928096747023,
+      "observed_positive": 1
+    },
+    "ordinary_above_previous_bound": {
+      "count": 12828,
+      "sum_one_over_q": 0.12012939020384834,
+      "reciprocal_sum_interval_numerators": [
+        1201293902038483390797,
+        1201293902038483403625
+      ],
+      "interval_denominator": 10000000000000000000000,
+      "independent_variance": 0.12012807303020491,
+      "independent_probability_zero": 0.886805101281799,
+      "independent_probability_one": 0.10653252413771704,
+      "observed_positive": 0
+    }
+  }
+}

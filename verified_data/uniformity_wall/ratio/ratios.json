@@ -1,0 +1,1528 @@
+{
+  "curve": "389a1",
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "points": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "period": "positive real Neron identity-component period",
+  "coordinate": "sigma^-1 - 1, least positive primitive root",
+  "gp": "2.19.1",
+  "count": 25,
+  "defined": 24,
+  "minus_two": 24,
+  "rows": [
+    {
+      "q": 5,
+      "r": 13001,
+      "g": 3,
+      "zeta": 10479,
+      "order": 13075,
+      "group": [
+        2615,
+        5
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          2945,
+          12286
+        ],
+        [
+          11168,
+          5591
+        ]
+      ],
+      "shift": [
+        2,
+        1880
+      ],
+      "raw_weil": 191,
+      "raw_weil_log": 3,
+      "raw_tate": [
+        [
+          10479,
+          191
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "w": 0,
+      "square": 0,
+      "h": 0,
+      "ratio": null,
+      "regular_shortcut": 0,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 27,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "q": 5,
+      "r": 116201,
+      "g": 3,
+      "zeta": 14162,
+      "order": 116350,
+      "group": [
+        23270,
+        5
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          56337,
+          90464
+        ],
+        [
+          68959,
+          31352
+        ]
+      ],
+      "shift": [
+        2,
+        66469
+      ],
+      "raw_weil": 14162,
+      "raw_weil_log": 1,
+      "raw_tate": [
+        [
+          14162,
+          102400
+        ],
+        [
+          102400,
+          102400
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "w": 4,
+      "square": 1,
+      "h": 3,
+      "ratio": 3,
+      "regular_shortcut": 4,
+      "historical_signed_check": true,
+      "generator_change": {
+        "b": 3,
+        "g": 27,
+        "w": 3,
+        "h": 2
+      }
+    },
+    {
+      "q": 7,
+      "r": 38711,
+      "g": 7,
+      "zeta": 7339,
+      "order": 38906,
+      "group": [
+        5558,
+        7
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          35751,
+          4815
+        ],
+        [
+          22176,
+          19680
+        ]
+      ],
+      "shift": [
+        2,
+        2260
+      ],
+      "raw_weil": 7339,
+      "raw_weil_log": 1,
+      "raw_tate": [
+        [
+          5142,
+          32624
+        ],
+        [
+          32624,
+          17845
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "w": 5,
+      "square": 4,
+      "h": 6,
+      "ratio": 5,
+      "regular_shortcut": 5,
+      "historical_signed_check": true,
+      "generator_change": {
+        "b": 3,
+        "g": 343,
+        "w": 4,
+        "h": 3
+      }
+    },
+    {
+      "q": 11,
+      "r": 2678941,
+      "g": 2,
+      "zeta": 324943,
+      "order": 2677367,
+      "group": [
+        243397,
+        11
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          1866133,
+          390172
+        ],
+        [
+          1520681,
+          637453
+        ]
+      ],
+      "shift": [
+        2,
+        1483427
+      ],
+      "raw_weil": 496855,
+      "raw_weil_log": 5,
+      "raw_tate": [
+        [
+          495959,
+          1792221
+        ],
+        [
+          1792221,
+          2013378
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "w": 10,
+      "square": 1,
+      "h": 9,
+      "ratio": 9,
+      "regular_shortcut": 10,
+      "historical_signed_check": true,
+      "generator_change": {
+        "b": 7,
+        "g": 128,
+        "w": 3,
+        "h": 4
+      }
+    },
+    {
+      "q": 13,
+      "r": 6016063,
+      "g": 3,
+      "zeta": 5635566,
+      "order": 6015893,
+      "group": [
+        462761,
+        13
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          3917124,
+          1879863
+        ],
+        [
+          2423992,
+          2085730
+        ]
+      ],
+      "shift": [
+        2,
+        542876
+      ],
+      "raw_weil": 2615444,
+      "raw_weil_log": 5,
+      "raw_tate": [
+        [
+          2334533,
+          853610
+        ],
+        [
+          853610,
+          1
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "w": 6,
+      "square": 10,
+      "h": 6,
+      "ratio": 11,
+      "regular_shortcut": 6,
+      "historical_signed_check": true,
+      "generator_change": {
+        "b": 5,
+        "g": 243,
+        "w": 9,
+        "h": 7
+      }
+    },
+    {
+      "q": 17,
+      "r": 8080441,
+      "g": 7,
+      "zeta": 358875,
+      "order": 8081596,
+      "group": [
+        237694,
+        34
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          5548844,
+          5314921
+        ],
+        [
+          4544902,
+          794365
+        ]
+      ],
+      "shift": [
+        3,
+        8080435
+      ],
+      "raw_weil": 3138878,
+      "raw_weil_log": 14,
+      "raw_tate": [
+        [
+          8075973,
+          6201667
+        ],
+        [
+          6201667,
+          490027
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          14,
+          12
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "w": 3,
+      "square": 9,
+      "h": 16,
+      "ratio": 15,
+      "regular_shortcut": 3,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 7,
+        "g": 823543,
+        "w": 15,
+        "h": 9
+      }
+    },
+    {
+      "q": 19,
+      "r": 38078281,
+      "g": 7,
+      "zeta": 6235861,
+      "order": 38077558,
+      "group": [
+        2004082,
+        19
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          7531272,
+          22811179
+        ],
+        [
+          18842924,
+          14440602
+        ]
+      ],
+      "shift": [
+        3,
+        5
+      ],
+      "raw_weil": 2993030,
+      "raw_weil_log": 2,
+      "raw_tate": [
+        [
+          36873557,
+          30323890
+        ],
+        [
+          30323890,
+          20110549
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          10,
+          10
+        ],
+        [
+          7,
+          18
+        ]
+      ],
+      "w": 15,
+      "square": 16,
+      "h": 6,
+      "ratio": 17,
+      "regular_shortcut": 15,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 7,
+        "g": 823543,
+        "w": 13,
+        "h": 4
+      }
+    },
+    {
+      "q": 23,
+      "r": 32884757,
+      "g": 2,
+      "zeta": 6777199,
+      "order": 32883698,
+      "group": [
+        1429726,
+        23
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          544537,
+          27339861
+        ],
+        [
+          26674812,
+          32393729
+        ]
+      ],
+      "shift": [
+        3,
+        32884751
+      ],
+      "raw_weil": 28555480,
+      "raw_weil_log": 8,
+      "raw_tate": [
+        [
+          16875791,
+          6777199
+        ],
+        [
+          6777199,
+          28295759
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          20,
+          11
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "w": 12,
+      "square": 6,
+      "h": 11,
+      "ratio": 21,
+      "regular_shortcut": 12,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 8,
+        "w": 4,
+        "h": 14
+      }
+    },
+    {
+      "q": 29,
+      "r": 564252131,
+      "g": 2,
+      "zeta": 320292076,
+      "order": 564218490,
+      "group": [
+        19455810,
+        29
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          335733355,
+          486387501
+        ],
+        [
+          486634404,
+          50945476
+        ]
+      ],
+      "shift": [
+        3,
+        564252125
+      ],
+      "raw_weil": 558769121,
+      "raw_weil_log": 24,
+      "raw_tate": [
+        [
+          30791733,
+          30791733
+        ],
+        [
+          30791733,
+          54906099
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          20,
+          13
+        ],
+        [
+          24,
+          13
+        ]
+      ],
+      "w": 6,
+      "square": 7,
+      "h": 15,
+      "ratio": 27,
+      "regular_shortcut": 6,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 8,
+        "w": 2,
+        "h": 21
+      }
+    },
+    {
+      "q": 31,
+      "r": 280446709,
+      "g": 2,
+      "zeta": 116030003,
+      "order": 280452474,
+      "group": [
+        9046854,
+        31
+      ],
+      "valuation": 3,
+      "basis": [
+        [
+          235470231,
+          43158432
+        ],
+        [
+          247063974,
+          11811362
+        ]
+      ],
+      "shift": [
+        2,
+        179789226
+      ],
+      "raw_weil": 63438429,
+      "raw_weil_log": 21,
+      "raw_tate": [
+        [
+          84505122,
+          13060956
+        ],
+        [
+          252134470,
+          13060956
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          3,
+          28
+        ],
+        [
+          27,
+          22
+        ]
+      ],
+      "w": 23,
+      "square": 2,
+      "h": 27,
+      "ratio": 29,
+      "regular_shortcut": null,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 5,
+        "g": 32,
+        "w": 17,
+        "h": 11
+      }
+    },
+    {
+      "q": 37,
+      "r": 1606157347,
+      "g": 2,
+      "zeta": 5495006,
+      "order": 1606191571,
+      "group": [
+        43410583,
+        37
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          1362712695,
+          1586178729
+        ],
+        [
+          435660437,
+          855194131
+        ]
+      ],
+      "shift": [
+        2,
+        756570682
+      ],
+      "raw_weil": 647269771,
+      "raw_weil_log": 17,
+      "raw_tate": [
+        [
+          1,
+          455252921
+        ],
+        [
+          455252921,
+          1512086419
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          29,
+          0
+        ],
+        [
+          35,
+          25
+        ]
+      ],
+      "w": 22,
+      "square": 3,
+      "h": 31,
+      "ratio": 35,
+      "regular_shortcut": 22,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 5,
+        "g": 32,
+        "w": 34,
+        "h": 19
+      }
+    },
+    {
+      "q": 41,
+      "r": 872469259,
+      "g": 10,
+      "zeta": 378219947,
+      "order": 872492792,
+      "group": [
+        10640156,
+        82
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          36519733,
+          546677383
+        ],
+        [
+          278976029,
+          424852185
+        ]
+      ],
+      "shift": [
+        3,
+        5
+      ],
+      "raw_weil": 720900175,
+      "raw_weil_log": 36,
+      "raw_tate": [
+        [
+          624558516,
+          164859104
+        ],
+        [
+          164859104,
+          489277537
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          6,
+          25
+        ],
+        [
+          11,
+          30
+        ]
+      ],
+      "w": 28,
+      "square": 5,
+      "h": 31,
+      "ratio": 39,
+      "regular_shortcut": 28,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 5,
+        "g": 100000,
+        "w": 22,
+        "h": 16
+      }
+    },
+    {
+      "q": 43,
+      "r": 547307699,
+      "g": 2,
+      "zeta": 382609975,
+      "order": 547311396,
+      "group": [
+        12728172,
+        43
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          353051979,
+          487071349
+        ],
+        [
+          96623883,
+          67057563
+        ]
+      ],
+      "shift": [
+        3,
+        547307693
+      ],
+      "raw_weil": 236160329,
+      "raw_weil_log": 32,
+      "raw_tate": [
+        [
+          85546173,
+          409051721
+        ],
+        [
+          409051721,
+          375500752
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          3,
+          23
+        ],
+        [
+          40,
+          33
+        ]
+      ],
+      "w": 39,
+      "square": 16,
+      "h": 11,
+      "ratio": 41,
+      "regular_shortcut": 39,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 8,
+        "w": 13,
+        "h": 6
+      }
+    },
+    {
+      "q": 47,
+      "r": 3051583289,
+      "g": 3,
+      "zeta": 163332481,
+      "order": 3051612005,
+      "group": [
+        64927915,
+        47
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          878842735,
+          2433840669
+        ],
+        [
+          987878019,
+          2939984736
+        ]
+      ],
+      "shift": [
+        2,
+        2445312666
+      ],
+      "raw_weil": 1029512794,
+      "raw_weil_log": 41,
+      "raw_tate": [
+        [
+          862740142,
+          1346896369
+        ],
+        [
+          1346896369,
+          1542250954
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          34,
+          34
+        ],
+        [
+          1,
+          16
+        ]
+      ],
+      "w": 40,
+      "square": 2,
+      "h": 43,
+      "ratio": 45,
+      "regular_shortcut": 40,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 27,
+        "w": 29,
+        "h": 10
+      }
+    },
+    {
+      "q": 53,
+      "r": 954604943,
+      "g": 5,
+      "zeta": 186512452,
+      "order": 954610560,
+      "group": [
+        18011520,
+        53
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          778645883,
+          210917184
+        ],
+        [
+          402479601,
+          557436118
+        ]
+      ],
+      "shift": [
+        2,
+        818667204
+      ],
+      "raw_weil": 468885134,
+      "raw_weil_log": 36,
+      "raw_tate": [
+        [
+          547617510,
+          186512452
+        ],
+        [
+          186512452,
+          814643828
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          25,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "w": 9,
+      "square": 28,
+      "h": 50,
+      "ratio": 51,
+      "regular_shortcut": 9,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 125,
+        "w": 3,
+        "h": 35
+      }
+    },
+    {
+      "q": 59,
+      "r": 7945758449,
+      "g": 3,
+      "zeta": 1120176770,
+      "order": 7945681866,
+      "group": [
+        134672574,
+        59
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          4426796077,
+          2639900021
+        ],
+        [
+          4829152132,
+          2073735068
+        ]
+      ],
+      "shift": [
+        2,
+        3686657337
+      ],
+      "raw_weil": 302174038,
+      "raw_weil_log": 18,
+      "raw_tate": [
+        [
+          2371301487,
+          4932316078
+        ],
+        [
+          4932316078,
+          942038998
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          55,
+          25
+        ],
+        [
+          24,
+          13
+        ]
+      ],
+      "w": 56,
+      "square": 9,
+      "h": 41,
+      "ratio": 57,
+      "regular_shortcut": 56,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 27,
+        "w": 58,
+        "h": 57
+      }
+    },
+    {
+      "q": 61,
+      "r": 7922269471,
+      "g": 15,
+      "zeta": 2415701861,
+      "order": 7922392263,
+      "group": [
+        129875283,
+        61
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          627449118,
+          1817918913
+        ],
+        [
+          290266507,
+          3759944815
+        ]
+      ],
+      "shift": [
+        3,
+        5
+      ],
+      "raw_weil": 3415422293,
+      "raw_weil_log": 32,
+      "raw_tate": [
+        [
+          750567287,
+          804116715
+        ],
+        [
+          804116715,
+          1173001497
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          48,
+          18
+        ],
+        [
+          37,
+          50
+        ]
+      ],
+      "w": 26,
+      "square": 5,
+      "h": 51,
+      "ratio": 59,
+      "regular_shortcut": 26,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 7,
+        "g": 170859375,
+        "w": 56,
+        "h": 11
+      }
+    },
+    {
+      "q": 67,
+      "r": 5986862587,
+      "g": 2,
+      "zeta": 2528117407,
+      "order": 5986768317,
+      "group": [
+        89354751,
+        67
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          2452897471,
+          5881097607
+        ],
+        [
+          4764835941,
+          5196830693
+        ]
+      ],
+      "shift": [
+        3,
+        5
+      ],
+      "raw_weil": 5301015882,
+      "raw_weil_log": 60,
+      "raw_tate": [
+        [
+          3588928353,
+          3542090916
+        ],
+        [
+          3542090916,
+          2026673408
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          9,
+          43
+        ],
+        [
+          37,
+          63
+        ]
+      ],
+      "w": 48,
+      "square": 26,
+      "h": 15,
+      "ratio": 65,
+      "regular_shortcut": 48,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 5,
+        "g": 32,
+        "w": 23,
+        "h": 14
+      }
+    },
+    {
+      "q": 71,
+      "r": 28881149251,
+      "g": 2,
+      "zeta": 10539268708,
+      "order": 28880998020,
+      "group": [
+        406774620,
+        71
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          13484591298,
+          8419755654
+        ],
+        [
+          14601999943,
+          5131163486
+        ]
+      ],
+      "shift": [
+        2,
+        26011776682
+      ],
+      "raw_weil": 23137478843,
+      "raw_weil_log": 8,
+      "raw_tate": [
+        [
+          15185053547,
+          9918907768
+        ],
+        [
+          9918907768,
+          13383266058
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          50,
+          45
+        ],
+        [
+          57,
+          26
+        ]
+      ],
+      "w": 13,
+      "square": 27,
+      "h": 17,
+      "ratio": 69,
+      "regular_shortcut": 13,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 7,
+        "g": 128,
+        "w": 12,
+        "h": 67
+      }
+    },
+    {
+      "q": 73,
+      "r": 454927052537,
+      "g": 5,
+      "zeta": 393226265298,
+      "order": 454926882008,
+      "group": [
+        6231875096,
+        73
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          286089564916,
+          104801448346
+        ],
+        [
+          297392810091,
+          220096166433
+        ]
+      ],
+      "shift": [
+        3,
+        5
+      ],
+      "raw_weil": 159724612582,
+      "raw_weil_log": 17,
+      "raw_tate": [
+        [
+          170741339071,
+          15922110397
+        ],
+        [
+          15922110397,
+          393226265298
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          2,
+          65
+        ],
+        [
+          30,
+          39
+        ]
+      ],
+      "w": 26,
+      "square": 19,
+      "h": 35,
+      "ratio": 71,
+      "regular_shortcut": 26,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 125,
+        "w": 33,
+        "h": 12
+      }
+    },
+    {
+      "q": 79,
+      "r": 43820919379,
+      "g": 2,
+      "zeta": 22822267988,
+      "order": 43820950583,
+      "group": [
+        554695577,
+        79
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          28375230793,
+          3218527028
+        ],
+        [
+          39558754970,
+          3336477850
+        ]
+      ],
+      "shift": [
+        3,
+        5
+      ],
+      "raw_weil": 25034143239,
+      "raw_weil_log": 72,
+      "raw_tate": [
+        [
+          16650525600,
+          33555624030
+        ],
+        [
+          33555624030,
+          25247127202
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          49,
+          6
+        ],
+        [
+          44,
+          27
+        ]
+      ],
+      "w": 32,
+      "square": 76,
+      "h": 6,
+      "ratio": 77,
+      "regular_shortcut": 32,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 5,
+        "g": 32,
+        "w": 38,
+        "h": 35
+      }
+    },
+    {
+      "q": 83,
+      "r": 38817999421,
+      "g": 13,
+      "zeta": 16223965980,
+      "order": 38817882307,
+      "group": [
+        467685329,
+        83
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          28037428551,
+          33415505555
+        ],
+        [
+          27692637469,
+          8523079976
+        ]
+      ],
+      "shift": [
+        2,
+        18292406582
+      ],
+      "raw_weil": 35122637048,
+      "raw_weil_log": 41,
+      "raw_tate": [
+        [
+          19833174690,
+          16223965980
+        ],
+        [
+          16223965980,
+          30955544156
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          2,
+          19
+        ],
+        [
+          71,
+          1
+        ]
+      ],
+      "w": 64,
+      "square": 29,
+      "h": 25,
+      "ratio": 81,
+      "regular_shortcut": 64,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 7,
+        "g": 62748517,
+        "w": 21,
+        "h": 31
+      }
+    },
+    {
+      "q": 89,
+      "r": 30489117151,
+      "g": 6,
+      "zeta": 6971504215,
+      "order": 30488919125,
+      "group": [
+        342572125,
+        89
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          5480256112,
+          2814279094
+        ],
+        [
+          6401341809,
+          12314704157
+        ]
+      ],
+      "shift": [
+        2,
+        23490351095
+      ],
+      "raw_weil": 19775131502,
+      "raw_weil_log": 48,
+      "raw_tate": [
+        [
+          3761146355,
+          8143873367
+        ],
+        [
+          8143873367,
+          25204887599
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          64,
+          79
+        ],
+        [
+          51,
+          43
+        ]
+      ],
+      "w": 58,
+      "square": 71,
+      "h": 36,
+      "ratio": 87,
+      "regular_shortcut": 58,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 7,
+        "g": 279936,
+        "w": 21,
+        "h": 8
+      }
+    },
+    {
+      "q": 97,
+      "r": 469024668227,
+      "g": 2,
+      "zeta": 312389105089,
+      "order": 469025599717,
+      "group": [
+        4835315461,
+        97
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          368262459518,
+          116067492215
+        ],
+        [
+          59372466791,
+          253436823438
+        ]
+      ],
+      "shift": [
+        3,
+        469024668221
+      ],
+      "raw_weil": 158717000814,
+      "raw_weil_log": 49,
+      "raw_tate": [
+        [
+          111107410290,
+          235419350404
+        ],
+        [
+          235419350404,
+          445876379847
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          66,
+          94
+        ],
+        [
+          11,
+          64
+        ]
+      ],
+      "w": 86,
+      "square": 24,
+      "h": 49,
+      "ratio": 95,
+      "regular_shortcut": 86,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 3,
+        "g": 8,
+        "w": 61,
+        "h": 27
+      }
+    },
+    {
+      "q": 107,
+      "r": 354132545293,
+      "g": 2,
+      "zeta": 226609587913,
+      "order": 354132419353,
+      "group": [
+        3309648779,
+        107
+      ],
+      "valuation": 2,
+      "basis": [
+        [
+          9870839585,
+          270059198546
+        ],
+        [
+          145208528111,
+          14061708580
+        ]
+      ],
+      "shift": [
+        3,
+        354132545287
+      ],
+      "raw_weil": 12686151151,
+      "raw_weil_log": 47,
+      "raw_tate": [
+        [
+          257359675638,
+          57660165379
+        ],
+        [
+          57660165379,
+          176153745085
+        ]
+      ],
+      "symplectic_columns": [
+        [
+          47,
+          23
+        ],
+        [
+          10,
+          38
+        ]
+      ],
+      "w": 58,
+      "square": 47,
+      "h": 13,
+      "ratio": 105,
+      "regular_shortcut": 58,
+      "historical_signed_check": false,
+      "generator_change": {
+        "b": 5,
+        "g": 32,
+        "w": 33,
+        "h": 69
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "q": 16231,
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "ap": 128,
+  "modulus": 263445361,
+  "coordinate": 16232,
+  "branch": "trivial",
+  "period": "full real Neron",
+  "cache_sha256": "cdb6a02398f294b7f9f0664820bed195fc386aa07761f6530431ad600dbb178b",
+  "grouped_coarse": 34442182,
+  "grouped_correction_over_q_mod_q": 7412,
+  "c2_mod_q2": 154746354,
+  "analytic_leading_digit": 9534,
+  "v_c2": 1,
+  "v_reg_gamma": 1,
+  "archived_component_moments": [
+    0,
+    92094694
+  ],
+  "partition_count": 32,
+  "workers": 6,
+  "python": "3.13.16",
+  "compiler": "clang version 23.1.1"
+}

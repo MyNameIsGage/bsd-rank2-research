@@ -1,0 +1,41 @@
+{
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "software": "Python standard library, exact integer binomial sums",
+  "period": "positive real Neron identity-component period; both signs of the numerator",
+  "exponent": "least nonnegative representative of -log_g(a) modulo q",
+  "witnesses": 24,
+  "zero_controls": 1,
+  "witnesses_inside_strict_size_window": 0,
+  "abs_lift_over_q": {
+    "min": "12.8571428571",
+    "median": "369527.6544934900",
+    "max": "9165656.4948453608"
+  },
+  "abs_lift_over_sqrt_r": {
+    "min": "0.2138387809",
+    "median": "384.1898087036",
+    "max": "1789.6314199960"
+  },
+  "abs_lift_over_q2_sqrt_r": {
+    "min": "0.0017672627",
+    "median": "0.1097720353",
+    "max": "0.9009780761"
+  },
+  "witness_r_over_least_progression_prime": {
+    "min": "196.5025380711",
+    "median": "53902.0032775787",
+    "max": "21341044.8251161045"
+  },
+  "unweighted_log_abs_lift_on_log_r_slope": "0.9951964154",
+  "source_sha256_with_lf": {
+    "certificates.json": "fc98d07b24ff7ee0ab44ddf89c1713ef44508a2277dd21fc5ccd9ad120b5da0b",
+    "moment_receipt.json": "0a21a45d49d88d4f8ed558db5e4a363e3b236648abb2ec771bf4cfb8c8c3af63",
+    "gpu_replay.jsonl": "85b93b07201abc0ece58b04ac0198f3df3b53870a46413d3e80c08bea1898bc2"
+  }
+}
