@@ -1,0 +1,12 @@
+q=7 r=281 #E(F_r)=294 a_r=-12 rational_q_torsion=49
+  B=((3, 6), (0, 2)) kP(F)=(4, 0) kQ(F)=(1, 5) det(kP,kQ)=6
+  X=((2, 2), (5, 5)) (rational eigenform) H^2 cup columns=[(1, 6), (5, 2)]
+  Q_r(1) mod q=0 #E(F_q)=13 (389-1) mod q=3
+q=11 r=258919 #E(F_r)=258456 a_r=464 rational_q_torsion=121
+  B=((8, 3), (2, 1)) kP(F)=(4, 1) kQ(F)=(7, 6) det(kP,kQ)=6
+  X=((1, 0), (0, 10)) (weak positive character) H^2 cup columns=[(4, 10), (7, 5)]
+  Q_r(1) mod q=0 #E(F_q)=16 (389-1) mod q=3
+q=13 r=203659 #E(F_r)=202800 a_r=860 rational_q_torsion=169
+  B=((7, 8), (4, 7)) kP(F)=(5, 1) kQ(F)=(2, 5) det(kP,kQ)=10
+  X=((1, 0), (0, 12)) (weak positive character) H^2 cup columns=[(5, 12), (2, 8)]
+  Q_r(1) mod q=0 #E(F_q)=17 (389-1) mod q=11
