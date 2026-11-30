@@ -1,0 +1,48 @@
+PRE-REGISTERED PREDICTION -- independent w-test, new curve
+Written: 2026-11-30T15:16:47-07:00 (2026-11-30T22:16:47Z), before any h_r, bin or modular-symbol
+value of this curve was computed.  (At the time of writing no modular-symbol table, PARI ms
+object or ray sum exists for this curve; only the invariants below and nothing else.)
+
+CURVE
+  E : y^2 + x*y + y = x^3 + x^2 - 10*x + 12,  a-invariants [1,1,1,-10,12]  (minimal model)
+  Conductor N = 2045 = 5 * 409.  Not among 389a1, 194040.cu1, 53295337.a1, 433a1, 446d1,
+  563a1, 571b1, 643a1, 655a1, 664a1, 681c1, 707a1, 709a1.  Isogeny class has one curve
+  (PARI ellisomat).  PARI ellmaninconstant = 1.
+  Discriminant -51125 = -5^3 * 409 < 0, so c_inf = #pi_0(E(R)) = 1.
+  Reduction: split multiplicative I_3 at 5 (a_5 = 1, c_5 = 3); nonsplit I_1 at 409
+  (a_409 = -1, c_409 = 1).  Tamagawa product c = 3.
+  Rational torsion T = 1.
+  Rank: ellrank bounds [2,2]; analytic rank 2.
+  Mordell-Weil basis (ellrank points, ellsaturation at all primes <= 1000, LLL on the height
+  Gram matrix):  P = (2, -4),  Q = (3/4, 13/8).
+  Regulator (PARI ellheight, BSD normalization) = 0.20603033124777842954896...
+  L''(E,1)/2! = 2.05479710923758621892...  Omega_0 = Omega_full = 3.32442493101727475462...
+  Sha_an = (L''(1)/2) * T^2 / (Omega_full * Reg * c) = 1.0000000000000000000000000000000000000
+  (rounds to 1; this uses the analytic quotient and assumes nothing about the algebraic Sha).
+
+COEFFICIENT PRIME
+  q = 7.  q does not divide N = 2045, Sha_an = 1, or c = 3.  a_7 = -4, so 7 is good ordinary.
+  Full mod-7 image: Serre's three Frobenius criteria are met (witness primes 19, 23, 19).
+
+DEFINITIONS USED (same as for 389a1)
+  Eligible r: r prime, r does not divide 7*2045, 49 | r-1, E[7] inside E(F_r)
+  (both invariant factors of E(F_r) divisible by 7).  g = least primitive root mod r,
+  zeta = g^((r-1)/7).  w_r = log_zeta e_7(u_P, u_Q), u_R = Frob(R') - R', 7R' = R, from
+  actual 7-division points over F_{r^k}.  h_r = sum_{a in (Z/r)^x} binom(j(a),2) M+(a/r) mod 7,
+  j(a) = (-log_g a) mod 7 in [0,6], M+(x) = Re(2 pi i int_{i inf}^{x} f(z) dz) / Omega_0,
+  Omega_0 = real identity-component period (= full real period here, one component).
+
+PREDICTION (formula h = -c_inf * Sha_an * (prod c_l / T^2) * w^2 mod q, identity-component
+period normalization):
+  constant = -1 * 1 * (3 / 1) = -3 = 4 (mod 7).
+  For every eligible r with w_r != 0:   h_r / w_r^2 = 4 (mod 7).
+  For every eligible r with w_r  = 0:   h_r = 0 (mod 7).
+
+DISTINGUISHING ALTERNATIVES (each would be a failure of the stated formula)
+  -1 = 6  (Tamagawa factor absent);  -2 = 5  (389a1 constant universal);
+  -6 = 1  (c_inf = 2 used);          +3 = 3  (sign flipped);  -9 = 5 (c^2 instead of c).
+  The prediction is 4 and only 4.
+
+PLAN
+  Compute at least 10 eligible r with w_r != 0, scanning r upward from the smallest eligible
+  prime, with no selection on h.  Every eligible r in the scanned range is reported.

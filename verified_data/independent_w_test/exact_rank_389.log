@@ -1,0 +1,11 @@
+{
+ "table": "manin_389a1_algebraic.json",
+ "N": 389,
+ "n_symbols": 390,
+ "constraint_rows": 3118,
+ "integer_violations_of_A_x_eq_0": 0,
+ "prime": 2147483647,
+ "rank_AtA_mod_p": 389,
+ "nullity_bound_over_Q": 1,
+ "conclusion": "solution space over Q is exactly the line through the table"
+}

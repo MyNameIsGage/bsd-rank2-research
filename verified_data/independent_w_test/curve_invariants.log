@@ -1,0 +1,26 @@
+model [1, 1, 1, -10, 12]  N=2045 = [5, 1; 409, 1]
+  disc -51125  c_inf 1  Tamagawa 3 local [[1, 3], [1, 1]]
+  kodaira/reduction [[1, 7, 0], [1, 5, 0]] ap at bad: [[5, 1], [409, -1]]
+  torsion 1  ellrank [2, 2]  analytic rank 2
+  generators (saturated, LLL) [[2, -4], [3/4, 13/8]]
+  regulator 0.20603033124777842954896204535139820569  L^(r)(1)/r! 2.0547971092375862189232092125252310745  Omega_full 3.3244249310172747546259402482382251708  Omega_0 3.3244249310172747546259402482382251708
+  Sha_an 1.0000000000000000000000000000000000000
+  isogeny class size 1  manin const (ellmaninconstant) 1
+  q=5 a_q=1 ordinary 1  serre witnesses [2, 3, 2]
+  q=7 a_q=-4 ordinary 1  serre witnesses [19, 23, 19]
+  q=11 a_q=-4 ordinary 1  serre witnesses [7, 2, 7]
+  q=13 a_q=-7 ordinary 1  serre witnesses [3, 7, 7]
+model [0, 1, 1, -2, 0]  N=389 = Mat([389, 1])
+  disc 389  c_inf 2  Tamagawa 1 local [[1, 1]]
+  kodaira/reduction [[1, 5, 0]] ap at bad: [[389, 1]]
+  torsion 1  ellrank [2, 2]  analytic rank 2
+  generators (saturated, LLL) [[0, -1], [1, 0]]
+  regulator 0.15246017794314375162432475704945582324  L^(r)(1)/r! 0.75931650028842677023019260789472201906  Omega_full 4.9804251217101101506427155838846049203  Omega_0 2.4902125608550550753213577919423024602
+  Sha_an 0.99999999999999999999999999999999999998
+  isogeny class size 1  manin const (ellmaninconstant) 1
+  q=5 a_q=-3 ordinary 1  serre witnesses [3, 2, 3]
+  q=7 a_q=-5 ordinary 1  serre witnesses [19, 23, 19]
+  q=11 a_q=-4 ordinary 1  serre witnesses [7, 13, 13]
+  q=13 a_q=-3 ordinary 1  serre witnesses [3, 2, 3]
+2045: a_19=-5 a_23=3
+version [2, 19, 1]
