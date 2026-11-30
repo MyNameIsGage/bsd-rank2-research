@@ -1,0 +1,36 @@
+{
+  "r": 214033,
+  "committed_steps": 326264,
+  "target_steps": 5220214,
+  "graph_sha256": "4fd4a878405cd0a996f85b4c336ddf482908667527ebb43973648fbf70a8415f",
+  "files": {
+    "214033/cpu_benchmark.json": "5c581403f423b2a4f7845393993d942acfce1c5e947f469d9419ddc663ed41c7",
+    "214033/cpu_prefix.bin": "402ce752747af024bb6d885c7ab77eeebde48647116d3d2797dd48f2a3fecfcd",
+    "214033/encoding.bin": "ac081a62566eefe95b3f901746bdea95ca095bb05f11911ffaa1ee085de9cf53",
+    "214033/graph.json": "cd88721e0a1e52df483aa5837f84975d2fc47daa2ae2aae4e1a0e7f9ac0cb6de",
+    "214033/old_extra.json": "af1d24338c496abaa175d1d5bb763d8f335f3b52db9c06fafbca83536223da1f",
+    "214033/old.bin": "0f0eaf68be661b27a7ea5ea7c2d084262dda8adcd9445309cbb44a41ec3f9c06",
+    "214033/reps.bin": "a1f846e1336f895eeced841a92cadefe90304f80addbfe2815424680a05d0ec3",
+    "214033/T2.bin": "4fd4a878405cd0a996f85b4c336ddf482908667527ebb43973648fbf70a8415f",
+    "214033/T3.bin": "aaf1229d79b642f4dfcc969a3647e48698a698d7963a53fde9bb7de3ee20c99e",
+    "214033/T5.bin": "78dc982b875c13d01176f10e70f4abe12a6508ffb7ee1d1ce86ab66d36e80c93",
+    "214033/traces.json": "5b7e78f097d6a2775d4b6c5d27fedb4b3a606a7f2439e6df607492d1b3b032f7",
+    "214033/weights.bin": "64262e59e212d7e68d9f210eecca0509a4f69a577424ddec5cf9d938718eb512",
+    "214033/sequence/moments.bin": "666942bfa0b1d8ed18ee35614d1af7bd6ade0fe2ab35eb56833f02925a4f5b62",
+    "214033/sequence/progress.json": "a507c85bbca3b3d69e655a2ddab931026338086b7d167cd8658755592811a95b",
+    "214033/sequence/checkpoint_00.bin": "892c8b1117e8021e99ffff3890e67a426a1ea7ed349979815fd26dff24338f90",
+    "214033/sequence/checkpoint_01.bin": "5a6847f8352ccb3d9d097198609bceaabdda6ad0225172e027afd081b20caed3",
+    "214033/sequence/sample_00000000.bin": "d790ee192a0a4e57eddb41669cb702b23c3e4b9491fd04e4d1877e46161d8a1e"
+  },
+  "archive": "214033-checkpoint.zip",
+  "archive_bytes": 513705554,
+  "archive_sha256": "ca58dbb86184c6d9e400a3a5f1c159c2b9ccc95eca13abebd441c374aed3a4cc",
+  "fresh_extraction_preflight": {
+    "status": "passed",
+    "committed_steps": 326264,
+    "remaining_steps": 4893950,
+    "independent_cpu_prefix_bytes": 4096,
+    "uncommitted_moment_tail_bytes": 0,
+    "gpu_run_restarted": false
+  }
+}

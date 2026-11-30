@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "archives": [
+    {
+      "path": "verified_data/Rank two BSD research and code.zip",
+      "sha256": "55199c8a8d05ceb5e3add90cb8c4bf9e6cd4fb1f6e4d8820e6050d1c1b0138a7",
+      "entries": 13,
+      "internal_links_present": 25,
+      "pdf_path": "synthesis/Rank two BSD.pdf",
+      "pdf_sha256": "6ad295f51c6f8cc266224f1316089a215fe800ba7a15c35afed25d88c6c42ca8",
+      "pdf_matches_member": true
+    },
+    {
+      "path": "verified_data/Level raising research and code.zip",
+      "sha256": "ffe24feb517e32e20835d470698c5b646388b9875b7802b2f9c03ea67cfac52e",
+      "entries": 538,
+      "internal_links_present": 393,
+      "pdf_path": "synthesis/Level raising on 389a1.pdf",
+      "pdf_sha256": "e6e2313da11e8b331b2b7d7689b5d4c2b760ae4b1a079ecffddf2d0ceab9ad6a",
+      "pdf_matches_member": true
+    }
+  ],
+  "replays": [
+    {
+      "entry_point": "389a1.pyz",
+      "status": "passed"
+    },
+    {
+      "entry_point": "cyclotomic.gp",
+      "status": "passed"
+    },
+    {
+      "entry_point": "explicit_class.gp",
+      "status": "passed"
+    },
+    {
+      "entry_point": "index_full_levels.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "verify_counts.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "squarefree_brandt/verify_target.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "square13/audit_receipts.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "square13/audit_receipts.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "square13/audit_receipts.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "square13_next/232571/check_quadratics.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "third_auxiliary11/verify.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "third_auxiliary11/probe193/verify.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "third_auxiliary11/negative_quadrics.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "third_auxiliary11/negative_lifts.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "auxiliary_network13/verify.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "auxiliary_network13/verify.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "auxiliary_network13/verify.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "intermediate7r/verify.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "intermediate_graph13/apply_actual.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "intermediate_graph13/characterize.py",
+      "status": "passed"
+    },
+    {
+      "entry_point": "intermediate_graph13/other_probes.py",
+      "status": "passed"
+    }
+  ],
+  "board_document_links": 10,
+  "density_appendix_sha256": "a711325d418711ca9086aa9d79f395d314e41386c5b179d08f2b780c56f5e4bb",
+  "machine_readable_results_sha256": "6c513679322f219a95c399276a8f5b08eed1bbd5c14db67e8444a1f4f3efff5a"
+}

@@ -1,0 +1,13 @@
+  ***   Warning: new maximum stack size = 480000000 (457.764 Mbytes).
+PARI [2, 19, 1]; model [0, 1, 1, -2, 0]; prime 16231; points 16104; a_p 128
+basis [[0, 0], [1, 0]]; Tamagawa product 1; rational torsion 1
+  *** ellpadicregulator: Warning: increasing stack size to 16000000.
+  *** ellpadicregulator: Warning: increasing stack size to 32000000.
+  *** ellpadicregulator: Warning: increasing stack size to 64000000.
+  *** ellpadicregulator: Warning: increasing stack size to 128000000.
+  *** ellpadicregulator: Warning: increasing stack size to 256000000.
+alpha = 128 + 11032*16231 + 848*16231^2 + 734*16231^3 + 5940*16231^4 + 8059*16231^5 + O(16231^6); regulator = 1930*16231^3 + 2051*16231^4 + 6298*16231^5 + 11467*16231^6 + 13688*16231^7 + O(16231^8)
+regulator / log(1+p)^2 = 1930*16231 + 3981*16231^2 + 11215*16231^3 + 13878*16231^4 + 4707*16231^5 + O(16231^6)
+arithmetic side for Sha order 1 = 9534*16231 + 3273*16231^2 + 11229*16231^3 + 5057*16231^4 + 15868*16231^5 + O(16231^6)
+predicted c2/p mod p only = 9534
+stock dense matrix minimal bytes = 8905567332488

@@ -1,0 +1,523 @@
+{
+  "curve": "389a1",
+  "level": "389 * l1 * l2 * r, exact new, weight 2, trivial character",
+  "congruence": "Away from the enlarged level and q; to the unstabilized seed at every coefficient, no such forms exist.",
+  "rank": "Characteristic-zero embeddings counted with multiplicity one per embedding. Null denotes an unestablished exact value.",
+  "cohomology": "The construction through the representation fields has zero image independently of Sha. The dimension for the entire relaxed group uses Stein-Wuthrich, Theorem 12.3 and the two auxiliary Kummer evaluations. See congruence_fields.md.",
+  "weak_starts": "Counts refer to distinct maps of the full signed order into Z/q^2 admitting at least one map into Z/q^3 above them. Upper bounds count local possibilities. Exact counts for seven use its divided residue order.",
+  "single_prime_divided_order": "A subsidiary computation at 389*r with neither auxiliary prime. Listed only where the current study certified the divided order in the files indicated.",
+  "results": [
+    {
+      "q": 7,
+      "r": 281,
+      "auxiliary_primes": [
+        23,
+        31
+      ],
+      "full_level": 77937317,
+      "a_r_seed": -12,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 1,
+      "characteristic_zero_full_rank": 4,
+      "characteristic_zero_full_rank_lower_bound": 4,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": [
+        1,
+        3
+      ],
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 1,
+          "count_must_belong_to": [
+            1
+          ],
+          "exact_count": 1
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": null,
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 7,
+      "r": 38711,
+      "auxiliary_primes": [
+        23,
+        31
+      ],
+      "full_level": 10736766827,
+      "a_r_seed": -194,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 1,
+      "characteristic_zero_full_rank": 4,
+      "characteristic_zero_full_rank_lower_bound": 4,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": [
+        4
+      ],
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 0,
+          "count_must_belong_to": [
+            0
+          ],
+          "exact_count": 0
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": null,
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 7,
+      "r": 66977,
+      "auxiliary_primes": [
+        23,
+        31
+      ],
+      "full_level": 18576539789,
+      "a_r_seed": 93,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 1,
+      "characteristic_zero_full_rank": 4,
+      "characteristic_zero_full_rank_lower_bound": 4,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": [
+        4
+      ],
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 0,
+          "count_must_belong_to": [
+            0
+          ],
+          "exact_count": 0
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": null,
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 11,
+      "r": 258919,
+      "auxiliary_primes": [
+        103,
+        373
+      ],
+      "full_level": 3869542124729,
+      "a_r_seed": 464,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 2,
+      "characteristic_zero_full_rank": null,
+      "characteristic_zero_full_rank_lower_bound": 8,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": null,
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            -1,
+            1
+          ],
+          "proven_upper_bound": 12,
+          "count_must_belong_to": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            10,
+            12
+          ],
+          "exact_count": null
+        },
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 21,
+          "count_must_belong_to": [
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            13,
+            21
+          ],
+          "exact_count": null
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": {
+        "level": 100719491,
+        "rank": 4,
+        "residue_degrees": [
+          4
+        ],
+        "source": "squarefree_brandt/order_258919.json"
+      },
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 11,
+      "r": 886667,
+      "auxiliary_primes": [
+        103,
+        373
+      ],
+      "full_level": 13251230334997,
+      "a_r_seed": 1432,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 2,
+      "characteristic_zero_full_rank": null,
+      "characteristic_zero_full_rank_lower_bound": 8,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": null,
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            -1,
+            1
+          ],
+          "proven_upper_bound": 12,
+          "count_must_belong_to": null,
+          "exact_count": null
+        },
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 12,
+          "count_must_belong_to": null,
+          "exact_count": null
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": null,
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 11,
+      "r": 1394669,
+      "auxiliary_primes": [
+        103,
+        373
+      ],
+      "full_level": 20843315652979,
+      "a_r_seed": 24,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 2,
+      "characteristic_zero_full_rank": null,
+      "characteristic_zero_full_rank_lower_bound": 8,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": null,
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            -1,
+            1
+          ],
+          "proven_upper_bound": 12,
+          "count_must_belong_to": null,
+          "exact_count": null
+        },
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 12,
+          "count_must_belong_to": null,
+          "exact_count": null
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": null,
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 13,
+      "r": 203659,
+      "auxiliary_primes": [
+        7,
+        127
+      ],
+      "full_level": 70429559039,
+      "a_r_seed": 860,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 1,
+      "characteristic_zero_full_rank": null,
+      "characteristic_zero_full_rank_lower_bound": 4,
+      "full_level_quadratic_constraint_from_measured_intermediate": {
+        "quadratic_ranks": [
+          4,
+          6
+        ],
+        "least_possible_length_if_greater_than_four": 6,
+        "source": "intermediate_graph13/actual_203659.json",
+        "distinct_possible_trace_triples": 17,
+        "one_character_test": {
+          "exceptional_traces_mod169": [
+            63,
+            115,
+            127
+          ],
+          "quadratic_rank_if_lifted": 4,
+          "quadratic_rank_if_obstructed": 6,
+          "individually_distinguishing_primes": [
+            2,
+            3,
+            5
+          ]
+        },
+        "trace_source": "intermediate_graph13/starts_203659.json"
+      },
+      "full_packet_local_orbit_degrees": null,
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 4,
+          "count_must_belong_to": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "exact_count": null
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": {
+        "level": 79223351,
+        "rank": 4,
+        "residue_degrees": [
+          4
+        ],
+        "source": "square13/receipts/order.json"
+      },
+      "one_auxiliary_intermediate": {
+        "level": 554563457,
+        "included_auxiliary_prime": 7,
+        "omitted_auxiliary_prime": 127,
+        "signed_seed_rank_including_old": 5,
+        "rank": 4,
+        "source": "intermediate7r/receipts/203659/projection.json",
+        "divided_order_is_etale": true,
+        "local_residue_degrees": [
+          2,
+          2
+        ],
+        "order_source": "intermediate7r/receipts/203659/order.json",
+        "extending_starts_with_127_unramified": 0
+      }
+    },
+    {
+      "q": 13,
+      "r": 214033,
+      "auxiliary_primes": [
+        7,
+        127
+      ],
+      "full_level": 74017106093,
+      "a_r_seed": 80,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 1,
+      "characteristic_zero_full_rank": null,
+      "characteristic_zero_full_rank_lower_bound": 4,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": null,
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 4,
+          "count_must_belong_to": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "exact_count": null
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": {
+        "level": 83258837,
+        "rank": 4,
+        "residue_degrees": [
+          4
+        ],
+        "source": "square13_next/214033/order.json"
+      },
+      "one_auxiliary_intermediate": null
+    },
+    {
+      "q": 13,
+      "r": 232571,
+      "auxiliary_primes": [
+        7,
+        127
+      ],
+      "full_level": 80427935791,
+      "a_r_seed": -648,
+      "ribet_congruence_holds": true,
+      "added_U_sign_profiles": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "reduced_span_dimension": 1,
+      "characteristic_zero_full_rank": null,
+      "characteristic_zero_full_rank_lower_bound": 4,
+      "full_level_quadratic_constraint_from_measured_intermediate": null,
+      "full_packet_local_orbit_degrees": null,
+      "rational_weak_starts_extending_from_q_squared_to_q_cubed": [
+        {
+          "added_U_signs": [
+            1,
+            1,
+            1
+          ],
+          "proven_upper_bound": 14,
+          "count_must_belong_to": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            14
+          ],
+          "exact_count": null
+        }
+      ],
+      "elliptic_singular_image_dimension_from_representation_fields": 0,
+      "independent_whole_relaxed_selmer_image_dimension": 2,
+      "single_prime_divided_order": {
+        "level": 90470119,
+        "rank": 4,
+        "residue_degrees": [
+          2,
+          2
+        ],
+        "source": "square13_next/232571/order.json"
+      },
+      "one_auxiliary_intermediate": null
+    }
+  ]
+}

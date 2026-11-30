@@ -1,0 +1,68 @@
+{
+  "campaign": "campaigns/bsd_parallel_20261130_01",
+  "prepared_date": "2026-11-30",
+  "purpose": "Prompt pack; not the live research baseline",
+  "initial_specialist_assignments": 100,
+  "files": [
+    {
+      "name": "BSD_Parallel_README.md",
+      "sha256": "45db714b90d0e62540c585d3224f7ba2dd04ffaf79a0584dc766ecaa98fe75e2",
+      "size_bytes": 3306
+    },
+    {
+      "name": "BSD_00_Prepare_Campaign.md",
+      "sha256": "d1ee98349002f126cb29b59efbd3bb12df5186dee04a1cd0c599375bf01341f5",
+      "size_bytes": 5061
+    },
+    {
+      "name": "BSD_A_General_Proofs.md",
+      "sha256": "20392832b61eb22238eb06c2d84ade5dc2e39a90686850d3719514f7289a421d",
+      "size_bytes": 7358
+    },
+    {
+      "name": "BSD_B_Local_Constructions.md",
+      "sha256": "33bbe49f16c93508b2c624716f662e94c4e67f0d9efa40165c923fb7ecbed1bf",
+      "size_bytes": 7950
+    },
+    {
+      "name": "BSD_C_Obstructions_Review.md",
+      "sha256": "08bcffbb7d55623869dbbde16dd7c5f2967d7b343db847cdf86bf8062deae3c6",
+      "size_bytes": 7512
+    },
+    {
+      "name": "BSD_D_Arithmetic_Continuation.md",
+      "sha256": "ad4bb23bb70e0f5fc170b1ebbfb2ce09b76e227b9ca4b45ba237fe8e5b59a298",
+      "size_bytes": 8026
+    },
+    {
+      "name": "BSD_E_Formal_Verification.md",
+      "sha256": "3da856f7df693f315ff2164aa5a6f289d56e0e75bf9b99a9ff3ca98a72e67784",
+      "size_bytes": 7420
+    },
+    {
+      "name": "BSD_F_Literature.md",
+      "sha256": "318dc5451e0909be666935596af018c0f75a19e7a27e7cec7322e7f1f756e057",
+      "size_bytes": 7625
+    },
+    {
+      "name": "BSD_99_Integrate_Results.md",
+      "sha256": "ece070139b72eaf7e1f68c29f4177bdbee93930acd10a1717d97074fc7dd9738",
+      "size_bytes": 3864
+    },
+    {
+      "name": "BSD_Friday_Handoff_Intake.md",
+      "sha256": "bc91bfa6752813851f7bb4b6ec24f770bdb77e6fcaba5d0994bf4bea5171abf3",
+      "size_bytes": 6580
+    },
+    {
+      "name": "DENSITY_REVIEW.md",
+      "sha256": "683611ac870395979ecff872da4ec76db8c0b8f0e0d5f18d8d0877b8bf2fb871",
+      "size_bytes": 6135
+    },
+    {
+      "name": "ARITHMETIC_REVIEW.md",
+      "sha256": "e4d0873ab3651793f426edb3fe6f23c3250c019c7ecc8b6fba06cda976b524a2",
+      "size_bytes": 5480
+    }
+  ]
+}

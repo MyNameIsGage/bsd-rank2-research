@@ -1,0 +1,5 @@
+  ***   Warning: new maximum stack size = 128000000 (122.070 Mbytes).
+PARI [2, 19, 1] p^3 = 4275981654391; rows = 263445361; units = 4275718209030
+j=1 exact symbol sums = [-1244, -880] full-period mass mod p^2 = 129028380 elapsed_ms=91
+j=131722680 exact symbol sums = [998, 232] full-period mass mod p^2 = 195094838 elapsed_ms=80
+j=263445360 exact symbol sums = [-424, -150] full-period mass mod p^2 = 169656292 elapsed_ms=80

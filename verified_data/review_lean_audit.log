@@ -1,0 +1,130 @@
+Released source verification. Fresh project modules and original pinned dependency cache. Project build cache excluded.
+Release root: C:\Users\BanyAI\Documents\Codex\2026-11-27\g\outputs\RankTwoBSD
+Compiled output: C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74
+Working directory for every command: C:\Users\BanyAI\Documents\Codex\2026-11-27\g\outputs\RankTwoBSD
+LEAN_PATH=C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\Qq\.lake\build\lib\lean
+LEAN_NUM_THREADS=2
+lean executable: C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lean.exe
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib manifest and dependency checkout HEAD: ('fc4f59e577feb1a4956671bc04ac18aaaf8cd842', 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842')
+release = prior verified delivery Audit.lean sha256 02930ef091c74790c98cb8479119c5f6050c1b99152546847a0a51386783625e
+release = prior verified delivery RankTwoBSD\Arithmetic.lean sha256 474564f93b4c521a4043e462d5d01a8ec8387e2c58b105fa9a443fabc0f791eb
+release = prior verified delivery RankTwoBSD\ArithmeticKummer.lean sha256 2218dd45fd309de41058b259d6b375a496b1786930fc90fc1455e9401254948c
+release = prior verified delivery RankTwoBSD\Density.lean sha256 e87ae9c2180139ddf66e62b494af75ddea147423ac0f31af356dbbadab449fff
+release = prior verified delivery RankTwoBSD\Examples.lean sha256 b9c3d8448f9ea053a73a89489da27751be593cb0247b8d162d5a7e3354b29807
+release = prior verified delivery RankTwoBSD\Finiteness.lean sha256 7fb579c9685df168c4fee33eee87ca486feaa1c7658f63d2a4fcfebb74c04f30
+release = prior verified delivery RankTwoBSD\FixedPrime.lean sha256 0a9ff854d2a8239b8ada5d4f0453cca28a2d723e0ccab88dd14deae69bd0f9c0
+release = prior verified delivery RankTwoBSD\Kummer.lean sha256 efb0f0501dc8f9d33c89f46ac92a3798b8599ef9f2227557420932409c7fae7c
+release = prior verified delivery RankTwoBSD\KummerDiagram.lean sha256 f392d302cca3d27ab0547b980569d368b61691cf0b3e029e766e6321761453de
+release = prior verified delivery RankTwoBSD\LocalMaps.lean sha256 3eeb45ee7628f83d1a2452f048abbd2241e1b7f3695823b93430df16f0ab966c
+release = prior verified delivery RankTwoBSD\PoitouTate.lean sha256 8714e905341c5717a94e87df53d0d57958c736829a197c7ebb04aef6c605d0b0
+release = prior verified delivery RankTwoBSD\Primary.lean sha256 44070636e2515e43ea084b7577ce63c540321a0fb6cda00ee1f83dca414af518
+release = prior verified delivery RankTwoBSD\Tower.lean sha256 09ab0a8afce9f4a22cbca55c4017f06b279bb14e74ce87ff23609eb941f55e9e
+release = prior verified delivery RankTwoBSD\Translation.lean sha256 dc4af3d37c185a3e50efd8130ceb125c32ee21ae7407ac12047e8dda43bb99fe
+release = prior verified delivery RankTwoBSD.lean sha256 563007ca883efebb9a560bb221952d658a92d6c14fc0fbdab7445f0a154d16f6
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Kummer.olean RankTwoBSD\Kummer.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Density.olean RankTwoBSD\Density.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\PoitouTate.olean RankTwoBSD\PoitouTate.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Primary.olean RankTwoBSD\Primary.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Translation.olean RankTwoBSD\Translation.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Arithmetic.olean RankTwoBSD\Arithmetic.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\KummerDiagram.olean RankTwoBSD\KummerDiagram.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Tower.olean RankTwoBSD\Tower.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\FixedPrime.olean RankTwoBSD\FixedPrime.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\LocalMaps.olean RankTwoBSD\LocalMaps.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\ArithmeticKummer.olean RankTwoBSD\ArithmeticKummer.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Finiteness.olean RankTwoBSD\Finiteness.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Examples.olean RankTwoBSD\Examples.lean [exit 0]
+lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD.olean RankTwoBSD.lean [exit 0]
+lean Audit.lean [exit 0]
+RankTwoBSD.Arithmetic.ArithmeticKummerSequence {E : WeierstrassCurve ℚ} [E.IsElliptic] {q : ℕ} [Fact (Nat.Prime q)]
+  (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) : Type
+RankTwoBSD.KummerDiagram.selmerSequence.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {F : Type u_1} {MW : Type u_2}
+  {X : Type u_3} {Y : Type u_4} {ι : Type u_5} [Field F] [AddCommGroup MW] [Module F MW] [AddCommGroup X] [Module F X]
+  [AddCommGroup Y] [Module F Y] {Xv : ι → Type u_6} {Yv : ι → Type u_7} [(v : ι) → AddCommGroup (Xv v)]
+  [(v : ι) → Module F (Xv v)] [(v : ι) → AddCommGroup (Yv v)] [(v : ι) → Module F (Yv v)]
+  {g : RankTwoBSD.KummerSequence F MW X Y} (D : RankTwoBSD.KummerDiagram g Xv Yv) :
+  RankTwoBSD.KummerSequence F MW ↥D.selmer ↥D.shaTorsion
+RankTwoBSD.Arithmetic.arithmeticKummerSequenceOfDiagram {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+  (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) (g : RankTwoBSD.Arithmetic.GlobalKummerSequence T D)
+  (forget :
+    (v : RankTwoBSD.Arithmetic.RationalPlace) →
+      ↑(continuousCohomology 1 (T.LocalRep v)).toModuleCat →ₗ[ZMod q]
+        RankTwoBSD.Arithmetic.PrimeTorsion (↑(continuousCohomology 1 (D.localPoints v).rep).toModuleCat) q)
+  (exactLocal : ∀ (v : RankTwoBSD.Arithmetic.RationalPlace), (δ v).range = (forget v).ker)
+  (square :
+    ∀ (v : RankTwoBSD.Arithmetic.RationalPlace) (x : ↑(continuousCohomology 1 T.rep).toModuleCat),
+      (forget v) ((T.localization v) x) = (D.torsionLocalization q v) (g.quotient x))
+  [E.IsElliptic] : RankTwoBSD.Arithmetic.ArithmeticKummerSequence T δ D
+RankTwoBSD.KummerSequence.kernelEquivSha.{u_1, u_2, u_3, u_4, u_5} {F : Type u_1} {MW : Type u_2} {Sel : Type u_3}
+  {Sha : Type u_4} {Aux : Type u_5} [Field F] [AddCommGroup MW] [Module F MW] [AddCommGroup Sel] [Module F Sel]
+  [AddCommGroup Sha] [Module F Sha] [AddCommGroup Aux] [Module F Aux] (d : RankTwoBSD.KummerSequence F MW Sel Sha)
+  (eval : Sel →ₗ[F] Aux) (e : MW ≃ₗ[F] Aux) (h : eval ∘ₗ d.kummer = ↑e) : ↥eval.ker ≃ₗ[F] Sha
+RankTwoBSD.Arithmetic.ResidualCoefficients.kernelCokernelPairing_eq_zero_iff {E : WeierstrassCurve ℚ} {q : ℕ}
+  [Fact (Nat.Prime q)] (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (A : RankTwoBSD.Arithmetic.AuxiliaryPair) (r : Nat.Primes) (pt : T.LocalComparison δ A r)
+  (c : ↥(T.auxiliaryEval δ A).ker) : (T.kernelCokernelPairing δ A r pt) c = 0 ↔ (T.kernelLocalization δ A r) c = 0
+RankTwoBSD.finrank_cokernel_eq_finrank_localization_range.{u_1, u_2, u_3, u_5, u_6} {K : Type u_1} {H : Type u_2}
+  {C : Type u_3} {S : Type u_5} {L : Type u_6} [Field K] [AddCommGroup H] [Module K H] [AddCommGroup C] [Module K C]
+  [AddCommGroup S] [Module K S] [AddCommGroup L] [Module K L] {boundary : H →ₗ[K] S} {localization : C →ₗ[K] L}
+  (comparison : RankTwoBSD.PoitouTateComparison boundary localization) :
+  Module.finrank K (S ⧸ boundary.range) = Module.finrank K ↥localization.range
+RankTwoBSD.quotientLocalizationEquivDual.{u_1, u_2, u_3, u_5, u_6} {K : Type u_1} {H : Type u_2} {C : Type u_3}
+  {S : Type u_5} {L : Type u_6} [Field K] [AddCommGroup H] [Module K H] [AddCommGroup C] [Module K C] [AddCommGroup S]
+  [Module K S] [AddCommGroup L] [Module K L] {boundary : H →ₗ[K] S} {localization : C →ₗ[K] L}
+  (comparison : RankTwoBSD.PoitouTateComparison boundary localization) :
+  (C ⧸ localization.ker) ≃ₗ[K] Module.Dual K (S ⧸ boundary.range)
+RankTwoBSD.surjectiveFrequency_eq_splitFrequency.{u_2, u_4, u_5, u_6, u_7} {q : ℕ} [Fact (Nat.Prime q)] {Sel : Type u_2}
+  {Aux : Type u_4} [AddCommGroup Sel] [Module (ZMod q) Sel] [AddCommGroup Aux] [Module (ZMod q) Aux] {H : ℕ → Type u_5}
+  {S : ℕ → Type u_6} {L : ℕ → Type u_7} [(r : ℕ) → AddCommGroup (H r)] [(r : ℕ) → Module (ZMod q) (H r)]
+  [(r : ℕ) → AddCommGroup (S r)] [(r : ℕ) → Module (ZMod q) (S r)] [(r : ℕ) → AddCommGroup (L r)]
+  [(r : ℕ) → Module (ZMod q) (L r)] (eval : Sel →ₗ[ZMod q] Aux) (boundary : (r : ℕ) → H r →ₗ[ZMod q] S r)
+  (loc : (r : ℕ) → ↥eval.ker →ₗ[ZMod q] L r) (eligible splitUp : Set ℕ)
+  (pt : (r : ℕ) → r ∈ eligible → RankTwoBSD.PoitouTateComparison (boundary r) (loc r))
+  (frobenius : ∀ r ∈ eligible, r ∈ splitUp ↔ loc r = 0) :
+  RankTwoBSD.relativeFrequency eligible {r | Function.Surjective ⇑(boundary r)} =
+    RankTwoBSD.relativeFrequency eligible splitUp
+RankTwoBSD.translation_split_frequency.{u_1, u_2, u_3} (F : Type u_1) (K : Type u_2) (M : Type u_3) [Field F] [Field K]
+  [Field M] [Algebra F K] [Algebra K M] [Algebra F M] [IsScalarTower F K M] [FiniteDimensional F K]
+  [FiniteDimensional K M] [IsGalois K M] {q d : ℕ} (translations : Gal(M/K) ≃ (Fin d → Fin 2 → ZMod q))
+  {ambient eligible topSplit : Set ℕ} (heligible : eligible ⊆ ambient) (htop : topSplit ⊆ eligible)
+  (baseLimit :
+    Filter.Tendsto (RankTwoBSD.relativeFrequency ambient eligible) Filter.atTop (nhds (1 / ↑(Module.finrank F K))))
+  (topLimit :
+    Filter.Tendsto (RankTwoBSD.relativeFrequency ambient topSplit) Filter.atTop (nhds (1 / ↑(Module.finrank F M)))) :
+  Filter.Tendsto (RankTwoBSD.relativeFrequency eligible topSplit) Filter.atTop (nhds (1 / ↑q ^ (2 * d)))
+RankTwoBSD.dimension_zero_of_density_gt {q d : ℕ} (hq : 2 ≤ q) {eligible witnesses zeroPlaces : Set ℕ}
+  (hsub : eligible ∩ witnesses ⊆ zeroPlaces)
+  (hlimit : Filter.Tendsto (RankTwoBSD.relativeFrequency eligible zeroPlaces) Filter.atTop (nhds (1 / ↑q ^ (2 * d))))
+  (hgt : 1 / ↑q ^ 2 < RankTwoBSD.relativeLowerNaturalDensity eligible witnesses) : d = 0
+RankTwoBSD.PrimeTest.killsTorsion {E : WeierstrassCurve ℚ} [E.IsElliptic]
+  {D : RankTwoBSD.Arithmetic.FullPointLocalization E} {q : ℕ} [Fact (Nat.Prime q)] (b : RankTwoBSD.PrimeTest D q) :
+  Subsingleton (RankTwoBSD.Arithmetic.PrimeTorsion (↥D.sha) q)
+RankTwoBSD.finite_classicalSha {E : WeierstrassCurve ℚ} [E.IsElliptic]
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) (S : Finset ℕ) (onlyPrimes : ∀ p ∈ S, Nat.Prime p)
+  (torsion : ∀ (x : ↥D.sha), ∃ n, 0 < n ∧ n • x = 0)
+  (good : ∀ (p : Nat.Primes), ↑p ∉ S → Nonempty (RankTwoBSD.PrimeTest D ↑p))
+  (exceptional : ∀ (p : Nat.Primes), ↑p ∈ S → Nonempty (RankTwoBSD.ExceptionalTest (↥D.sha) p)) : Finite ↥D.sha
+RankTwoBSD.Examples.finite_389a1_of_certificates
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization RankTwoBSD.Examples.E389) (S : Finset ℕ)
+  (onlyPrimes : ∀ p ∈ S, Nat.Prime p) (torsion : ∀ (x : ↥D.sha), ∃ n, 0 < n ∧ n • x = 0)
+  (good : ∀ (p : Nat.Primes), ↑p ∉ S → Nonempty (RankTwoBSD.PrimeTest D ↑p))
+  (exceptional : ∀ (p : Nat.Primes), ↑p ∈ S → Nonempty (RankTwoBSD.ExceptionalTest (↥D.sha) p)) : Finite ↥D.sha
+'RankTwoBSD.KummerSequence.kernelEquivSha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.KummerDiagram.selmerSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Arithmetic.arithmeticKummerSequenceOfDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Arithmetic.ResidualCoefficients.kernelCokernelPairing_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RankTwoBSD.translation_split_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.dimension_zero_of_density_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.translationQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.properStableScalarRelation_of_plane_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.finite_classicalSha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Examples.E389_isElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Examples.SinglePlace.singlePlaceCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh Audit output equals historical audit after newline/BOM normalization: True
+Main theorem axiom status: 'RankTwoBSD.finite_classicalSha' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: rebuilt all 14 research modules from the released source and successfully ran the 15th Lean source, Audit.lean.

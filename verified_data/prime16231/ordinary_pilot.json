@@ -1,0 +1,40 @@
+{
+  "command": "pwsh -File ordinary_pilot.ps1 -Gp 'C:\\Users\\BanyAI\\Documents\\Codex\\2026-11-27\\g\\work\\cyclotomic-tools\\bin\\gp.exe'",
+  "gp_sha256": "313c8ede2498f623c69b8c5de29b578c7d3a172f9c8c55f6189f1b8786651725",
+  "libpari_sha256": "fe6daa97000dcec18d99c98b0ba3dc9676abbdac1af8f3d3548b9f29279abddc",
+  "gp_script_sha256": "f3e4fbec81539664676438e971db0ae24e7d7a468faca51912d1d0abfebbec75",
+  "powershell_version": "7.6.9",
+  "unix_time_utc": 1796062966,
+  "runs": [
+    {
+      "p": 5,
+      "status": "computed",
+      "elapsed_seconds": 0.152,
+      "peak_working_set_observed_bytes": 66830336,
+      "stop_reason": null,
+      "exit_code": 0,
+      "stdout": "PARI version: [2, 19, 1]\r\nmodel: [0, 1, 1, -2, 0], p: 5, a_p: -3\r\nellpadicL derivative: 5^2 + 3*5^3 + O(5^4), absolute precision: 4\r\nD2/(2*log(1+p)^2): 3 + 4*5 + O(5^2), absolute precision: 2\r\nGP wall ms: 100\r\nPILOT_COMPLETE",
+      "stderr": "***   Warning: new maximum stack size = 256000000 (244.141 Mbytes).\r\n  *** ellpadicL: Warning: increasing stack size to 16000000.\r\n  *** ellpadicL: Warning: increasing stack size to 32000000.\r\n  *** ellpadicL: Warning: increasing stack size to 64000000."
+    },
+    {
+      "p": 11,
+      "status": "computed",
+      "elapsed_seconds": 0.507,
+      "peak_working_set_observed_bytes": 275738624,
+      "stop_reason": null,
+      "exit_code": 0,
+      "stdout": "PARI version: [2, 19, 1]\r\nmodel: [0, 1, 1, -2, 0], p: 11, a_p: -4\r\nellpadicL derivative: 3*11^2 + 11^3 + O(11^4), absolute precision: 4\r\nD2/(2*log(1+p)^2): 7 + 7*11 + O(11^2), absolute precision: 2\r\nGP wall ms: 447\r\nPILOT_COMPLETE",
+      "stderr": "***   Warning: new maximum stack size = 256000000 (244.141 Mbytes).\r\n  *** ellpadicL: Warning: increasing stack size to 16000000.\r\n  *** ellpadicL: Warning: increasing stack size to 32000000.\r\n  *** ellpadicL: Warning: increasing stack size to 64000000.\r\n  *** ellpadicL: Warning: increasing stack size to 128000000.\r\n  *** ellpadicL: Warning: increasing stack size to 256000000."
+    },
+    {
+      "p": 17,
+      "status": "failed",
+      "elapsed_seconds": 0.565,
+      "peak_working_set_observed_bytes": 269979648,
+      "stop_reason": null,
+      "exit_code": 2,
+      "stdout": "PARI version: [2, 19, 1]\r\nmodel: [0, 1, 1, -2, 0], p: 17, a_p: -6\r\nPILOT_FAILED: error(\"the PARI stack overflows !\\n  current stack size: 256000000 (244.141 Mbytes)\\n  [hint] you can increase 'parisizemax' using default()\\n\")",
+      "stderr": "***   Warning: new maximum stack size = 256000000 (244.141 Mbytes).\r\n  *** ellpadicL: Warning: increasing stack size to 16000000.\r\n  *** ellpadicL: Warning: increasing stack size to 32000000.\r\n  *** ellpadicL: Warning: increasing stack size to 64000000.\r\n  *** ellpadicL: Warning: increasing stack size to 128000000.\r\n  *** ellpadicL: Warning: increasing stack size to 256000000."
+    }
+  ]
+}

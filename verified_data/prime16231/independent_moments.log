@@ -1,0 +1,30 @@
+2026-11-30T11:37:17.7864428-07:00
+14.8.10001.0
+Microsoft Windows NT 10.0.26300.0
+source_sha256=64A559D7262777B941631A9EB6D003F01A0EF3CD56D00780912947EF7AF04F12
+compiler_arguments=/nologo /optimize+ /platform:x64 /r:System.Numerics.dll
+primes=5,11,23,16231 max_workers=12
+p=5 level=389 blocks=5 workers=12 runtime=4.0.30319.42000 manin_sha256=0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e rows_sha256=203b8dc1b21b944aa77eda50929976f4345f626dae98da13bea0545c81947e06
+ap=-3 alpha_mod_p_squared=7 absolute_modulus=25
+weighted_packets_validated_by_full_child_sum=13
+unit_classes=20 elapsed_s=0.007 base_j=0 base_j_squared=6 correction_j_div_p=0 correction_j_squared_div_p=3
+moment_j=0 moment_j_squared=21 quadratic_component_period=23 quadratic_full_period=24
+direct_depth3_raw_moments=0,21
+p=11 level=389 blocks=11 workers=12 runtime=4.0.30319.42000 manin_sha256=0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e rows_sha256=844416c7436cc2e26f258246d465e58bf0193e2ea5d93febc4087ea47e474202
+ap=-4 alpha_mod_p_squared=29 absolute_modulus=121
+weighted_packets_validated_by_full_child_sum=13
+unit_classes=110 elapsed_s=0.007 base_j=22 base_j_squared=80 correction_j_div_p=9 correction_j_squared_div_p=8
+moment_j=0 moment_j_squared=47 quadratic_component_period=84 quadratic_full_period=42
+direct_depth3_raw_moments=0,47
+p=23 level=389 blocks=23 workers=12 runtime=4.0.30319.42000 manin_sha256=0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e rows_sha256=b86823fcf9dbacd26eb3febe45aaf4d271678050c78219d4784fbec0f9bbd4ad
+ap=-4 alpha_mod_p_squared=134 absolute_modulus=529
+weighted_packets_validated_by_full_child_sum=13
+unit_classes=506 elapsed_s=0.012 base_j=483 base_j_squared=181 correction_j_div_p=2 correction_j_squared_div_p=12
+moment_j=0 moment_j_squared=457 quadratic_component_period=493 quadratic_full_period=511
+direct_depth3_raw_moments=0,457
+p=16231 level=389 blocks=16231 workers=12 runtime=4.0.30319.42000 manin_sha256=0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e rows_sha256=cdb6a02398f294b7f9f0664820bed195fc386aa07761f6530431ad600dbb178b
+ap=128 alpha_mod_p_squared=179060520 absolute_modulus=263445361
+weighted_packets_validated_by_full_child_sum=13
+unit_classes=263429130 elapsed_s=12.445 base_j=134035598 base_j_squared=254323539 correction_j_div_p=7973 correction_j_squared_div_p=6236
+moment_j=0 moment_j_squared=92094694 quadratic_component_period=46047347 quadratic_full_period=154746354
+2026-11-30T11:37:31.0209825-07:00

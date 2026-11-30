@@ -1,0 +1,7 @@
+  ***   Warning: new maximum stack size = 480000000 (457.764 Mbytes).
+PARI [2, 19, 1]; model [0, 1, 1, -2, 0]; p 389; a_p 1
+exact sum over 150932 units mod 151321 (full period), coefficients 0..3: [0, 637182, 123613308, 13427157701]
+Iwasawa coefficients modulo 389: [0, 0, 0, 355]; direct wall ms 307
+Tate q = 25*389 + 237*389^2 + 173*389^3 + 195*389^4 + 38*389^5 + 4*389^6 + 387*389^7 + 226*389^8 + 258*389^9 + O(389^10); L-invariant/log(1+p) = 191 + 271*389 + 116*389^2 + 228*389^3 + 25*389^4 + 258*389^5 + 68*389^6 + 23*389^7 + O(389^8)
+Schneider regulator = 232*389^2 + 160*389^3 + 132*389^4 + 367*389^5 + 235*389^6 + O(389^7); normalized = 232 + 3*389 + 53*389^2 + 124*389^3 + 237*389^4 + O(389^5)
+product modulo 389 = 355

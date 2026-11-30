@@ -1,0 +1,11 @@
+  ***   Warning: new maximum stack size = 480000000 (457.764 Mbytes).
+PARI [2, 19, 1]; model [0, 1, 1, -2, 0]; p 389; a_p 1
+exact sum over 150932 units mod 151321 (full period), coefficients 0..3: [0, 637182, 123613308, 13427157701]
+Iwasawa coefficients modulo 389: [0, 0, 0, 355]; direct wall ms 298
+  *** ellpadicL: Warning: increasing stack size to 16000000.
+  *** ellpadicL: Warning: increasing stack size to 32000000.
+  *** ellpadicL: Warning: increasing stack size to 64000000.
+  *** ellpadicL: Warning: increasing stack size to 128000000.
+  *** ellpadicL: Warning: increasing stack size to 256000000.
+  *** ellpadicL: Warning: increasing stack size to 480000000.
+FAILED error("the PARI stack overflows !\n  current stack size: 480000000 (457.764 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n")

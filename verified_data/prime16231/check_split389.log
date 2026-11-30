@@ -1,0 +1,11 @@
+Python 3.13.16. PARI table origin [2, 19, 1].
+table SHA256 0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e
+Passed Manin S and R relations and all 18 prime Hecke operators
+through the weight-2 level-389 Sturm bound 65 on all 390 edges.
+Primitive component-period table, gcd of numerator entries = 1.
+Model [0, 1, 1, -2, 0], p=389, gamma=1+p, n=2, measure alpha=1.
+150932 unit classes from 388 Teichmueller lifts and 389 exponents.
+PARI component-period P_2 coefficient numerators k=0..3: [0, 1274364, 247226616, 26854315402]; common denominator 1.
+Stein-Wuthrich full-period P_2 coefficients k=0..3: ['0', '637182', '123613308', '13427157701'].
+Stein-Wuthrich L_p(T) residues k=0..3 modulo 389: [0, 0, 0, 355].
+The residue of c3 is nonzero.

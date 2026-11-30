@@ -1,0 +1,10 @@
+Python 3.13.16 p=16231 command: ['C:\\Users\\BanyAI\\Documents\\Codex\\2026-11-27\\g\\work\\cyclotomic-tools\\bin\\gp.exe', '-fq']
+cache SHA256 cdb6a02398f294b7f9f0664820bed195fc386aa07761f6530431ad600dbb178b
+GP program SHA256 e363524e4c72e002d87b2276ad37b325a9258456066b25d17373199a5bc5ca41
+  ***   Warning: new maximum stack size = 256000000 (244.141 Mbytes).
+  *** _*_: Warning: increasing stack size to 16000000.
+verified 5/390 rows after 0.287s
+verified 100/390 rows after 4.839s
+verified 200/390 rows after 10.189s
+verified 300/390 rows after 15.322s
+PASS: 6330090 direct finite classical Hecke paths, all 390 infinite paths, 780 finite moments, 6330090 independent field Cauchy sums. elapsed_s=19.862

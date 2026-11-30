@@ -1,0 +1,11 @@
+PARI/GP [2, 19, 1]; E=[0,1,1,-2,0]; msfromell(E,1) connected real period, s(x)=mseval(M,phi,[oo,x]); full real period is twice the connected period. Generator 1+p. Trivial Teichmuller branch.
+Cubic denominator depth: ordinary mass alpha^-3*s(a/p^3) - alpha^-4*s(a/p^2). Quadratic weight binomial(j,2), j the (1+p)-exponent modulo p^2. For odd p it depends only on j mod p^2 modulo p^2.
+small prime p=5 a_p=-3 alpha_mod_p2=7 unit_classes=100 weighted_symbol_sums_(depth3,depth2)=[-1456, 610] c2_component_mod_p2=23 c2_full_mod_p2=24
+small prime p=11 a_p=-4 alpha_mod_p2=29 unit_classes=1210 weighted_symbol_sums_(depth3,depth2)=[-48078, -14256] c2_component_mod_p2=84 c2_full_mod_p2=42
+small prime p=23 a_p=-4 alpha_mod_p2=134 unit_classes=11638 weighted_symbol_sums_(depth3,depth2)=[9840370, -4481182] c2_component_mod_p2=493 c2_full_mod_p2=511
+branch p=16231 b=1 component_sum_s=129 component_sum_t_s=1651272 component_sum_t_s_mod_p=11941 full_sum_t_s=825636
+branch p=16231 b=16232 component_sum_s=-127 component_sum_t_s=-738965 component_sum_t_s_mod_p=7661 full_sum_t_s=-738965/2
+branch p=16231 b=1234567 component_sum_s=383 component_sum_t_s=2249273 component_sum_t_s_mod_p=9395 full_sum_t_s=2249273/2
+branch p=16231 b=131722680 component_sum_s=-2 component_sum_t_s=-166600 component_sum_t_s_mod_p=11941 full_sum_t_s=-83300
+branch p=16231 b=263445360 component_sum_s=129 component_sum_t_s=442398 component_sum_t_s_mod_p=4161 full_sum_t_s=221199
+PASS: exact coverage at three small primes, two archived high-precision comparisons, and five individual Hecke branch-distribution controls. Large prime full c2 is not computed here.

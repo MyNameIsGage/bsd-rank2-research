@@ -1,0 +1,28 @@
+# Arithmetic review of the 389a1 handoff
+
+For \(E:y^2+y=x^3+x^2-2x\), the rank and several prime-specific results have independent support. The Friday summary does not establish the exact complex leading-term identity or the full finiteness and order of \(\operatorname{Sha}(E/\mathbf Q)\). This preliminary review checks sources and selected arithmetic; it does not verify the unseen local blackboard or settle those questions.
+
+## Published evidence
+
+LMFDB gives the Mordell–Weil basis \(P=(0,0), Q=(1,0)\), rank two, and torsion and Tamagawa product both of order one. The real regulator is approximately 0.15246017794314375, and the period over both real components is approximately 4.98042512171011015. The database rounds the analytic BSD quotient to one. [LMFDB, “Mordell-Weil generators” and “BSD invariants”](https://www.lmfdb.org/EllipticCurve/Q/389/a/1)
+
+Stein–Wuthrich prove \(\operatorname{Sha}(E)[p]=0\) for a range of primes including 5, 7, 11, 13 and 17. Consequently each corresponding primary subgroup vanishes. For these pairs they also verify order two of the cyclotomic \(p\)-adic \(L\)-series and agreement of the predicted order with one modulo \(p\). [Stein–Wuthrich, §12.4, Theorem 12.3](https://wstein.org/papers/mcom2649-iwasawa-alg.pdf)
+
+Under their auxiliary hypotheses, Castella–Hsieh deduce nonvanishing of the matched generalized Kato classes from Selmer dimension two and nonzero localization. The preceding 11-primary result and the rational points supply these last two inputs. The matched classes span the formal logarithm’s kernel. The authors also treat \((389\mathrm a1,11,\mathbf Q(\sqrt{-2}))\) using their anticyclotomic theta element and existence of a suitable auxiliary character. [Castella–Hsieh, Theorems A and B, Remarks 1.6 and 1.10, §6 Table 1](https://web.math.ucsb.edu/~castella/Kato.pdf)
+
+## Inferences and limits
+
+- The exact plus modular symbol at zero establishes \(L(E,1)=0\). Root number \(+1\) makes the completed derivative vanish at the center. Together the two facts imply \(L'(E,1)=0\). An enclosure of \(L''(E,1)/(2!\,\Omega_E\operatorname{Reg}_E)\) within \(10^{-84}\) of one needs its interval certificate. Even a valid enclosure leaves open exact equality and identification with the arithmetic order of \(\operatorname{Sha}\).
+- A display of \(c_2\) modulo \(p^4\) cannot alone support a unit quotient modulo \(p^8\) or \(p^{10}\). Record the higher-precision input, the cyclotomic generator defining \(T\), the ordinary Euler factor, and how the height regulator is divided by the square of the generator’s cyclotomic logarithm. A zero residue for a lower coefficient also needs a separate argument for exact vanishing.
+- A generator of the logarithm-kernel line can be rescaled by every nonzero scalar in the coefficient field. Recovering a particular class requires its normalization.
+- Gross–Schoen’s \(6\Delta_e=0\) concerns the ordinary pointed diagonal on \(E^3\). Extending that obstruction to mixed projectors requires another argument. Likewise a vanishing tame residue for integral Tate-module classes gives no automatic vanishing for every derived class with finite coefficients. Modulo a prime, identity and nonidentity unipotent Frobenius both have characteristic polynomial \((1-X)^2\), but their cokernels for \(\mathrm{Fr}-1\) have dimensions two and one, respectively. The rank-one auxiliary-prime condition distinguishes these cases. [Gross–Schoen, Corollary 4.7](https://www.numdam.org/article/AIF_1995__45_3_649_0.pdf) · [Rubin, Definition 2.1.3](https://webusers.imj-prg.fr/~christophe.cornut/ES/Ref/ESandKS.pdf)
+
+## Preliminary independent finite checks
+
+The following spot checks were performed during this review. The methods and outputs are recorded here; the campaign's arithmetic and verification jobs should retain executable scripts and independently reproduce them before adopting them as project certificates.
+
+Point counting gives \(\#E(\mathbf F_{11})=16\). Using rational addition and \(t=-x/y\), the parameters of \([16]P,[16]Q\) modulo \(11^4\) are 2277 and 13376. Applying \(t+t^3/3\) modulo \(11^4\) gives logarithms 3608 and 6721. Canceling 11 before division gives \(\log(Q)/\log(P)\equiv712\pmod{1331}\).
+
+For \(D=-8,17,-136\), the twist sign is \(\chi_D(-389)=+1\). I evaluated \(2\sum_{n=1}^{8000}a_n\chi_D(n)z^n/n\) with interval arithmetic, where \(z=\exp(-2\pi/(|D|\sqrt{389}))\). Inputs were prime traces from point counting, \(a_{389}=1\), and Hecke recurrences. The omitted tail is at most \(4z^{8001}/(1-z)\), since \(|a_n|\le d(n)\sqrt n\le2n\). The respective intervals for the full central values are (2.78845, 2.78847), (4.83171, 4.83174), and (2.70518, 2.70522). [Cremona, §2.11, equation (2.11.2)](https://wstein.org/edu/Fall2003/252/references/cremona-algs/Cremona-Algorithms_for_modular_elliptic_curves.pdf)
+
+**Candidate for the conductor-17 job.** Use a quartic character \(\theta\) of \(\mathbf F_{17}^{\times}\) and send a principal ideal generated by \(a+b\sqrt{-2}\), prime to 17, to \(\psi=\theta((a+7b)/(a-7b))\). The only units are \(\pm1\), and the field has class number one. Conjugation inverts the quotient, so \(\psi/\psi^\tau=\psi^2\) evaluates as the quadratic character of the norm. At \(3+\sqrt{-2}\) the quotient is 6 modulo 17, of order 16. Audit the local conductor, induced adjoint decomposition, coefficient field and stabilization choices against the theorem before identifying a particular class.
