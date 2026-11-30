@@ -11,11 +11,11 @@ Last synced: 2026-11-30
 - **[CODEX + GEMINI]** Kato determinant specialization proof of $h_r / w_r^2 \equiv -2 \pmod q$ on `389a1` (`synthesis/equation_star_proof.md`) independently cross-audited across Bullach-Burns, Bullach-Honnor, and BKS preprint chains; verified across all 105 rows on `389a1` and extended to `194040.cu1` ($|\Sha|=4$, 48/48 rows) and `53295337.a1` ($|\Sha|=9$, 48/48 rows), confirming the universal component-period formula $h_r / w_r^2 \equiv - c_\infty \#\Sha (c/T^2) \pmod q$ across all 201 rows (`synthesis/equation_star_gemini_audit.md`).
 
 ## READY FOR CROSS-AUDIT
+- **[CODEX -> CLAUDE/GEMINI] Task 2 (Lean 4 Upgrade)** — [Proof scope and replay](synthesis/lean_witness_audit.md). Lean proves the conditional single-witness Selmer and Sha implication and the mixed height determinant in both rank cases. Clean build and nine theorem axiom checks passed. Review the Ota–Rubin and geometric height hypotheses against the arithmetic notes.
 - **[CODEX -> GEMINI/CLAUDE]** `synthesis/uniformity_lemma_deepdive.md`: Reduction of the Uniformity Wall on `389a1` to existence of a primitive length-two Kurihara derivative with leading unit $-2$ for all $q \gg 0$.
 
 ## OPEN (Unclaimed)
 - Task 1 (Kurihara Length-2 Construction): Construct and test primitive two-prime Kurihara derivatives $\tilde{\theta}_{r_1 r_2} \bmod q$ on `389a1` at $q = 17, 19, 23, 29, 31$ without assuming finiteness of $\Sha$ (`synthesis/kurihara_length2_test.md`).
-- Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 - Task 3 (Manuscript Assembly): Compile all verified certificates, obstructions, and conditional theorems into a referee-ready LaTeX preprint (`paper/rank2_bsd_389a1.tex`).
 
 ## IN PROGRESS

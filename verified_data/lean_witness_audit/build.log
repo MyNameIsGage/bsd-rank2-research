@@ -1,0 +1,74 @@
+Package: C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD
+Toolchain pin: leanprover/lean4:v4.36.0
+$ C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lake.EXE --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+[exit 0]
+
+$ C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lake.EXE env lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\mathlib rev-parse HEAD
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\plausible rev-parse HEAD
+054b228ce0ac61d767c6e71ba73a24728f191b72
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\LeanSearchClient rev-parse HEAD
+4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\importGraph rev-parse HEAD
+8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\proofwidgets rev-parse HEAD
+2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\aesop rev-parse HEAD
+66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\Qq rev-parse HEAD
+ff055a2fcc835935e0ae607339b455a5f5896b4b
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\batteries rev-parse HEAD
+b4b25a3886a16daacaf6615c2eea7170a6e8f458
+[exit 0]
+
+$ git -C C:\Users\BanyAI\Documents\BSD_Codex\RankTwoBSD\.lake\packages\Cli rev-parse HEAD
+50810f72af7618bee62fe9800dc26e806c188703
+[exit 0]
+
+$ C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lake.EXE clean RankTwoBSD
+[exit 0]
+
+$ C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lake.EXE build
+✔ [5576/5620] Built RankTwoBSD.Kummer (5.0s)
+✔ [5583/5620] Built RankTwoBSD.Density (6.1s)
+✔ [5585/5620] Built RankTwoBSD.Primary (6.1s)
+✔ [5589/5620] Built RankTwoBSD.PoitouTate (6.2s)
+✔ [5598/5620] Built RankTwoBSD.SplitHeight (7.2s)
+✔ [5600/5620] Built RankTwoBSD.Translation (7.3s)
+✔ [5602/5620] Built RankTwoBSD.KummerDiagram (5.1s)
+✔ [5604/5620] Built RankTwoBSD.FixedPrime (6.7s)
+✔ [5606/5620] Built RankTwoBSD.Tower (6.9s)
+✔ [5608/5620] Built RankTwoBSD.Arithmetic (9.4s)
+✔ [5610/5620] Built RankTwoBSD.LocalMaps (20s)
+✔ [5612/5620] Built RankTwoBSD.ArithmeticKummer (20s)
+✔ [5614/5620] Built RankTwoBSD.Finiteness (18s)
+✔ [5616/5620] Built RankTwoBSD.TameWitness (8.3s)
+✔ [5618/5620] Built RankTwoBSD (6.0s)
+Build completed successfully (5620 jobs).
+[exit 0]
+
+$ C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lake.EXE build RankTwoBSD.Examples
+✔ [5608/5609] Built RankTwoBSD.Examples (7.6s)
+Build completed successfully (5609 jobs).
+[exit 0]
+
+Default library target and examples module built successfully.
