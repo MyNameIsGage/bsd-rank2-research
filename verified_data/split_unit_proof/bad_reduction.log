@@ -1,0 +1,7 @@
+ell=2 trace=0 Kodaira_code=-2 Tamagawa=1 v_min_disc=11 v_j=1 nonsingular_order=2
+ell=3 trace=0 Kodaira_code=-6 Tamagawa=2 v_min_disc=8 v_j=-2 nonsingular_order=3
+ell=5 trace=1 Kodaira_code=5 Tamagawa=1 v_min_disc=1 v_j=-1 nonsingular_order=4
+ell=7 trace=0 Kodaira_code=-6 Tamagawa=2 v_min_disc=8 v_j=-2 nonsingular_order=7
+ell=11 trace=-1 Kodaira_code=5 Tamagawa=1 v_min_disc=1 v_j=-1 nonsingular_order=12
+q=5 a_41=-6 disc_41=-128 Legendre=-1
+q=7 a_41=-6 disc_41=-128 Legendre=-1

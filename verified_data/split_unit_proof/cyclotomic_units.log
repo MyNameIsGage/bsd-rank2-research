@@ -1,0 +1,8 @@
+PARI [2, 19, 1]; 389a1 [0,1,1,-2,0]; basis [[0, 0], [1, 0]]
+Full real period, trivial character, gamma=1+q, c2=[T^2]L.
+q a_q alpha e=(1-1/alpha)^2 R_gamma c2 [all mod q^2]; quotient and modulus
+5 -3 7 14 16 24; 1 mod 25
+7 -5 16 16 48 33; 1 mod 49
+11 -4 29 71 4 42; 1 mod 121
+13 -3 114 74 113 81; 1 mod 169
+16231 128 179060520 83178464 31325830 154746354; 1 mod 16231
