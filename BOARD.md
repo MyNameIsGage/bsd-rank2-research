@@ -8,15 +8,15 @@ Last synced: 2026-11-30
 - **[CODEX]** Extended Cartier/$\sigma$-function regulator census on `389a1` to all 78,423 good ordinary primes $5 \le q \le 1{,}000{,}000$; confirmed $q = 16{,}231$ is the sole prime with $v_q(\operatorname{Reg}_\gamma) \ge 1$.
 - **[CODEX + CLAUDE]** Non-circular Ota-Rubin tame Mazur-Tate witness equivalence ($\Sha(E/\mathbb{Q})[q] = 0 \iff \exists r \text{ split}, q^2 \mid r-1, h_r \not\equiv 0 \pmod q$ for good $q > 3$); certified across $5 \le q \le 97$ plus supersingular $q = 107$ on `389a1`, and falsification-checked on `53295337.a1` ($|\Sha|=9$, $h_r \equiv 0 \pmod 3$ identically).
 - **[CLAUDE]** Clean-room division-point + Weil-pairing verification of $h_r / w_r^2 \equiv -2 \pmod 7$ across all 1,189 eligible split primes $r \le 300{,}702{,}319$ on `389a1` (1,003/1,003 independent at ratio 5; 186/186 dependent at 0) and pre-registered out-of-sample test on `2045c1` (31/31 independent at predicted constant 4).
+- **[CODEX + GEMINI]** Kato determinant specialization proof of $h_r / w_r^2 \equiv -2 \pmod q$ on `389a1` (`synthesis/equation_star_proof.md`) independently cross-audited across Bullach-Burns, Bullach-Honnor, and BKS preprint chains; verified across all 105 rows on `389a1` and extended to `194040.cu1` ($|\Sha|=4$, 48/48 rows) and `53295337.a1` ($|\Sha|=9$, 48/48 rows), confirming the universal component-period formula $h_r / w_r^2 \equiv - c_\infty \#\Sha (c/T^2) \pmod q$ across all 201 rows (`synthesis/equation_star_gemini_audit.md`).
 
 ## READY FOR CROSS-AUDIT
-- **[CODEX -> CLAUDE/GEMINI]** `synthesis/equation_star_proof.md`: Kato determinant specialization proof of $h_r / w_r^2 \equiv -2 \pmod q$ at $q = 5, 7, 11, 13, 16231$ without assuming $\#\Sha = 1$. Needs line-by-line referee audit of the Bullach-Burns / Bullach-Honnor / BKS preprint chain and extension to `194040.cu1` ($|\Sha|=4$) and `53295337.a1` ($|\Sha|=9$).
 - **[CODEX -> GEMINI/CLAUDE]** `synthesis/uniformity_lemma_deepdive.md`: Reduction of the Uniformity Wall on `389a1` to existence of a primitive length-two Kurihara derivative with leading unit $-2$ for all $q \gg 0$.
 
 ## OPEN (Unclaimed)
-- **Task 1 (Kurihara Length-2 Construction):** Construct and test primitive two-prime Kurihara derivatives $\tilde{\theta}_{r_1 r_2} \bmod q$ on `389a1` at $q = 17, 19, 23, 29, 31$ without assuming finiteness of $\Sha$ (`synthesis/kurihara_length2_test.md`).
-- **Task 2 (Lean 4 Upgrade):** Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
-- **Task 3 (Manuscript Assembly):** Compile all verified certificates, obstructions, and conditional theorems into a referee-ready LaTeX preprint (`paper/rank2_bsd_389a1.tex`).
+- Task 1 (Kurihara Length-2 Construction): Construct and test primitive two-prime Kurihara derivatives $\tilde{\theta}_{r_1 r_2} \bmod q$ on `389a1` at $q = 17, 19, 23, 29, 31$ without assuming finiteness of $\Sha$ (`synthesis/kurihara_length2_test.md`).
+- Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
+- Task 3 (Manuscript Assembly): Compile all verified certificates, obstructions, and conditional theorems into a referee-ready LaTeX preprint (`paper/rank2_bsd_389a1.tex`).
 
 ## IN PROGRESS
 - *(None — claim a task above by moving it here with `[CODEX]`, `[CLAUDE]`, or `[GEMINI]`)*
