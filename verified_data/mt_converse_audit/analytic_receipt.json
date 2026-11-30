@@ -1,0 +1,517 @@
+{
+  "audit_commit": "317c1b9",
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "level": 389,
+  "normalization": "Re(2*pi*i int_infinity^a/r f dz)/positive real component period",
+  "component_period_bracket": [
+    "2.49021256085505507532135",
+    "2.49021256085505507532136"
+  ],
+  "fourier_last": 24832,
+  "fourier_all_coefficients_crosschecked": true,
+  "edge_count": 390,
+  "edge_sha256_offset_128": "c05245e234e24c2fd144b40d09c7fd3ce88d39a1319276f9202a70f11002ed71",
+  "max_normalized_integral_interval_width_billionths": 8155,
+  "compared_archived_edges_after_reconstruction": true,
+  "orientation": "Y = sigma^(-1)-1; bin j contains exponent log_g(a)=j mod q",
+  "python": "3.13.16",
+  "gp": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "workers": 8,
+  "wall_seconds": 4.28,
+  "rows": [
+    {
+      "kind": "local_control",
+      "q": 7,
+      "r": 281,
+      "g": 3,
+      "all_unit_count": 280,
+      "units_per_bin": 40,
+      "bins": [
+        0,
+        0,
+        0,
+        -2,
+        2,
+        2,
+        -2
+      ],
+      "moments": [
+        0,
+        0,
+        3
+      ],
+      "h": 3
+    },
+    {
+      "kind": "local_control",
+      "q": 3,
+      "r": 127,
+      "g": 3,
+      "all_unit_count": 126,
+      "units_per_bin": 42,
+      "bins": [
+        0,
+        0,
+        0
+      ],
+      "moments": [
+        0,
+        0,
+        0
+      ],
+      "h": 0
+    },
+    {
+      "kind": "pinned",
+      "q": 3,
+      "r": 523,
+      "g": 2,
+      "all_unit_count": 522,
+      "units_per_bin": 174,
+      "bins": [
+        4,
+        -2,
+        -2
+      ],
+      "moments": [
+        0,
+        0,
+        1
+      ],
+      "h": 1
+    },
+    {
+      "kind": "pinned",
+      "q": 3,
+      "r": 12421,
+      "g": 7,
+      "all_unit_count": 12420,
+      "units_per_bin": 4140,
+      "bins": [
+        -8,
+        4,
+        4
+      ],
+      "moments": [
+        0,
+        0,
+        1
+      ],
+      "h": 1
+    },
+    {
+      "kind": "pinned",
+      "q": 5,
+      "r": 116201,
+      "g": 3,
+      "all_unit_count": 116200,
+      "units_per_bin": 23240,
+      "bins": [
+        -10,
+        156,
+        -10,
+        -68,
+        -68
+      ],
+      "moments": [
+        0,
+        0,
+        3
+      ],
+      "h": 3
+    },
+    {
+      "kind": "pinned",
+      "q": 7,
+      "r": 38711,
+      "g": 7,
+      "all_unit_count": 38710,
+      "units_per_bin": 5530,
+      "bins": [
+        12,
+        12,
+        -2,
+        -10,
+        0,
+        -10,
+        -2
+      ],
+      "moments": [
+        0,
+        0,
+        6
+      ],
+      "h": 6
+    },
+    {
+      "kind": "pinned",
+      "q": 7,
+      "r": 1655123,
+      "g": 2,
+      "all_unit_count": 1655122,
+      "units_per_bin": 236446,
+      "bins": [
+        -52,
+        196,
+        694,
+        -864,
+        -864,
+        694,
+        196
+      ],
+      "moments": [
+        0,
+        0,
+        5
+      ],
+      "h": 5
+    },
+    {
+      "kind": "pinned",
+      "q": 7,
+      "r": 8171437,
+      "g": 2,
+      "all_unit_count": 8171436,
+      "units_per_bin": 1167348,
+      "bins": [
+        26,
+        -74,
+        36,
+        -74,
+        26,
+        30,
+        30
+      ],
+      "moments": [
+        0,
+        0,
+        6
+      ],
+      "h": 6
+    },
+    {
+      "kind": "pinned",
+      "q": 7,
+      "r": 12559093,
+      "g": 2,
+      "all_unit_count": 12559092,
+      "units_per_bin": 1794156,
+      "bins": [
+        -684,
+        310,
+        310,
+        -684,
+        362,
+        24,
+        362
+      ],
+      "moments": [
+        0,
+        0,
+        3
+      ],
+      "h": 3
+    },
+    {
+      "kind": "pinned",
+      "q": 7,
+      "r": 29827183,
+      "g": 28,
+      "all_unit_count": 29827182,
+      "units_per_bin": 4261026,
+      "bins": [
+        114,
+        -940,
+        1726,
+        -1800,
+        1726,
+        -940,
+        114
+      ],
+      "moments": [
+        0,
+        0,
+        0
+      ],
+      "h": 0
+    },
+    {
+      "kind": "pinned",
+      "q": 7,
+      "r": 27992819,
+      "g": 28,
+      "all_unit_count": 27992818,
+      "units_per_bin": 3998974,
+      "bins": [
+        812,
+        4026,
+        -2586,
+        -2586,
+        4026,
+        812,
+        -4504
+      ],
+      "moments": [
+        0,
+        0,
+        5
+      ],
+      "h": 5
+    },
+    {
+      "kind": "pinned",
+      "q": 11,
+      "r": 2678941,
+      "g": 2,
+      "all_unit_count": 2678940,
+      "units_per_bin": 243540,
+      "bins": [
+        24,
+        60,
+        90,
+        -258,
+        332,
+        -496,
+        332,
+        -258,
+        90,
+        60,
+        24
+      ],
+      "moments": [
+        0,
+        0,
+        9
+      ],
+      "h": 9
+    },
+    {
+      "kind": "pinned",
+      "q": 11,
+      "r": 4080847,
+      "g": 3,
+      "all_unit_count": 4080846,
+      "units_per_bin": 370986,
+      "bins": [
+        1960,
+        1960,
+        -4256,
+        3370,
+        -98,
+        -3474,
+        4996,
+        -3474,
+        -98,
+        3370,
+        -4256
+      ],
+      "moments": [
+        0,
+        0,
+        9
+      ],
+      "h": 9
+    },
+    {
+      "kind": "pinned",
+      "q": 13,
+      "r": 6016063,
+      "g": 3,
+      "all_unit_count": 6016062,
+      "units_per_bin": 462774,
+      "bins": [
+        -752,
+        816,
+        -1122,
+        866,
+        866,
+        -1122,
+        816,
+        -752,
+        552,
+        630,
+        -1980,
+        630,
+        552
+      ],
+      "moments": [
+        0,
+        0,
+        6
+      ],
+      "h": 6
+    },
+    {
+      "kind": "pinned",
+      "q": 13,
+      "r": 8089693,
+      "g": 2,
+      "all_unit_count": 8089692,
+      "units_per_bin": 622284,
+      "bins": [
+        -2198,
+        -3400,
+        3300,
+        3300,
+        -3400,
+        -2198,
+        2072,
+        2008,
+        -594,
+        -2376,
+        -594,
+        2008,
+        2072
+      ],
+      "moments": [
+        0,
+        0,
+        5
+      ],
+      "h": 5
+    },
+    {
+      "kind": "pinned",
+      "q": 5,
+      "r": 2715851,
+      "g": 2,
+      "all_unit_count": 2715850,
+      "units_per_bin": 543170,
+      "bins": [
+        -508,
+        336,
+        -82,
+        -82,
+        336
+      ],
+      "moments": [
+        0,
+        0,
+        3
+      ],
+      "h": 3
+    },
+    {
+      "kind": "least_root_control",
+      "q": 7,
+      "r": 29827183,
+      "g": 6,
+      "all_unit_count": 29827182,
+      "units_per_bin": 4261026,
+      "bins": [
+        114,
+        1726,
+        -940,
+        -940,
+        1726,
+        114,
+        -1800
+      ],
+      "moments": [
+        0,
+        0,
+        0
+      ],
+      "h": 0
+    },
+    {
+      "kind": "least_root_control",
+      "q": 7,
+      "r": 27992819,
+      "g": 2,
+      "all_unit_count": 27992818,
+      "units_per_bin": 3998974,
+      "bins": [
+        812,
+        812,
+        -2586,
+        4026,
+        -4504,
+        4026,
+        -2586
+      ],
+      "moments": [
+        0,
+        0,
+        3
+      ],
+      "h": 3
+    },
+    {
+      "kind": "historical_zero",
+      "q": 7,
+      "r": 1692167,
+      "g": 7,
+      "all_unit_count": 1692166,
+      "units_per_bin": 241738,
+      "bins": [
+        -360,
+        1260,
+        -360,
+        -880,
+        610,
+        610,
+        -880
+      ],
+      "moments": [
+        0,
+        0,
+        0
+      ],
+      "h": 0
+    },
+    {
+      "kind": "historical_zero",
+      "q": 5,
+      "r": 13001,
+      "g": 3,
+      "all_unit_count": 13000,
+      "units_per_bin": 2600,
+      "bins": [
+        2,
+        12,
+        -28,
+        12,
+        2
+      ],
+      "moments": [
+        0,
+        0,
+        0
+      ],
+      "h": 0
+    },
+    {
+      "kind": "prescribed_matrix_control",
+      "q": 5,
+      "r": 6104201,
+      "g": 3,
+      "all_unit_count": 6104200,
+      "units_per_bin": 1220840,
+      "bins": [
+        -2564,
+        -920,
+        2202,
+        2202,
+        -920
+      ],
+      "moments": [
+        0,
+        0,
+        3
+      ],
+      "h": 3
+    }
+  ]
+}
