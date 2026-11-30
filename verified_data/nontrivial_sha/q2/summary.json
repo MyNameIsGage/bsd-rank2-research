@@ -1,0 +1,55 @@
+{
+  "auxiliary_cutoff": 1000,
+  "auxiliaries": [
+    1013,
+    1033,
+    1069
+  ],
+  "rational_aux_rows": [
+    3,
+    2,
+    7
+  ],
+  "selmer_aux_rows": [
+    14,
+    4,
+    11
+  ],
+  "strict_basis_indices": [
+    [
+      2,
+      4
+    ],
+    [
+      5
+    ]
+  ],
+  "strict_field_radicands": [
+    385,
+    -1
+  ],
+  "degree_over_K": 4,
+  "predicted_relative_density": "1/4",
+  "first_r": 17,
+  "last_r": 487,
+  "count": 50,
+  "success_primes": [
+    61,
+    101,
+    157,
+    193,
+    233,
+    337,
+    349,
+    397,
+    401,
+    449,
+    457,
+    461
+  ],
+  "histogram": {
+    "0": 0,
+    "1": 38,
+    "2": 12
+  }
+}

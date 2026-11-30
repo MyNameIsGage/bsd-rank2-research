@@ -1,0 +1,30 @@
+{
+  "ecdata_revision": "6fedd3ab463a70e52061ebc0b04832ad19fd2e01",
+  "input_sha256": {
+    "allbsd": "b078b5226d276fbc64289833abfd8430e3f5969c657bc32f94db546e8f96e8fd",
+    "allgens": "d4200efe89ce8cb7874040711878fa11f04468e3181e9b8e43fd0f84ae0f1175"
+  },
+  "N_min": 1,
+  "N_max": 5000,
+  "total_source_rows": 64687,
+  "bounded_curves": 31073,
+  "bounded_rank2_curves": 691,
+  "bounded_rank2_classes": 589,
+  "rank2_catalogue_sha_counts": {
+    "1.00000000000000": 691
+  },
+  "rank2_torsion_order_counts": {
+    "1": 529,
+    "2": 146,
+    "3": 8,
+    "4": 8
+  },
+  "gp_version": [
+    2,
+    19,
+    1
+  ],
+  "gp_requested_digits": 75,
+  "max_observed_distance_from_catalogue": "1.00E-73",
+  "worst_curve": "3336c1"
+}
