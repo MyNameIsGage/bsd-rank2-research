@@ -1,0 +1,64 @@
+{
+  "curve": "389a1",
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "basis": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "gamma": "1+q",
+  "primes": 78496,
+  "interval": [
+    5,
+    1000000
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "cartier_sha256_lf": "b57ee27203ef36290d31c5eea20747c1c1773e144ec264b352e0f0423b6869bb",
+  "sigma_sha256_lf": "cbdc8b892bf864b0289c8af9d38c60246ce8ba993cb90c69349545b63958a209",
+  "csv_sha256_lf": "8ab03eb781eb6397c6ade9133ea707776fc1f7069a5cce238f54dc9786e905ca",
+  "reductions": {
+    "ordinary": 78397,
+    "supersingular": 72,
+    "bad": 1,
+    "anomalous": 26
+  },
+  "ordinary_valuations": {
+    "0": 78396,
+    "-2": 26,
+    "1": 1
+  },
+  "E2_zeros": [
+    7,
+    2383,
+    18089
+  ],
+  "positive": [
+    {
+      "q": 16231,
+      "a_q": 128,
+      "cartier_omega": 128,
+      "cartier_xomega": 15247,
+      "E2_mod_q": 12085,
+      "reduction": "ordinary",
+      "height_P": 56780194,
+      "height_Q": 205825060,
+      "height_PplusQ": 92691843,
+      "R_scaled": 31325830,
+      "scale_exponent": 0,
+      "modulus_exponent": 2,
+      "valuation": 1
+    }
+  ]
+}

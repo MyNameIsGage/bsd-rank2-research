@@ -1,0 +1,136 @@
+{
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "c4": 112,
+  "theta_convention": "(E2^2-c4)/12",
+  "ordinary_primes": 78423,
+  "joint_counts": [
+    {
+      "valuation": -2,
+      "theta_is_unit": true,
+      "count": 26
+    },
+    {
+      "valuation": 0,
+      "theta_is_unit": false,
+      "count": 2
+    },
+    {
+      "valuation": 0,
+      "theta_is_unit": true,
+      "count": 78394
+    },
+    {
+      "valuation": 1,
+      "theta_is_unit": true,
+      "count": 1
+    }
+  ],
+  "zero_theta": [
+    7,
+    839
+  ],
+  "zero_E2": [
+    7,
+    2383,
+    18089
+  ],
+  "positive_regulators": [
+    {
+      "q": 16231,
+      "m": 16104,
+      "E2": 12085,
+      "theta_E2": 9516,
+      "formal": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "t_mod_q2": 137492801,
+          "local_log_over_q": 4023,
+          "x_numerator_mod_q2": 130118474,
+          "fermat_quotient": 1906
+        },
+        {
+          "point": [
+            1,
+            0
+          ],
+          "t_mod_q2": 19915437,
+          "local_log_over_q": 10598,
+          "x_numerator_mod_q2": 132155861,
+          "fermat_quotient": 6860
+        },
+        {
+          "point": [
+            -2,
+            -1
+          ],
+          "t_mod_q2": 157408238,
+          "local_log_over_q": 14621,
+          "x_numerator_mod_q2": 134905128,
+          "fermat_quotient": 10486
+        }
+      ],
+      "gram_mod_q": [
+        [
+          4156,
+          4464
+        ],
+        [
+          4464,
+          15980
+        ]
+      ],
+      "rank": 1,
+      "second_digit_intercept": 13350,
+      "second_digit_slope": 14981,
+      "formal_splitting_with_zero_second_digit": 11697,
+      "canonical_second_digit": 1930
+    }
+  ],
+  "pari_controls": [
+    {
+      "curve": "389a1",
+      "q": 16231,
+      "E2": 12085,
+      "theta_E2": 9516,
+      "regulator_mod_q_to_v_plus_one": 31325830,
+      "valuation": 1,
+      "absolute_precision": 5
+    },
+    {
+      "curve": "709a1",
+      "q": 7,
+      "E2": 0,
+      "theta_E2": 0,
+      "regulator_mod_q_to_v_plus_one": 49,
+      "valuation": 2,
+      "absolute_precision": 14
+    },
+    {
+      "curve": "17856j1",
+      "q": 757,
+      "E2": 14,
+      "theta_E2": 297,
+      "regulator_mod_q_to_v_plus_one": 149565789,
+      "valuation": 2,
+      "absolute_precision": 12
+    },
+    {
+      "curve": "65088bm1",
+      "q": 5,
+      "E2": 3,
+      "theta_E2": 1,
+      "regulator_mod_q_to_v_plus_one": 9375,
+      "valuation": 5,
+      "absolute_precision": 12
+    }
+  ]
+}

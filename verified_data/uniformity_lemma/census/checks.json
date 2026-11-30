@@ -1,0 +1,26 @@
+{
+  "pari_version": [
+    2,
+    19,
+    1
+  ],
+  "independent_ellan_traces": 78496,
+  "arch_overlap_prime_rows": 17982,
+  "pari_projected_regulators": 78423,
+  "slope_independent_screens": 78423,
+  "sha256_projected_jsonl": "b8f0222de29334d94d9bdffb4e1032b55aebc6e4f27956c97f3a1cf177ce5460",
+  "reduction_checked": {
+    "ordinary": 78397,
+    "anomalous": 26
+  },
+  "direct_frobenius_controls": [
+    {
+      "q": 16231,
+      "valuation": 1,
+      "unit_mod_q2": 64617541,
+      "absolute_error_exponent": 4,
+      "E2_mod_q_from_Frobenius": 12085
+    }
+  ],
+  "regulator_csv_sha256_lf": "8ab03eb781eb6397c6ade9133ea707776fc1f7069a5cce238f54dc9786e905ca"
+}
