@@ -1,0 +1,546 @@
+{
+  "curve": "389a1",
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "period": "positive real Neron identity-component period",
+  "coordinate": "sigma^-1 - 1, least positive primitive root",
+  "rows": [
+    {
+      "q": 5,
+      "a_q": -3,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 3,
+        "trace": -2,
+        "discriminant_mod_q": 2
+      },
+      "smallest_r": 116201,
+      "g": 3,
+      "h": 3,
+      "smaller_factor": 5,
+      "progression_primes_through_witness": 556,
+      "eligible_attempts": [
+        {
+          "r": 13001,
+          "h": 0
+        },
+        {
+          "r": 116201,
+          "h": 3
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 7,
+      "a_q": -5,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 3
+      },
+      "smallest_r": 38711,
+      "g": 7,
+      "h": 6,
+      "smaller_factor": 7,
+      "progression_primes_through_witness": 94,
+      "eligible_attempts": [
+        {
+          "r": 38711,
+          "h": 6
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 11,
+      "a_q": -4,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 7
+      },
+      "smallest_r": 2678941,
+      "g": 2,
+      "h": 9,
+      "smaller_factor": 11,
+      "progression_primes_through_witness": 1764,
+      "eligible_attempts": [
+        {
+          "r": 2678941,
+          "h": 9
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 13,
+      "a_q": -3,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 3,
+        "trace": -2,
+        "discriminant_mod_q": 5
+      },
+      "smallest_r": 6016063,
+      "g": 3,
+      "h": 6,
+      "smaller_factor": 13,
+      "progression_primes_through_witness": 2631,
+      "eligible_attempts": [
+        {
+          "r": 6016063,
+          "h": 6
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 17,
+      "a_q": -6,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 5,
+        "trace": -3,
+        "discriminant_mod_q": 6
+      },
+      "smallest_r": 8080441,
+      "g": 7,
+      "h": 16,
+      "smaller_factor": 34,
+      "progression_primes_through_witness": 2001,
+      "eligible_attempts": [
+        {
+          "r": 8080441,
+          "h": 16
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 19,
+      "a_q": 5,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 15
+      },
+      "smallest_r": 38078281,
+      "g": 7,
+      "h": 6,
+      "smaller_factor": 19,
+      "progression_primes_through_witness": 6781,
+      "eligible_attempts": [
+        {
+          "r": 38078281,
+          "h": 6
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 23,
+      "a_q": -4,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 19
+      },
+      "smallest_r": 32884757,
+      "g": 2,
+      "h": 11,
+      "smaller_factor": 23,
+      "progression_primes_through_witness": 3988,
+      "eligible_attempts": [
+        {
+          "r": 32884757,
+          "h": 11
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 29,
+      "a_q": -6,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 3,
+        "trace": -2,
+        "discriminant_mod_q": 21
+      },
+      "smallest_r": 564252131,
+      "g": 2,
+      "h": 15,
+      "smaller_factor": 29,
+      "progression_primes_through_witness": 36380,
+      "eligible_attempts": [
+        {
+          "r": 564252131,
+          "h": 15
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 31,
+      "a_q": 4,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 27
+      },
+      "smallest_r": 280446709,
+      "g": 2,
+      "h": 27,
+      "smaller_factor": 31,
+      "progression_primes_through_witness": 16406,
+      "eligible_attempts": [
+        {
+          "r": 280446709,
+          "h": 27
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 37,
+      "a_q": -8,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 3,
+        "trace": -2,
+        "discriminant_mod_q": 29
+      },
+      "smallest_r": 1606157347,
+      "g": 2,
+      "h": 31,
+      "smaller_factor": 37,
+      "progression_primes_through_witness": 59838,
+      "eligible_attempts": [
+        {
+          "r": 1606157347,
+          "h": 31
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 41,
+      "a_q": -3,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 5,
+        "trace": -3,
+        "discriminant_mod_q": 30
+      },
+      "smallest_r": 872469259,
+      "g": 10,
+      "h": 31,
+      "smaller_factor": 82,
+      "progression_primes_through_witness": 27275,
+      "eligible_attempts": [
+        {
+          "r": 872469259,
+          "h": 31
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 43,
+      "a_q": 12,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 39
+      },
+      "smallest_r": 547307699,
+      "g": 2,
+      "h": 11,
+      "smaller_factor": 43,
+      "progression_primes_through_witness": 15832,
+      "eligible_attempts": [
+        {
+          "r": 547307699,
+          "h": 11
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 47,
+      "a_q": -2,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 43
+      },
+      "smallest_r": 3051583289,
+      "g": 3,
+      "h": 43,
+      "smaller_factor": 47,
+      "progression_primes_through_witness": 68124,
+      "eligible_attempts": [
+        {
+          "r": 3051583289,
+          "h": 43
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 53,
+      "a_q": -6,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 3,
+        "trace": -2,
+        "discriminant_mod_q": 45
+      },
+      "smallest_r": 954604943,
+      "g": 5,
+      "h": 50,
+      "smaller_factor": 53,
+      "progression_primes_through_witness": 17549,
+      "eligible_attempts": [
+        {
+          "r": 954604943,
+          "h": 50
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 59,
+      "a_q": 3,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 55
+      },
+      "smallest_r": 7945758449,
+      "g": 3,
+      "h": 41,
+      "smaller_factor": 59,
+      "progression_primes_through_witness": 106827,
+      "eligible_attempts": [
+        {
+          "r": 7945758449,
+          "h": 41
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 61,
+      "a_q": -8,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 3,
+        "trace": -2,
+        "discriminant_mod_q": 53
+      },
+      "smallest_r": 7922269471,
+      "g": 15,
+      "h": 51,
+      "smaller_factor": 61,
+      "progression_primes_through_witness": 99715,
+      "eligible_attempts": [
+        {
+          "r": 7922269471,
+          "h": 51
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 67,
+      "a_q": -5,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 63
+      },
+      "smallest_r": 5986862587,
+      "g": 2,
+      "h": 15,
+      "smaller_factor": 67,
+      "progression_primes_through_witness": 63002,
+      "eligible_attempts": [
+        {
+          "r": 5986862587,
+          "h": 15
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 71,
+      "a_q": -10,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 67
+      },
+      "smallest_r": 28881149251,
+      "g": 2,
+      "h": 17,
+      "smaller_factor": 71,
+      "progression_primes_through_witness": 252093,
+      "eligible_attempts": [
+        {
+          "r": 28881149251,
+          "h": 17
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 73,
+      "a_q": -7,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 5,
+        "trace": -3,
+        "discriminant_mod_q": 62
+      },
+      "smallest_r": 454927052537,
+      "g": 5,
+      "h": 35,
+      "smaller_factor": 73,
+      "progression_primes_through_witness": 3353633,
+      "eligible_attempts": [
+        {
+          "r": 454927052537,
+          "h": 35
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 79,
+      "a_q": -13,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 75
+      },
+      "smallest_r": 43820919379,
+      "g": 2,
+      "h": 6,
+      "smaller_factor": 79,
+      "progression_primes_through_witness": 302885,
+      "eligible_attempts": [
+        {
+          "r": 43820919379,
+          "h": 6
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 83,
+      "a_q": -12,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 79
+      },
+      "smallest_r": 38817999421,
+      "g": 13,
+      "h": 25,
+      "smaller_factor": 83,
+      "progression_primes_through_witness": 244345,
+      "eligible_attempts": [
+        {
+          "r": 38817999421,
+          "h": 25
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 89,
+      "a_q": -8,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 7,
+        "trace": -5,
+        "discriminant_mod_q": 86
+      },
+      "smallest_r": 30489117151,
+      "g": 6,
+      "h": 36,
+      "smaller_factor": 89,
+      "progression_primes_through_witness": 168566,
+      "eligible_attempts": [
+        {
+          "r": 30489117151,
+          "h": 36
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 97,
+      "a_q": -9,
+      "reduction": "ordinary",
+      "image": {
+        "ell": 11,
+        "trace": -4,
+        "discriminant_mod_q": 69
+      },
+      "smallest_r": 469024668227,
+      "g": 2,
+      "h": 49,
+      "smaller_factor": 97,
+      "progression_primes_through_witness": 1950506,
+      "eligible_attempts": [
+        {
+          "r": 469024668227,
+          "h": 49
+        }
+      ],
+      "sha_primary_order": 1
+    },
+    {
+      "q": 107,
+      "a_q": 0,
+      "reduction": "supersingular",
+      "image": {
+        "ell": 2,
+        "trace": -2,
+        "discriminant_mod_q": 103
+      },
+      "smallest_r": 354132545293,
+      "g": 2,
+      "h": 13,
+      "smaller_factor": 107,
+      "progression_primes_through_witness": 1221526,
+      "eligible_attempts": [
+        {
+          "r": 354132545293,
+          "h": 13
+        }
+      ],
+      "sha_primary_order": 1
+    }
+  ]
+}
