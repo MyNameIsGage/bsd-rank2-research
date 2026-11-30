@@ -1,0 +1,16 @@
+{
+  "curve": "53295337.a1",
+  "model": [1, -1, 0, 94, 9],
+  "coefficient_prime": 3,
+  "sample": "All good primes r up to 2593 with 9 dividing r-1 and full E[3] rational over F_r",
+  "period": "positive Neron period, one real component",
+  "bins": "all units grouped by positive log_g(a) mod 3",
+  "moments": "coefficients of degrees 0, 1, 2 in sigma^(-1)-1 mod 3",
+  "implementations": ["PARI/GP 2.19.1", "CPython 3.13.16"],
+  "rows": [
+    {"r": 811, "g": 3, "group": [138, 6], "last": 18863860, "plus_bins": [126, -63, -63], "moments": [0, 0, 0], "interval_width_upper_millionths": 26060},
+    {"r": 2377, "g": 5, "group": [789, 3], "last": 55289020, "plus_bins": [-6, 3, 3], "moments": [0, 0, 0], "interval_width_upper_millionths": 76378},
+    {"r": 2521, "g": 17, "group": [420, 6], "last": 58638460, "plus_bins": [42, -21, -21], "moments": [0, 0, 0], "interval_width_upper_millionths": 81005},
+    {"r": 2593, "g": 7, "group": [882, 3], "last": 60313180, "plus_bins": [-42, 21, 21], "moments": [0, 0, 0], "interval_width_upper_millionths": 83319}
+  ]
+}
