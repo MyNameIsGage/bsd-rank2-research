@@ -1,0 +1,12 @@
+{
+  "version": "[[2, 19, 1], 1]",
+  "numpy": "2.5.5",
+  "python": "3.13.16",
+  "transition_count": 1161216,
+  "edge_count": 580608,
+  "max_abs_twice_edge": 1120,
+  "max_rounding_gap": 1.1741718708435656e-12,
+  "normalized_period_error_bound": 0.001,
+  "maximum_undamped_mass": 1427.1821867027572,
+  "truncation_terms": 13970880
+}
