@@ -1,0 +1,890 @@
+[
+  {
+    "curve": "389a1",
+    "p": 16231,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 389,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": 128,
+    "alpha_mod_p3": 223580726648,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 10820,
+    "inertia_prime_delta_valuation_kodaira": [
+      389,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ]
+  },
+  {
+    "curve": "433a1",
+    "p": 13,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -433,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": -5,
+    "alpha_mod_p3": 1282,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 3,
+    "inertia_prime_delta_valuation_kodaira": [
+      433,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -1,
+      -7
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 2197,
+      "unit_discs": 2028,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        39
+      ]
+    }
+  },
+  {
+    "curve": "446d1",
+    "p": 7,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 892,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -4,
+    "alpha_mod_p3": 304,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 2,
+    "inertia_prime_delta_valuation_kodaira": [
+      2,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      5,
+      -4,
+      -4
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 343,
+      "unit_discs": 294,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "curve": "446d1",
+    "p": 3001,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 892,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": 38,
+    "alpha_mod_p3": 19857995164,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 82,
+    "inertia_prime_delta_valuation_kodaira": [
+      2,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      11,
+      -5,
+      -19
+    ]
+  },
+  {
+    "curve": "563a1",
+    "p": 4723,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -563,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": 70,
+    "alpha_mod_p3": 20237620554,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 187,
+    "inertia_prime_delta_valuation_kodaira": [
+      563,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -1,
+      -7
+    ]
+  },
+  {
+    "curve": "563a1",
+    "p": 15773,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -563,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": -113,
+    "alpha_mod_p3": 3225255106068,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 10455,
+    "inertia_prime_delta_valuation_kodaira": [
+      563,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -1,
+      -11
+    ]
+  },
+  {
+    "curve": "571b1",
+    "p": 4211,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -571,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": -105,
+    "alpha_mod_p3": 58946108481,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 1051,
+    "inertia_prime_delta_valuation_kodaira": [
+      571,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ]
+  },
+  {
+    "curve": "655a1",
+    "p": 7,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -3275,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -3,
+    "alpha_mod_p3": 179,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 1,
+    "inertia_prime_delta_valuation_kodaira": [
+      5,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 343,
+      "unit_discs": 294,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        28
+      ]
+    }
+  },
+  {
+    "curve": "655a1",
+    "p": 31,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -3275,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -2,
+    "alpha_mod_p3": 18753,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 10,
+    "inertia_prime_delta_valuation_kodaira": [
+      5,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 29791,
+      "unit_discs": 28830,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        403
+      ]
+    }
+  },
+  {
+    "curve": "655a1",
+    "p": 18013,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -3275,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": 22,
+    "alpha_mod_p3": 1432069760191,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 14255,
+    "inertia_prime_delta_valuation_kodaira": [
+      5,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      23,
+      -6,
+      -56
+    ]
+  },
+  {
+    "curve": "655a1",
+    "p": 23819,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -3275,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -53,
+    "alpha_mod_p3": 7919693974613,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 12237,
+    "inertia_prime_delta_valuation_kodaira": [
+      5,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ]
+  },
+  {
+    "curve": "664a1",
+    "p": 59,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -21248,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 4,
+    "a_p": 7,
+    "alpha_mod_p3": 61662,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 20,
+    "inertia_prime_delta_valuation_kodaira": [
+      83,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -3,
+      -3
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 205379,
+      "unit_discs": 201898,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        2419
+      ]
+    }
+  },
+  {
+    "curve": "707a1",
+    "p": 29,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 4949,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -4,
+    "alpha_mod_p3": 22500,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 7,
+    "inertia_prime_delta_valuation_kodaira": [
+      7,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -2,
+      -8
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 24389,
+      "unit_discs": 23548,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        406
+      ]
+    }
+  },
+  {
+    "curve": "709a1",
+    "p": 5,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 709,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": -3,
+    "alpha_mod_p3": 32,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 4,
+    "inertia_prime_delta_valuation_kodaira": [
+      709,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      7,
+      -4,
+      -12
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 125,
+      "unit_discs": 100,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "curve": "709a1",
+    "p": 7,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 709,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": -4,
+    "alpha_mod_p3": 304,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 2,
+    "inertia_prime_delta_valuation_kodaira": [
+      709,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ],
+    "direct_integral": {
+      "precision": 3,
+      "disc_modulus": 2401,
+      "unit_discs": 2058,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        98
+      ]
+    }
+  },
+  {
+    "curve": "718b1",
+    "p": 7,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 5744,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -5,
+    "alpha_mod_p3": 16,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 2,
+    "inertia_prime_delta_valuation_kodaira": [
+      2,
+      4,
+      8
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -2,
+      -8
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 343,
+      "unit_discs": 294,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "curve": "718b1",
+    "p": 307,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 5744,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": 16,
+    "alpha_mod_p3": 19857083,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 122,
+    "inertia_prime_delta_valuation_kodaira": [
+      2,
+      4,
+      8
+    ],
+    "frobenius_prime_trace_discriminant": [
+      5,
+      -3,
+      -11
+    ]
+  },
+  {
+    "curve": "794a1",
+    "p": 5437,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -1588,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -3,
+    "alpha_mod_p3": 154771381837,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 1210,
+    "inertia_prime_delta_valuation_kodaira": [
+      2,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -2,
+      -8
+    ]
+  },
+  {
+    "curve": "817a1",
+    "p": 101,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -15523,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -17,
+    "alpha_mod_p3": 82197,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 49,
+    "inertia_prime_delta_valuation_kodaira": [
+      19,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      0,
+      -8
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 1030301,
+      "unit_discs": 1020100,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        9595
+      ]
+    }
+  },
+  {
+    "curve": "817a1",
+    "p": 4201,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -15523,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 2,
+    "a_p": -44,
+    "alpha_mod_p3": 31882237558,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 4061,
+    "inertia_prime_delta_valuation_kodaira": [
+      19,
+      2,
+      6
+    ],
+    "frobenius_prime_trace_discriminant": [
+      11,
+      -5,
+      -19
+    ]
+  },
+  {
+    "curve": "916c1",
+    "p": 5,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 3664,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 3,
+    "a_p": -3,
+    "alpha_mod_p3": 32,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 4,
+    "inertia_prime_delta_valuation_kodaira": [
+      229,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -3,
+      -3
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 125,
+      "unit_discs": 100,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        20
+      ]
+    }
+  },
+  {
+    "curve": "944e1",
+    "p": 35393,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": -60416,
+    "real_components": 1,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 4,
+    "a_p": 246,
+    "alpha_mod_p3": 1422380113414,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 2665,
+    "inertia_prime_delta_valuation_kodaira": [
+      59,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      3,
+      -3,
+      -3
+    ]
+  },
+  {
+    "curve": "997c1",
+    "p": 37,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 997,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": 4,
+    "alpha_mod_p3": 48252,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 26,
+    "inertia_prime_delta_valuation_kodaira": [
+      997,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      13,
+      -1,
+      -51
+    ],
+    "direct_integral": {
+      "precision": 2,
+      "disc_modulus": 50653,
+      "unit_discs": 49284,
+      "coefficients_mod_p_to_precision": [
+        0,
+        0,
+        666
+      ]
+    }
+  },
+  {
+    "curve": "997c1",
+    "p": 811,
+    "pari_version": [
+      2,
+      19,
+      1
+    ],
+    "discriminant": 997,
+    "real_components": 2,
+    "rank_bounds": [
+      2,
+      2
+    ],
+    "torsion_order": 1,
+    "tamagawa_product": 1,
+    "a_p": -8,
+    "alpha_mod_p3": 63552385,
+    "euler_factor_valuation": 0,
+    "tamagawa_valuation": 0,
+    "euler_factor_unit_mod_p": 166,
+    "inertia_prime_delta_valuation_kodaira": [
+      997,
+      1,
+      5
+    ],
+    "frobenius_prime_trace_discriminant": [
+      2,
+      -2,
+      -4
+    ]
+  }
+]

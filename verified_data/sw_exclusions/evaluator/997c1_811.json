@@ -1,0 +1,133 @@
+{
+  "model": [
+    0,
+    -1,
+    1,
+    -24,
+    54
+  ],
+  "level": 997,
+  "p": 811,
+  "discriminant": 997,
+  "component_count": 2,
+  "classical_symbol_denominator": 1,
+  "representative_count": 998,
+  "representative_and_numerator_sha256": "b6452412dafd68341291c427f20983bbefc0768a323a566c0a1df2396953da4b",
+  "row_uint16le_sha256": "14609cd567da7f3c2df570fbdc0b4a49fdd2206ab0a8e4dde60c67abcc8f9e2e",
+  "a_p": -8,
+  "alpha_mod_p2": 411169,
+  "branch": "trivial",
+  "generator": 812,
+  "period": "full real Neron",
+  "checked_hecke_identities": 998,
+  "direct_cauchy_entries": 998,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      0,
+      515
+    ],
+    [
+      812,
+      -1,
+      290
+    ],
+    [
+      328860,
+      0,
+      496
+    ],
+    [
+      438481,
+      0,
+      150
+    ],
+    [
+      657720,
+      0,
+      295
+    ]
+  ],
+  "direct_depth_three_residue": null,
+  "half_unit_discs": 328455,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 504442,
+  "correction_full_period_mod_p": 164,
+  "c2_mod_p2": 637446,
+  "absolute_modulus": 657721,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      41108,
+      247274,
+      519,
+      41057
+    ],
+    [
+      41108,
+      82216,
+      160562,
+      380,
+      41057
+    ],
+    [
+      82216,
+      123323,
+      23905,
+      203,
+      41056
+    ],
+    [
+      123323,
+      164431,
+      340635,
+      724,
+      41058
+    ],
+    [
+      164431,
+      205538,
+      332578,
+      269,
+      41056
+    ],
+    [
+      205538,
+      246646,
+      431717,
+      466,
+      41057
+    ],
+    [
+      246646,
+      287753,
+      308658,
+      283,
+      41057
+    ],
+    [
+      287753,
+      328861,
+      632276,
+      564,
+      41057
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}

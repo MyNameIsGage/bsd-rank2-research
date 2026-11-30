@@ -1,0 +1,133 @@
+{
+  "model": [
+    0,
+    1,
+    1,
+    1,
+    6
+  ],
+  "level": 817,
+  "p": 101,
+  "discriminant": -15523,
+  "component_count": 1,
+  "classical_symbol_denominator": 2,
+  "representative_count": 880,
+  "representative_and_numerator_sha256": "73a604176f761b968b25f26a7531eef3fb57c287b8fa07983458f00c191b9bc3",
+  "row_uint16le_sha256": "2518610f9c9bf3142f66a276982fe972290b676435916ef97480739fd5a45857",
+  "a_p": -17,
+  "alpha_mod_p2": 589,
+  "branch": "trivial",
+  "generator": 102,
+  "period": "full real Neron",
+  "checked_hecke_identities": 880,
+  "direct_cauchy_entries": 880,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      0,
+      67
+    ],
+    [
+      102,
+      -2,
+      90
+    ],
+    [
+      5100,
+      -1,
+      91
+    ],
+    [
+      6801,
+      0,
+      65
+    ],
+    [
+      10200,
+      0,
+      32
+    ]
+  ],
+  "direct_depth_three_residue": null,
+  "half_unit_discs": 5050,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 6868,
+  "correction_full_period_mod_p": 27,
+  "c2_mod_p2": 9595,
+  "absolute_modulus": 10201,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      638,
+      1570,
+      39,
+      631
+    ],
+    [
+      638,
+      1276,
+      5010,
+      63,
+      632
+    ],
+    [
+      1276,
+      1913,
+      4118,
+      63,
+      631
+    ],
+    [
+      1913,
+      2551,
+      8683,
+      73,
+      631
+    ],
+    [
+      2551,
+      3188,
+      862,
+      83,
+      631
+    ],
+    [
+      3188,
+      3826,
+      8623,
+      18,
+      632
+    ],
+    [
+      3826,
+      4463,
+      6296,
+      42,
+      630
+    ],
+    [
+      4463,
+      5101,
+      2309,
+      50,
+      632
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}

@@ -1,0 +1,1408 @@
+{
+  "pari_version": [
+    2,
+    19,
+    1
+  ],
+  "curve_catalog_sha256": "cae06d2b49f295ccbbd60923e56fec90537737f8edc5d5e384fb680ff3a8c2bc",
+  "regulator_csv_sha256_lf": "c33b088ba22e2a016433d03f5d07eec9d10ce7604338426d69eef18f2d4e459a",
+  "curve_count": 18,
+  "primes_per_curve": 5133,
+  "rows": 92394,
+  "prime_bound_exclusive": 50000,
+  "method_counts": {
+    "bad": 28,
+    "det_bound": 91877,
+    "direct_2": 24,
+    "direct_4": 2,
+    "direct_5": 12,
+    "ordinary_two_adic": 3,
+    "supersingular": 448
+  },
+  "odd_ordinary_valuation_counts": {
+    "-2": 191,
+    "-1": 3,
+    "0": 91697,
+    "1": 23,
+    "2": 1
+  },
+  "direct_check_count": 172,
+  "direct_checks": [
+    {
+      "curve": "389a1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -2,
+      "unit_residue": 2,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 5,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 16,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 7,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 48,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 11,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 4,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 13,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 113,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 17,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 208,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 19,
+      "ap": 5,
+      "valuation": 0,
+      "unit_residue": 155,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 1009,
+      "ap": 62,
+      "valuation": 0,
+      "unit_residue": 622141,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 16231,
+      "ap": 128,
+      "valuation": 1,
+      "unit_residue": 64617541,
+      "relative_digits": 2
+    },
+    {
+      "curve": "389a1",
+      "p": 38747,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 873367261,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -2,
+      "unit_residue": 5,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -2,
+      "unit_residue": 17,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 7,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 13,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 11,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 65,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 13,
+      "ap": -5,
+      "valuation": 1,
+      "unit_residue": 92,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 17,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 155,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 19,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 1,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 1009,
+      "ap": 54,
+      "valuation": 0,
+      "unit_residue": 807118,
+      "relative_digits": 2
+    },
+    {
+      "curve": "433a1",
+      "p": 30133,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 111125947,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -1,
+      "unit_residue": 2,
+      "relative_digits": 1
+    },
+    {
+      "curve": "446d1",
+      "p": 7,
+      "ap": -4,
+      "valuation": 1,
+      "unit_residue": 2,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 11,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 63,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 13,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 23,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 17,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 75,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 1009,
+      "ap": 54,
+      "valuation": 0,
+      "unit_residue": 234152,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 3001,
+      "ap": 38,
+      "valuation": 1,
+      "unit_residue": 1654361,
+      "relative_digits": 2
+    },
+    {
+      "curve": "446d1",
+      "p": 19471,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 243112251,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 3,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 4,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -1,
+      "unit_residue": 3,
+      "relative_digits": 1
+    },
+    {
+      "curve": "563a1",
+      "p": 7,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 41,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 11,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 35,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 13,
+      "ap": 2,
+      "valuation": 0,
+      "unit_residue": 14,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 17,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 18,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 19,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 246,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 1009,
+      "ap": 26,
+      "valuation": 0,
+      "unit_residue": 905772,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 4723,
+      "ap": 70,
+      "valuation": 1,
+      "unit_residue": 18845578,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 15773,
+      "ap": -113,
+      "valuation": 1,
+      "unit_residue": 140769012,
+      "relative_digits": 2
+    },
+    {
+      "curve": "563a1",
+      "p": 49681,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 843274170,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -2,
+      "unit_residue": 7,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 5,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 6,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 7,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 44,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 11,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 34,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 13,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 4,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 17,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 35,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 19,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 112,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 1009,
+      "ap": -56,
+      "valuation": 0,
+      "unit_residue": 579045,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 4211,
+      "ap": -105,
+      "valuation": 1,
+      "unit_residue": 11978792,
+      "relative_digits": 2
+    },
+    {
+      "curve": "571b1",
+      "p": 44683,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1445102291,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -2,
+      "unit_residue": 7,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 5,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 8,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 7,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 38,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 11,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 105,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 13,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 60,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 17,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 217,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 19,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 108,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 1009,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 26130,
+      "relative_digits": 2
+    },
+    {
+      "curve": "643a1",
+      "p": 41263,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 293592466,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 7,
+      "ap": -3,
+      "valuation": 1,
+      "unit_residue": 23,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 11,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 53,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 13,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 49,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 17,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 65,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 19,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 93,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 31,
+      "ap": -2,
+      "valuation": 1,
+      "unit_residue": 740,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 43,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 260,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 1009,
+      "ap": -20,
+      "valuation": 0,
+      "unit_residue": 384822,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 18013,
+      "ap": 22,
+      "valuation": 1,
+      "unit_residue": 247846141,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 23819,
+      "ap": -53,
+      "valuation": 1,
+      "unit_residue": 68584533,
+      "relative_digits": 2
+    },
+    {
+      "curve": "655a1",
+      "p": 34693,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 519939622,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -2,
+      "unit_residue": 4,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 7,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 11,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 11,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 67,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 13,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 56,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 17,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 77,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 19,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 144,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 59,
+      "ap": 7,
+      "valuation": 1,
+      "unit_residue": 1432,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 1009,
+      "ap": 48,
+      "valuation": 0,
+      "unit_residue": 35082,
+      "relative_digits": 2
+    },
+    {
+      "curve": "664a1",
+      "p": 42989,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1082968128,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -2,
+      "unit_residue": 18,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 7,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 47,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 11,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 71,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 13,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 25,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 17,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 189,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 19,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 15,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 1009,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 569185,
+      "relative_digits": 2
+    },
+    {
+      "curve": "681c1",
+      "p": 22543,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 237154255,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -2,
+      "unit_residue": 8,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 5,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 22,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 11,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 35,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 13,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 21,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 17,
+      "ap": -7,
+      "valuation": 0,
+      "unit_residue": 106,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 19,
+      "ap": -7,
+      "valuation": 0,
+      "unit_residue": 255,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 29,
+      "ap": -4,
+      "valuation": 1,
+      "unit_residue": 639,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 1009,
+      "ap": 7,
+      "valuation": 0,
+      "unit_residue": 993257,
+      "relative_digits": 2
+    },
+    {
+      "curve": "707a1",
+      "p": 49939,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1968583889,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 3,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 2,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 5,
+      "ap": -3,
+      "valuation": 1,
+      "unit_residue": 8,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 7,
+      "ap": -4,
+      "valuation": 2,
+      "unit_residue": 36,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 11,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 115,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 13,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 154,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 17,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 77,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 19,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 257,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 29,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 673,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 1009,
+      "ap": 5,
+      "valuation": 0,
+      "unit_residue": 419091,
+      "relative_digits": 2
+    },
+    {
+      "curve": "709a1",
+      "p": 20051,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 96608039,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -2,
+      "unit_residue": 1,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 5,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 6,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 7,
+      "ap": -5,
+      "valuation": 1,
+      "unit_residue": 30,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 11,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 112,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 13,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 98,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 17,
+      "ap": 5,
+      "valuation": 0,
+      "unit_residue": 163,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 19,
+      "ap": -7,
+      "valuation": 0,
+      "unit_residue": 303,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 307,
+      "ap": 16,
+      "valuation": 1,
+      "unit_residue": 10514,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 1009,
+      "ap": -58,
+      "valuation": 0,
+      "unit_residue": 852437,
+      "relative_digits": 2
+    },
+    {
+      "curve": "718b1",
+      "p": 20693,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 57379306,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 3,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 8,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -2,
+      "unit_residue": 6,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 7,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 25,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 13,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 109,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 17,
+      "ap": -8,
+      "valuation": 0,
+      "unit_residue": 142,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 19,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 39,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 1009,
+      "ap": -40,
+      "valuation": 0,
+      "unit_residue": 185581,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 5437,
+      "ap": -3,
+      "valuation": 1,
+      "unit_residue": 19945188,
+      "relative_digits": 2
+    },
+    {
+      "curve": "794a1",
+      "p": 37663,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1323063634,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 3,
+      "ap": -2,
+      "valuation": -1,
+      "unit_residue": 1,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 5,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 11,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 7,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 29,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 11,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 31,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 13,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 106,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 17,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 227,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 101,
+      "ap": -17,
+      "valuation": 1,
+      "unit_residue": 1517,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 1009,
+      "ap": -60,
+      "valuation": 0,
+      "unit_residue": 323425,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 4201,
+      "ap": -44,
+      "valuation": 1,
+      "unit_residue": 3481890,
+      "relative_digits": 2
+    },
+    {
+      "curve": "817a1",
+      "p": 42407,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1716520880,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 5,
+      "ap": -3,
+      "valuation": 1,
+      "unit_residue": 12,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 7,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 3,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 11,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 86,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 13,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 9,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 17,
+      "ap": -7,
+      "valuation": 0,
+      "unit_residue": 111,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 19,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 282,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 103,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1659,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 1009,
+      "ap": -40,
+      "valuation": 0,
+      "unit_residue": 802984,
+      "relative_digits": 2
+    },
+    {
+      "curve": "916c1",
+      "p": 35323,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 494038179,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 5,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 16,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 7,
+      "ap": -3,
+      "valuation": 0,
+      "unit_residue": 44,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 11,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 2,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 13,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 36,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 17,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 209,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 19,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 66,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 1009,
+      "ap": 52,
+      "valuation": 0,
+      "unit_residue": 965630,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 35393,
+      "ap": 246,
+      "valuation": 1,
+      "unit_residue": 883377116,
+      "relative_digits": 2
+    },
+    {
+      "curve": "944e1",
+      "p": 49429,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 2162712766,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 3,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 7,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 5,
+      "ap": -4,
+      "valuation": -2,
+      "unit_residue": 7,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 7,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 40,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 11,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 102,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 13,
+      "ap": -5,
+      "valuation": 0,
+      "unit_residue": 103,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 17,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 199,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 19,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 17,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 1009,
+      "ap": 49,
+      "valuation": 0,
+      "unit_residue": 835727,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997b1",
+      "p": 31531,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 363548476,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 3,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 2,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 5,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 1,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 7,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 44,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 11,
+      "ap": -2,
+      "valuation": 0,
+      "unit_residue": 89,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 13,
+      "ap": -1,
+      "valuation": 0,
+      "unit_residue": 58,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 17,
+      "ap": -6,
+      "valuation": 0,
+      "unit_residue": 260,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 19,
+      "ap": -4,
+      "valuation": 0,
+      "unit_residue": 28,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 23,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 359,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 37,
+      "ap": 4,
+      "valuation": 1,
+      "unit_residue": 439,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 811,
+      "ap": -8,
+      "valuation": 1,
+      "unit_residue": 221183,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 1009,
+      "ap": 17,
+      "valuation": 0,
+      "unit_residue": 45525,
+      "relative_digits": 2
+    },
+    {
+      "curve": "997c1",
+      "p": 39043,
+      "ap": 1,
+      "valuation": -2,
+      "unit_residue": 1241978371,
+      "relative_digits": 2
+    }
+  ]
+}
