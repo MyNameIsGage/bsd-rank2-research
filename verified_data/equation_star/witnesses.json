@@ -1,0 +1,3733 @@
+{
+ "curve": "389a1",
+ "model": [
+  0,
+  1,
+  1,
+  -2,
+  0
+ ],
+ "basis": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ]
+ ],
+ "pari_version": [
+  2,
+  19,
+  1
+ ],
+ "period_for_h": "positive real identity component",
+ "cyclotomic": [
+  {
+   "q": 5,
+   "c2": 24,
+   "regulator": 16,
+   "epsilon": 14,
+   "quotient": 1,
+   "raw_quotient": 14,
+   "precision_modulus": 25
+  },
+  {
+   "q": 7,
+   "c2": 33,
+   "regulator": 48,
+   "epsilon": 16,
+   "quotient": 1,
+   "raw_quotient": 16,
+   "precision_modulus": 49
+  },
+  {
+   "q": 11,
+   "c2": 42,
+   "regulator": 4,
+   "epsilon": 71,
+   "quotient": 1,
+   "raw_quotient": 71,
+   "precision_modulus": 121
+  },
+  {
+   "q": 13,
+   "c2": 81,
+   "regulator": 113,
+   "epsilon": 74,
+   "quotient": 1,
+   "raw_quotient": 74,
+   "precision_modulus": 169
+  },
+  {
+   "q": 16231,
+   "c2": 154746354,
+   "regulator": 31325830,
+   "epsilon": 83178464,
+   "quotient": 1,
+   "raw_quotient": 10820,
+   "precision_modulus": 16231
+  }
+ ],
+ "rows": [
+  {
+   "q": 5,
+   "r": 13001,
+   "g": 3,
+   "card": 13075,
+   "v_card": 2,
+   "frobenius_P": [
+    4063,
+    11754
+   ],
+   "frobenius_Q": [
+    11168,
+    5591
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 2615,
+   "m": 1,
+   "t": 2273,
+   "d": 2615,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": 0,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 116201,
+   "g": 3,
+   "card": 116350,
+   "v_card": 2,
+   "frobenius_P": [
+    51299,
+    106533
+   ],
+   "frobenius_Q": [
+    76512,
+    27446
+   ],
+   "w": 4,
+   "k": 0,
+   "n": 23270,
+   "m": 5,
+   "t": 6725,
+   "d": 116350,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "symbol_quadratic": 838,
+   "h": 3,
+   "height_det": 1,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 171251,
+   "g": 2,
+   "card": 171625,
+   "v_card": 3,
+   "frobenius_P": [
+    144281,
+    8470
+   ],
+   "frobenius_Q": [
+    47959,
+    60323
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 34325,
+   "m": 5,
+   "t": 12615,
+   "d": 171625,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "symbol_quadratic": 1212,
+   "h": 2,
+   "height_det": 4,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 303551,
+   "g": 19,
+   "card": 302850,
+   "v_card": 2,
+   "frobenius_P": [
+    149001,
+    299712
+   ],
+   "frobenius_Q": [
+    73218,
+    95758
+   ],
+   "w": 1,
+   "k": 0,
+   "n": 30285,
+   "m": 5,
+   "t": 10475,
+   "d": 151425,
+   "J": 2,
+   "strict_height": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "symbol_quadratic": -13472,
+   "h": 3,
+   "height_det": 3,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 325901,
+   "g": 3,
+   "card": 325800,
+   "v_card": 2,
+   "frobenius_P": [
+    6242,
+    151427
+   ],
+   "frobenius_Q": [
+    91217,
+    268444
+   ],
+   "w": 3,
+   "k": 1,
+   "n": 32580,
+   "m": 5,
+   "t": 31355,
+   "d": 162900,
+   "J": 2,
+   "strict_height": [
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "symbol_quadratic": 142,
+   "h": 2,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 327001,
+   "g": 7,
+   "card": 327900,
+   "v_card": 2,
+   "frobenius_P": [
+    150691,
+    290378
+   ],
+   "frobenius_Q": [
+    220779,
+    175723
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 32790,
+   "m": 5,
+   "t": 6090,
+   "d": 163950,
+   "J": 2,
+   "strict_height": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "symbol_quadratic": 212,
+   "h": 2,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 361351,
+   "g": 3,
+   "card": 361200,
+   "v_card": 2,
+   "frobenius_P": [
+    242680,
+    277059
+   ],
+   "frobenius_Q": [
+    359214,
+    226697
+   ],
+   "w": 3,
+   "k": 2,
+   "n": 18060,
+   "m": 10,
+   "t": 11800,
+   "d": 180600,
+   "J": 2,
+   "strict_height": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "symbol_quadratic": 2,
+   "h": 2,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 577901,
+   "g": 2,
+   "card": 577425,
+   "v_card": 2,
+   "frobenius_P": [
+    187541,
+    364002
+   ],
+   "frobenius_Q": [
+    187541,
+    213898
+   ],
+   "w": 0,
+   "k": 2,
+   "n": 115485,
+   "m": 1,
+   "t": 72116,
+   "d": 115485,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": 270,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 624851,
+   "g": 6,
+   "card": 624675,
+   "v_card": 2,
+   "frobenius_P": [
+    607294,
+    215185
+   ],
+   "frobenius_Q": [
+    251439,
+    596621
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 124935,
+   "m": 5,
+   "t": 18655,
+   "d": 624675,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "symbol_quadratic": 262,
+   "h": 2,
+   "height_det": 4,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 635051,
+   "g": 2,
+   "card": 633750,
+   "v_card": 4,
+   "frobenius_P": [
+    499836,
+    478382
+   ],
+   "frobenius_Q": [
+    460073,
+    309635
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 63375,
+   "m": 5,
+   "t": 26945,
+   "d": 316875,
+   "J": 2,
+   "strict_height": [
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "symbol_quadratic": -428,
+   "h": 2,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 675551,
+   "g": 13,
+   "card": 676075,
+   "v_card": 2,
+   "frobenius_P": [
+    361221,
+    190008
+   ],
+   "frobenius_Q": [
+    361221,
+    485542
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 135215,
+   "m": 1,
+   "t": 17029,
+   "d": 135215,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": -170,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 698051,
+   "g": 6,
+   "card": 698000,
+   "v_card": 3,
+   "frobenius_P": [
+    563945,
+    605205
+   ],
+   "frobenius_Q": [
+    623900,
+    294236
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 139600,
+   "m": 1,
+   "t": 126748,
+   "d": 139600,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": -220,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 716951,
+   "g": 7,
+   "card": 717600,
+   "v_card": 2,
+   "frobenius_P": [
+    453238,
+    354614
+   ],
+   "frobenius_Q": [
+    110585,
+    267382
+   ],
+   "w": 4,
+   "k": 2,
+   "n": 11960,
+   "m": 5,
+   "t": 7705,
+   "d": 59800,
+   "J": 12,
+   "strict_height": [
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "symbol_quadratic": 68,
+   "h": 3,
+   "height_det": 3,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 726301,
+   "g": 2,
+   "card": 725850,
+   "v_card": 2,
+   "frobenius_P": [
+    0
+   ],
+   "frobenius_Q": [
+    77341,
+    703311
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 145170,
+   "m": 1,
+   "t": 103931,
+   "d": 145170,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": -60,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 739951,
+   "g": 3,
+   "card": 741000,
+   "v_card": 3,
+   "frobenius_P": [
+    464231,
+    260507
+   ],
+   "frobenius_Q": [
+    340452,
+    113161
+   ],
+   "w": 2,
+   "k": 1,
+   "n": 74100,
+   "m": 10,
+   "t": 2990,
+   "d": 741000,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "symbol_quadratic": -3448,
+   "h": 2,
+   "height_det": 4,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 762901,
+   "g": 2,
+   "card": 762500,
+   "v_card": 5,
+   "frobenius_P": [
+    625576,
+    592906
+   ],
+   "frobenius_Q": [
+    330296,
+    22487
+   ],
+   "w": 2,
+   "k": 1,
+   "n": 152500,
+   "m": 5,
+   "t": 19145,
+   "d": 762500,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "symbol_quadratic": 2552,
+   "h": 2,
+   "height_det": 4,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 777551,
+   "g": 11,
+   "card": 776850,
+   "v_card": 2,
+   "frobenius_P": [
+    541852,
+    46373
+   ],
+   "frobenius_Q": [
+    387262,
+    269798
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 155370,
+   "m": 5,
+   "t": 146120,
+   "d": 776850,
+   "J": 1,
+   "strict_height": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "symbol_quadratic": -458,
+   "h": 2,
+   "height_det": 4,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 824951,
+   "g": 7,
+   "card": 824850,
+   "v_card": 2,
+   "frobenius_P": [
+    762763,
+    557454
+   ],
+   "frobenius_Q": [
+    692655,
+    535556
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 82485,
+   "m": 5,
+   "t": 4055,
+   "d": 412425,
+   "J": 2,
+   "strict_height": [
+    [
+     4,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "symbol_quadratic": -8,
+   "h": 2,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 832151,
+   "g": 11,
+   "card": 831525,
+   "v_card": 2,
+   "frobenius_P": [
+    327242,
+    733433
+   ],
+   "frobenius_Q": [
+    110565,
+    445679
+   ],
+   "w": 4,
+   "k": 1,
+   "n": 166305,
+   "m": 5,
+   "t": 12695,
+   "d": 831525,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "symbol_quadratic": -172,
+   "h": 3,
+   "height_det": 1,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 843901,
+   "g": 10,
+   "card": 843900,
+   "v_card": 2,
+   "frobenius_P": [
+    143025,
+    668250
+   ],
+   "frobenius_Q": [
+    118785,
+    810300
+   ],
+   "w": 2,
+   "k": 3,
+   "n": 168780,
+   "m": 5,
+   "t": 133495,
+   "d": 843900,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "symbol_quadratic": -488,
+   "h": 2,
+   "height_det": 4,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 855601,
+   "g": 11,
+   "card": 855850,
+   "v_card": 2,
+   "frobenius_P": [
+    0
+   ],
+   "frobenius_Q": [
+    735954,
+    605404
+   ],
+   "w": 0,
+   "k": 2,
+   "n": 171170,
+   "m": 1,
+   "t": 84123,
+   "d": 171170,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": -1510,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 882451,
+   "g": 10,
+   "card": 882850,
+   "v_card": 2,
+   "frobenius_P": [
+    27796,
+    454081
+   ],
+   "frobenius_Q": [
+    641096,
+    598085
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 176570,
+   "m": 5,
+   "t": 164735,
+   "d": 882850,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "symbol_quadratic": -27142,
+   "h": 3,
+   "height_det": 1,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 915601,
+   "g": 13,
+   "card": 914600,
+   "v_card": 2,
+   "frobenius_P": [
+    368643,
+    195178
+   ],
+   "frobenius_Q": [
+    704726,
+    359103
+   ],
+   "w": 4,
+   "k": 0,
+   "n": 91460,
+   "m": 5,
+   "t": 29860,
+   "d": 457300,
+   "J": 2,
+   "strict_height": [
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "symbol_quadratic": 158,
+   "h": 3,
+   "height_det": 3,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 939451,
+   "g": 3,
+   "card": 937600,
+   "v_card": 2,
+   "frobenius_P": [
+    120922,
+    110710
+   ],
+   "frobenius_Q": [
+    120922,
+    110710
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 93760,
+   "m": 1,
+   "t": 23463,
+   "d": 93760,
+   "J": 10,
+   "strict_height": [],
+   "symbol_quadratic": -5410,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1018301,
+   "g": 2,
+   "card": 1017850,
+   "v_card": 2,
+   "frobenius_P": [
+    0
+   ],
+   "frobenius_Q": [
+    416026,
+    874520
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 101785,
+   "m": 1,
+   "t": 63371,
+   "d": 101785,
+   "J": 10,
+   "strict_height": [],
+   "symbol_quadratic": -14980,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1045151,
+   "g": 7,
+   "card": 1044000,
+   "v_card": 3,
+   "frobenius_P": [
+    34778,
+    743702
+   ],
+   "frobenius_Q": [
+    0
+   ],
+   "w": 0,
+   "k": 2,
+   "n": 104400,
+   "m": 1,
+   "t": 58445,
+   "d": 104400,
+   "J": 10,
+   "strict_height": [],
+   "symbol_quadratic": -2860,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1051051,
+   "g": 12,
+   "card": 1050850,
+   "v_card": 2,
+   "frobenius_P": [
+    49232,
+    574154
+   ],
+   "frobenius_Q": [
+    453763,
+    324762
+   ],
+   "w": 1,
+   "k": 0,
+   "n": 105085,
+   "m": 5,
+   "t": 44210,
+   "d": 525425,
+   "J": 2,
+   "strict_height": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "symbol_quadratic": 2668,
+   "h": 3,
+   "height_det": 3,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 1059251,
+   "g": 2,
+   "card": 1057400,
+   "v_card": 2,
+   "frobenius_P": [
+    799129,
+    1041425
+   ],
+   "frobenius_Q": [
+    799129,
+    17825
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 52870,
+   "m": 1,
+   "t": 8609,
+   "d": 52870,
+   "J": 20,
+   "strict_height": [],
+   "symbol_quadratic": 2640,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1062701,
+   "g": 2,
+   "card": 1061950,
+   "v_card": 2,
+   "frobenius_P": [
+    67007,
+    644842
+   ],
+   "frobenius_Q": [
+    67007,
+    644842
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 106195,
+   "m": 1,
+   "t": 1361,
+   "d": 106195,
+   "J": 10,
+   "strict_height": [],
+   "symbol_quadratic": 1250,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1082351,
+   "g": 7,
+   "card": 1082725,
+   "v_card": 2,
+   "frobenius_P": [
+    1055586,
+    114294
+   ],
+   "frobenius_Q": [
+    880472,
+    266884
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 216545,
+   "m": 1,
+   "t": 104678,
+   "d": 216545,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": 2310,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1096451,
+   "g": 2,
+   "card": 1095600,
+   "v_card": 2,
+   "frobenius_P": [
+    637286,
+    210158
+   ],
+   "frobenius_Q": [
+    637286,
+    210158
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 36520,
+   "m": 2,
+   "t": 27222,
+   "d": 73040,
+   "J": 15,
+   "strict_height": [],
+   "symbol_quadratic": -170,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1149151,
+   "g": 3,
+   "card": 1147825,
+   "v_card": 2,
+   "frobenius_P": [
+    407543,
+    811510
+   ],
+   "frobenius_Q": [
+    407543,
+    811510
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 229565,
+   "m": 1,
+   "t": 11156,
+   "d": 229565,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": 1670,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1156751,
+   "g": 13,
+   "card": 1157100,
+   "v_card": 2,
+   "frobenius_P": [
+    588250,
+    1141998
+   ],
+   "frobenius_Q": [
+    527453,
+    532235
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 231420,
+   "m": 1,
+   "t": 226237,
+   "d": 231420,
+   "J": 5,
+   "strict_height": [],
+   "symbol_quadratic": -6680,
+   "h": 0
+  },
+  {
+   "q": 5,
+   "r": 1171301,
+   "g": 2,
+   "card": 1172250,
+   "v_card": 3,
+   "frobenius_P": [
+    414043,
+    840894
+   ],
+   "frobenius_Q": [
+    22749,
+    787330
+   ],
+   "w": 1,
+   "k": 2,
+   "n": 39075,
+   "m": 5,
+   "t": 37415,
+   "d": 195375,
+   "J": 6,
+   "strict_height": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "symbol_quadratic": 1728,
+   "h": 3,
+   "height_det": 1,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 5,
+   "r": 1188601,
+   "g": 11,
+   "card": 1188400,
+   "v_card": 2,
+   "frobenius_P": [
+    855081,
+    137120
+   ],
+   "frobenius_Q": [
+    565963,
+    204217
+   ],
+   "w": 1,
+   "k": 0,
+   "n": 118840,
+   "m": 5,
+   "t": 59940,
+   "d": 594200,
+   "J": 2,
+   "strict_height": [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "symbol_quadratic": 188,
+   "h": 3,
+   "height_det": 3,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 3
+  },
+  {
+   "q": 7,
+   "r": 38711,
+   "g": 7,
+   "card": 38906,
+   "v_card": 2,
+   "frobenius_P": [
+    2303,
+    264
+   ],
+   "frobenius_Q": [
+    20793,
+    9291
+   ],
+   "w": 5,
+   "k": 0,
+   "n": 2779,
+   "m": 7,
+   "t": 1379,
+   "d": 19453,
+   "J": 2,
+   "strict_height": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "symbol_quadratic": 90,
+   "h": 6,
+   "height_det": 2,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 1375921,
+   "g": 22,
+   "card": 1375087,
+   "v_card": 3,
+   "frobenius_P": [
+    586197,
+    596798
+   ],
+   "frobenius_Q": [
+    1338055,
+    1295213
+   ],
+   "w": 6,
+   "k": 0,
+   "n": 196441,
+   "m": 7,
+   "t": 157017,
+   "d": 1375087,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     0
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "symbol_quadratic": -4468,
+   "h": 5,
+   "height_det": 1,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 1655123,
+   "g": 2,
+   "card": 1655906,
+   "v_card": 2,
+   "frobenius_P": [
+    50902,
+    1465095
+   ],
+   "frobenius_Q": [
+    777600,
+    400012
+   ],
+   "w": 1,
+   "k": 0,
+   "n": 236558,
+   "m": 7,
+   "t": 220570,
+   "d": 1655906,
+   "J": 1,
+   "strict_height": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "symbol_quadratic": 2798,
+   "h": 5,
+   "height_det": 1,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 1692167,
+   "g": 7,
+   "card": 1690255,
+   "v_card": 2,
+   "frobenius_P": [
+    838282,
+    1080442
+   ],
+   "frobenius_Q": [
+    398810,
+    765458
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 241465,
+   "m": 1,
+   "t": 127143,
+   "d": 241465,
+   "J": 7,
+   "strict_height": [],
+   "symbol_quadratic": 12460,
+   "h": 0
+  },
+  {
+   "q": 7,
+   "r": 1787717,
+   "g": 2,
+   "card": 1789137,
+   "v_card": 2,
+   "frobenius_P": [
+    921295,
+    1238952
+   ],
+   "frobenius_Q": [
+    548420,
+    767626
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 255591,
+   "m": 7,
+   "t": 31283,
+   "d": 1789137,
+   "J": 1,
+   "strict_height": [
+    [
+     6,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "symbol_quadratic": 4850,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 1929523,
+   "g": 3,
+   "card": 1927268,
+   "v_card": 2,
+   "frobenius_P": [
+    1287352,
+    789311
+   ],
+   "frobenius_Q": [
+    735648,
+    299838
+   ],
+   "w": 5,
+   "k": 0,
+   "n": 275324,
+   "m": 7,
+   "t": 272902,
+   "d": 1927268,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     5
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "symbol_quadratic": -6700,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 1947653,
+   "g": 2,
+   "card": 1945594,
+   "v_card": 2,
+   "frobenius_P": [
+    1532878,
+    851071
+   ],
+   "frobenius_Q": [
+    741655,
+    1199604
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 277942,
+   "m": 7,
+   "t": 101955,
+   "d": 1945594,
+   "J": 1,
+   "strict_height": [
+    [
+     6,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "symbol_quadratic": 426,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 2015371,
+   "g": 3,
+   "card": 2013998,
+   "v_card": 2,
+   "frobenius_P": [
+    1743545,
+    480869
+   ],
+   "frobenius_Q": [
+    1743545,
+    480869
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 287714,
+   "m": 1,
+   "t": 141089,
+   "d": 287714,
+   "J": 7,
+   "strict_height": [],
+   "symbol_quadratic": 21280,
+   "h": 0
+  },
+  {
+   "q": 7,
+   "r": 2381107,
+   "g": 5,
+   "card": 2381988,
+   "v_card": 2,
+   "frobenius_P": [
+    1197658,
+    1377802
+   ],
+   "frobenius_Q": [
+    491272,
+    1592225
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 340284,
+   "m": 7,
+   "t": 317520,
+   "d": 2381988,
+   "J": 1,
+   "strict_height": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "symbol_quadratic": 1340,
+   "h": 3,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 2413153,
+   "g": 10,
+   "card": 2412858,
+   "v_card": 2,
+   "frobenius_P": [
+    465679,
+    1461559
+   ],
+   "frobenius_Q": [
+    1160257,
+    2279372
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 344694,
+   "m": 7,
+   "t": 336952,
+   "d": 2412858,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "symbol_quadratic": -35494,
+   "h": 3,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 2724401,
+   "g": 12,
+   "card": 2726850,
+   "v_card": 3,
+   "frobenius_P": [
+    345387,
+    1333742
+   ],
+   "frobenius_Q": [
+    814386,
+    2609850
+   ],
+   "w": 2,
+   "k": 3,
+   "n": 389550,
+   "m": 7,
+   "t": 83447,
+   "d": 2726850,
+   "J": 1,
+   "strict_height": [
+    [
+     6,
+     6
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "symbol_quadratic": 13922,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 3155993,
+   "g": 3,
+   "card": 3156041,
+   "v_card": 2,
+   "frobenius_P": [
+    2072785,
+    1871698
+   ],
+   "frobenius_Q": [
+    1976382,
+    2787743
+   ],
+   "w": 5,
+   "k": 0,
+   "n": 450863,
+   "m": 7,
+   "t": 199703,
+   "d": 3156041,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "symbol_quadratic": -14078,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 3316517,
+   "g": 2,
+   "card": 3314752,
+   "v_card": 3,
+   "frobenius_P": [
+    1721907,
+    382299
+   ],
+   "frobenius_Q": [
+    0
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 236768,
+   "m": 1,
+   "t": 163121,
+   "d": 236768,
+   "J": 14,
+   "strict_height": [],
+   "symbol_quadratic": 14616,
+   "h": 0
+  },
+  {
+   "q": 7,
+   "r": 3348563,
+   "g": 2,
+   "card": 3349248,
+   "v_card": 2,
+   "frobenius_P": [
+    2285002,
+    3273627
+   ],
+   "frobenius_Q": [
+    830725,
+    2108467
+   ],
+   "w": 3,
+   "k": 1,
+   "n": 159488,
+   "m": 7,
+   "t": 59829,
+   "d": 1116416,
+   "J": 3,
+   "strict_height": [
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "symbol_quadratic": 5400,
+   "h": 3,
+   "height_det": 3,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 3414713,
+   "g": 3,
+   "card": 3413536,
+   "v_card": 3,
+   "frobenius_P": [
+    969979,
+    1096151
+   ],
+   "frobenius_Q": [
+    888451,
+    3219960
+   ],
+   "w": 1,
+   "k": 0,
+   "n": 487648,
+   "m": 7,
+   "t": 142436,
+   "d": 3413536,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "symbol_quadratic": -17992,
+   "h": 5,
+   "height_det": 1,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 3673727,
+   "g": 5,
+   "card": 3675147,
+   "v_card": 2,
+   "frobenius_P": [
+    2250070,
+    1855366
+   ],
+   "frobenius_Q": [
+    2399950,
+    1201107
+   ],
+   "w": 4,
+   "k": 0,
+   "n": 525021,
+   "m": 7,
+   "t": 455070,
+   "d": 3675147,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "symbol_quadratic": -13010,
+   "h": 3,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 3825529,
+   "g": 13,
+   "card": 3824058,
+   "v_card": 2,
+   "frobenius_P": [
+    208532,
+    1113962
+   ],
+   "frobenius_Q": [
+    2236604,
+    1974168
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 546294,
+   "m": 7,
+   "t": 23128,
+   "d": 3824058,
+   "J": 1,
+   "strict_height": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "symbol_quadratic": 6550,
+   "h": 5,
+   "height_det": 1,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 4523093,
+   "g": 2,
+   "card": 4520544,
+   "v_card": 2,
+   "frobenius_P": [
+    1656052,
+    2058853
+   ],
+   "frobenius_Q": [
+    3628857,
+    3688430
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 645792,
+   "m": 7,
+   "t": 14987,
+   "d": 4520544,
+   "J": 1,
+   "strict_height": [
+    [
+     6,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "symbol_quadratic": -18972,
+   "h": 5,
+   "height_det": 1,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 4763683,
+   "g": 2,
+   "card": 4765005,
+   "v_card": 2,
+   "frobenius_P": [
+    3024976,
+    4381400
+   ],
+   "frobenius_Q": [
+    3798763,
+    914682
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 226905,
+   "m": 7,
+   "t": 185479,
+   "d": 1588335,
+   "J": 3,
+   "strict_height": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "symbol_quadratic": 36364,
+   "h": 6,
+   "height_det": 6,
+   "inferred_strict_coordinate": 3,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 5294059,
+   "g": 2,
+   "card": 5290726,
+   "v_card": 2,
+   "frobenius_P": [
+    0
+   ],
+   "frobenius_Q": [
+    5148680,
+    2537373
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 755818,
+   "m": 1,
+   "t": 505716,
+   "d": 755818,
+   "J": 7,
+   "strict_height": [],
+   "symbol_quadratic": -588,
+   "h": 0
+  },
+  {
+   "q": 7,
+   "r": 5498291,
+   "g": 10,
+   "card": 5500740,
+   "v_card": 2,
+   "frobenius_P": [
+    1660011,
+    577110
+   ],
+   "frobenius_Q": [
+    1200250,
+    3900715
+   ],
+   "w": 5,
+   "k": 1,
+   "n": 785820,
+   "m": 7,
+   "t": 709009,
+   "d": 5500740,
+   "J": 1,
+   "strict_height": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "symbol_quadratic": 20,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 5538667,
+   "g": 2,
+   "card": 5539891,
+   "v_card": 2,
+   "frobenius_P": [
+    3078950,
+    3148907
+   ],
+   "frobenius_Q": [
+    3495809,
+    3024483
+   ],
+   "w": 5,
+   "k": 0,
+   "n": 791413,
+   "m": 7,
+   "t": 68313,
+   "d": 5539891,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     3
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "symbol_quadratic": 41516,
+   "h": 6,
+   "height_det": 4,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 5575613,
+   "g": 2,
+   "card": 5574240,
+   "v_card": 2,
+   "frobenius_P": [
+    2636056,
+    4659576
+   ],
+   "frobenius_Q": [
+    4574090,
+    1951316
+   ],
+   "w": 4,
+   "k": 0,
+   "n": 398160,
+   "m": 14,
+   "t": 53900,
+   "d": 5574240,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     5
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "symbol_quadratic": 3916,
+   "h": 3,
+   "height_det": 2,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 7,
+   "r": 5596781,
+   "g": 2,
+   "card": 5595898,
+   "v_card": 2,
+   "frobenius_P": [
+    2005570,
+    5362582
+   ],
+   "frobenius_Q": [
+    0
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 799414,
+   "m": 1,
+   "t": 718431,
+   "d": 799414,
+   "J": 7,
+   "strict_height": [],
+   "symbol_quadratic": 24528,
+   "h": 0
+  },
+  {
+   "q": 7,
+   "r": 5668027,
+   "g": 5,
+   "card": 5663616,
+   "v_card": 3,
+   "frobenius_P": [
+    1785211,
+    2892460
+   ],
+   "frobenius_Q": [
+    3853960,
+    1447747
+   ],
+   "w": 6,
+   "k": 4,
+   "n": 809088,
+   "m": 7,
+   "t": 129815,
+   "d": 5663616,
+   "J": 1,
+   "strict_height": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "symbol_quadratic": 1202,
+   "h": 5,
+   "height_det": 1,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 5
+  },
+  {
+   "q": 11,
+   "r": 2678941,
+   "g": 2,
+   "card": 2677367,
+   "v_card": 2,
+   "frobenius_P": [
+    1623509,
+    2433783
+   ],
+   "frobenius_Q": [
+    2569996,
+    1397297
+   ],
+   "w": 10,
+   "k": 0,
+   "n": 243397,
+   "m": 11,
+   "t": 109175,
+   "d": 2677367,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     8
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "symbol_quadratic": 350,
+   "h": 9,
+   "height_det": 1,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 4080847,
+   "g": 3,
+   "card": 4079636,
+   "v_card": 2,
+   "frobenius_P": [
+    4007282,
+    1264805
+   ],
+   "frobenius_Q": [
+    2688570,
+    3379637
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 370876,
+   "m": 11,
+   "t": 11935,
+   "d": 4079636,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "symbol_quadratic": 7368,
+   "h": 9,
+   "height_det": 1,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 9251419,
+   "g": 7,
+   "card": 9253717,
+   "v_card": 2,
+   "frobenius_P": [
+    1192185,
+    1340476
+   ],
+   "frobenius_Q": [
+    8152846,
+    720732
+   ],
+   "w": 9,
+   "k": 0,
+   "n": 841247,
+   "m": 11,
+   "t": 815276,
+   "d": 9253717,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "symbol_quadratic": 11476,
+   "h": 3,
+   "height_det": 4,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 9419609,
+   "g": 3,
+   "card": 9419124,
+   "v_card": 2,
+   "frobenius_P": [
+    7236871,
+    485553
+   ],
+   "frobenius_Q": [
+    8855342,
+    4551912
+   ],
+   "w": 5,
+   "k": 2,
+   "n": 428142,
+   "m": 11,
+   "t": 108185,
+   "d": 4709562,
+   "J": 2,
+   "strict_height": [
+    [
+     0,
+     6
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "symbol_quadratic": -17056,
+   "h": 5,
+   "height_det": 7,
+   "inferred_strict_coordinate": 4,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 9603287,
+   "g": 5,
+   "card": 9601713,
+   "v_card": 2,
+   "frobenius_P": [
+    7830515,
+    6618047
+   ],
+   "frobenius_Q": [
+    8490379,
+    7456364
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 872883,
+   "m": 11,
+   "t": 20845,
+   "d": 9601713,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     9
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "symbol_quadratic": -524,
+   "h": 4,
+   "height_det": 9,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 10650421,
+   "g": 10,
+   "card": 10646790,
+   "v_card": 2,
+   "frobenius_P": [
+    9077815,
+    2085144
+   ],
+   "frobenius_Q": [
+    2239958,
+    3018178
+   ],
+   "w": 9,
+   "k": 0,
+   "n": 483945,
+   "m": 11,
+   "t": 63030,
+   "d": 5323395,
+   "J": 2,
+   "strict_height": [
+    [
+     4,
+     6
+    ],
+    [
+     10,
+     10
+    ]
+   ],
+   "symbol_quadratic": 4964,
+   "h": 3,
+   "height_det": 2,
+   "inferred_strict_coordinate": 4,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 11297287,
+   "g": 5,
+   "card": 11297286,
+   "v_card": 2,
+   "frobenius_P": [
+    6536654,
+    1223827
+   ],
+   "frobenius_Q": [
+    4940341,
+    866494
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 1027026,
+   "m": 11,
+   "t": 583847,
+   "d": 11297286,
+   "J": 1,
+   "strict_height": [
+    [
+     2,
+     7
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "symbol_quadratic": 16124,
+   "h": 9,
+   "height_det": 1,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 11478787,
+   "g": 5,
+   "card": 11473341,
+   "v_card": 2,
+   "frobenius_P": [
+    3910867,
+    4576582
+   ],
+   "frobenius_Q": [
+    5087691,
+    8324000
+   ],
+   "w": 9,
+   "k": 1,
+   "n": 1043031,
+   "m": 11,
+   "t": 158114,
+   "d": 11473341,
+   "J": 1,
+   "strict_height": [
+    [
+     8,
+     7
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "symbol_quadratic": -209646,
+   "h": 3,
+   "height_det": 4,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 11651333,
+   "g": 2,
+   "card": 11652663,
+   "v_card": 2,
+   "frobenius_P": [
+    11042261,
+    5679024
+   ],
+   "frobenius_Q": [
+    5434606,
+    8627803
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 1059333,
+   "m": 11,
+   "t": 556556,
+   "d": 11652663,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "symbol_quadratic": 19694,
+   "h": 4,
+   "height_det": 9,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 13778029,
+   "g": 10,
+   "card": 13775608,
+   "v_card": 2,
+   "frobenius_P": [
+    13517970,
+    2655759
+   ],
+   "frobenius_Q": [
+    8536242,
+    7152233
+   ],
+   "w": 1,
+   "k": 2,
+   "n": 1252328,
+   "m": 11,
+   "t": 266387,
+   "d": 13775608,
+   "J": 1,
+   "strict_height": [
+    [
+     0,
+     7
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "symbol_quadratic": -17448,
+   "h": 9,
+   "height_det": 1,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 17783371,
+   "g": 3,
+   "card": 17780829,
+   "v_card": 3,
+   "frobenius_P": [
+    14761080,
+    6463451
+   ],
+   "frobenius_Q": [
+    14185310,
+    10087948
+   ],
+   "w": 5,
+   "k": 0,
+   "n": 1616439,
+   "m": 11,
+   "t": 51414,
+   "d": 17780829,
+   "J": 1,
+   "strict_height": [
+    [
+     1,
+     0
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "symbol_quadratic": 273652,
+   "h": 5,
+   "height_det": 3,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 20378821,
+   "g": 2,
+   "card": 20382208,
+   "v_card": 2,
+   "frobenius_P": [
+    3598136,
+    2292223
+   ],
+   "frobenius_Q": [
+    9989158,
+    19508501
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 463232,
+   "m": 11,
+   "t": 138721,
+   "d": 5095552,
+   "J": 4,
+   "strict_height": [
+    [
+     7,
+     2
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "symbol_quadratic": -1042,
+   "h": 3,
+   "height_det": 1,
+   "inferred_strict_coordinate": 8,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 22974997,
+   "g": 6,
+   "card": 22970035,
+   "v_card": 2,
+   "frobenius_P": [
+    4836165,
+    22181675
+   ],
+   "frobenius_Q": [
+    20977723,
+    15060471
+   ],
+   "w": 8,
+   "k": 0,
+   "n": 2088185,
+   "m": 11,
+   "t": 317130,
+   "d": 22970035,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "symbol_quadratic": 188852,
+   "h": 4,
+   "height_det": 9,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 23910811,
+   "g": 7,
+   "card": 23904760,
+   "v_card": 3,
+   "frobenius_P": [
+    20198219,
+    17420170
+   ],
+   "frobenius_Q": [
+    2321251,
+    18366778
+   ],
+   "w": 5,
+   "k": 0,
+   "n": 2173160,
+   "m": 11,
+   "t": 1828420,
+   "d": 23904760,
+   "J": 1,
+   "strict_height": [
+    [
+     10,
+     10
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "symbol_quadratic": 5516,
+   "h": 5,
+   "height_det": 3,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 24951169,
+   "g": 7,
+   "card": 24955524,
+   "v_card": 2,
+   "frobenius_P": [
+    6600607,
+    6446879
+   ],
+   "frobenius_Q": [
+    6249986,
+    21820083
+   ],
+   "w": 6,
+   "k": 0,
+   "n": 1134342,
+   "m": 22,
+   "t": 416768,
+   "d": 24955524,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "symbol_quadratic": -191076,
+   "h": 5,
+   "height_det": 3,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 29630239,
+   "g": 3,
+   "card": 29635320,
+   "v_card": 2,
+   "frobenius_P": [
+    18993912,
+    21050171
+   ],
+   "frobenius_Q": [
+    25177163,
+    1466872
+   ],
+   "w": 2,
+   "k": 1,
+   "n": 2694120,
+   "m": 11,
+   "t": 207790,
+   "d": 29635320,
+   "J": 1,
+   "strict_height": [
+    [
+     2,
+     10
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "symbol_quadratic": 294396,
+   "h": 3,
+   "height_det": 4,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 30652931,
+   "g": 6,
+   "card": 30656681,
+   "v_card": 2,
+   "frobenius_P": [
+    12737154,
+    19478414
+   ],
+   "frobenius_Q": [
+    17147761,
+    8247695
+   ],
+   "w": 7,
+   "k": 0,
+   "n": 2786971,
+   "m": 11,
+   "t": 2593459,
+   "d": 30656681,
+   "J": 1,
+   "strict_height": [
+    [
+     2,
+     7
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "symbol_quadratic": 38028,
+   "h": 1,
+   "height_det": 5,
+   "inferred_strict_coordinate": 2,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 34645447,
+   "g": 5,
+   "card": 34645446,
+   "v_card": 2,
+   "frobenius_P": [
+    16952260,
+    19013621
+   ],
+   "frobenius_Q": [
+    11608136,
+    25796205
+   ],
+   "w": 3,
+   "k": 1,
+   "n": 1574793,
+   "m": 11,
+   "t": 909623,
+   "d": 17322723,
+   "J": 2,
+   "strict_height": [
+    [
+     1,
+     9
+    ],
+    [
+     6,
+     9
+    ]
+   ],
+   "symbol_quadratic": 38724,
+   "h": 4,
+   "height_det": 10,
+   "inferred_strict_coordinate": 4,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 37822423,
+   "g": 3,
+   "card": 37818792,
+   "v_card": 2,
+   "frobenius_P": [
+    5885767,
+    33173580
+   ],
+   "frobenius_Q": [
+    26759448,
+    34301233
+   ],
+   "w": 4,
+   "k": 0,
+   "n": 286506,
+   "m": 33,
+   "t": 269412,
+   "d": 9454698,
+   "J": 4,
+   "strict_height": [
+    [
+     8,
+     2
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "symbol_quadratic": 109594,
+   "h": 1,
+   "height_det": 4,
+   "inferred_strict_coordinate": 8,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 11,
+   "r": 38476307,
+   "g": 2,
+   "card": 38467836,
+   "v_card": 2,
+   "frobenius_P": [
+    1224002,
+    22955106
+   ],
+   "frobenius_Q": [
+    26178564,
+    28738939
+   ],
+   "w": 10,
+   "k": 0,
+   "n": 1748538,
+   "m": 11,
+   "t": 352143,
+   "d": 19233918,
+   "J": 2,
+   "strict_height": [
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "symbol_quadratic": 75128,
+   "h": 9,
+   "height_det": 6,
+   "inferred_strict_coordinate": 4,
+   "tame_quotient": 1,
+   "h_over_w_squared": 9
+  },
+  {
+   "q": 13,
+   "r": 6016063,
+   "g": 3,
+   "card": 6015893,
+   "v_card": 2,
+   "frobenius_P": [
+    1368666,
+    2311756
+   ],
+   "frobenius_Q": [
+    2341910,
+    3736791
+   ],
+   "w": 6,
+   "k": 0,
+   "n": 462761,
+   "m": 13,
+   "t": 200265,
+   "d": 6015893,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     12
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   "symbol_quadratic": 40722,
+   "h": 6,
+   "height_det": 10,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 8089693,
+   "g": 2,
+   "card": 8089185,
+   "v_card": 2,
+   "frobenius_P": [
+    3205001,
+    1857172
+   ],
+   "frobenius_Q": [
+    3231728,
+    4387248
+   ],
+   "w": 11,
+   "k": 1,
+   "n": 207415,
+   "m": 13,
+   "t": 158678,
+   "d": 2696395,
+   "J": 3,
+   "strict_height": [
+    [
+     5,
+     9
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "symbol_quadratic": -24682,
+   "h": 5,
+   "height_det": 10,
+   "inferred_strict_coordinate": 7,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 9831407,
+   "g": 5,
+   "card": 9835800,
+   "v_card": 2,
+   "frobenius_P": [
+    2882273,
+    5180951
+   ],
+   "frobenius_Q": [
+    2882273,
+    4650455
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 189150,
+   "m": 2,
+   "t": 112058,
+   "d": 378300,
+   "J": 26,
+   "strict_height": [],
+   "symbol_quadratic": 66534,
+   "h": 0
+  },
+  {
+   "q": 13,
+   "r": 14390689,
+   "g": 14,
+   "card": 14395420,
+   "v_card": 2,
+   "frobenius_P": [
+    4737459,
+    3478634
+   ],
+   "frobenius_Q": [
+    8075793,
+    5469512
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 1107340,
+   "m": 1,
+   "t": 879744,
+   "d": 1107340,
+   "J": 13,
+   "strict_height": [],
+   "symbol_quadratic": 138970,
+   "h": 0
+  },
+  {
+   "q": 13,
+   "r": 16058381,
+   "g": 7,
+   "card": 16053310,
+   "v_card": 2,
+   "frobenius_P": [
+    7946008,
+    4447428
+   ],
+   "frobenius_Q": [
+    6739053,
+    11145505
+   ],
+   "w": 5,
+   "k": 1,
+   "n": 1234870,
+   "m": 13,
+   "t": 733187,
+   "d": 16053310,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     9
+    ],
+    [
+     11,
+     11
+    ]
+   ],
+   "symbol_quadratic": -290054,
+   "h": 2,
+   "height_det": 12,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 25296259,
+   "g": 2,
+   "card": 25299976,
+   "v_card": 2,
+   "frobenius_P": [
+    12827572,
+    10402531
+   ],
+   "frobenius_Q": [
+    23651839,
+    11044153
+   ],
+   "w": 5,
+   "k": 1,
+   "n": 1946152,
+   "m": 13,
+   "t": 433017,
+   "d": 25299976,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     6
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "symbol_quadratic": 304046,
+   "h": 2,
+   "height_det": 12,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 30716089,
+   "g": 7,
+   "card": 30718116,
+   "v_card": 2,
+   "frobenius_P": [
+    3445333,
+    20592923
+   ],
+   "frobenius_Q": [
+    861788,
+    12850097
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 1181466,
+   "m": 1,
+   "t": 1165652,
+   "d": 1181466,
+   "J": 26,
+   "strict_height": [],
+   "symbol_quadratic": -5902,
+   "h": 0
+  },
+  {
+   "q": 13,
+   "r": 35421049,
+   "g": 7,
+   "card": 35412936,
+   "v_card": 2,
+   "frobenius_P": [
+    26090927,
+    34214843
+   ],
+   "frobenius_Q": [
+    26864006,
+    15158900
+   ],
+   "w": 0,
+   "k": 0,
+   "n": 681018,
+   "m": 1,
+   "t": 525287,
+   "d": 681018,
+   "J": 52,
+   "strict_height": [],
+   "symbol_quadratic": -11180,
+   "h": 0
+  },
+  {
+   "q": 13,
+   "r": 37368943,
+   "g": 10,
+   "card": 37377730,
+   "v_card": 2,
+   "frobenius_P": [
+    13392586,
+    19050602
+   ],
+   "frobenius_Q": [
+    17333946,
+    14029575
+   ],
+   "w": 2,
+   "k": 0,
+   "n": 2875210,
+   "m": 13,
+   "t": 7514,
+   "d": 37377730,
+   "J": 1,
+   "strict_height": [
+    [
+     9,
+     1
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "symbol_quadratic": 53734,
+   "h": 5,
+   "height_det": 4,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 54536639,
+   "g": 11,
+   "card": 54545933,
+   "v_card": 2,
+   "frobenius_P": [
+    4112352,
+    12218639
+   ],
+   "frobenius_Q": [
+    20664369,
+    25646214
+   ],
+   "w": 6,
+   "k": 0,
+   "n": 4195841,
+   "m": 13,
+   "t": 730587,
+   "d": 54545933,
+   "J": 1,
+   "strict_height": [
+    [
+     11,
+     0
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "symbol_quadratic": 25460,
+   "h": 6,
+   "height_det": 10,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 56251313,
+   "g": 3,
+   "card": 56242524,
+   "v_card": 2,
+   "frobenius_P": [
+    38760343,
+    22657794
+   ],
+   "frobenius_Q": [
+    1123449,
+    9062611
+   ],
+   "w": 10,
+   "k": 1,
+   "n": 4326348,
+   "m": 13,
+   "t": 1080807,
+   "d": 56242524,
+   "J": 1,
+   "strict_height": [
+    [
+     0,
+     8
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "symbol_quadratic": -142576,
+   "h": 8,
+   "height_det": 9,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 63893831,
+   "g": 11,
+   "card": 63892478,
+   "v_card": 2,
+   "frobenius_P": [
+    33690456,
+    14818736
+   ],
+   "frobenius_Q": [
+    30964578,
+    5391515
+   ],
+   "w": 4,
+   "k": 0,
+   "n": 4914806,
+   "m": 13,
+   "t": 1219335,
+   "d": 63892478,
+   "J": 1,
+   "strict_height": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "symbol_quadratic": 190834,
+   "h": 7,
+   "height_det": 3,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 67846403,
+   "g": 2,
+   "card": 67847078,
+   "v_card": 2,
+   "frobenius_P": [
+    36271159,
+    5781488
+   ],
+   "frobenius_Q": [
+    53500265,
+    3873436
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 5219006,
+   "m": 13,
+   "t": 4946591,
+   "d": 67847078,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     1
+    ],
+    [
+     10,
+     8
+    ]
+   ],
+   "symbol_quadratic": 533138,
+   "h": 8,
+   "height_det": 9,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 70374643,
+   "g": 2,
+   "card": 70365009,
+   "v_card": 2,
+   "frobenius_P": [
+    19174238,
+    41863982
+   ],
+   "frobenius_Q": [
+    29633867,
+    13270054
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 5412693,
+   "m": 13,
+   "t": 5406193,
+   "d": 70365009,
+   "J": 1,
+   "strict_height": [
+    [
+     0,
+     9
+    ],
+    [
+     12,
+     11
+    ]
+   ],
+   "symbol_quadratic": 311774,
+   "h": 8,
+   "height_det": 9,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 75151259,
+   "g": 2,
+   "card": 75149230,
+   "v_card": 2,
+   "frobenius_P": [
+    29719950,
+    24382350
+   ],
+   "frobenius_Q": [
+    23037008,
+    25317247
+   ],
+   "w": 8,
+   "k": 1,
+   "n": 2890355,
+   "m": 13,
+   "t": 790023,
+   "d": 37574615,
+   "J": 2,
+   "strict_height": [
+    [
+     1,
+     12
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "symbol_quadratic": 874356,
+   "h": 2,
+   "height_det": 6,
+   "inferred_strict_coordinate": 9,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 79078481,
+   "g": 3,
+   "card": 79071382,
+   "v_card": 2,
+   "frobenius_P": [
+    65598460,
+    58861911
+   ],
+   "frobenius_Q": [
+    35685609,
+    3078842
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 6082414,
+   "m": 13,
+   "t": 1791647,
+   "d": 79071382,
+   "J": 1,
+   "strict_height": [
+    [
+     8,
+     11
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "symbol_quadratic": -266086,
+   "h": 11,
+   "height_det": 1,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 81692911,
+   "g": 3,
+   "card": 81686826,
+   "v_card": 2,
+   "frobenius_P": [
+    74616737,
+    55725825
+   ],
+   "frobenius_Q": [
+    56381899,
+    17068688
+   ],
+   "w": 10,
+   "k": 0,
+   "n": 1047267,
+   "m": 13,
+   "t": 857233,
+   "d": 13614471,
+   "J": 6,
+   "strict_height": [
+    [
+     7,
+     4
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "symbol_quadratic": -218600,
+   "h": 8,
+   "height_det": 8,
+   "inferred_strict_coordinate": 1,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 84815693,
+   "g": 2,
+   "card": 84831240,
+   "v_card": 2,
+   "frobenius_P": [
+    8655361,
+    679637
+   ],
+   "frobenius_Q": [
+    60791385,
+    67518924
+   ],
+   "w": 12,
+   "k": 2,
+   "n": 3262740,
+   "m": 13,
+   "t": 344708,
+   "d": 42415620,
+   "J": 2,
+   "strict_height": [
+    [
+     9,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "symbol_quadratic": 111096,
+   "h": 11,
+   "height_det": 7,
+   "inferred_strict_coordinate": 9,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 90524513,
+   "g": 3,
+   "card": 90519104,
+   "v_card": 2,
+   "frobenius_P": [
+    41795232,
+    19245827
+   ],
+   "frobenius_Q": [
+    90050156,
+    31340847
+   ],
+   "w": 10,
+   "k": 1,
+   "n": 3481504,
+   "m": 26,
+   "t": 2241070,
+   "d": 90519104,
+   "J": 1,
+   "strict_height": [
+    [
+     4,
+     9
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "symbol_quadratic": 380622,
+   "h": 8,
+   "height_det": 9,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 94861391,
+   "g": 7,
+   "card": 94861390,
+   "v_card": 2,
+   "frobenius_P": [
+    31748271,
+    22500964
+   ],
+   "frobenius_Q": [
+    39882581,
+    49092029
+   ],
+   "w": 2,
+   "k": 1,
+   "n": 3648515,
+   "m": 13,
+   "t": 1549483,
+   "d": 47430695,
+   "J": 2,
+   "strict_height": [
+    [
+     9,
+     0
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "symbol_quadratic": 1487374,
+   "h": 5,
+   "height_det": 2,
+   "inferred_strict_coordinate": 9,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 103856923,
+   "g": 2,
+   "card": 103854894,
+   "v_card": 2,
+   "frobenius_P": [
+    57976028,
+    37909841
+   ],
+   "frobenius_Q": [
+    69710711,
+    99769495
+   ],
+   "w": 1,
+   "k": 1,
+   "n": 7988838,
+   "m": 13,
+   "t": 3174093,
+   "d": 103854894,
+   "J": 1,
+   "strict_height": [
+    [
+     9,
+     10
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "symbol_quadratic": -208548,
+   "h": 11,
+   "height_det": 1,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 105495209,
+   "g": 3,
+   "card": 105499095,
+   "v_card": 2,
+   "frobenius_P": [
+    74949710,
+    71710935
+   ],
+   "frobenius_Q": [
+    43222611,
+    33337283
+   ],
+   "w": 0,
+   "k": 1,
+   "n": 2705105,
+   "m": 1,
+   "t": 1708041,
+   "d": 2705105,
+   "J": 39,
+   "strict_height": [],
+   "symbol_quadratic": 167492,
+   "h": 0
+  },
+  {
+   "q": 13,
+   "r": 115737623,
+   "g": 5,
+   "card": 115722243,
+   "v_card": 2,
+   "frobenius_P": [
+    43979054,
+    58710252
+   ],
+   "frobenius_Q": [
+    72184190,
+    13632726
+   ],
+   "w": 12,
+   "k": 1,
+   "n": 8901711,
+   "m": 13,
+   "t": 8693607,
+   "d": 115722243,
+   "J": 1,
+   "strict_height": [
+    [
+     5,
+     9
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "symbol_quadratic": -45580,
+   "h": 11,
+   "height_det": 1,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 117930229,
+   "g": 2,
+   "card": 117916032,
+   "v_card": 2,
+   "frobenius_P": [
+    16352059,
+    69211066
+   ],
+   "frobenius_Q": [
+    96651551,
+    90433715
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 2267616,
+   "m": 52,
+   "t": 446836,
+   "d": 117916032,
+   "J": 1,
+   "strict_height": [
+    [
+     12,
+     4
+    ],
+    [
+     11,
+     12
+    ]
+   ],
+   "symbol_quadratic": -33506,
+   "h": 8,
+   "height_det": 9,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  },
+  {
+   "q": 13,
+   "r": 118980733,
+   "g": 2,
+   "card": 118996618,
+   "v_card": 2,
+   "frobenius_P": [
+    88417950,
+    37285191
+   ],
+   "frobenius_Q": [
+    88324342,
+    22330187
+   ],
+   "w": 3,
+   "k": 0,
+   "n": 9153586,
+   "m": 13,
+   "t": 2957721,
+   "d": 118996618,
+   "J": 1,
+   "strict_height": [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     12
+    ]
+   ],
+   "symbol_quadratic": 15296,
+   "h": 8,
+   "height_det": 9,
+   "inferred_strict_coordinate": 11,
+   "tame_quotient": 1,
+   "h_over_w_squared": 11
+  }
+ ]
+}
