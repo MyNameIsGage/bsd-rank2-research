@@ -1,0 +1,133 @@
+{
+  "model": [
+    1,
+    0,
+    1,
+    -5,
+    0
+  ],
+  "level": 718,
+  "p": 307,
+  "discriminant": 5744,
+  "component_count": 2,
+  "classical_symbol_denominator": 1,
+  "representative_count": 1080,
+  "representative_and_numerator_sha256": "fc67321f1c07de08869702eebb8c3e13bccaa511ae507f5b5bc5ea9e1a6ace23",
+  "row_uint16le_sha256": "e85a929070b076ea79dea53d282ae2bc3686dc3fba048bebdec153311a7793d4",
+  "a_p": 16,
+  "alpha_mod_p2": 64793,
+  "branch": "trivial",
+  "generator": 308,
+  "period": "full real Neron",
+  "checked_hecke_identities": 1080,
+  "direct_cauchy_entries": 1080,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      1,
+      154
+    ],
+    [
+      308,
+      1,
+      244
+    ],
+    [
+      47124,
+      -2,
+      192
+    ],
+    [
+      62833,
+      1,
+      3
+    ],
+    [
+      94248,
+      1,
+      139
+    ]
+  ],
+  "direct_depth_three_residue": null,
+  "half_unit_discs": 46971,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 58944,
+  "correction_full_period_mod_p": 239,
+  "c2_mod_p2": 38068,
+  "absolute_modulus": 94249,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      5891,
+      25052,
+      118,
+      5871
+    ],
+    [
+      5891,
+      11782,
+      74021,
+      211,
+      5872
+    ],
+    [
+      11782,
+      17672,
+      40547,
+      222,
+      5871
+    ],
+    [
+      17672,
+      23563,
+      88009,
+      244,
+      5872
+    ],
+    [
+      23563,
+      29453,
+      82492,
+      76,
+      5871
+    ],
+    [
+      29453,
+      35344,
+      8895,
+      47,
+      5871
+    ],
+    [
+      35344,
+      41234,
+      91219,
+      37,
+      5871
+    ],
+    [
+      41234,
+      47125,
+      25705,
+      205,
+      5872
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}

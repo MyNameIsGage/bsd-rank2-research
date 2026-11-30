@@ -1,0 +1,133 @@
+{
+  "model": [
+    0,
+    1,
+    1,
+    -12,
+    12
+  ],
+  "level": 707,
+  "p": 29,
+  "discriminant": 4949,
+  "component_count": 2,
+  "classical_symbol_denominator": 1,
+  "representative_count": 816,
+  "representative_and_numerator_sha256": "a7b193108e22570f62a9f0a9bc99ddac99b6c45fbff03b6d401a04045684f952",
+  "row_uint16le_sha256": "5a3f10850e87b5500b80de9c446f3da8877d04033b138b4d12b80ab6d258a2a1",
+  "a_p": -4,
+  "alpha_mod_p2": 634,
+  "branch": "trivial",
+  "generator": 30,
+  "period": "full real Neron",
+  "checked_hecke_identities": 816,
+  "direct_cauchy_entries": 816,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      0,
+      24
+    ],
+    [
+      30,
+      0,
+      10
+    ],
+    [
+      420,
+      -1,
+      18
+    ],
+    [
+      561,
+      -1,
+      20
+    ],
+    [
+      840,
+      0,
+      7
+    ]
+  ],
+  "direct_depth_three_residue": null,
+  "half_unit_discs": 406,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 174,
+  "correction_full_period_mod_p": 8,
+  "c2_mod_p2": 406,
+  "absolute_modulus": 841,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      53,
+      628,
+      11,
+      51
+    ],
+    [
+      53,
+      106,
+      783,
+      4,
+      51
+    ],
+    [
+      106,
+      158,
+      188,
+      17,
+      50
+    ],
+    [
+      158,
+      211,
+      79,
+      24,
+      51
+    ],
+    [
+      211,
+      263,
+      307,
+      22,
+      50
+    ],
+    [
+      263,
+      316,
+      603,
+      23,
+      52
+    ],
+    [
+      316,
+      368,
+      143,
+      5,
+      50
+    ],
+    [
+      368,
+      421,
+      807,
+      18,
+      51
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}

@@ -1,0 +1,133 @@
+{
+  "model": [
+    0,
+    -1,
+    1,
+    -24,
+    54
+  ],
+  "level": 997,
+  "p": 37,
+  "discriminant": 997,
+  "component_count": 2,
+  "classical_symbol_denominator": 1,
+  "representative_count": 998,
+  "representative_and_numerator_sha256": "b6452412dafd68341291c427f20983bbefc0768a323a566c0a1df2396953da4b",
+  "row_uint16le_sha256": "e61d60cbbdd60b9a77c009b67c83b2715451e056e1c2813839cf008675c5b079",
+  "a_p": 4,
+  "alpha_mod_p2": 337,
+  "branch": "trivial",
+  "generator": 38,
+  "period": "full real Neron",
+  "checked_hecke_identities": 998,
+  "direct_cauchy_entries": 998,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      0,
+      6
+    ],
+    [
+      38,
+      -2,
+      20
+    ],
+    [
+      684,
+      -1,
+      26
+    ],
+    [
+      913,
+      0,
+      16
+    ],
+    [
+      1368,
+      0,
+      31
+    ]
+  ],
+  "direct_depth_three_residue": null,
+  "half_unit_discs": 666,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 259,
+  "correction_full_period_mod_p": 11,
+  "c2_mod_p2": 666,
+  "absolute_modulus": 1369,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      86,
+      320,
+      26,
+      83
+    ],
+    [
+      86,
+      172,
+      627,
+      3,
+      84
+    ],
+    [
+      172,
+      257,
+      1241,
+      17,
+      83
+    ],
+    [
+      257,
+      343,
+      908,
+      18,
+      83
+    ],
+    [
+      343,
+      428,
+      317,
+      22,
+      83
+    ],
+    [
+      428,
+      514,
+      947,
+      36,
+      84
+    ],
+    [
+      514,
+      599,
+      712,
+      10,
+      82
+    ],
+    [
+      599,
+      685,
+      663,
+      27,
+      84
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}

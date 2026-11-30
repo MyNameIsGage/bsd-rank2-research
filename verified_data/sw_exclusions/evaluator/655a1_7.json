@@ -1,0 +1,135 @@
+{
+  "model": [
+    0,
+    0,
+    1,
+    -13,
+    18
+  ],
+  "level": 655,
+  "p": 7,
+  "discriminant": -3275,
+  "component_count": 1,
+  "classical_symbol_denominator": 2,
+  "representative_count": 792,
+  "representative_and_numerator_sha256": "a3743804e9a7cf23c71270782aba5864b734357f47ccb9620af5cf7fd8fcd507",
+  "row_uint16le_sha256": "075153543d2b1be3cd211423f27a103fde6b80633399c0c765d694a0920a02f2",
+  "a_p": -3,
+  "alpha_mod_p2": 32,
+  "branch": "trivial",
+  "generator": 8,
+  "period": "full real Neron",
+  "checked_hecke_identities": 792,
+  "direct_cauchy_entries": 792,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      0,
+      6
+    ],
+    [
+      8,
+      -1,
+      4
+    ],
+    [
+      24,
+      1,
+      5
+    ],
+    [
+      33,
+      -1,
+      4
+    ],
+    [
+      48,
+      0,
+      2
+    ]
+  ],
+  "direct_depth_three_residue": [
+    28
+  ],
+  "half_unit_discs": 21,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 28,
+  "correction_full_period_mod_p": 0,
+  "c2_mod_p2": 28,
+  "absolute_modulus": 49,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      4,
+      27,
+      2,
+      3
+    ],
+    [
+      4,
+      7,
+      31,
+      4,
+      3
+    ],
+    [
+      7,
+      10,
+      13,
+      5,
+      2
+    ],
+    [
+      10,
+      13,
+      46,
+      4,
+      3
+    ],
+    [
+      13,
+      16,
+      48,
+      5,
+      2
+    ],
+    [
+      16,
+      19,
+      10,
+      0,
+      3
+    ],
+    [
+      19,
+      22,
+      19,
+      4,
+      2
+    ],
+    [
+      22,
+      25,
+      30,
+      4,
+      3
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}

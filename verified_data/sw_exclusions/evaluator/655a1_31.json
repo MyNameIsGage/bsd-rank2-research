@@ -1,0 +1,133 @@
+{
+  "model": [
+    0,
+    0,
+    1,
+    -13,
+    18
+  ],
+  "level": 655,
+  "p": 31,
+  "discriminant": -3275,
+  "component_count": 1,
+  "classical_symbol_denominator": 2,
+  "representative_count": 792,
+  "representative_and_numerator_sha256": "a3743804e9a7cf23c71270782aba5864b734357f47ccb9620af5cf7fd8fcd507",
+  "row_uint16le_sha256": "23dfb4552168232f4f1e26518588945e689b6fe51edd00072feb34803da143d2",
+  "a_p": -2,
+  "alpha_mod_p2": 494,
+  "branch": "trivial",
+  "generator": 32,
+  "period": "full real Neron",
+  "checked_hecke_identities": 792,
+  "direct_cauchy_entries": 792,
+  "gp_weighted_branch_probes": [
+    [
+      1,
+      -2,
+      26
+    ],
+    [
+      32,
+      0,
+      25
+    ],
+    [
+      480,
+      0,
+      18
+    ],
+    [
+      641,
+      1,
+      2
+    ],
+    [
+      960,
+      -2,
+      1
+    ]
+  ],
+  "direct_depth_three_residue": null,
+  "half_unit_discs": 465,
+  "half_sum_scale_mod_p2": 1,
+  "coarse_full_period_mod_p2": 279,
+  "correction_full_period_mod_p": 4,
+  "c2_mod_p2": 403,
+  "absolute_modulus": 961,
+  "blocks_first_end_coarse_correction_units": [
+    [
+      1,
+      61,
+      935,
+      5,
+      59
+    ],
+    [
+      61,
+      121,
+      512,
+      7,
+      58
+    ],
+    [
+      121,
+      181,
+      529,
+      26,
+      58
+    ],
+    [
+      181,
+      241,
+      100,
+      6,
+      58
+    ],
+    [
+      241,
+      301,
+      346,
+      3,
+      58
+    ],
+    [
+      301,
+      361,
+      134,
+      16,
+      58
+    ],
+    [
+      361,
+      421,
+      955,
+      15,
+      58
+    ],
+    [
+      421,
+      481,
+      612,
+      19,
+      58
+    ]
+  ],
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "native_compile_flags": [
+    "-O3",
+    "-shared",
+    "--target=x86_64-w64-windows-gnu",
+    "-ffreestanding",
+    "-nostdlib",
+    "-fuse-ld=lld",
+    "-Wl,--entry,layer_dll_main"
+  ],
+  "workers": 2
+}
