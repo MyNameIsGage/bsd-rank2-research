@@ -1,0 +1,6 @@
+PARI/GP wall time 0.032s (limit 75s)
+tame: det(V), integer mixed coefficient, changed coefficient [7, 294, 1176]
+vertical: q^L, graded determinant product, free regulator, [t^2]/q^L, [t^6] mod 5 [15625, 36, 3, 108, 3]
+constant exponent-25 plane, pulled back and identified via numerator mod 5 [0, 3; 2, 0]
+2834 vertical and Euler-normalized multipliers; both marked kappa*V [4, 1, [1, 1]]
+PASS

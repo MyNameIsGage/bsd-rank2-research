@@ -1,0 +1,4 @@
+target 196794 PARI [2, 19, 1]
+same formal determinant at both signs 1
+marked quotient [numerators, squares, full-period witness determinant] [[2, 3], [4, 4], 3]
+PASS

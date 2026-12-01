@@ -1,0 +1,3 @@
+[point, prime, rational 5-torsion points, nonidentity, hits e(T,Fr(S)-S), hits e(Fr(S)-S,T)] [1, 6451, 24, 20, 24, 4]
+[point, prime, rational 5-torsion points, nonidentity, hits e(T,Fr(S)-S), hits e(Fr(S)-S,T)] [2, 6451, 24, 20, 24, 4]
+PASS

@@ -1,0 +1,101 @@
+[
+  {
+    "support": [
+      11,
+      31,
+      131
+    ],
+    "roots": [
+      2,
+      3,
+      2
+    ],
+    "modulus": 5,
+    "mixed_integer": 44452,
+    "digit": 2,
+    "localization_rows": [
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ]
+    ],
+    "local_weights": [
+      3,
+      4,
+      2
+    ],
+    "determinant": 2,
+    "transport": 2,
+    "D": 3,
+    "kappa": 4,
+    "source": "frontier_calibration_and_iwasawa/rank1/fourier.json",
+    "c_infinity": 2,
+    "singleton_11_period_control": {
+      "hecke_cutoff": 31843,
+      "paired_by_a": [
+        -142,
+        161,
+        142,
+        -161,
+        0
+      ],
+      "full": 265,
+      "connected": 530,
+      "component_period_times_1e16_rounded": 148258063769048
+    }
+  },
+  {
+    "support": [
+      11,
+      31,
+      131
+    ],
+    "roots": [
+      7,
+      3,
+      2
+    ],
+    "modulus": 5,
+    "mixed_integer": -91164,
+    "digit": 1,
+    "localization_rows": [
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ]
+    ],
+    "local_weights": [
+      4,
+      4,
+      2
+    ],
+    "determinant": 2,
+    "transport": 2,
+    "D": 4,
+    "kappa": 4,
+    "source": "frontier_calibration_and_iwasawa/rank1/fourier.json",
+    "c_infinity": 2
+  }
+]

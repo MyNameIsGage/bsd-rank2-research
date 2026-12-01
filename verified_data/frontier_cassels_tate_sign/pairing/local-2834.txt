@@ -1,0 +1,8 @@
+PARI [2, 19, 1] curve 2834
+bad place [p,Tamagawa of F,smooth group order,nonzero Kummer images of P1 and P2] [2, 12, 1, [0, 0]]
+bad place [p,Tamagawa of F,smooth group order,nonzero Kummer images of P1 and P2] [13, 2, 14, [0, 0]]
+bad place [p,Tamagawa of F,smooth group order,nonzero Kummer images of P1 and P2] [109, 1, 110, [1, 1]]
+formal t([#F(F5)]P)/5 mod 5 on [P1,P2] [3, 4]
+P2 - k P1 locally zero [k at 5,k at 109] [3, 1]
+mod-25 lift obstruction [p,a_E,a_F] [3, 3, -2]
+PASS

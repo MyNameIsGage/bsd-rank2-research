@@ -1,0 +1,24 @@
+PARI [2, 19, 1], working precision 8
+N, Frobenius trace, basis, P+Q [1058, -3, [-1, 1], [0, 1], [1, -3]]
+T Gram [68, 12; 12, 26], theta Gram [34, 6; 6, 13], printed Gram [33, 105; 105, 83]
+T Gram after integral shear [68, 80; 80, 118], required scalar mod 125 6
+determinants [T,theta,printed,MST bilinear,MST polarized point] mod 125 [124, 31, 89, 54, 76]
+MST scale factors relative to T [bilinear,polarized point] [111, 7]
+finite character value of theta 35/6, conversion from MST point 6/7
+finite-character candidate scalar mod 125,625,3125 [6, 381, 1631]
+candidate mod 125 on stated and sheared bases [33, 72; 72, 31] [33, 105; 105, 83]
+candidate versus constant 6, sheared basis mod 625 [283, 105; 105, 333] [408, 105; 105, 458]
+PARI [2, 19, 1], working precision 12
+N, Frobenius trace, basis, P+Q [1058, -3, [-1, 1], [0, 1], [1, -3]]
+T Gram [68, 12; 12, 26], theta Gram [34, 6; 6, 13], printed Gram [33, 105; 105, 83]
+T Gram after integral shear [68, 80; 80, 118], required scalar mod 125 6
+determinants [T,theta,printed,MST bilinear,MST polarized point] mod 125 [124, 31, 89, 54, 76]
+MST scale factors relative to T [bilinear,polarized point] [111, 7]
+finite character value of theta 35/6, conversion from MST point 6/7
+finite-character candidate scalar mod 125,625,3125 [6, 381, 1631]
+candidate mod 125 on stated and sheared bases [33, 72; 72, 31] [33, 105; 105, 83]
+candidate versus constant 6, sheared basis mod 625 [283, 105; 105, 333] [408, 105; 105, 458]
+37a1 mod 125 [MST point, MST pairing(P,P), archived point example, archived regulator example] [47, 31, 47, 47]
+389a1 at 7 [MST bilinear determinant, polarized point determinant, archived example] mod 343 [153, 124, 124]
+corresponding finite-character scalar at 7 mod 343 159
+PASS

@@ -1,0 +1,390 @@
+{
+  "direct": {
+    "support": [
+      41,
+      61
+    ],
+    "roots": [
+      6,
+      2
+    ],
+    "modulus": 5,
+    "mixed_integer": -3,
+    "digit": 2,
+    "localization_rows": [
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "local_weights": [
+      2,
+      1
+    ],
+    "determinant": 1,
+    "transport": 1,
+    "D": 2,
+    "kappa": 1,
+    "source": "fresh GP full unit sum",
+    "units": 2400,
+    "c_infinity": 2
+  },
+  "rows": [
+    {
+      "support": [
+        41,
+        61
+      ],
+      "roots": [
+        6,
+        2
+      ],
+      "modulus": 5,
+      "mixed_integer": -3,
+      "digit": 2,
+      "localization_rows": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "local_weights": [
+        2,
+        1
+      ],
+      "determinant": 1,
+      "transport": 1,
+      "D": 2,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-5.json"
+    },
+    {
+      "support": [
+        113,
+        673
+      ],
+      "roots": [
+        3,
+        5
+      ],
+      "modulus": 7,
+      "mixed_integer": 834,
+      "digit": 1,
+      "localization_rows": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "local_weights": [
+        2,
+        4
+      ],
+      "determinant": 6,
+      "transport": 1,
+      "D": 1,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-7.json"
+    },
+    {
+      "support": [
+        397,
+        991
+      ],
+      "roots": [
+        5,
+        6
+      ],
+      "modulus": 11,
+      "mixed_integer": 18926,
+      "digit": 6,
+      "localization_rows": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "local_weights": [
+        8,
+        5
+      ],
+      "determinant": 2,
+      "transport": 1,
+      "D": 6,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-11.json"
+    },
+    {
+      "support": [
+        131,
+        911
+      ],
+      "roots": [
+        2,
+        17
+      ],
+      "modulus": 13,
+      "mixed_integer": 1628,
+      "digit": 3,
+      "localization_rows": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "local_weights": [
+        5,
+        6
+      ],
+      "determinant": 2,
+      "transport": 1,
+      "D": 3,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-13.json"
+    },
+    {
+      "support": [
+        1667,
+        5237
+      ],
+      "roots": [
+        2,
+        3
+      ],
+      "modulus": 17,
+      "mixed_integer": -227798,
+      "digit": 2,
+      "localization_rows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "local_weights": [
+        15,
+        9
+      ],
+      "determinant": 10,
+      "transport": 1,
+      "D": 2,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-17.json"
+    },
+    {
+      "support": [
+        2243,
+        3877
+      ],
+      "roots": [
+        2,
+        2
+      ],
+      "modulus": 19,
+      "mixed_integer": -80045,
+      "digit": 2,
+      "localization_rows": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "local_weights": [
+        17,
+        18
+      ],
+      "determinant": 1,
+      "transport": 1,
+      "D": 2,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-19.json"
+    },
+    {
+      "support": [
+        1289,
+        3727
+      ],
+      "roots": [
+        6,
+        3
+      ],
+      "modulus": 23,
+      "mixed_integer": 134915,
+      "digit": 20,
+      "localization_rows": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          22
+        ]
+      ],
+      "local_weights": [
+        13,
+        15
+      ],
+      "determinant": 12,
+      "transport": 1,
+      "D": 20,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-23.json"
+    },
+    {
+      "support": [
+        12007,
+        18329
+      ],
+      "roots": [
+        13,
+        3
+      ],
+      "modulus": 29,
+      "mixed_integer": 2382889,
+      "digit": 17,
+      "localization_rows": [
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "local_weights": [
+        26,
+        28
+      ],
+      "determinant": 5,
+      "transport": 1,
+      "D": 17,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-29.json"
+    },
+    {
+      "support": [
+        2791,
+        9859
+      ],
+      "roots": [
+        6,
+        2
+      ],
+      "modulus": 31,
+      "mixed_integer": -770690,
+      "digit": 1,
+      "localization_rows": [
+        [
+          1,
+          23
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "local_weights": [
+        6,
+        6
+      ],
+      "determinant": 26,
+      "transport": 1,
+      "D": 1,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-31.json"
+    },
+    {
+      "support": [
+        15541,
+        17539
+      ],
+      "roots": [
+        6,
+        3
+      ],
+      "modulus": 37,
+      "mixed_integer": -767640,
+      "digit": 36,
+      "localization_rows": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "local_weights": [
+        3,
+        36
+      ],
+      "determinant": 5,
+      "transport": 1,
+      "D": 36,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-37.json"
+    },
+    {
+      "support": [
+        11399,
+        16319
+      ],
+      "roots": [
+        11,
+        7
+      ],
+      "modulus": 41,
+      "mixed_integer": -6214717,
+      "digit": 22,
+      "localization_rows": [
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          26
+        ]
+      ],
+      "local_weights": [
+        25,
+        27
+      ],
+      "determinant": 9,
+      "transport": 1,
+      "D": 22,
+      "kappa": 1,
+      "source": "frontier_calibration_and_iwasawa/bridge/row-389-41.json"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+PARI [2, 19, 1]
+1050c1 model [1, 1, 0, 5250, 112500], N 1050, discriminant -14515200000000, real components 1
+rank bounds [0, 0], torsion order 2, local [prime,f,Kodaira code,c] [[2, 1, 20, 2], [3, 1, 8, 2], [5, 2, -6, 2], [7, 1, 5, 1]]
+Tamagawa product 8, L(E,1)/full period 2, Tamagawa product/torsion^2 2
+good ordinary nonanomalous [q,a_q,#E(F_q),digit mod q] [11, -4, 16, 2]
+PASS

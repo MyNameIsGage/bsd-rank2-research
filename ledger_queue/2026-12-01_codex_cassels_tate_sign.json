@@ -1,0 +1,155 @@
+{
+  "id": "codex-marked-cassels-tate-sign-and-historical-height-audit-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Determine signed BSD calibration values and investigate the individual CT signs and the published height normalization.",
+  "curve": "389a1, 2834d1, 196794cd1, 53295337.a1, 1050c1 and 1141a1; historical control 1058c1",
+  "report": "synthesis/frontier_cassels_tate_sign.md",
+  "verification_directory": "verified_data/frontier_cassels_tate_sign/",
+  "status": "READY FOR CROSS-AUDIT on codex-track-2; both signed CT numerators and historical provenance open",
+  "sha_assumption": true,
+  "calibrations": [
+    {
+      "curve": "389a1",
+      "q": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41
+      ],
+      "full_kappa": 1
+    },
+    {
+      "curve": "2834d1",
+      "q": 5,
+      "full_kappa": 1,
+      "ct_square": 1,
+      "ct_numerator_candidates": [
+        1,
+        4
+      ],
+      "kappa_times_V": 1
+    },
+    {
+      "curve": "196794cd1",
+      "q": 5,
+      "full_kappa": 4,
+      "ct_square": 4,
+      "ct_numerator_candidates": [
+        2,
+        3
+      ],
+      "kappa_times_V": 1
+    },
+    {
+      "curve": "53295337.a1",
+      "q": 3,
+      "full_kappa": 1,
+      "quartet_counts": [
+        214,
+        139,
+        142
+      ],
+      "V_if_primary_sha_finite": 1
+    },
+    {
+      "curve": "1050c1",
+      "q": 11,
+      "full_kappa": 2,
+      "sha": 1,
+      "at_5": "additive, conductor exponent 2"
+    },
+    {
+      "curve": "1141a1",
+      "q": 5,
+      "full_kappa": 0,
+      "mod25_tested_kappa": [
+        5,
+        5
+      ]
+    }
+  ],
+  "arithmetic_formula": {
+    "result": "Absolute unit formula derived conditional on signed common determinant-section and exact leading-unit comparisons. Graded CT determinants and signed tame digits do not determine the marked CT Pfaffians.",
+    "sha_scope": "General arithmetic right side assumes finite total Sha. Rank-two empirical comparisons use the benchmark unit; 196794cd1 uses the supplied full order and independently verified 5-primary group."
+  },
+  "bridge": {
+    "curve": "1058c1",
+    "formal_theta_gram_mod125": [
+      [
+        34,
+        6
+      ],
+      [
+        6,
+        13
+      ]
+    ],
+    "printed_mod125": [
+      [
+        33,
+        105
+      ],
+      [
+        105,
+        83
+      ]
+    ],
+    "reconstruction": "Basis (P,P+Q); finite-character conversion of the polarized MST point height fits all digits. Historical provenance unconfirmed.",
+    "mod625_diagonals_candidate": [
+      283,
+      333
+    ],
+    "mod625_diagonals_constant_six": [
+      408,
+      458
+    ],
+    "support": [
+      131,
+      151
+    ],
+    "full_integer": 307,
+    "q": 5,
+    "weighted_determinant": 1,
+    "kappa": 2,
+    "ordinary_ratio": 2
+  },
+  "rank_one": {
+    "curve": "196794cd1",
+    "support": [
+      11,
+      31,
+      131
+    ],
+    "least_roots": [
+      2,
+      3,
+      2
+    ],
+    "full_integer": 44452,
+    "digit": 2,
+    "weighted_determinant": 3,
+    "alternate_roots": [
+      7,
+      3,
+      2
+    ],
+    "alternate_full_integer": -91164,
+    "alternate_digit": 1,
+    "alternate_weighted_determinant": 4
+  },
+  "counterexamples": [
+    "The same characteristic determinant and symmetric first-order heights admit opposite alternating constant blocks under transposition.",
+    "Good Frobenius traces differ modulo 25 on both visibility pairs. Transporting order-25 rational lifts through a Galois-module isomorphism fails.",
+    "On the rank-one target V2-delta(R) has zero localization at all primes dividing 5N; the nonzero signed sum needs at least one other place for this lift."
+  ],
+  "verification": "PARI/GP 2.19.1. Exact tame moments from direct small sums and archived large grids; independent GP contractions; marked vertical and explicit torsion-map computations, Frobenius argument order, Pfaffian Hensel lifts, historical height checks and formal determinant tests. Hard 75- or 80-second limit per GP process.",
+  "scope": "Both signed CT invariants await oriented first-cover functions/local evaluations or a global cochain for the order-25 extension. The three-digit historical match is a reconstruction. No unconditional general BSD-unit theorem."
+}
