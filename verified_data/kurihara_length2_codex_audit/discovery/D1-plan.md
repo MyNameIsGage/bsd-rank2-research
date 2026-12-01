@@ -1,0 +1,1 @@
+D1. Predict that the first twelve nonidentity-unipotent 3-primes on 53295337.a1 include a transverse pair despite the certified extra 3-Selmer plane. Record analogous rows on 389a1 and the first eighteen cyclic admissible primes in the stronger modulus 25 for a possible higher-precision test. PARI/GP deadline 75 seconds.

@@ -1,0 +1,53 @@
+{
+  "all_checks_passed": true,
+  "source": "7084db8",
+  "timeout_seconds": 75,
+  "gp_seconds": 0.216,
+  "exit_code": 0,
+  "scope": "archive coverage and all hit neighborhoods, no full rescan",
+  "neighborhood_windows": 15,
+  "tested_primes_in_windows": 575,
+  "supersingular_5_to_3000": [
+    107,
+    599,
+    1049,
+    2957
+  ],
+  "search_archives": {
+    "139": {
+      "blocks": 130,
+      "k_stop": 260000000,
+      "highest_tested": 10046919961359,
+      "progression_primes": 18124638,
+      "hits": [
+        611181424853,
+        832006080029,
+        904945444043,
+        2308616209969,
+        3911615318323,
+        4409563936007,
+        4754117918021,
+        5327155245043,
+        5373199081501,
+        6919276050767,
+        7976957864009
+      ],
+      "smallest_reported": 611181424853,
+      "sha256": "0c5b2717668d6483b8ebbc10a66bfbd187e64d0fa1ff7739f1975ba8c9389871"
+    },
+    "149": {
+      "blocks": 113,
+      "k_stop": 226000000,
+      "highest_tested": 10034851955599,
+      "progression_primes": 15745339,
+      "hits": [
+        1042156455871,
+        2332667062361,
+        3436437331903,
+        9232414882213
+      ],
+      "smallest_reported": 1042156455871,
+      "sha256": "b9cc3ba9275166cad3209f97c9fe3f2631066f60076a21919b7143000a139f30"
+    }
+  }
+}

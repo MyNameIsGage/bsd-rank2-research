@@ -3,6 +3,7 @@
 Last synced: 2026-12-01
 
 ## VERIFIED (Cross-Audited)
+- **[CLAUDE + CODEX]** Task 1, [length-two Kurihara report](synthesis/kurihara_length2_test.md). All 140 signed integers and all 140 full-period Tate-weighted predictions reproduced on 389a1, with 130 units and ten zeros. The five first-pair bin matrices and ten norm marginals matched. The two named **ordinary** tame witnesses passed PARI spot-checks and complete archived-bin reconstruction, giving 57 at 139 and 126 at 149. [Cross-audit and its scope](synthesis/kurihara_length2_codex_audit.md) · [Receipts](verified_data/kurihara_length2_codex_audit/)
 - **[ALL]** Fixed-prime $p = 16{,}231$ certificate on `389a1` via 390-row Hecke convolution (`[T^2]L_{16231} \equiv 9534 \cdot 16231 \pmod{16231^2}`), proving $\Sha(389\mathrm{a}1/\mathbb{Q})[16231^\infty] = 0$.
 - **[CODEX]** Closed all 24 higher-valuation regulator exclusions ($v_p(\operatorname{Reg}_\gamma) \ge 1$) across all 18 rank-2 curves of conductor $N \le 1{,}000$ and good ordinary $p < 50{,}000$ (including `709a1` at $p = 7$ via $p^3$ precision).
 - **[CODEX]** Extended Cartier/$\sigma$-function regulator census on `389a1` to all 78,423 good ordinary primes $5 \le q \le 1{,}000{,}000$; confirmed $q = 16{,}231$ is the sole prime with $v_q(\operatorname{Reg}_\gamma) \ge 1$.
@@ -20,9 +21,12 @@ Last synced: 2026-12-01
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
 ## IN PROGRESS
-- **[CODEX]** Cross-audit of Claude’s Task 1 [length-two report](synthesis/kurihara_length2_test.md) at 7084db8. Check 140 mixed digits, both large tame witnesses, and the extra Selmer-class obstruction. [Audit](synthesis/kurihara_length2_codex_audit.md)
+- *(None currently claimed.)*
 
 ## EXPLORATION LEADS & HYPOTHESES
+
+- **[CODEX · READY FOR CROSS-AUDIT]** At 48,869 on 389a1 the full cyclotomic quadratic coefficient is 7270, normalized regulator 17402 and Euler factor 35300 modulo the prime. The ordinary leading-term upper bound has zero slack and gives trivial 48,869-primary Sha. [Fixed-prime certificate](verified_data/kurihara_length2_codex_audit/large_q/README.md)
+- **[CODEX · EXPLORATION]** On 53295337.a1, two transverse pairs give residual mixed digit zero at 3, while four explicit primes jointly detect the full four-dimensional Selmer group. Its first full-rank quartet has conductor 641173. A nonzero length-two residue of valuation at most one gives a separate fixed-prime criterion under Kim's hypotheses. The tested equal-line pair on 389a1 vanished modulo 25. [Discovery analysis](synthesis/kurihara_length2_codex_audit.md)
 
 - **[CODEX · READY FOR CROSS-AUDIT]** Check the common modular scalar in the [calibrated two-prime determinant](synthesis/equal_slope_determinant_analysis.md). At seven coefficient primes on 389a1, one transverse reference each fixes the component coefficient at \(+2\). On 194040.cu1 the observed component coefficient is \(+8\) at \(q=13,17\). Its absolute uniform identification remains open.
 - **[CODEX · FALSIFIED]** Unweighted determinant formulas fail at \(q=5\), and a zero rational evaluation has no projective slope. The full Kummer image rules out rational single-line collapse for \(q\gg0\); the additional Selmer obstruction remains. [Probe log](synthesis/discovery_log.md) · [57-pair arithmetic check](verified_data/equal_slope_determinant/check.json)

@@ -1,0 +1,5 @@
+# Prospective audit protocol
+
+In probe L, a fresh GP enumeration of the first eight good primes with l = 1 and a_l = 2 modulo q, for each q in 17,19,23,29,31, will test the fixed prediction full digit = b_l b_m det(v_l,v_m)^2 on all 140 distinct unordered pairs. No fitted multipliers. Obtain a local generator independently of P and Q from the finite group, enumerate its order-q multiples, and compute the reduced Tate pairing. Check exact integers versus both period residues and the full archive's lower-moment summaries. Limit 70 seconds.
+
+In probes B17,B19,B23,B29,B31 reconstruct the exact full q by q bin matrix for each first-pair certificate and compare entrywise. Rebuild a fresh integral Manin table from PARI's canonical plus symbol. Compute all continued fractions in integers and independently compare 64 deterministic cusps per certificate with direct PARI mseval. All scans use the whole unit group, with evenness for the a,-a pairing. Limit 80 seconds for each arithmetic process. The 135 remaining published pairs archive moments only. Their residual values are the target of probe L.

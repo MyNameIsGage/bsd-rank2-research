@@ -1,0 +1,1 @@
+On rank-two 389a1 at the same coefficient prime 3, predict a nonzero full-period digit for the first transverse q-once pair (19,79), and zero for the equal vertical rows (19,109). Directly sum PARI mseval over every unit. Limit 75 seconds. This is a control at small q outside Kim Theorem 1.8.

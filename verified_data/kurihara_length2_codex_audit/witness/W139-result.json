@@ -1,0 +1,76 @@
+{
+  "timeout_seconds": 75,
+  "gp_seconds": 0.059,
+  "exit_code": 0,
+  "stderr": "",
+  "all_checks_passed": true,
+  "coefficient_prime": 139,
+  "auxiliary_prime": 611181424853,
+  "a_q": 16,
+  "card_E_Fq": 124,
+  "reduction_type": "ordinary, nonanomalous",
+  "a_r": 1101299,
+  "group": [
+    4396980745,
+    139
+  ],
+  "least_primitive_root": 2,
+  "log_g_389": 396632438152,
+  "fricke_fixed": [
+    [
+      107274493350,
+      324772104541,
+      8
+    ],
+    [
+      260069849563,
+      413497624153,
+      2
+    ]
+  ],
+  "samples": 556,
+  "nonzero_samples": 466,
+  "independent_farey_matches": 556,
+  "fricke_matches": 556,
+  "archived_superblocks_checked": 64,
+  "archived_bins_reassembled": 139,
+  "integer_moments": [
+    0,
+    -10587352,
+    -958587450
+  ],
+  "modular_moments": [
+    0,
+    0,
+    57
+  ],
+  "finite_field_check": {
+    "torsion_basis": [
+      [
+        506976250708,
+        87316887535
+      ],
+      [
+        94866078408,
+        93979340723
+      ]
+    ],
+    "weil_log": 75,
+    "tate_logs": [
+      [
+        125,
+        134
+      ],
+      [
+        134,
+        99
+      ]
+    ],
+    "w_squared": 41,
+    "predicted_h": 57,
+    "agrees": true
+  },
+  "source_commit": "7084db8",
+  "archive_sha256": "a4c9ad11804082f170e7bb289ce08239fbbf982a5f7739e3c80a2203e41cfa6f",
+  "partial_sha256": "057e7edc03d43ce7639e7a37d86a9d6af915636e5dd1f3e93f3a70a5f9ef7f27"
+}

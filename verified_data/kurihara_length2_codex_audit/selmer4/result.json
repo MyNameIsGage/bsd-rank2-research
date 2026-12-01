@@ -1,0 +1,477 @@
+{
+  "deadline_seconds": 70,
+  "elapsed_seconds": 0.06,
+  "returncode": 0,
+  "stderr": "",
+  "passed": true,
+  "anchor_rows": [
+    [
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "strict_basis": [
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      1
+    ]
+  ],
+  "rank_13_31": 2,
+  "all_rank": 4,
+  "local_rows": {
+    "13": {
+      "group": [
+        15
+      ],
+      "zeta": 3,
+      "X": 9,
+      "u": 0,
+      "Y": 12,
+      "classes": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 1,
+      "opposite_Y": 1,
+      "opposite_classes": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "strict": [
+        0,
+        0
+      ]
+    },
+    "19": {
+      "group": [
+        6,
+        2
+      ],
+      "zeta": 7,
+      "X": 0,
+      "u": 10,
+      "Y": 8,
+      "classes": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 10,
+      "opposite_Y": 11,
+      "opposite_classes": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "strict": [
+        0,
+        0
+      ]
+    },
+    "31": {
+      "group": [
+        39
+      ],
+      "zeta": 5,
+      "X": 26,
+      "u": 14,
+      "Y": 20,
+      "classes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 18,
+      "opposite_Y": 11,
+      "opposite_classes": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "strict": [
+        0,
+        0
+      ]
+    },
+    "37": {
+      "group": [
+        30
+      ],
+      "zeta": 10,
+      "X": 30,
+      "u": 17,
+      "Y": 16,
+      "classes": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 21,
+      "opposite_Y": 21,
+      "opposite_classes": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "strict": [
+        2,
+        2
+      ]
+    },
+    "43": {
+      "group": [
+        24,
+        2
+      ],
+      "zeta": 6,
+      "X": 34,
+      "u": 20,
+      "Y": 40,
+      "classes": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 24,
+      "opposite_Y": 3,
+      "opposite_classes": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "strict": [
+        1,
+        2
+      ]
+    },
+    "103": {
+      "group": [
+        105
+      ],
+      "zeta": 46,
+      "X": 77,
+      "u": 3,
+      "Y": 13,
+      "classes": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 101,
+      "opposite_Y": 90,
+      "opposite_classes": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "strict": [
+        2,
+        1
+      ]
+    },
+    "109": {
+      "group": [
+        129
+      ],
+      "zeta": 45,
+      "X": 73,
+      "u": 0,
+      "Y": 85,
+      "classes": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 1,
+      "opposite_Y": 24,
+      "opposite_classes": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "strict": [
+        1,
+        2
+      ]
+    },
+    "157": {
+      "group": [
+        78,
+        2
+      ],
+      "zeta": 12,
+      "X": 148,
+      "u": 38,
+      "Y": 20,
+      "classes": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 120,
+      "opposite_Y": 137,
+      "opposite_classes": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "strict": [
+        2,
+        1
+      ]
+    },
+    "163": {
+      "group": [
+        84,
+        2
+      ],
+      "zeta": 58,
+      "X": 73,
+      "u": 22,
+      "Y": 101,
+      "classes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 142,
+      "opposite_Y": 62,
+      "opposite_classes": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "strict": [
+        0,
+        1
+      ]
+    },
+    "271": {
+      "group": [
+        258
+      ],
+      "zeta": 28,
+      "X": 266,
+      "u": 128,
+      "Y": 154,
+      "classes": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 144,
+      "opposite_Y": 117,
+      "opposite_classes": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "strict": [
+        0,
+        1
+      ]
+    },
+    "307": {
+      "group": [
+        156,
+        2
+      ],
+      "zeta": 17,
+      "X": 45,
+      "u": 42,
+      "Y": 164,
+      "classes": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 266,
+      "opposite_Y": 143,
+      "opposite_classes": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "strict": [
+        0,
+        2
+      ]
+    },
+    "313": {
+      "group": [
+        294
+      ],
+      "zeta": 98,
+      "X": 205,
+      "u": 69,
+      "Y": 228,
+      "classes": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opposite_u": 245,
+      "opposite_Y": 85,
+      "opposite_classes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "strict": [
+        0,
+        2
+      ]
+    }
+  },
+  "primes": [
+    13,
+    19,
+    31,
+    37,
+    43,
+    103,
+    109,
+    157,
+    163,
+    271,
+    307,
+    313
+  ],
+  "local_precisions": [
+    24,
+    43
+  ],
+  "full_rank_quartets": 281,
+  "tested_quartets": 495,
+  "smallest": [
+    641173,
+    13,
+    31,
+    37,
+    43,
+    2
+  ],
+  "smallest_with_13_31": [
+    641173,
+    13,
+    31,
+    37,
+    43,
+    2
+  ],
+  "global_descent_sha256": "8082503b84d97952b815e7ee80d44f612dad150dbe08527fff287a37a67a9f14"
+}

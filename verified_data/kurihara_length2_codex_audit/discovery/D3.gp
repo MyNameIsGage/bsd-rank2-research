@@ -1,0 +1,2 @@
+control(l,m)={my(E=ellinit([0,1,1,-2,0]),M=msfromell(E,1),n=l*m,g=znprimroot(l),h=znprimroot(m),L=vector(l-1),R=vector(m-1),B=matrix(3,3),s=0);for(e=0,l-2,L[lift(g^e)]=e%3);for(e=0,m-2,R[lift(h^e)]=e%3);for(a=1,n-1,if(gcd(a,n)==1,B[1+L[a%l],1+R[a%m]]+=mseval(M[1],M[2],[oo,a/n])));for(i=0,2,for(j=0,2,s+=i*j*B[i+1,j+1]));print([l,m,vector(3,i,vector(3,j,B[i,j])),s,lift(Mod(s/2,3))]);}
+control(19,79);control(19,109);quit

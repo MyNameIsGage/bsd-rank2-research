@@ -1,0 +1,20 @@
+{
+  "q": 48869,
+  "ap": -400,
+  "c2": 7270,
+  "normalized_regulator": 17402,
+  "epsilon": 35300,
+  "ratio": 1,
+  "compiler": "clang version 23.1.1",
+  "source_sha256": {
+    "plan.md": "f14bfd6e33b517a1064b8e34b1840ddfb04aedfce8f8dc8533bec73a2090a945",
+    "gp_run.py": "fa98b2f9715ea15338421f5cb57c766dd9564342c70880751e3e93b5f94499a7",
+    "select.gp": "e9b816245d01f60294bf9f0f84b5edb671a9288248f73d1c3aecbd32cd9ad2ca",
+    "curve.gp": "065a448348cffa7b24bfac6e9df79a5902b02f6b3988c711ed6ac488de250e4e",
+    "symbols.gp": "3b14de76c554031f04f7a589aad766ab6ee35fcd819ab3d3df836f59356bdeee",
+    "moments.c": "7cad8bc22b5a7df3d03f2789bddc3826f6a839128e7b2daed014c683d88292f0",
+    "run.py": "8b739bddbcb3784efe8ceb4be2f3f3589beaaa1da72c1a4d630677dd9fb82cb6",
+    "H139.gp": "fa828ae0ffa46f5318e8fea3e90752c928000b779e7c12086b14d1fe8751ecad",
+    "finite_layer.py": "71332615bb274a3de6e16a90da8a51d302b36420dacb5ada33c25f879df2c683"
+  }
+}

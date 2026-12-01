@@ -1,0 +1,7 @@
+# Preregistered mod-25 length-two test
+
+For 389.a1 at q=5, does the equal-line D1 pair (10651, 13151) have a mixed Kurihara residue of valuation exactly one, or does it vanish modulo 25? The transverse D1 pair (5351, 10651) is a positive control and should give a unit. Both choices are fixed from the D1 rational localization data before looking at their mixed residues.
+
+Independently check primality, good reduction, the two Kim congruences modulo 25, the exact local moduli and the reductions of P=(0,0) and Q=(1,0). Record normalized lines at 5 and 25, using P as local generator when it has order 25 after the prime-to-quotient projection. Use the least positive primitive roots greater than one, both discrete logs modulo 25, and the PARI plus modular symbol. Compute the full mixed sum using a fresh GP Manin table and the pre-existing C# evaluator. At each run verify an independent, direct GP sum using full unit enumeration and PARI znlog on the small formal control (101,151). This control tests composite log precision and carries no admissibility implication.
+
+The equal-line hypotheses predict a zero mod-5 residue, without predicting its second digit. A nonzero multiple of 5 could certify trivial 5-primary Sha using Kim's valuation-one bound. A zero mod 25 gives a lower bound of two on divisibility in the chosen finite ring and supplies no such certificate. These tests establish no varying-prime assertion. Record all outcomes, failed checks and timings, with an 80-second end-to-end limit for each independent pair.
