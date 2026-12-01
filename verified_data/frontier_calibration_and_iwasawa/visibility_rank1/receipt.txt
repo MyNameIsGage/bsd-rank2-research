@@ -1,0 +1,22 @@
+PARI [2, 19, 1]
+TRIPLE [11, 31, 131]
+F_GENERATORS [[2, 26], [-1, 5], [29, 161]] ON_CURVE [1, 1, 1]
+E conductor=196794 disc=[2, 9; 3, 20; 13, 2; 29, 2] tamagawa=4 bad [p,kod,c]=[[2, 13, 1], [3, -18, 2], [13, 6, 2], [29, 2, 1]] a5=2
+F conductor=196794 disc=[-1, 1; 2, 2; 3, 9; 13, 1; 29, 2] tamagawa=8 bad [p,kod,c]=[[2, 6, 2], [3, -7, 4], [13, 5, 1], [29, 2, 1]] a5=-3
+F [ell, #,cyc,H,g, reducedTate, b, row] [11, 15, [15], [1, 8], 2, 5, 2, [1, 3, 1]]
+F [ell, #,cyc,H,g, reducedTate, b, row] [31, 40, [40], [30, 5], 3, 16, 1, [2, 1, 1]]
+F [ell, #,cyc,H,g, reducedTate, b, row] [131, 120, [120], [34, 102], 2, 61, 3, [2, 2, 3]]
+F [det,product of weights,weighted determinant] [1, 1, 1]
+E ratio for d=1,2,3,4 [2, 4, 1, 3]
+STURM bound=73080 mismatches=0
+IRREDUCIBLE Frobenius [l,a] [7, 1]
+F/E at optional prime 41 [51, 36]
+E_GENERATOR [-14967, 7490] ON_CURVE 1
+MW FILTER [l,E [b,row],F [b,row],number left] [11, [1, [2]], [3, [2, 1, 2]], 50]
+MW FILTER [l,E [b,row],F [b,row],number left] [31, [3, [3]], [1, [2, 1, 1]], 20]
+MW FILTER [l,E [b,row],F [b,row],number left] [131, [1, [4]], [2, [4, 4, 1]], 8]
+MW FILTER [l,E [b,row],F [b,row],number left] [181, [3, [2]], [1, [3, 1, 4]], 4]
+MW FILTER [l,E [b,row],F [b,row],number left] [241, [2, [1]], [1, [1, 0, 4]], 2]
+MW FILTER [from,to,admissible,survivors] [2, 1000, 10, [[2, 1, 1], [3, 4, 4]]]
+MW FILTER [from,to,admissible,survivors] [1001, 3000, 12, [[2, 1, 1], [3, 4, 4]]]
+ADAPTED BASIS columns [MW,Q1,Q2], determinant=1

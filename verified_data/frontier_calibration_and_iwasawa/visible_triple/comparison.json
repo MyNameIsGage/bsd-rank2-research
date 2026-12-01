@@ -1,0 +1,82 @@
+{
+  "denominator": 44671,
+  "rows": [
+    {
+      "primes": [
+        11
+      ],
+      "log_bins": 5,
+      "mismatches_mod5": 0,
+      "signed_F": -10,
+      "F_digit": 0,
+      "E_digit": 0
+    },
+    {
+      "primes": [
+        31
+      ],
+      "log_bins": 5,
+      "mismatches_mod5": 0,
+      "signed_F": 20,
+      "F_digit": 0,
+      "E_digit": 0
+    },
+    {
+      "primes": [
+        131
+      ],
+      "log_bins": 5,
+      "mismatches_mod5": 0,
+      "signed_F": 55,
+      "F_digit": 0,
+      "E_digit": 0
+    },
+    {
+      "primes": [
+        11,
+        31
+      ],
+      "log_bins": 25,
+      "mismatches_mod5": 0,
+      "signed_F": 95,
+      "F_digit": 0,
+      "E_digit": 0
+    },
+    {
+      "primes": [
+        11,
+        131
+      ],
+      "log_bins": 25,
+      "mismatches_mod5": 0,
+      "signed_F": -845,
+      "F_digit": 0,
+      "E_digit": 0
+    },
+    {
+      "primes": [
+        31,
+        131
+      ],
+      "log_bins": 25,
+      "mismatches_mod5": 0,
+      "signed_F": -320,
+      "F_digit": 0,
+      "E_digit": 0
+    },
+    {
+      "primes": [
+        11,
+        31,
+        131
+      ],
+      "log_bins": 125,
+      "mismatches_mod5": 0,
+      "signed_F": 12067,
+      "F_digit": 2,
+      "E_digit": 2
+    }
+  ],
+  "ratio_F_over_E": 1,
+  "kappa_F": 2
+}

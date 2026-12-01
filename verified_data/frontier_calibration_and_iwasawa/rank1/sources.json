@@ -1,0 +1,35 @@
+{
+  "revision": "6fedd3ab463a70e52061ebc0b04832ad19fd2e01",
+  "files": {
+    "allcurves/allcurves": {
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allcurves/allcurves.190000-199999",
+      "rows": [
+        "196794 cd 1 [1,-1,0,-672055191,-6705708066275] 1 1"
+      ]
+    },
+    "curvedata/curvedata": {
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/curvedata/curvedata.190000-199999",
+      "rows": [
+        "196794cd1 cd 1 196794.bf1 bf 1 31 0 1 196794 [1,-1,0,-672055191,-6705708066275] [54753893671729783298027497,413860741632] 0 [1] 0 0 1 253733468226421248 [1,1,1,-74672799,248334667077] -3 [2,3,13,29] [1,2,2,1] [13,-18,6,2] [-1,0,1,0] [1,-1,-1,1] [1,2,1,2] [9,20,2,2] [9,14,2,0] 1 [1,1] 1 1 [[-14967,7490,1]] [2.6870275709376197097700429520] 2.6870275709376197097700429520 1 [] [] 4 0.029651612753809633959526077210 0.0011375098547246446603807229757 3.3894568718412516821033879319 2.2789347558427844985418866414 7.9674700992252045525295526647651758102 25.000000000000000000000000000 25 626151223995021108 29030400 [-14967,31575] 4 2 X5 3 [[5,5,0,1],[0,1,1,1]] [] [] 1"
+      ]
+    },
+    "alldegphi/alldegphi": {
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/alldegphi/alldegphi.190000-199999",
+      "rows": [
+        "196794 cd 1 [1,-1,0,-672055191,-6705708066275] 29030400"
+      ]
+    },
+    "allbsd/allbsd": {
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allbsd/allbsd.190000-199999",
+      "rows": [
+        "196794 cd 1 [1,-1,0,-672055191,-6705708066275] 1 1 4 0.0296516127538096 7.96747009922520 2.68702757093762 25.0000000000000"
+      ]
+    },
+    "allgens/allgens": {
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allgens/allgens.190000-199999",
+      "rows": [
+        "196794 cd 1 [1,-1,0,-672055191,-6705708066275] 1 [] [-14967:7490:1]"
+      ]
+    }
+  }
+}

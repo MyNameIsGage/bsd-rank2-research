@@ -1,0 +1,220 @@
+{
+  "grid": [
+    {
+      "q": 5,
+      "primes": [
+        41,
+        61
+      ],
+      "c2_mod_q": 4,
+      "c2_mod_q2": 24,
+      "R_mod_q2": 16,
+      "epsilon_mod_q2": 14,
+      "full_digit": 2,
+      "weighted_square": 2,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 7,
+      "primes": [
+        113,
+        673
+      ],
+      "c2_mod_q": 5,
+      "c2_mod_q2": 33,
+      "R_mod_q2": 48,
+      "epsilon_mod_q2": 16,
+      "full_digit": 1,
+      "weighted_square": 1,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 11,
+      "primes": [
+        397,
+        991
+      ],
+      "c2_mod_q": 9,
+      "c2_mod_q2": 42,
+      "R_mod_q2": 4,
+      "epsilon_mod_q2": 71,
+      "full_digit": 6,
+      "weighted_square": 6,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 13,
+      "primes": [
+        131,
+        911
+      ],
+      "c2_mod_q": 3,
+      "c2_mod_q2": 81,
+      "R_mod_q2": 113,
+      "epsilon_mod_q2": 74,
+      "full_digit": 3,
+      "weighted_square": 3,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 17,
+      "primes": [
+        1667,
+        5237
+      ],
+      "c2_mod_q": 13,
+      "c2_mod_q2": 200,
+      "R_mod_q2": 208,
+      "epsilon_mod_q2": 101,
+      "full_digit": 2,
+      "weighted_square": 2,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 19,
+      "primes": [
+        2243,
+        3877
+      ],
+      "c2_mod_q": 8,
+      "c2_mod_q2": 255,
+      "R_mod_q2": 155,
+      "epsilon_mod_q2": 351,
+      "full_digit": 2,
+      "weighted_square": 2,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 23,
+      "primes": [
+        1289,
+        3727
+      ],
+      "c2_mod_q": 5,
+      "c2_mod_q2": 511,
+      "R_mod_q2": 431,
+      "epsilon_mod_q2": 486,
+      "full_digit": 20,
+      "weighted_square": 20,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 29,
+      "primes": [
+        12007,
+        18329
+      ],
+      "c2_mod_q": 5,
+      "c2_mod_q2": 701,
+      "R_mod_q2": 676,
+      "epsilon_mod_q2": 587,
+      "full_digit": 17,
+      "weighted_square": 17,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 31,
+      "primes": [
+        2791,
+        9859
+      ],
+      "c2_mod_q": 18,
+      "c2_mod_q2": 111,
+      "R_mod_q2": 559,
+      "epsilon_mod_q2": 638,
+      "full_digit": 1,
+      "weighted_square": 1,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 37,
+      "primes": [
+        15541,
+        17539
+      ],
+      "c2_mod_q": 10,
+      "c2_mod_q2": 898,
+      "R_mod_q2": 1101,
+      "epsilon_mod_q2": 1335,
+      "full_digit": 36,
+      "weighted_square": 36,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    },
+    {
+      "q": 41,
+      "primes": [
+        11399,
+        16319
+      ],
+      "c2_mod_q": 31,
+      "c2_mod_q2": 564,
+      "R_mod_q2": 225,
+      "epsilon_mod_q2": 1168,
+      "full_digit": 22,
+      "weighted_square": 22,
+      "kappa_mod_q": 1,
+      "vertical_quotient_mod_q2": 1
+    }
+  ],
+  "irregular_389": {
+    "q": 16231,
+    "c4_mod_q": 12954,
+    "lambda_an": 4,
+    "lambda_alg": 4
+  },
+  "irregular_433": {
+    "q": 13,
+    "primes": [
+      2081,
+      3433
+    ],
+    "c2_mod_169": 39,
+    "c4_mod_13": 12,
+    "full_mixed_integer": -191656,
+    "weighted_square": 3,
+    "kappa": 1,
+    "lambda_an": 4,
+    "lambda_alg": 4
+  },
+  "lifted_389": {
+    "kappa_mod_25": 1,
+    "kappa_mod_49": 1,
+    "deficient_mod25": 0
+  },
+  "tamagawa_1141": {
+    "q": 5,
+    "transverse_mod_25": [
+      {
+        "pair": [
+          3701,
+          5501
+        ],
+        "full_integer": 162205,
+        "full_digit_25": 5,
+        "weighted_square_25": 11,
+        "kappa_25": 5
+      },
+      {
+        "pair": [
+          7151,
+          7451
+        ],
+        "full_integer": 374920,
+        "full_digit_25": 20,
+        "weighted_square_25": 4,
+        "kappa_25": 5
+      }
+    ],
+    "vertical_quotient_mod_125": 5
+  }
+}
