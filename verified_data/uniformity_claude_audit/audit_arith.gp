@@ -52,4 +52,24 @@ kur(l1, l2, qq) =
   for(i = 1, #L, D = kur(L[i][2], L[i][3], L[i][1]);
     print("      document integer ", L[i][4], "   ratio D/doc = ", if(L[i][4], D / L[i][4], "n/a")));
 }
+
+
+/* Advisor follow-ups (second pass) */
+chk("(1 - 1/a_q)^2 == 10820 at q=16231, a_q=128", (1 - 1/Mod(128, 16231))^2 == Mod(10820, 16231));
+chk("a_16231(389a1) == 128", ellap(E, 16231) == 128);
+/* Kurihara integer lifts with logs reduced mod q into [0,q-1] */
+kurq(l1, l2, qq) =
+{
+  my(n = l1 * l2, g1 = lpr(l1), g2 = lpr(l2), T1 = vector(l1 - 1), T2 = vector(l2 - 1), a, D = 0);
+  a = 1; for(k = 0, l1 - 2, T1[a] = k % qq; a = a * g1 % l1);
+  a = 1; for(k = 0, l2 - 2, T2[a] = k % qq; a = a * g2 % l2);
+  for(b = 1, n - 1, if(b % l1 == 0 || b % l2 == 0, next);
+    D += T1[b % l1] * T2[b % l2] * mseval(M, xp, [oo, b / n]));
+  D;
+}
+{
+  my(L = [[5,41,61,-6],[7,113,281,-2730],[7,113,673,1668],[11,397,991,37852],[13,131,911,3256]], D);
+  for(i = 1, #L, D = kurq(L[i][2], L[i][3], L[i][1]);
+    print("   logs mod q: q=", L[i][1], " (", L[i][2], ",", L[i][3], ")  D = ", D, "  document ", L[i][4], "  D/doc = ", D / L[i][4], "  D mod q = ", lift(Mod(numerator(D), L[i][1]) / denominator(D))));
+}
 quit;

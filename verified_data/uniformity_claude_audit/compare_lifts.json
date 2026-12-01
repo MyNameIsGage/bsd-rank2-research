@@ -1,0 +1,57 @@
+{
+ "5": {
+  "mine": 35,
+  "project": 35,
+  "only_mine": [],
+  "only_project": [],
+  "compared": 35,
+  "mismatches": [],
+  "independent": 20,
+  "min_abs_H": 2,
+  "gcd_H": 2
+ },
+ "7": {
+  "mine": 25,
+  "project": 25,
+  "only_mine": [],
+  "only_project": [],
+  "compared": 25,
+  "mismatches": [],
+  "independent": 20,
+  "min_abs_H": 20,
+  "gcd_H": 2
+ },
+ "17": {
+  "mine": 8,
+  "project": 8,
+  "only_mine": [],
+  "only_project": [],
+  "compared": 8,
+  "mismatches": [],
+  "independent": 8,
+  "min_abs_H": 14128,
+  "gcd_H": 2
+ },
+ "19": {
+  "mine": 3,
+  "project": 3,
+  "only_mine": [],
+  "only_project": [],
+  "compared": 3,
+  "mismatches": [],
+  "independent": 3,
+  "min_abs_H": 246576,
+  "gcd_H": 2
+ },
+ "23": {
+  "mine": 2,
+  "project": 2,
+  "only_mine": [],
+  "only_project": [],
+  "compared": 2,
+  "mismatches": [],
+  "independent": 2,
+  "min_abs_H": 343310,
+  "gcd_H": 2
+ }
+}

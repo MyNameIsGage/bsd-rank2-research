@@ -1,8 +1,4 @@
-  ***   Warning: not enough memory, new PARI stack 1500000000
-  ***   Warning: not enough memory, new PARI stack 750000000
-  ***   Warning: not enough memory, new PARI stack 375000000
-  ***   Warning: not enough memory, new PARI stack 187500032
-  ***   Warning: new maximum stack size = 187500032 (178.814 Mbytes).
+  ***   Warning: new maximum stack size = 3000000000 (2861.023 Mbytes).
 PASS  det G0 == 0 mod 16231
    slope -(1/12) v^T adj(G0) v mod q = 14981   (document: -1250 = 14981)
 PASS  slope == -1250
@@ -37,3 +33,10 @@ PASS  Kurihara residues: -6,-2730,1668,37852,3256 mod 5,7,7,11,13 == 4,0,2,1,6
    q=13 (131,911)  E(F_l)[q] ranks: [1, 1]
    q=13 (131,911)  admissibility residues [0, 0, 0, 0]  D = -3913878  D mod q = 6
       document integer 3256   ratio D/doc = -1956939/1628
+PASS  (1 - 1/a_q)^2 == 10820 at q=16231, a_q=128
+PASS  a_16231(389a1) == 128
+   logs mod q: q=5 (41,61)  D = -6  document -6  D/doc = 1  D mod q = 4
+   logs mod q: q=7 (113,281)  D = -2730  document -2730  D/doc = 1  D mod q = 0
+   logs mod q: q=7 (113,673)  D = 1668  document 1668  D/doc = 1  D mod q = 2
+   logs mod q: q=11 (397,991)  D = 37852  document 37852  D/doc = 1  D mod q = 1
+   logs mod q: q=13 (131,911)  D = 3256  document 3256  D/doc = 1  D mod q = 6

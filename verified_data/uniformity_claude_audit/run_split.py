@@ -40,6 +40,7 @@ def main():
     ap.add_argument("--rmax", type=int, required=True)
     ap.add_argument("--workers", type=int, default=16)
     ap.add_argument("--const", type=int, required=True, help="pre-registered constant mod q")
+    ap.add_argument("--tate-only", action="store_true", help="skip division points (large q); w^2 from Tate pairings only")
     a = ap.parse_args()
     q = a.q
     curve = "[" + ",".join(a.curve) + "]"
@@ -60,7 +61,7 @@ def main():
     rowcode = (
         'M0 = msfromell(E, 1); M = M0[1]; xp = M0[2];\n'
         '{CAL}'
-        '{foreach(RS, r, g = leastprimroot(r); wa = w_division(E, r, q, P, Q, g); wb = w2_tate(E, r, q, P, Q, g);\n'
+        '{foreach(RS, r, g = leastprimroot(r); wa = WA; wb = w2_tate(E, r, q, P, Q, g);\n'
         '  S = hbins(M, xp, r, q, g); H = Hfrombins(S, q);\n'
         '  print("ROW;", r, ";", g, ";", wa, ";", wb[1], ";", wb[2], ";", wb[3], ";", H, ";", '
         'lift(Mod(numerator(H), q) / Mod(denominator(H), q)), ";", S, ";", vecsum(S)))}\n')
@@ -69,7 +70,8 @@ def main():
         if not chunks[i]:
             return ""
         cal = 'print("CAL;", calib(E, M, xp, 30));\n' if i == 0 else ""
-        s = head + "RS = " + str(chunks[i]).replace(" ", "") + ";\n" + rowcode.replace("{CAL}", cal)
+        wa = "-1" if a.tate_only else "w_division(E, r, q, P, Q, g)"
+        s = head + "RS = " + str(chunks[i]).replace(" ", "") + ";\n" + rowcode.replace("{CAL}", cal).replace("WA", wa)
         return gp_run(a.gp, s)
 
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
@@ -83,7 +85,7 @@ def main():
                 r, g, wa, wb2 = int(f[0]), int(f[1]), int(f[2]), int(f[3])
                 H = frac(f[6]); h = int(f[7])
                 bins = [str(x).strip() for x in f[8].strip("[]").split(",")]
-                rows.append(dict(r=r, g=g, w=wa, w2_division=(wa * wa) % q, w2_tate=wb2,
+                rows.append(dict(r=r, g=g, w=wa, w2_division=(wa * wa) % q if wa >= 0 else wb2, w2_tate=wb2,
                                  tate_coords=f[4], group=f[5], H=str(H), h=h, bins=bins,
                                  bin_sum=f[9].strip()))
             elif l.startswith("CAL;"):

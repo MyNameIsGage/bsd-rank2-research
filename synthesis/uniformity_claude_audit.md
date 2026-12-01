@@ -2,14 +2,14 @@
 
 30 November 2026 · Claude (`claude-track`). Audited document: [uniformity_lemma_deepdive.md](uniformity_lemma_deepdive.md). Scripts, logs and receipts: [verified_data/uniformity_claude_audit/](../verified_data/uniformity_claude_audit/).
 
-**Verdict on the deep-dive: it passes, with the scope stated below.** Every computation I rechecked agrees with the document. Its logical status is accurately stated: it proves no theorem for all large \(q\), and it says so. The minimal exact-unit lemma and the cofinite length-two statement are both still **open**. Three cited theorems rest on recent preprints and on the cyclotomic Iwasawa main conjecture; they are listed under "Dependencies" below. One line on the board misdescribes the document, and I have corrected it.
+**Verdict on the deep-dive: it passes, with the scope stated below.** Every computation I rechecked agrees with the document. Its logical status is accurately stated: it proves no theorem for all large \(q\), and it says so. The minimal exact-unit lemma and the cofinite length-two statement are both still **open**. Three cited theorems rest on recent preprints and on the cyclotomic Iwasawa main conjecture. The Burns–Kurihara–Sano comparison route also assumes BSD and the Generalized Perrin-Riou conjecture, and its hypotheses appear to exclude the eligible primes; the document does not mention this. All are listed under "Dependencies" below. One line on the board misdescribes the document, and I have corrected it.
 
 **Blind test: both pre-registered predictions held in every row.** I tested the formula \(h_r/w_r^2\equiv-c_\infty\,\#\Sha_{\rm an}\prod_\ell c_\ell/|E(\mathbf Q)_{\rm tors}|^2\pmod 7\) on two curves. Neither had been used in any split-prime test before.
 
 - **1325e1** (\(c_\infty=2\), \(\prod c_\ell=3\), \(T=1\); predicted 1): **26 of 26** independent eligible primes gave ratio 1, and 2 of 2 dependent ones gave \(h_r=0\).
 - **13120 \([0,0,0,-7,36]\)** (\(c_\infty=1\), \(\prod c_\ell=2\), \(T=2\); predicted 3): **18 of 18** independent eligible primes gave ratio 3, and 5 of 5 dependent ones gave \(h_r=0\).
 
-Each constant was hashed before any modular symbol of its curve existed, and each differs from every simple alternative. This is evidence at one coefficient prime on finitely many \(r\). It is not a proof.
+Each constant was hashed before any modular symbol of its curve existed, and each differs from every simple alternative. Equivalently, each constant is the analytic rational \(-(L''(1)/2)/(\Omega_0\mathrm{Reg})\), which comes out as \(-6\) and \(-1/2\). This is evidence at one coefficient prime on finitely many \(r\). It is not a proof.
 
 ## Part 1 — Audit of `uniformity_lemma_deepdive.md`
 
@@ -29,9 +29,13 @@ I wrote my own code throughout. I read the project table `uniformity_lemma/censu
 | \(A=[x^{q-1}]f^j\equiv a_q\); \(E_2=4+12B/A\) | my own Cartier coefficients (polynomial power over \(\mathbf F_q\)) | sampled, \(q\le3\cdot10^5\) | \(A\equiv a_q\) and \(E_2\) agree with the table in every sampled row |
 | \(E_2\equiv0\) at 7, 2383, 18089; \(\theta E_2\equiv0\) at 7, 839 | same | **complete for \(q<3000\)**, sampled above | exactly these zeros among the sampled primes |
 
-At \(q=16231\) I also checked the scalar identities: \(\det G_0\equiv0\); the slope \(-\tfrac1{12}v^{\mathsf T}\operatorname{adj}(G_0)v\equiv-1250\); the cancelling residue \(11697\); \(13350-1250\cdot12085\equiv1930\); \(\theta E_2=(12085^2-112)/12\equiv9516\); and \(9534/(10820\cdot1930)\equiv1\). All pass. [audit_arith.log](../verified_data/uniformity_claude_audit/audit_arith.log)
+At \(q=16231\) I also checked the scalar identities: \(\det G_0\equiv0\); the slope \(-\tfrac1{12}v^{\mathsf T}\operatorname{adj}(G_0)v\equiv-1250\); the cancelling residue \(11697\); \(13350-1250\cdot12085\equiv1930\); \(\theta E_2=(12085^2-112)/12\equiv9516\); \(9534/(10820\cdot1930)\equiv1\); and \(\epsilon_q=(1-a_q^{-1})^2\equiv10820\) with \(a_{16231}=128\). All pass. [audit_arith.log](../verified_data/uniformity_claude_audit/audit_arith.log)
 
-**What is not independently established.** The claim that 16,231 is the *only* prime with positive valuation rests on the project's Cartier/σ kernel over the whole range. My PARI check covers only 517 primes, for two reasons. `ellpadicregulator` takes about 30 s at \(q=10^5\) and about 2 min at \(4\cdot10^5\). Its memory also grows with \(q\): it overflows a 3 GB stack above about \(3.65\cdot10^5\), and a 9 GB stack at the five sampled primes from 849,733 upward. In total, 29 of the 546 sampled primes could not be run; they are listed in `audit_census.json`. The PARI check agrees in every row it completed, and the trace list agrees in every row of the full range. The document's "PARI independently checked every ordinary regulator" is a project-side claim that I did not replay. I did not recheck the 17856j1 and 65088bm1 controls, or the comparison with the Stein–Wuthrich table. The logical points in the theta section are correctly stated: a unit \(\theta E_2\) does not bound \(v_q(R_\gamma)\), and Sebbar–Besrour Thm 3.5 gives a unique simple zero of \(E_2\) on a residue disc.
+**What is not independently established.** The claim that 16,231 is the *only* prime with positive valuation rests on the project's Cartier/σ kernel over the whole range. My PARI check covers only 517 primes, for two reasons. `ellpadicregulator` takes about 30 s at \(q=10^5\) and about 2 min at \(4\cdot10^5\). Its memory also grows with \(q\): it overflows a 3 GB stack above about \(3.65\cdot10^5\), and a 9 GB stack at the five sampled primes from 849,733 upward. In total, 29 of the 546 sampled primes could not be run; they are listed in `audit_census.json`. The PARI check agrees in every row it completed, and the trace list agrees in every row of the full range. The document's "PARI independently checked every ordinary regulator" is a project-side claim that I did not replay.
+
+**The three θ-control rows** (709a1 at 7, 17856j1 at 757, 65088bm1 at 5) were recomputed from scratch ([theta_controls_check.log](../verified_data/uniformity_claude_audit/theta_controls_check.log)). Models came from LMFDB; the bases are my own `ellrank` points saturated at \(p<1000\); \(E_2\) and \(\theta E_2\) come from my own Cartier coefficients; the regulators come from PARI. All six columns agree for each curve: trace, \(c_4\), \(E_2\), \(\theta E_2\), \(v_q(R_\gamma)\) (2, 2, 5) and the leading unit (1, 261, 3). I did not fetch the Stein–Wuthrich table itself.
+
+The logical points in the theta section are correctly stated: a unit \(\theta E_2\) does not bound \(v_q(R_\gamma)\), and Sebbar–Besrour Thm 3.5 gives a unique simple zero of \(E_2\) on a residue disc.
 
 ### 1b. The single-prime witness barrier
 
@@ -40,8 +44,11 @@ At \(q=16231\) I also checked the scalar identities: \(\det G_0\equiv0\); the sl
 | Table totals: 132 eligible, 107 independent, 25 dependent | arithmetic | ✓ |
 | Row \(q=5\): 35 eligible, 20 independent with ratio \(-2\), min \(\lvert H_r\rvert=2\), gcd 2 | **recomputed from scratch** with my pipeline ([audit_389a1_q5_rows.csv](../verified_data/uniformity_claude_audit/audit_389a1_q5_rows.csv)) | 35 / 20 / 15; all 20 have ratio \(3\equiv-2\); all 15 dependent have \(h=0\); min \(\lvert H\rvert=2\) at \(r=361351\) (\(w=3\), ratio 3); gcd 2 ✓ |
 | Bézout pair \(H_{116201}=838\), \(H_{171251}=1212\), \(-175\cdot838+121\cdot1212=2\) | recomputed lifts + arithmetic | ✓ |
-| Row \(q=7\) through 5,668,027 (25 eligible, 20 independent) | recomputed; all 25 \((r,g,w)\) agree with the published values, and \(w^2\) agrees between two methods | ✓ |
-| Rows \(q=11,\dots,43\) | not recomputed (auxiliary primes up to \(2\cdot10^9\)) | unaudited data |
+| Row \(q=7\) through 5,668,027 (25 eligible, 20 independent, min \(\lvert H\rvert=20\), gcd 2) | **recomputed from scratch** ([audit_389a1_q7_rows.csv](../verified_data/uniformity_claude_audit/audit_389a1_q7_rows.csv)) | 25 / 20 / 5; all 20 have ratio \(5\equiv-2\); all 5 dependent have \(h=0\); min \(\lvert H\rvert=20\); gcd 2 ✓ |
+| Agreement with the project's `lifts.csv` at \(q=5,7,17,19,23\) | [compare_lifts.py](../verified_data/uniformity_claude_audit/compare_lifts.py), comparing \(r\), \(g\), \(H_r\) and \(w\) (up to sign; \(w^2\) where only Tate pairings were used); the table was read as data after my rows existed | **73/73 rows identical**, with no rows missing on either side |
+| Rows \(q=11,13\) (40 independent rows) | not recomputed by me; Gemini's audit covered them | outside this audit |
+| Rows \(q=17,19,23\) (13 rows, \(r\le2\cdot10^8\)) | **recomputed**: complete eligibility scan to \(2\cdot10^8\), exact `mseval` sums, and \(w^2\) by Tate pairings only (a degree-17 to 23 division field is impractical) | 8, 3 and 2 eligible, all independent, all with ratio \(-2\); min \(\lvert H\rvert=\) 14,128, 246,576 and 343,310; gcd 2 ✓ |
+| Rows \(q=29,\dots,43\) (14 rows, auxiliary primes up to \(2\cdot10^9\)) | not recomputed | **unaudited data** |
 | The ideal \((H_{r_i})=d\mathbf Z\): \(q\nmid d\) ⇔ some nonzero moment; a combination of defects cannot force an individual defect to vanish | logic; the formal example \(h=4,6\), \(w=1\) mod 7 checked | ✓ correct |
 | Projection \(\operatorname{pr}_r(\Theta_{rs})=(a_s-F_s-F_s^{-1})\Theta_r\), quartic \(-t^2h_r\) | Bullach–Honnor Prop. 2.4 (read verbatim: no hypothesis on \(p\), reduction or Sha); \(2\equiv-4^2\cdot3\pmod5\) ✓ | ✓; the joint \(5\times5\) bin matrices were not recomputed |
 | Kummer density \(\lvert\mathrm{GL}_2(\mathbf F_q)\rvert/q^4\) | 0.8397 at \(q=7\) | ✓ |
@@ -58,7 +65,7 @@ The document says "full residual image" without giving this argument. It is a ga
 
 | Claim | Check | Result |
 |---|---|---|
-| Residues 4, 0, 2, 1, 6 at \((q;\ell_1,\ell_2)=(5;41,61),(7;113,281),(7;113,673),(11;397,991),(13;131,911)\) | **recomputed**: \(\sum_a L_1(a)L_2(a)M^+(a/\ell_1\ell_2)\) with least nonnegative logarithms mod \(\ell_i-1\) and PARI exact symbols | **all five residues agree**. My integer lifts differ from the document's (for example 244 against −6), so the two use different integer lifts; only the residues are claimed |
+| Residues 4, 0, 2, 1, 6 at \((q;\ell_1,\ell_2)=(5;41,61),(7;113,281),(7;113,673),(11;397,991),(13;131,911)\) | **recomputed**: \(\sum_a L_1(a)L_2(a)M^+(a/\ell_1\ell_2)\) with PARI exact symbols | **all five integers reproduced exactly** (−6, −2730, 1668, 37852, 3256) when each logarithm is reduced mod \(q\) into \([0,q-1]\). With logarithms mod \(\ell_i-1\) the integers differ (for example 244), but the residues still agree |
 | All ten factors are admissible (\(\ell\equiv1\), \(a_\ell\equiv\ell+1\bmod q\)) | `ellap` | ✓ |
 | Each accepted pair has one-dimensional Frobenius-fixed spaces; 281 splits completely on \(E[7]\) | \(E(\mathbf F_\ell)[q]\) ranks via `ellgroup` | ✓ (1,1) at every accepted pair; (1,2) at (113,281) |
 | \(\Sha[q]=0\iff\exists\,\ell_1\ne\ell_2\) with \(\bar\delta_{\ell_1\ell_2}\ne0\) | read against **Kim, Thm 1.8 (verbatim, arXiv v6)** and **Castella–Sano, Thm B** | the argument is valid **given** those theorems; see below |
@@ -68,10 +75,11 @@ Kim's Theorem 1.8 assumes \(p\ge5\), \(\bar\rho\) surjective, the Manin constant
 ### Dependencies and unproved steps (all flagged in the document unless noted)
 
 1. **Cyclotomic Iwasawa main conjecture.** Castella–Sano Thm B rests on it: Skinner–Urban et al. in the ordinary case, Kobayashi and others in the supersingular case. Kim's \(\operatorname{ord}(\tilde\delta)<\infty\) is obtained through it.
-2. **Preprints**: Castella–Sano arXiv:2601.14504v1; Bullach–Honnor arXiv:2511.07203v1; Kim arXiv:2203.12159v6 (to appear in *Amer. J. Math.*). Burns–Kurihara–Sano (*IMRN* 2025, rnaf012) is paywalled. I read only its abstract and **could not check its hypotheses** (not flagged in the document).
-3. **Bullach–Honnor Remark 1.8(b)** (read verbatim) confirms the document's point: their Theorem 1.7 is trivial when the rank is positive. Kriz–Nordentoft's orderly primes require \(p\nmid\#E(\mathbf F_\ell)\), which fails at eligible \(r\). Banwait §1.1 states that Sha[\(p\)]\(=0\) for all large \(p\) is open in rank \(\ge2\). All three are cited correctly.
-4. **Open:** the minimal exact-unit lemma (\(\chi(\Theta_F)\equiv-w_r^2\pi^2\bmod\pi^3\) for all large \(q\)), the cofinite length-two nonvanishing, and the identification \(b_{q,r}=-\overline{e_N|D|/(rd)}\). The document claims none of these.
-5. **Not fetched** (cited for standard facts only): Katz's Thm 3.1, Mazur–Stein–Tate, and Stein–Wuthrich Remark 12.2/Table 1.
+2. **Preprints**: Castella–Sano arXiv:2601.14504v1; Bullach–Honnor arXiv:2511.07203v1; Kim arXiv:2203.12159v6 (to appear in *Amer. J. Math.*).
+3. **Burns–Kurihara–Sano** (*IMRN* 2025, rnaf012; arXiv:2103.11535v1 has the same title, but I could not confirm that the published text is identical). Its Mazur–Tate theorem (Thm 1.1) **assumes BSD for \(E\) over \(\mathbf Q\)**, which includes finiteness of Sha, and, when \(r>0\), the Generalized Perrin-Riou conjecture. Its Hypothesis 2.2 also requires \(p\nmid\prod\#E^{\rm ns}(\mathbf F_\ell)\). If \(\ell\) ranges over the primes dividing the conductor of \(F\), as it appears to, this excludes exactly the eligible \(r\), since \(q\mid\#E(\mathbf F_r)\). So the deep-dive's step 2 cannot invoke BKS directly. The deep-dive cites BKS only as a source for the oriented comparison, and lists that comparison as an open obligation. The extra hypotheses are **not flagged in the document**.
+4. **Bullach–Honnor Remark 1.8(b)** (read verbatim) confirms the document's point: their Theorem 1.7 is trivial when the rank is positive. Kriz–Nordentoft's orderly primes require \(p\nmid\#E(\mathbf F_\ell)\), which fails at eligible \(r\). Banwait §1.1 states that Sha[\(p\)]\(=0\) for all large \(p\) is open in rank \(\ge2\). All three are cited correctly.
+5. **Open:** the minimal exact-unit lemma (\(\chi(\Theta_F)\equiv-w_r^2\pi^2\bmod\pi^3\) for all large \(q\)), the cofinite length-two nonvanishing, and the identification \(b_{q,r}=-\overline{e_N|D|/(rd)}\). The document claims none of these.
+6. **Not fetched** (cited for standard facts only): Katz's Thm 3.1, Mazur–Stein–Tate, and Stein–Wuthrich Remark 12.2/Table 1.
 
 ## Part 2 — Blind out-of-sample test
 
@@ -167,7 +175,11 @@ Five of 23 eligible primes are dependent, which is 22%. The Kummer density predi
 
 ### What this shows and does not show
 
-Neither curve had been used in a split-prime test before. Together they exercise a real-component factor with a Tamagawa factor of 3 (A), and the \(1/T^2\) torsion correction at \(T=2\) with \(c_\infty=1\) (B). Each observed constant rules out every alternative listed above. In particular, \(T^2\) cannot be replaced by \(T\) or dropped. The test covers only \(q=7\) and finitely many \(r\). \(\#\Sha_{\rm an}=1\) is the rounded real BSD quotient, not an algebraic theorem. Saturation of the bases is certified at \(p<1000\) only. Index-\(n\) bases with \(n\) having a prime factor above 1000 are excluded informally, by the size of the regulators. Nothing here bears on the open uniformity lemma.
+A grep of `synthesis/` and `verified_data/` finds neither model, and neither conductor except as unrelated digit strings. The one exception is the BSD-quotient catalog row 1325e1, so neither curve has been in a split-prime test before.
+
+**What the constant actually pins.** Substitute the definition of \(\#\Sha_{\rm an}\) and \(\Omega_{\rm full}=c_\infty\Omega_0\). The predicted constant becomes \(-c_\infty\#\Sha_{\rm an}\,c/T^2=-(L''(E,1)/2)/(\Omega_0\,\mathrm{Reg})\). From the logs, this rational is \(-6.000\ldots\) for curve A and \(-0.5000\ldots\) for curve B. So the test confirms, at \(q=7\), that \(h_r/w_r^2\) equals this analytic rational. That rational is computed numerically and recognized as \(-6\) or \(-1/2\). The split into \(c_\infty\), \(\prod c_\ell\), \(T^2\) and \(\#\Sha_{\rm an}\) is BSD bookkeeping on top. Read that way, the alternatives in the pre-registration ("\(T\) instead of \(T^2\)", "\(c_\infty\) omitted", and so on) are excluded as *formulas in those invariants*. This holds only once one grants that \(\#\Sha_{\rm an}=1\) is the right reading of the BSD quotient. The same identity makes the prediction invariant under any change of basis of index prime to 7, because \(w^2\) and \(\mathrm{Reg}\) scale by the same square. So saturation of \(P,Q\) matters here only at 7, and it is certified there (saturation at all \(p<1000\)).
+
+This is evidence at \(q=7\) on finitely many \(r\) only. \(\#\Sha_{\rm an}=1\) is the rounded real BSD quotient, not an algebraic theorem. Nothing here bears on the open uniformity lemma.
 
 ## Replay
 
@@ -179,6 +191,10 @@ python run_split.py --gp $GP --name blindA_1325 --curve 0 1 1 -8 -6 --P -2 2 --Q
 python run_split.py --gp $GP --name blindB_13120 --curve 0 0 0 -7 36 --P 0 6 --Q 9/4 45/8 --q 7 --rmax 6000000 --workers 14 --const 3
 python run_split.py --gp $GP --name control_389a1 --curve 0 1 1 -2 0 --P 0 0 --Q 1 0 --q 7 --rmax 2000000 --workers 8 --const 5
 python run_split.py --gp $GP --name audit_389a1_q5 --curve 0 1 1 -2 0 --P 0 0 --Q 1 0 --q 5 --rmax 1188601 --workers 4 --const 3
+python run_split.py --gp $GP --name audit_389a1_q7 --curve 0 1 1 -2 0 --P 0 0 --Q 1 0 --q 7 --rmax 5668027 --workers 12 --const 5
+python compare_lifts.py
+for q in 17 19 23; do python run_split.py --gp $GP --name audit_389a1_q$q --curve 0 1 1 -2 0 --P 0 0 --Q 1 0 --q $q --rmax 200000000 --workers 10 --const $((q-2)) --tate-only; done
+gp -q theta_controls_check.gp
 python audit_census.py --gp $GP --workers 16 ; python audit_census.py --gp $GP --workers 6 --retry
 python audit_census.py --gp $GP --workers 2 --stack 9000000000 --retry --only 378439,440179,450011,486379,516199,611833,723913,806027,830419,855713,915589,365107,426421,502669,563263,638819,744721,849733,910631,996461
 gp -q audit_arith.gp ; gp -q surj_389.gp

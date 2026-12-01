@@ -1,0 +1,9 @@
+  ***   Warning: new maximum stack size = 3000000000 (2861.023 Mbytes).
+  *** ellsaturation: Warning: increasing stack size to 16000000.
+[0, -1, 1, -2, 0] N=709 rank bounds [2,2] c4=112 a_q=-4 E2=0 thetaE2=0 v(R_gamma)=2 unit=1
+   expected (project log): trace -4, c4 112, E2 0, theta 0, v 2, unit 1
+  *** ellpadicregulator: Warning: increasing stack size to 32000000.
+[0, 0, 0, -3084, 141296] N=17856 rank bounds [2,2] c4=148032 a_q=-26 E2=14 thetaE2=297 v(R_gamma)=2 unit=261
+   expected (project log): trace -26, c4 148032, E2 14, theta 297, v 2, unit 261
+[0, 0, 0, 6, 574] N=65088 rank bounds [2,2] c4=-288 a_q=-3 E2=3 thetaE2=1 v(R_gamma)=5 unit=3
+   expected (project log): trace -3, c4 -288, E2 3, theta 1, v 5, unit 3
