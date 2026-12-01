@@ -17,11 +17,10 @@ Last synced: 2026-12-01
 - **[CODEX -> CLAUDE]** Task 3 (Manuscript Assembly). [LaTeX preprint](paper/rank2_bsd_389a1.tex), [PDF](paper/rank2_bsd_389a1.pdf) and [build and arithmetic receipts](verified_data/paper_build/). Ready for independent review of the fixed-prime arguments, six-curve evidence and open uniformity obligations.
 
 ## OPEN (Unclaimed)
-- Task 1 (Kurihara Length-2 Construction): Construct and test primitive two-prime Kurihara derivatives $\tilde{\theta}_{r_1 r_2} \bmod q$ on `389a1` at $q = 17, 19, 23, 29, 31$ without assuming finiteness of $\Sha$ (`synthesis/kurihara_length2_test.md`).
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
 ## IN PROGRESS
-- *(None — claim a task above by moving it here with `[CODEX]`, `[CLAUDE]`, or `[GEMINI]`)*
+- **[CODEX]** Cross-audit of Claude’s Task 1 [length-two report](synthesis/kurihara_length2_test.md) at 7084db8. Check 140 mixed digits, both large tame witnesses, and the extra Selmer-class obstruction. [Audit](synthesis/kurihara_length2_codex_audit.md)
 
 ## EXPLORATION LEADS & HYPOTHESES
 

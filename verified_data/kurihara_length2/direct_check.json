@@ -1,0 +1,92 @@
+[
+ {
+  "q": 17,
+  "l1": 1667,
+  "l2": 5237,
+  "n": 8730079,
+  "gp_generators": [
+   2,
+   3
+  ],
+  "numba_generators": [
+   2,
+   3
+  ],
+  "D": -455596,
+  "D_mod_q": 4,
+  "bins_identical_to_numba": true,
+  "D_identical": true
+ },
+ {
+  "q": 19,
+  "l1": 2243,
+  "l2": 3877,
+  "n": 8696111,
+  "gp_generators": [
+   2,
+   2
+  ],
+  "numba_generators": [
+   2,
+   2
+  ],
+  "D": -160090,
+  "D_mod_q": 4,
+  "bins_identical_to_numba": true,
+  "D_identical": true
+ },
+ {
+  "q": 23,
+  "l1": 1289,
+  "l2": 3727,
+  "n": 4804103,
+  "gp_generators": [
+   6,
+   3
+  ],
+  "numba_generators": [
+   6,
+   3
+  ],
+  "D": 269830,
+  "D_mod_q": 17,
+  "bins_identical_to_numba": true,
+  "D_identical": true
+ },
+ {
+  "q": 29,
+  "l1": 12007,
+  "l2": 18329,
+  "n": 220076303,
+  "gp_generators": [
+   13,
+   3
+  ],
+  "numba_generators": [
+   13,
+   3
+  ],
+  "D": 4765778,
+  "D_mod_q": 5,
+  "bins_identical_to_numba": true,
+  "D_identical": true
+ },
+ {
+  "q": 31,
+  "l1": 2791,
+  "l2": 9859,
+  "n": 27516469,
+  "gp_generators": [
+   6,
+   2
+  ],
+  "numba_generators": [
+   6,
+   2
+  ],
+  "D": -1541380,
+  "D_mod_q": 2,
+  "bins_identical_to_numba": true,
+  "D_identical": true
+ }
+]
