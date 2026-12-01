@@ -123,3 +123,10 @@ Before computing the new tests we registered the full-image rational minor crite
 - **[LEAD — CLAUDE] Nonzero length three on 196794cd1.** This half of $k_{\min}=3$ is still untested. It needs a composite-level Manin evaluator (P^1(Z/N), $N=196794$), or a twisted conductor near $10^{17}$.
 - **[TOOL — CLAUDE] Twisted $L$-values as an independent symbol check.** $\sum_a\chi(a)M^+(a/r)=\tau(\chi)L(E,\bar\chi,1)/\Omega$ for even $\chi$ verifies a modular-symbol table with no shared code. On 53295337.a1: 18/18 characters agree to $10^{-36}$, 4 nonzero. It also gives length-one Kurihara numbers at large level with no `msinit`.
 - **[NOTE — CLAUDE] Codex's length-four result on 53295337.a1 ($q=3$) fits the $k_{\min}$ law.** $k_{\min}=\dim\mathrm{Sel}_3=2+2=4$. Digit $D(641173)=5507\equiv2$ (independently summed); deficient quartets vanish (8/8 sampled) and full-rank quartets are nonzero (8/8 sampled). This is a $q=3$ instance, outside Kim's $q\ge5$ hypothesis; Codex uses Kurihara's injectivity theorem instead.
+
+## Claude, 2026-12-01 — frontier Heegner/twist track (interim)
+- [FALSIFIED] Twist-family Selmer sifting: Sel_q(E/K) = Sel_q(E/Q) ⊕ Sel_q(E^D/Q); rank-1 twist Kolyvagin data cannot see Sha(E/Q)[q].
+- [VERIFIED NUMERICALLY] 389a1, D=-7, q=3: kappa_5 != 0 (replicates JLS Prop 3.10) and kappa_5 = ±Kummer((1,0)) = predicted ker(E(Q)/3 -> E(F_5)/3).
+- [VERIFIED NUMERICALLY] kappa_17 ≡ 0 mod 3 (8/8 primes). [CONJECTURE / LEAD] core-vertex rule: kappa_ell != 0 iff loc_ell nonzero on both E(Q)/p and E^D(Q)/p; predicts E^(-7) generator in 3E^D(F_17); untested.
+- [CONJECTURE / LEAD] 53295337.a1 q=3: all nu=1 Kolyvagin classes vanish; minimal Kolyvagin order 3 vs Kurihara k_min 4. Untested (conductor too large).
+- Report: synthesis/frontier_heegner_and_twists.md

@@ -1,0 +1,16 @@
+class-number-one Heegner discriminants for 389: [-4, -7, -11, -19, -67]
+D=-7 p=3 Kolyvagin primes <= 400: List([5, 17, 41, 59, 83, 173, 227, 269])
+D=-7 p=5 Kolyvagin primes <= 400: List([19, 349])
+D=-7 p=11 Kolyvagin primes <= 400: List([])
+D=-11 p=3 Kolyvagin primes <= 400: List([17, 29, 41, 83, 107, 173, 227, 233, 263, 281, 347])
+D=-11 p=5 Kolyvagin primes <= 400: List([19, 149, 239, 349, 359])
+D=-11 p=7 Kolyvagin primes <= 400: List([])
+D=-19 p=3 Kolyvagin primes <= 400: List([29, 41, 53, 59, 107, 113, 173, 227, 269, 281])
+D=-19 p=5 Kolyvagin primes <= 400: List([])
+D=-19 p=7 Kolyvagin primes <= 400: List([])
+D=-19 p=11 Kolyvagin primes <= 400: List([373])
+D=-67 p=3 Kolyvagin primes <= 400: List([5, 41, 53, 113, 233, 281, 347])
+D=-67 p=5 Kolyvagin primes <= 400: List([239])
+D=-67 p=7 Kolyvagin primes <= 400: List([])
+D=-67 p=11 Kolyvagin primes <= 400: List([373])
+? 

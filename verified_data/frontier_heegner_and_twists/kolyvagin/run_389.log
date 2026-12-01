@@ -1,0 +1,33 @@
+== E=[0, 1, 1, -2, 0] N=389 D=-7 ell=5 p=3  a_ell=-3
+Tr y_ell lattice coords (torsion check): Mat([0, 0])  dev -2100  terms 95067
+two-precision agreement of min poly ([300, 600] digits): 1   fit error 2^-2095
+factor degrees/mult: [[3, 2]]   log10 max coeff 35
+E(F_ell) = [9]   predicted kernel of E(Q)/p -> E(F_ell)/p: List([[0, 1], [0, 2]])
+  r=53  E(F_r)=[60]  roots 3  not in pE: 3
+  r=107  E(F_r)=[108]  roots 3  not in pE: 0
+  r=277  E(F_r)=[261]  roots 3  not in pE: 0
+  r=653  E(F_r)=[312, 2]  roots 3  not in pE: 3
+  r=659  E(F_r)=[687]  roots 3  not in pE: 3
+  r=673  E(F_r)=[672]  roots 3  not in pE: 3
+  r=709  E(F_r)=[729]  roots 3  not in pE: 3
+  r=743  E(F_r)=[729]  roots 3  not in pE: 0
+primes 8, certifying kappa != 0: 5;  (a,b) with P' = +-(a G1 + b G2) mod pE at every prime: [[0, 1], [0, 2]]   (2.2960000000000000000000000000000000000 s)
+== E=[0, 1, 1, -2, 0] N=389 D=-7 ell=17 p=3  a_ell=-6
+Tr y_ell lattice coords (torsion check): Mat([0, -1])  dev -1472  terms 115770
+two-precision agreement of min poly ([400, 800] digits): 1   fit error 2^-2758
+factor degrees/mult: [[3, 2]]   log10 max coeff 56
+E(F_ell) = [12, 2]   predicted kernel of E(Q)/p -> E(F_ell)/p: List([[1, 1], [2, 2]])
+  r=277  E(F_r)=[261]  roots 3  not in pE: 0
+  r=421  E(F_r)=[438]  roots 3  not in pE: 0
+  r=449  E(F_r)=[474]  roots 3  not in pE: 0
+  r=491  E(F_r)=[519]  roots 3  not in pE: 0
+  r=569  E(F_r)=[585]  roots 3  not in pE: 0
+  r=599  E(F_r)=[300, 2]  roots 3  not in pE: 0
+  r=709  E(F_r)=[729]  roots 3  not in pE: 0
+  r=743  E(F_r)=[729]  roots 3  not in pE: 0
+primes 8, certifying kappa != 0: 0;  (a,b) with P' = +-(a G1 + b G2) mod pE at every prime: [[0, 0]]   (13.704000000000000000000000000000000000 s)
+== E=[0, 1, 1, -2, 0] N=389 D=-7 ell=19 p=5  a_ell=5
+Tr y_ell lattice coords (torsion check): Mat([0, 2])  dev -1471  terms 108293
+two-precision agreement of min poly ([400, 800] digits): 0   fit error 2^-1767
+factor degrees/mult: [[10, 1]]   log10 max coeff 2388
+E(F_ell) = [15]   predicted kernel of E(Q)/p -> E(F_ell)/p: List([[1, 4], [2, 3], [3, 2], [4, 1]])
