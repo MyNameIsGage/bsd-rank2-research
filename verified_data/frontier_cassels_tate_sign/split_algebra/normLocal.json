@@ -1,0 +1,160 @@
+{
+  "local_checks": [
+    {
+      "prime": 10529,
+      "u": 737,
+      "conjugate_u": 8601,
+      "norm_kappa": 479,
+      "free_first_component_z": 3484,
+      "recovered_lambda_components": [
+        5693,
+        7307,
+        8285,
+        4989,
+        9227
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 39439,
+      "u": 23897,
+      "conjugate_u": 12192,
+      "norm_kappa": 16331,
+      "free_first_component_z": 6386,
+      "recovered_lambda_components": [
+        32234,
+        15083,
+        1190,
+        20833,
+        7793
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 47869,
+      "u": 33630,
+      "conjugate_u": 16734,
+      "norm_kappa": 16456,
+      "free_first_component_z": 7163,
+      "recovered_lambda_components": [
+        40295,
+        1721,
+        44329,
+        11290,
+        30436
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 63803,
+      "u": 62350,
+      "conjugate_u": 12566,
+      "norm_kappa": 53063,
+      "free_first_component_z": 29522,
+      "recovered_lambda_components": [
+        36369,
+        14014,
+        49546,
+        15382,
+        44950
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 104207,
+      "u": 71291,
+      "conjugate_u": 72552,
+      "norm_kappa": 94394,
+      "free_first_component_z": 82846,
+      "recovered_lambda_components": [
+        49894,
+        10445,
+        4737,
+        58370,
+        96927
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 140143,
+      "u": 52322,
+      "conjugate_u": 80642,
+      "norm_kappa": 65423,
+      "free_first_component_z": 34753,
+      "recovered_lambda_components": [
+        39232,
+        35486,
+        113078,
+        19854,
+        114962
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 158419,
+      "u": 36169,
+      "conjugate_u": 130048,
+      "norm_kappa": 87583,
+      "free_first_component_z": 32001,
+      "recovered_lambda_components": [
+        55965,
+        14017,
+        117913,
+        60414,
+        54218
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 197909,
+      "u": 178602,
+      "conjugate_u": 144143,
+      "norm_kappa": 27457,
+      "free_first_component_z": 161886,
+      "recovered_lambda_components": [
+        113728,
+        187610,
+        143097,
+        19121,
+        68993
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 202973,
+      "u": 83429,
+      "conjugate_u": 163921,
+      "norm_kappa": 53288,
+      "free_first_component_z": 36655,
+      "recovered_lambda_components": [
+        184163,
+        61401,
+        58129,
+        88524,
+        141588
+      ],
+      "surviving_geometric_candidates": 0
+    },
+    {
+      "prime": 240631,
+      "u": 62954,
+      "conjugate_u": 232357,
+      "norm_kappa": 84719,
+      "free_first_component_z": 19300,
+      "recovered_lambda_components": [
+        127741,
+        215241,
+        140646,
+        190433,
+        221370
+      ],
+      "surviving_geometric_candidates": 0
+    }
+  ],
+  "surviving_candidates": [],
+  "base_only_obstruction": [
+    240631,
+    190252,
+    5317
+  ]
+}

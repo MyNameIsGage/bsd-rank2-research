@@ -1,0 +1,14 @@
+{
+  "quartic_involution_denominator_and_numerators": [
+    10167,
+    [
+      -16833,
+      -10331,
+      -99,
+      -1
+    ]
+  ],
+  "abscissa_orbit": 10,
+  "point_orbit": 20,
+  "exact_negation": 1
+}

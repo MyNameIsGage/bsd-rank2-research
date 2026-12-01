@@ -151,8 +151,8 @@
     "Good Frobenius traces differ modulo 25 on both visibility pairs. Transporting order-25 rational lifts through a Galois-module isomorphism fails.",
     "On the rank-one target V2-delta(R) has zero localization at all primes dividing 5N; the nonzero signed sum needs at least one other place for this lift."
   ],
-  "verification": "PARI/GP 2.19.1. Exact tame moments from direct small sums and archived large grids; independent GP contractions; marked vertical and explicit torsion-map computations, Frobenius argument order, Pfaffian Hensel lifts, historical height checks and formal determinant tests. Hard 75- or 80-second limit per GP process.",
-  "scope": "The input orientations and signed determinant calibrations are specified. Explicit cyclic norm targets still need norm preimages or equivalent divisors on the first curves, a cohomological sign comparison, and local invariant evaluations. The historical calculation on 1058c1 and the general absolute arithmetic comparison remain open.",
+  "verification": "PARI/GP 2.19.1. Exact tame moments, independent large-grid contractions, torsion maps, signed covering models, historical height checks, norm targets, Weil reciprocity and split-prime products. All GP probes have wall-time limits below 90 seconds.",
+  "scope": "The input orientations, determinant calibrations and moved-correspondence cochain sign are specified. The two marked pairings still need global norm preimages or equivalent divisors and actual local invariant sums. The original computation on 1058c1 and the general exact arithmetic leading-unit comparison remain open.",
   "signed_covering_models": {
     "differential": "Fisher–Sadek (3), with the printed Pfaffian matrix and the target minimal Weierstrass differential",
     "curve_2834": {
@@ -207,6 +207,35 @@
       ],
       "target": "1/F(T), explicit 240 coefficients",
       "diagonal_fixed_norm_degrees": [600, 120],
+      "forward_order_four": {
+        "norm_degrees": [300, 60],
+        "class_multiplier": 4,
+        "rational_recovery_multiplier_mod5": 3,
+        "global_witness": false
+      },
+      "reversed_order": {
+        "rows": [5, 11],
+        "norm_degrees": [200, 40],
+        "phase_equation_degrees": [100, 20],
+        "rational_recovery_multiplier_mod5": 3,
+        "explicit_preimage_after_quadratic_norm_down": true,
+        "chord_evaluations": 480,
+        "excluded_one_parameter_families": 90,
+        "global_witness": false
+      },
+      "norm_reciprocity": {
+        "exact_2834_common_field_degree": 48,
+        "secondary_curve": "196794cd1",
+        "secondary_controls": 48,
+        "geometric_coboundary": "Explicit moved addition divisor and scalar correction; sign is negative under B -> [B]-[O].",
+        "moved_divisor_evaluations": 120,
+        "ramified_decomposition_lines_at_2": [[1, 2], [1, 3]],
+        "total_norm_sieve_ranks_after_subfield_factors": [77, 78],
+        "equivalent_total_norm_degrees": [300, 12],
+        "total_norm_phase_degrees": [150, 6],
+        "miller_transfer_checks": 2304
+      },
+      "common_quintic": "Requires rank gain of at least two. Exclusion of the 2834 row-5 point field assumes oddness of the specified degree-15 S-class number.",
       "generic_solver": "PARI rnfisnorminit reached the 70-second bound for degrees 1200 over 240. On the degree-120 fixed field the 256 MB run exhausted the stack and the 1 GB retry reached 70 seconds before initialization finished.",
       "split_prime_chord_controls": [
         [
@@ -234,6 +263,7 @@
       "sections_searched": 430092,
       "common_base_degree": 576,
       "norm_target_field_degree": 480,
+      "genus_two_gluing": "An explicit rational degree-three isogeny of the partner gives an anti-isometric presentation preserving the marked classes. The dual-fiber lift and the local pairing remain open.",
       "diagonal_fixed_norm_degrees": [1200, 240],
       "split_prime_chord_controls": [[34033, 14040], [229799, 165670], [373453, 235491]]
     }

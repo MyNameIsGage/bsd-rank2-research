@@ -1,0 +1,36 @@
+[
+  {
+    "prime": 10529,
+    "test_point": [
+      2,
+      6318
+    ],
+    "hermitian_diagonal": [
+      1,
+      2963,
+      4293,
+      1936,
+      3222
+    ],
+    "edge_pairs": 20,
+    "anti_multiplication_checks": 125,
+    "gram_checks": 25
+  },
+  {
+    "prime": 39439,
+    "test_point": [
+      2,
+      5114
+    ],
+    "hermitian_diagonal": [
+      1,
+      33388,
+      23662,
+      30383,
+      27060
+    ],
+    "edge_pairs": 20,
+    "anti_multiplication_checks": 125,
+    "gram_checks": 25
+  }
+]

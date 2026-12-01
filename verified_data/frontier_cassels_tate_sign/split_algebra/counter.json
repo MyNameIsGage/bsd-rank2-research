@@ -1,0 +1,25 @@
+{
+  "real_quintic_ascending": [
+    1,
+    3,
+    -3,
+    -4,
+    1,
+    1
+  ],
+  "irreducible_mod_five_ascending": [
+    1,
+    3,
+    2,
+    1,
+    1,
+    1
+  ],
+  "gaussian_parameter_valuations": [
+    -1,
+    1
+  ],
+  "matrix_prime": 10529,
+  "matrix_precision": 4,
+  "matrix_determinant_valuation": 16
+}

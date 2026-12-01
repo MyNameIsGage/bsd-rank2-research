@@ -1,0 +1,35 @@
+S-class group orders K,L: [1, 1]
+S-unit candidates 29, global norm-square kernel 16
+p, e, f, factors, expected dimension, reached, trials [2, 1, 1, 2, 2, 2, 15]
+witness x polys [-45, -2135/14002564*z^4 - 124565/14002564*z^3 + 181860/3500641*z^2 + 2812355/14002564*z - 27583955/14002564]
+remaining dimension 14
+p, e, f, factors, expected dimension, reached, trials [2, 1, 2, 2, 3, 3, 113]
+witness x polys [-48, -2912825/2750324742*z^4 + 794660/152795819*z^3 + 5451784/458387457*z^2 - 3349317/27781058*z + 21808388/152795819, -57/176*z^4 + 41/22*z^3 + 200/11*z^2 - 621/16*z - 5829/22]
+remaining dimension 11
+p, e, f, factors, expected dimension, reached, trials [2, 1, 2, 2, 3, 3, 165]
+witness x polys [-48, -149691208/275722908417*z^4 - 547880648/275722908417*z^3 + 5601319000/275722908417*z^2 + 120367736/8355239649*z - 29756228896/91907636139, -3567315421/1102891633668*z^4 - 2025291980/275722908417*z^3 + 4257550711/275722908417*z^2 + 6382978805/33420958596*z - 4537444630/91907636139]
+remaining dimension 10
+p, e, f, factors, expected dimension, reached, trials [3, 2, 1, 2, 1, 1, 185]
+witness x polys [239/176*z^4 + 89/22*z^3 - 492/11*z^2 - 693/16*z + 19565/22]
+remaining dimension 9
+p, e, f, factors, expected dimension, reached, trials [3, 1, 1, 2, 1, 1, 13]
+witness x polys [-37]
+remaining dimension 9
+p, e, f, factors, expected dimension, reached, trials [3, 1, 2, 3, 2, 2, 211]
+witness x polys [-46, -14625293995369305851499057478525/132*z^4 - 4131175514612295834912354282185/33*z^3 + 182396223274881672059114159596159/33*z^2 + 46767449317669648348980752661701/4*z - 768011696401526388602896589949645/11]
+remaining dimension 8
+p, e, f, factors, expected dimension, reached, trials [13, 1, 1, 2, 1, 1, 8]
+witness x polys [-42]
+remaining dimension 7
+p, e, f, factors, expected dimension, reached, trials [13, 1, 4, 3, 2, 2, 101]
+witness x polys [-42, 3/176*z^4 + 43/22*z^3 + 8/11*z^2 - 65/16*z + 521/22]
+remaining dimension 5
+p, e, f, factors, expected dimension, reached, trials [29, 1, 1, 1, 0, 0, 0]
+witness x polys []
+remaining dimension 5
+p, e, f, factors, expected dimension, reached, trials [29, 1, 4, 1, 0, 0, 0]
+witness x polys []
+remaining dimension 5
+upper using finite conditions 5
+after real smallest-root sign 5
+PASS

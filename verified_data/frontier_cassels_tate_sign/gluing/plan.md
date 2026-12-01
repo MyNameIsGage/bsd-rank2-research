@@ -1,0 +1,5 @@
+# Anti-isometric visibility presentations
+
+For the rational 3-isogeny on the 196794 partner and the 2-isogeny over the cubic field of a 2834 partner 2-torsion point, verify on exact marked points that the dual of the forward map composes to multiplication by its degree. At a place where all relevant 5-torsion points are rational, test the selected anti-isometry on the full 25-element group, its Weil multiplier, and the transported marked Kummer classes. Check all primes used for good reduction, the cubic field of definition, and the ordinary/supersingular obstruction to geometric isogeny. Compare the induced restricted ordered pairing to its original base field. Each GP process is capped at 70 seconds.
+
+Determine what a Poincaré line bundle on this surface contributes to a degree-zero divisor on a visible elliptic fiber over the cyclic point field. Check the degree of the natural lifted class and the condition on the rational points of the dual quotient required to obtain the unscaled class.

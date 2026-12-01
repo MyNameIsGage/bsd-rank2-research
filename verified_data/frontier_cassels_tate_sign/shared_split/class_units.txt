@@ -1,0 +1,3 @@
+Bnf group (requires certification) [2] units 7 signature [1, 7] torsion 2
+total bnf seconds 121/250
+PASS
