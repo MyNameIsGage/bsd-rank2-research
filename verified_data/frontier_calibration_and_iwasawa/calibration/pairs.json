@@ -1,0 +1,1373 @@
+{
+  "cochain_classes": 4620,
+  "cochain_multiplier": 1,
+  "visible_weil_multiplier_square": 4,
+  "unit_rows": 65,
+  "rows": [
+    {
+      "primes": [
+        71,
+        211
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -2048,
+      "F_integer": 1747,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 4704,
+      "seconds": 0.1
+    },
+    {
+      "primes": [
+        71,
+        431
+      ],
+      "det": 4,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -8618,
+      "F_integer": 492,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 9632,
+      "seconds": 0.0007
+    },
+    {
+      "primes": [
+        71,
+        631
+      ],
+      "det": 3,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": -20559,
+      "F_integer": 176,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 14112,
+      "seconds": 0.001
+    },
+    {
+      "primes": [
+        71,
+        701
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -21365,
+      "F_integer": -80,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 15680,
+      "seconds": 0.0011
+    },
+    {
+      "primes": [
+        71,
+        751
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 2050,
+      "F_integer": -1035,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 16800,
+      "seconds": 0.0012
+    },
+    {
+      "primes": [
+        71,
+        941
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -9240,
+      "F_integer": -870,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 21056,
+      "seconds": 0.0015
+    },
+    {
+      "primes": [
+        71,
+        1021
+      ],
+      "det": 1,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 23139,
+      "F_integer": -536,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 22848,
+      "seconds": 0.0017
+    },
+    {
+      "primes": [
+        71,
+        1061
+      ],
+      "det": 1,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -1392,
+      "F_integer": -4367,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 23744,
+      "seconds": 0.0017
+    },
+    {
+      "primes": [
+        71,
+        1091
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -20565,
+      "F_integer": 890,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 24416,
+      "seconds": 0.0018
+    },
+    {
+      "primes": [
+        71,
+        1181
+      ],
+      "det": 4,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": 5996,
+      "F_integer": 3946,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 26432,
+      "seconds": 0.002
+    },
+    {
+      "primes": [
+        71,
+        1381
+      ],
+      "det": 1,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": -55214,
+      "F_integer": -1794,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 30912,
+      "seconds": 0.0023
+    },
+    {
+      "primes": [
+        71,
+        1471
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -5235,
+      "F_integer": 1355,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 32928,
+      "seconds": 0.0025
+    },
+    {
+      "primes": [
+        71,
+        1601
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 19392,
+      "F_integer": -2498,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 35840,
+      "seconds": 0.0027
+    },
+    {
+      "primes": [
+        211,
+        431
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 25865,
+      "F_integer": 340,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 28896,
+      "seconds": 0.0021
+    },
+    {
+      "primes": [
+        211,
+        631
+      ],
+      "det": 4,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 64597,
+      "F_integer": -863,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 42336,
+      "seconds": 0.0032
+    },
+    {
+      "primes": [
+        211,
+        701
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 65570,
+      "F_integer": -380,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 47040,
+      "seconds": 0.0036
+    },
+    {
+      "primes": [
+        211,
+        751
+      ],
+      "det": 1,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -29877,
+      "F_integer": -3012,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 50400,
+      "seconds": 0.0039
+    },
+    {
+      "primes": [
+        211,
+        941
+      ],
+      "det": 1,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 115988,
+      "F_integer": -817,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 63168,
+      "seconds": 0.0049
+    },
+    {
+      "primes": [
+        211,
+        1021
+      ],
+      "det": 3,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -94307,
+      "F_integer": 2408,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 68544,
+      "seconds": 0.0054
+    },
+    {
+      "primes": [
+        211,
+        1061
+      ],
+      "det": 2,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": -12519,
+      "F_integer": 196,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 71232,
+      "seconds": 0.0056
+    },
+    {
+      "primes": [
+        211,
+        1091
+      ],
+      "det": 3,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 61709,
+      "F_integer": -4646,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 73248,
+      "seconds": 0.0057
+    },
+    {
+      "primes": [
+        211,
+        1181
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 5068,
+      "F_integer": 5123,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 79296,
+      "seconds": 0.0064
+    },
+    {
+      "primes": [
+        211,
+        1381
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 8013,
+      "F_integer": -4027,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 92736,
+      "seconds": 0.0074
+    },
+    {
+      "primes": [
+        211,
+        1471
+      ],
+      "det": 3,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 52174,
+      "F_integer": 2254,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 98784,
+      "seconds": 0.0084
+    },
+    {
+      "primes": [
+        211,
+        1601
+      ],
+      "det": 1,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 67979,
+      "F_integer": 3254,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 107520,
+      "seconds": 0.0087
+    },
+    {
+      "primes": [
+        431,
+        631
+      ],
+      "det": 2,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 53277,
+      "F_integer": 1702,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 86688,
+      "seconds": 0.0074
+    },
+    {
+      "primes": [
+        431,
+        701
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 49860,
+      "F_integer": -1115,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 96320,
+      "seconds": 0.0083
+    },
+    {
+      "primes": [
+        431,
+        751
+      ],
+      "det": 3,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -10102,
+      "F_integer": 1268,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 103200,
+      "seconds": 0.0086
+    },
+    {
+      "primes": [
+        431,
+        941
+      ],
+      "det": 3,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 46128,
+      "F_integer": 493,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 129344,
+      "seconds": 0.0109
+    },
+    {
+      "primes": [
+        431,
+        1021
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -41897,
+      "F_integer": -402,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 140352,
+      "seconds": 0.0116
+    },
+    {
+      "primes": [
+        431,
+        1061
+      ],
+      "det": 1,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": -28744,
+      "F_integer": 1086,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 145856,
+      "seconds": 0.0125
+    },
+    {
+      "primes": [
+        431,
+        1091
+      ],
+      "det": 4,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 71594,
+      "F_integer": 284,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 149984,
+      "seconds": 0.0126
+    },
+    {
+      "primes": [
+        431,
+        1181
+      ],
+      "det": 2,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -15337,
+      "F_integer": 4788,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 162368,
+      "seconds": 0.0141
+    },
+    {
+      "primes": [
+        431,
+        1381
+      ],
+      "det": 2,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -26162,
+      "F_integer": -177,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 189888,
+      "seconds": 0.0192
+    },
+    {
+      "primes": [
+        431,
+        1471
+      ],
+      "det": 4,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 43829,
+      "F_integer": -221,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 202272,
+      "seconds": 0.0207
+    },
+    {
+      "primes": [
+        431,
+        1601
+      ],
+      "det": 3,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 64959,
+      "F_integer": -2106,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 220160,
+      "seconds": 0.0188
+    },
+    {
+      "primes": [
+        631,
+        701
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 178830,
+      "F_integer": -85,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 141120,
+      "seconds": 0.0118
+    },
+    {
+      "primes": [
+        631,
+        751
+      ],
+      "det": 1,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": -34356,
+      "F_integer": -2496,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 151200,
+      "seconds": 0.013
+    },
+    {
+      "primes": [
+        631,
+        941
+      ],
+      "det": 1,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 142814,
+      "F_integer": -5921,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 189504,
+      "seconds": 0.0161
+    },
+    {
+      "primes": [
+        631,
+        1021
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -200030,
+      "F_integer": -9980,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 205632,
+      "seconds": 0.018
+    },
+    {
+      "primes": [
+        631,
+        1061
+      ],
+      "det": 4,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 7822,
+      "F_integer": -5723,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 213696,
+      "seconds": 0.022
+    },
+    {
+      "primes": [
+        631,
+        1091
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 184302,
+      "F_integer": 707,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 219744,
+      "seconds": 0.0187
+    },
+    {
+      "primes": [
+        631,
+        1181
+      ],
+      "det": 2,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": -31794,
+      "F_integer": 11386,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 237888,
+      "seconds": 0.0216
+    },
+    {
+      "primes": [
+        631,
+        1381
+      ],
+      "det": 1,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": -72296,
+      "F_integer": 2644,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 278208,
+      "seconds": 0.0245
+    },
+    {
+      "primes": [
+        631,
+        1471
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 75922,
+      "F_integer": -293,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 296352,
+      "seconds": 0.0255
+    },
+    {
+      "primes": [
+        631,
+        1601
+      ],
+      "det": 2,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 147708,
+      "F_integer": -10527,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 322560,
+      "seconds": 0.0302
+    },
+    {
+      "primes": [
+        701,
+        751
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -48015,
+      "F_integer": -4975,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 168000,
+      "seconds": 0.0152
+    },
+    {
+      "primes": [
+        701,
+        941
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 198160,
+      "F_integer": 1425,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 210560,
+      "seconds": 0.0178
+    },
+    {
+      "primes": [
+        701,
+        1021
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -173740,
+      "F_integer": 350,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 228480,
+      "seconds": 0.0194
+    },
+    {
+      "primes": [
+        701,
+        1061
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -33685,
+      "F_integer": -6080,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 237440,
+      "seconds": 0.0205
+    },
+    {
+      "primes": [
+        701,
+        1091
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 152070,
+      "F_integer": -2460,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 244160,
+      "seconds": 0.0208
+    },
+    {
+      "primes": [
+        701,
+        1181
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -25590,
+      "F_integer": -4075,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 264320,
+      "seconds": 0.0226
+    },
+    {
+      "primes": [
+        701,
+        1381
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -106865,
+      "F_integer": 2125,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 309120,
+      "seconds": 0.0267
+    },
+    {
+      "primes": [
+        701,
+        1471
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -4485,
+      "F_integer": -8790,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 329280,
+      "seconds": 0.0286
+    },
+    {
+      "primes": [
+        701,
+        1601
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 183825,
+      "F_integer": -3180,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 358400,
+      "seconds": 0.0316
+    },
+    {
+      "primes": [
+        751,
+        941
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -52705,
+      "F_integer": 4915,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 225600,
+      "seconds": 0.0192
+    },
+    {
+      "primes": [
+        751,
+        1021
+      ],
+      "det": 3,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": 58046,
+      "F_integer": 2896,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 244800,
+      "seconds": 0.0208
+    },
+    {
+      "primes": [
+        751,
+        1061
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -17698,
+      "F_integer": 12192,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 254400,
+      "seconds": 0.0218
+    },
+    {
+      "primes": [
+        751,
+        1091
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -41860,
+      "F_integer": 5480,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 261600,
+      "seconds": 0.0232
+    },
+    {
+      "primes": [
+        751,
+        1181
+      ],
+      "det": 2,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 13954,
+      "F_integer": 5844,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 283200,
+      "seconds": 0.0249
+    },
+    {
+      "primes": [
+        751,
+        1381
+      ],
+      "det": 3,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": -29811,
+      "F_integer": -7481,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 331200,
+      "seconds": 0.0302
+    },
+    {
+      "primes": [
+        751,
+        1471
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 8670,
+      "F_integer": 10175,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 352800,
+      "seconds": 0.0313
+    },
+    {
+      "primes": [
+        751,
+        1601
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 4343,
+      "F_integer": 6498,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 384000,
+      "seconds": 0.0346
+    },
+    {
+      "primes": [
+        941,
+        1021
+      ],
+      "det": 3,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": -161164,
+      "F_integer": -3094,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 306816,
+      "seconds": 0.0299
+    },
+    {
+      "primes": [
+        941,
+        1061
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -24688,
+      "F_integer": -23433,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 318848,
+      "seconds": 0.0283
+    },
+    {
+      "primes": [
+        941,
+        1091
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 135105,
+      "F_integer": -495,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 327872,
+      "seconds": 0.0295
+    },
+    {
+      "primes": [
+        941,
+        1181
+      ],
+      "det": 2,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 27414,
+      "F_integer": -5386,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 354944,
+      "seconds": 0.0324
+    },
+    {
+      "primes": [
+        941,
+        1381
+      ],
+      "det": 3,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 3374,
+      "F_integer": 5874,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 415104,
+      "seconds": 0.0404
+    },
+    {
+      "primes": [
+        941,
+        1471
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 48500,
+      "F_integer": 4265,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 442176,
+      "seconds": 0.0403
+    },
+    {
+      "primes": [
+        941,
+        1601
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -65127,
+      "F_integer": -17497,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 481280,
+      "seconds": 0.0454
+    },
+    {
+      "primes": [
+        1021,
+        1061
+      ],
+      "det": 3,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -35092,
+      "F_integer": -8372,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 345984,
+      "seconds": 0.0305
+    },
+    {
+      "primes": [
+        1021,
+        1091
+      ],
+      "det": 1,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -158612,
+      "F_integer": 388,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 355776,
+      "seconds": 0.0316
+    },
+    {
+      "primes": [
+        1021,
+        1181
+      ],
+      "det": 4,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 41839,
+      "F_integer": -1936,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 385152,
+      "seconds": 0.0385
+    },
+    {
+      "primes": [
+        1021,
+        1381
+      ],
+      "det": 2,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": 91946,
+      "F_integer": -3284,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 450432,
+      "seconds": 0.0452
+    },
+    {
+      "primes": [
+        1021,
+        1471
+      ],
+      "det": 1,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -53482,
+      "F_integer": -10402,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 479808,
+      "seconds": 0.046
+    },
+    {
+      "primes": [
+        1021,
+        1601
+      ],
+      "det": 4,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -149568,
+      "F_integer": 3122,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 522240,
+      "seconds": 0.0482
+    },
+    {
+      "primes": [
+        1061,
+        1091
+      ],
+      "det": 1,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": 16491,
+      "F_integer": 28256,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 369728,
+      "seconds": 0.0374
+    },
+    {
+      "primes": [
+        1061,
+        1181
+      ],
+      "det": 2,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -217183,
+      "F_integer": -29508,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 400256,
+      "seconds": 0.0359
+    },
+    {
+      "primes": [
+        1061,
+        1381
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": -24082,
+      "F_integer": 11358,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 468096,
+      "seconds": 0.0501
+    },
+    {
+      "primes": [
+        1061,
+        1471
+      ],
+      "det": 1,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": 41131,
+      "F_integer": 3671,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 498624,
+      "seconds": 0.0484
+    },
+    {
+      "primes": [
+        1061,
+        1601
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": -4235,
+      "F_integer": -20830,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 542720,
+      "seconds": 0.0548
+    },
+    {
+      "primes": [
+        1091,
+        1181
+      ],
+      "det": 1,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -17873,
+      "F_integer": 207,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 411584,
+      "seconds": 0.04
+    },
+    {
+      "primes": [
+        1091,
+        1381
+      ],
+      "det": 4,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": 36472,
+      "F_integer": -11408,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 481344,
+      "seconds": 0.0499
+    },
+    {
+      "primes": [
+        1091,
+        1471
+      ],
+      "det": 0,
+      "D_F": 0,
+      "D_E": 0,
+      "E_integer": 93005,
+      "F_integer": 1215,
+      "E_digit": 0,
+      "F_digit": 0,
+      "sign_terms": 512736,
+      "seconds": 0.0541
+    },
+    {
+      "primes": [
+        1091,
+        1601
+      ],
+      "det": 2,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 116824,
+      "F_integer": 16584,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 558080,
+      "seconds": 0.0635
+    },
+    {
+      "primes": [
+        1181,
+        1381
+      ],
+      "det": 4,
+      "D_F": 4,
+      "D_E": 1,
+      "E_integer": 20591,
+      "F_integer": -9594,
+      "E_digit": 1,
+      "F_digit": 1,
+      "sign_terms": 521088,
+      "seconds": 0.0619
+    },
+    {
+      "primes": [
+        1181,
+        1471
+      ],
+      "det": 4,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -13358,
+      "F_integer": -4688,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 555072,
+      "seconds": 0.0541
+    },
+    {
+      "primes": [
+        1181,
+        1601
+      ],
+      "det": 4,
+      "D_F": 2,
+      "D_E": 3,
+      "E_integer": 26853,
+      "F_integer": -18202,
+      "E_digit": 3,
+      "F_digit": 3,
+      "sign_terms": 604160,
+      "seconds": 0.0889
+    },
+    {
+      "primes": [
+        1381,
+        1471
+      ],
+      "det": 1,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -16343,
+      "F_integer": 11302,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 649152,
+      "seconds": 0.0769
+    },
+    {
+      "primes": [
+        1381,
+        1601
+      ],
+      "det": 3,
+      "D_F": 3,
+      "D_E": 2,
+      "E_integer": -30753,
+      "F_integer": 7292,
+      "E_digit": 2,
+      "F_digit": 2,
+      "sign_terms": 706560,
+      "seconds": 0.0662
+    },
+    {
+      "primes": [
+        1471,
+        1601
+      ],
+      "det": 2,
+      "D_F": 1,
+      "D_E": 4,
+      "E_integer": 39944,
+      "F_integer": -5416,
+      "E_digit": 4,
+      "F_digit": 4,
+      "sign_terms": 752640,
+      "seconds": 0.0798
+    }
+  ]
+}

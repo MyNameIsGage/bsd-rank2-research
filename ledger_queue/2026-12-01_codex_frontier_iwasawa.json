@@ -1,0 +1,324 @@
+{
+  "id": "codex-frontier-kurihara-calibration-and-horizontal-vertical-iwasawa-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Investigate the exact global volume for Kurihara derivatives, the ordinary horizontal/vertical comparison, and the first length-three unit on 196794cd1.",
+  "curve": "389a1, 2834d1, 196794cd1, 53295337.a1 and 1141a1 with further sign, torsion, visibility and higher-exponent controls",
+  "report": "synthesis/frontier_calibration_and_iwasawa.md",
+  "verification_directory": "verified_data/frontier_calibration_and_iwasawa/",
+  "status": "READY FOR CROSS-AUDIT on codex-track",
+  "sha_assumption": false,
+  "calibrations": [
+    {
+      "curve": "389a1",
+      "q": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41
+      ],
+      "full_kappa": 1,
+      "basis": "integral rational generators"
+    },
+    {
+      "curve": "2834d1",
+      "q": 5,
+      "full_kappa": 1,
+      "basis": "Fisher's two visible classes from 2834c1",
+      "total_pairs": 91,
+      "units": 65,
+      "full_manin_classes_compared": 4620
+    },
+    {
+      "curve": "196794cd1",
+      "q": 5,
+      "full_kappa": 4,
+      "basis": "rank-one MW generator then two specified visible quotient lifts, fixed multiplier 2",
+      "weighted_determinant": 3,
+      "actual_ct_pairing_on_visible_quotient": "unmeasured"
+    },
+    {
+      "curve": "53295337.a1",
+      "q": 3,
+      "full_kappa": 1,
+      "basis": "archived four-class descent, reference 641173 and prior 495-quartet census"
+    },
+    {
+      "curve": "1141a1",
+      "q": 5,
+      "full_kappa": 0,
+      "kappa_mod25_on_two_transverse_N2_pairs": 5,
+      "vertical_quotient_mod125": 5
+    }
+  ],
+  "arithmetic_formula": {
+    "candidate": "In full Neron period and MW-/graded-Sha-adapted basis B, kappa(B) times the product of determinants of the graded Cassels-Tate pairings equals (-1)^k times prime-to-q Sha order times Tamagawa / torsion^2 modulo q. Component periods multiply by c_infinity.",
+    "status": "General absolute BSD-unit identity is conjectural. Basis covariance and the graded finite-group/block determinant calculation are proved. Numeric tests cannot replace independent computation of the two visible CT pairing squares; predicted values 1 and 4.",
+    "sufficient_nonvanishing": "Residual modular primitivity, cyclic auxiliary prime set, full transverse localization at actual Selmer dimension, stub/core line and reciprocal singular coordinate. Arithmetic sufficient conditions and preprint dependencies stated in theory/volume.md.",
+    "tam_defect": "The mod-25 Tamagawa measurements use 25-admissible primes; at level 5 every tested digit is zero."
+  },
+  "bridge": {
+    "grid": [
+      {
+        "q": 5,
+        "primes": [
+          41,
+          61
+        ],
+        "c2_mod_q": 4,
+        "c2_mod_q2": 24,
+        "R_mod_q2": 16,
+        "epsilon_mod_q2": 14,
+        "full_digit": 2,
+        "weighted_square": 2,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 7,
+        "primes": [
+          113,
+          673
+        ],
+        "c2_mod_q": 5,
+        "c2_mod_q2": 33,
+        "R_mod_q2": 48,
+        "epsilon_mod_q2": 16,
+        "full_digit": 1,
+        "weighted_square": 1,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 11,
+        "primes": [
+          397,
+          991
+        ],
+        "c2_mod_q": 9,
+        "c2_mod_q2": 42,
+        "R_mod_q2": 4,
+        "epsilon_mod_q2": 71,
+        "full_digit": 6,
+        "weighted_square": 6,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 13,
+        "primes": [
+          131,
+          911
+        ],
+        "c2_mod_q": 3,
+        "c2_mod_q2": 81,
+        "R_mod_q2": 113,
+        "epsilon_mod_q2": 74,
+        "full_digit": 3,
+        "weighted_square": 3,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 17,
+        "primes": [
+          1667,
+          5237
+        ],
+        "c2_mod_q": 13,
+        "c2_mod_q2": 200,
+        "R_mod_q2": 208,
+        "epsilon_mod_q2": 101,
+        "full_digit": 2,
+        "weighted_square": 2,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 19,
+        "primes": [
+          2243,
+          3877
+        ],
+        "c2_mod_q": 8,
+        "c2_mod_q2": 255,
+        "R_mod_q2": 155,
+        "epsilon_mod_q2": 351,
+        "full_digit": 2,
+        "weighted_square": 2,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 23,
+        "primes": [
+          1289,
+          3727
+        ],
+        "c2_mod_q": 5,
+        "c2_mod_q2": 511,
+        "R_mod_q2": 431,
+        "epsilon_mod_q2": 486,
+        "full_digit": 20,
+        "weighted_square": 20,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 29,
+        "primes": [
+          12007,
+          18329
+        ],
+        "c2_mod_q": 5,
+        "c2_mod_q2": 701,
+        "R_mod_q2": 676,
+        "epsilon_mod_q2": 587,
+        "full_digit": 17,
+        "weighted_square": 17,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 31,
+        "primes": [
+          2791,
+          9859
+        ],
+        "c2_mod_q": 18,
+        "c2_mod_q2": 111,
+        "R_mod_q2": 559,
+        "epsilon_mod_q2": 638,
+        "full_digit": 1,
+        "weighted_square": 1,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 37,
+        "primes": [
+          15541,
+          17539
+        ],
+        "c2_mod_q": 10,
+        "c2_mod_q2": 898,
+        "R_mod_q2": 1101,
+        "epsilon_mod_q2": 1335,
+        "full_digit": 36,
+        "weighted_square": 36,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      },
+      {
+        "q": 41,
+        "primes": [
+          11399,
+          16319
+        ],
+        "c2_mod_q": 31,
+        "c2_mod_q2": 564,
+        "R_mod_q2": 225,
+        "epsilon_mod_q2": 1168,
+        "full_digit": 22,
+        "weighted_square": 22,
+        "kappa_mod_q": 1,
+        "vertical_quotient_mod_q2": 1
+      }
+    ],
+    "irregular_389": {
+      "q": 16231,
+      "c4_mod_q": 12954,
+      "lambda_an": 4,
+      "lambda_alg": 4
+    },
+    "irregular_433": {
+      "q": 13,
+      "primes": [
+        2081,
+        3433
+      ],
+      "c2_mod_169": 39,
+      "c4_mod_13": 12,
+      "full_mixed_integer": -191656,
+      "weighted_square": 3,
+      "kappa": 1,
+      "lambda_an": 4,
+      "lambda_alg": 4
+    },
+    "deduction": "At a fixed ordinary nonanomalous rank-two prime with known trivial primary Sha, nonzero regulator and the stated local/full-image hypotheses, the new two-place determinant argument gives full kappa = reduction of c2/(epsilon R_gamma). Uses Bullach–Burns preprint and the BKS cyclotomic generalized Rubin formula. No varying-prime conclusion.",
+    "lifted_389": {
+      "kappa_mod_25": 1,
+      "kappa_mod_49": 1,
+      "deficient_mod25": 0
+    },
+    "tam_1141": {
+      "q": 5,
+      "transverse_mod_25": [
+        {
+          "pair": [
+            3701,
+            5501
+          ],
+          "full_integer": 162205,
+          "full_digit_25": 5,
+          "weighted_square_25": 11,
+          "kappa_25": 5
+        },
+        {
+          "pair": [
+            7151,
+            7451
+          ],
+          "full_integer": 374920,
+          "full_digit_25": 20,
+          "weighted_square_25": 4,
+          "kappa_25": 5
+        }
+      ],
+      "vertical_quotient_mod_125": 5
+    }
+  },
+  "rank_one": {
+    "curve": "196794cd1 (196794.bf1)",
+    "q": 5,
+    "primes": [
+      11,
+      31,
+      131
+    ],
+    "conductor": 44671,
+    "full_signed_integer": 44452,
+    "full_residue": 2,
+    "component_residue": 4,
+    "minimum_length": 3,
+    "sha_5_primary": [
+      5,
+      5
+    ],
+    "c1_mod125": 25,
+    "primitive_twist_power_basis": [
+      -15808,
+      -10986,
+      -6164,
+      -21972
+    ],
+    "rank_three_partner_integer": 12067,
+    "matching_bins_on_seven_supports": 215,
+    "prior_probe_status": "Claude reported a prediction with no evaluation; this is a new computation."
+  },
+  "counterexamples": [
+    "Changing the residual global basis rescales kappa by det(A)^-2 while preserving all local Tate and BSD invariants.",
+    "Eight singleton controls on 37a1 and 43a1 have kappa=-1.",
+    "The nonzero mixed derivative on 423801.ci1 coexists with zero raw Cassels-Tate restriction on Sha[5], since the primary group is (Z/25)^2.",
+    "433a1 at 13 has a horizontal unit and lambda_alg=lambda_an=4 with trivial primary Sha."
+  ],
+  "verification": "Versioned modular-symbol, full-distribution, visibility, lattice, Fourier and GP receipts with bounded subprocesses. See the report for replay and the distinction between direct computations, cited theorems and research deductions.",
+  "scope": "No assumption on total Sha finiteness for the primary certificates. Interpretation of the general BSD unit presupposes finite Sha. Absolute CT-normalized BSD formula in general, exact signs on arbitrary torsion layers and cofinite length-two nonvanishing remain open."
+}
