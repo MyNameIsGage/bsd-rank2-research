@@ -1,0 +1,70 @@
+{
+  "id": "claude-uniformity-lemma-audit-and-blind-rank2-split-prime-test-2026-11-30",
+  "date": "2026-11-30",
+  "agent": "claude",
+  "task": "independent cross-audit of uniformity_lemma_deepdive.md and blind pre-registered split-prime leading-unit test on two fresh rank-2 curves",
+  "report": "synthesis/uniformity_claude_audit.md",
+  "verification_directory": "verified_data/uniformity_claude_audit/",
+  "audited_document": "synthesis/uniformity_lemma_deepdive.md",
+  "status": "audit passed with stated scope; exact-unit lemma and cofinite length-two nonvanishing remain open; blind test 44/44 independent and 7/7 dependent rows as predicted",
+  "audit": {
+    "census_full_range": "a_q and reduction type for all 78,496 primes 5 <= q <= 10^6 by PARI ellap: 0 mismatches with the census table; counts 78,397 / 26 / 72 / 1 and 60,482 ordinary above 200,000 confirmed",
+    "census_sampled_regulators": "PARI ellpadicregulator on 517 sampled primes up to 830,419: valuations 517/517 agree, two q-adic digits 492/492 agree, anomalous 24/26 checked all at -2, only 16231 positive; 29 sampled primes (two anomalous) exceeded the PARI stack and were not run",
+    "prime_16231": "R_gamma = 1930 q + 3981 q^2 + O(q^3) by PARI, matching both digits in the document (1930 and 64617541)",
+    "split_prime_rows_recomputed": "389a1 q=5 (35 eligible, 20 independent ratio -2, 15 dependent h=0, min|H|=2, gcd 2, Bezout lifts 838 and 1212) and q=7 through 5,668,027 (25 rows, g and w identical) recomputed from scratch",
+    "kurihara": "all five length-two residues (4,0,2,1,6) reproduced; integer lifts differ by convention; admissibility and Frobenius fixed-space ranks confirmed",
+    "literature_checked": [
+      "Kim arXiv:2203.12159v6 Thm 1.8 (read verbatim)",
+      "Castella-Sano arXiv:2601.14504v1 Thm B, Cor A",
+      "Bullach-Honnor arXiv:2511.07203v1 Thm 1.4, Thm 2.10, Prop 2.4, Rem 1.8(b)",
+      "Banwait arXiv:2609.08431v1 sec 1.1",
+      "Sebbar-Besrour arXiv:2611.14502v1 secs 2-3",
+      "Kriz-Nordentoft arXiv:2310.20678v3 sec 1.1"
+    ],
+    "unverified_dependencies": [
+      "Burns-Kurihara-Sano IMRN 2025 rnaf012 (paywalled; hypotheses not checked)",
+      "cyclotomic Iwasawa main conjecture underlying Castella-Sano Thm B",
+      "uniqueness of q=16231 above the sampled primes rests on the Codex Cartier/sigma kernel"
+    ],
+    "board_correction": "length-two Kurihara criterion is equivalent to Sha[q]=0; the leading unit -2 belongs to the separate open singleton exact-unit lemma"
+  },
+  "blind_test": {
+    "prediction_sha256": "4abd982b95e22a5f6225388bdcd7f0d42713d6bea70fb4189d3eef9305d3f70a",
+    "q": 7,
+    "r_bound": 6000000,
+    "curves": {
+      "1325e1": {
+        "a_invariants": [0, 1, 1, -8, -6],
+        "sha_an": 1,
+        "c_inf": 2,
+        "c": 3,
+        "T": 1,
+        "predicted_unit": "-6 = 1 mod 7",
+        "eligible": 28,
+        "independent": 26,
+        "independent_matches": "26/26",
+        "dependent_h_zero": "2/2",
+        "w2_two_methods_agree": "28/28"
+      },
+      "13120[0,0,0,-7,36]": {
+        "a_invariants": [0, 0, 0, -7, 36],
+        "sha_an": 1,
+        "c_inf": 1,
+        "c": 2,
+        "T": 2,
+        "predicted_unit": "-1/2 = 3 mod 7",
+        "eligible": 23,
+        "independent": 18,
+        "independent_matches": "18/18",
+        "dependent_h_zero": "5/5",
+        "w2_two_methods_agree": "23/23"
+      }
+    }
+  },
+  "key_findings": [
+    "Deep-dive computations agree wherever rechecked; its logical status (a reduction, not a proof) is accurately stated.",
+    "Kim Thm 1.8 plus Castella-Sano Thm B make the length-two Kurihara criterion equivalent to Sha(389a1)[q]=0 for good q >= 5, conditional on the cyclotomic main conjecture and the cited preprints.",
+    "Pre-registered constants 1 and 3 at q=7 held on all 44 independent eligible primes of two fresh curves, ruling out dropping c_inf, the Tamagawa factor, or T^2 (and T in place of T^2)."
+  ],
+  "verification": "New PARI/GP 2.19.1 and Python 3.13 code only; h_r by exact PARI mseval with period calibration against numerically integrated closed paths; w by division points + Weil pairing and w^2 independently by Tate pairings; nothing imported from other verified_data directories."
+}

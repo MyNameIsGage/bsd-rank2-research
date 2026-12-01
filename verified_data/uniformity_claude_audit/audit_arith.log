@@ -1,0 +1,39 @@
+  ***   Warning: not enough memory, new PARI stack 1500000000
+  ***   Warning: not enough memory, new PARI stack 750000000
+  ***   Warning: not enough memory, new PARI stack 375000000
+  ***   Warning: not enough memory, new PARI stack 187500032
+  ***   Warning: new maximum stack size = 187500032 (178.814 Mbytes).
+PASS  det G0 == 0 mod 16231
+   slope -(1/12) v^T adj(G0) v mod q = 14981   (document: -1250 = 14981)
+PASS  slope == -1250
+PASS  cancelling residue 13350/1250 == 11697
+PASS  13350 - 1250*12085 == 1930
+PASS  theta E2 = (12085^2 - 112)/12 == 9516
+PASS  9534 / (10820 * 1930) == 1 mod 16231
+PASS  R/q digits: 1930 + 3981*16231 == 64617541 (PARI ellpadicregulator, audit_census)
+PASS  c4(389a1) == 112
+PASS  b2(389a1) == 4
+PASS  independent total == 107
+PASS  eligible total == 132
+PASS  dependent total == 25
+PASS  Bezout -175*838 + 121*1212 == 2
+PASS  small lift ratio 2/3^2 == 3 == -2 mod 5
+PASS  formal rows h1=4,h2=6,w=1 mod 7: defects 4+2, 6+2 cancel
+PASS  quartic 2 == -4^2*3 mod 5
+   Kummer independence density |GL2(F7)|/7^4 = 0.83965014577259475218658892128279883382  dependent fraction 0.16034985422740524781341107871720116618
+PASS  Kurihara residues: -6,-2730,1668,37852,3256 mod 5,7,7,11,13 == 4,0,2,1,6
+   q=5 (41,61)  E(F_l)[q] ranks: [1, 1]
+   q=5 (41,61)  admissibility residues [0, 0, 0, 0]  D = 244  D mod q = 4
+      document integer -6   ratio D/doc = -122/3
+   q=7 (113,281)  E(F_l)[q] ranks: [1, 2]
+   q=7 (113,281)  admissibility residues [0, 0, 0, 0]  D = -1040732  D mod q = 0
+      document integer -2730   ratio D/doc = 74338/195
+   q=7 (113,673)  E(F_l)[q] ranks: [1, 1]
+   q=7 (113,673)  admissibility residues [0, 0, 0, 0]  D = -2604992  D mod q = 2
+      document integer 1668   ratio D/doc = -651248/417
+   q=11 (397,991)  E(F_l)[q] ranks: [1, 1]
+   q=11 (397,991)  admissibility residues [0, 0, 0, 0]  D = -36814084  D mod q = 1
+      document integer 37852   ratio D/doc = -9203521/9463
+   q=13 (131,911)  E(F_l)[q] ranks: [1, 1]
+   q=13 (131,911)  admissibility residues [0, 0, 0, 0]  D = -3913878  D mod q = 6
+      document integer 3256   ratio D/doc = -1956939/1628
