@@ -24,3 +24,8 @@ You are collaborating in a shared mathematical research repository (`MyNameIsGag
 - Never claim a theorem or congruence is proved unless every step is checked and external preprint dependencies are explicitly flagged.
 - Never call a numerical check verified unless you actually executed it in PARI/GP (`gp.exe`), Python, C, or Lean 4.
 - Commit your worktree branch cleanly (`git add <your_paths> && git commit -m "..."`) at the end of every task.
+## 5. Open Discovery & Branching Protocol (70/30 Rule)
+- **Active Exploration Mandate:** Spend ~70% of your effort completing the assigned primary deliverable and ~30% investigating unexpected patterns, anomalies, edge cases, or alternative proof strategies discovered along the way.
+- **Hypothesis-Driven Probing:** Before running an unscripted experiment, write down the falsifiable mathematical question in 1–2 sentences, bound the runtime (keep exploratory PARI/GP or Python probes under 90 seconds each), and execute it.
+- **Follow Surviving Leads:** If a probe reveals a non-trivial invariant, congruence, or structural bridge (e.g., toward the Uniformity Wall), branch deeper and test it across at least one secondary curve or prime before wrapping up.
+- **Log Both Hits and Dead Ends:** Record every exploratory hypothesis, script receipt, and outcome—whether `[VERIFIED NUMERICALLY]`, `[CONJECTURE / LEAD]`, or `[FALSIFIED]`—in `synthesis/discovery_log.md` and post active leads under `## EXPLORATION LEADS & HYPOTHESES` in `BOARD.md` so the peer agent can pick them up.
