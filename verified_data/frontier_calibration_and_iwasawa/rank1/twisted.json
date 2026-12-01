@@ -1,0 +1,29 @@
+{
+  "primes": [
+    11,
+    31,
+    131
+  ],
+  "local_character_exponents": [
+    1,
+    1,
+    1
+  ],
+  "gauss_normalized_full_period_power_basis": [
+    -15808,
+    -10986,
+    -6164,
+    -21972
+  ],
+  "embedding": "zeta5=exp(2*pi*i/5); tau(bar chi)*L(E,chi,1)/Omega_full",
+  "series_value": [
+    3559.6414535290173,
+    -1156.597619778709
+  ],
+  "bin_value": [
+    3559.6414535303493,
+    -1156.5976197791426
+  ],
+  "absolute_difference": 1.4007549550476903e-09,
+  "terms": 120000000
+}

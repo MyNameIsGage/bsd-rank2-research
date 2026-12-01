@@ -1,0 +1,12 @@
+twist [[1, 1, 1, -74672799, 248334667077], 65598, [0.13289158190832253686644300901082902818, -0.025679049907977799018041441019794487639*I]]
+  *** msfromell: Warning: increasing stack size to 1400000000.
+  *** msfromell: Warning: increasing stack size to 2500000000.
+  ***   at top-level: [M,v]=msfromell(T,-1);print("dimension ",msdim
+  ***                       ^----------------------------------------
+  *** msfromell: the PARI stack overflows !
+  current stack size: 2500000000 (2384.186 Mbytes)
+  [hint] you can increase 'parisizemax' using default()
+
+... skipping file 'twist-build.gp'
+
+Elapsed 16.284s; deadline 80s.

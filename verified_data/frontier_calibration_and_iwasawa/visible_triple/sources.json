@@ -1,0 +1,30 @@
+{
+  "alldegphi": {
+    "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/alldegphi/alldegphi.190000-199999",
+    "rows": [
+      "196794 bj 1 [1,-1,0,234,256] 172800",
+      "196794 bj 2 [1,-1,0,-3681,90301] 518400"
+    ]
+  },
+  "allcurves": {
+    "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allcurves/allcurves.190000-199999",
+    "rows": [
+      "196794 bj 1 [1,-1,0,234,256] 3 1",
+      "196794 bj 2 [1,-1,0,-3681,90301] 3 1"
+    ]
+  },
+  "allbsd": {
+    "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allbsd/allbsd.190000-199999",
+    "rows": [
+      "196794 bj 1 [1,-1,0,234,256] 3 1 8 0.973007252455106 10.8675277344351 1.39612625021730 1.00000000000000",
+      "196794 bj 2 [1,-1,0,-3681,90301] 3 1 24 0.973007252455106 10.8675277344351 0.465375416739101 1.00000000000000"
+    ]
+  },
+  "allgens": {
+    "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allgens/allgens.190000-199999",
+    "rows": [
+      "196794 bj 1 [1,-1,0,234,256] 3 [] [2:26:1] [-1:5:1] [29:161:1]",
+      "196794 bj 2 [1,-1,0,-3681,90301] 3 [] [74:431:1] [-43:431:1] [386:7295:1]"
+    ]
+  }
+}

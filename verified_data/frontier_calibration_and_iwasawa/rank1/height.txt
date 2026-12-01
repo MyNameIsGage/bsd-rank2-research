@@ -1,0 +1,3 @@
+regulator [7, 0, 1126]
+regulator [10, 0, 1126]
+PASS
