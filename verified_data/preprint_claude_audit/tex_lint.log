@@ -1,0 +1,10 @@
+braces (541, 541)
+environments_balanced True
+inline_math (741, 741)
+display_math (17, 17)
+undefined_refs []
+duplicate_labels []
+undefined_cites []
+unused_bibitems []
+LINT PASS
+Archived evidence checks passed; all 16 baseline entries covered.

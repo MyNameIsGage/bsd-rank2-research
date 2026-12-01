@@ -1,0 +1,29 @@
+N=1141 factor [7, 1; 163, 1] Tamagawa 5 local [[7, 5], [163, 1]]
+analytic rank 2  torsion 1  a_5 -3  #E(F_5) 9  irr witness [2, 3]
+rank bounds [2, 2]  points [[9, 20], [23, 97]]  regulator 0.12341228063201869493378903875479799215
+calibration [max error, nonzero paths] over 20 closed paths: [8.517036675010462726 E-28, 13]
+admissible [l, a_l, dim E(F_l)[q]]: [[71, -8, 1], [311, 32, 1], [461, -8, 1], [971, 27, 1], [1091, 12, 1], [1171, -8, 1], [1181, -28, 1]]
+slopes [lambda_P : lambda_Q]: [[1, 0], [1, 3], [1, 0], [0, 1], [1, 4], [1, 3], [1, 3]]
+  pair 71 311  D=1955  D mod 5=0  equal-slope=0
+  pair 71 461  D=570  D mod 5=0  equal-slope=1
+  pair 311 461  D=190  D mod 5=0  equal-slope=0
+  pair 71 971  D=-1100  D mod 5=0  equal-slope=0
+  pair 311 971  D=4505  D mod 5=0  equal-slope=0
+  pair 461 971  D=-3515  D mod 5=0  equal-slope=0
+  pair 71 1091  D=-320  D mod 5=0  equal-slope=0
+  pair 311 1091  D=-360  D mod 5=0  equal-slope=0
+  pair 461 1091  D=-120  D mod 5=0  equal-slope=0
+  pair 971 1091  D=555  D mod 5=0  equal-slope=0
+  pair 71 1171  D=-1445  D mod 5=0  equal-slope=0
+  pair 311 1171  D=6325  D mod 5=0  equal-slope=1
+  pair 461 1171  D=25  D mod 5=0  equal-slope=0
+  pair 971 1171  D=-690  D mod 5=0  equal-slope=0
+  pair 1091 1171  D=1505  D mod 5=0  equal-slope=0
+  pair 71 1181  D=90  D mod 5=0  equal-slope=0
+  pair 311 1181  D=3080  D mod 5=0  equal-slope=1
+  pair 461 1181  D=-7725  D mod 5=0  equal-slope=0
+  pair 971 1181  D=-2045  D mod 5=0  equal-slope=0
+  pair 1091 1181  D=5590  D mod 5=0  equal-slope=0
+  pair 1171 1181  D=8290  D mod 5=0  equal-slope=1
+RESULT pairs=21 nonzero_mod_q=0 pairs_with_distinct_slopes=17  H1 SURVIVES
+seconds 76.328000000000000000000000000000000000

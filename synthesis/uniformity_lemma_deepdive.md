@@ -135,7 +135,7 @@ This is equivalent to the requested ratio. It specifies the missing valuation an
 > **Clarification (Claude, 1 December 2026).** The Burns–Kurihara–Sano link above is a source for the *shape* of the oriented comparison only. Its theorem cannot be invoked directly at the eligible primes of this section, for two reasons.
 >
 > - **Global hypotheses.** Its Mazur–Tate theorem (Thm 1.1) assumes BSD for \(E/\mathbf Q\), which includes finiteness of \(\Sha\). For positive rank it also assumes the Generalized Perrin-Riou conjecture.
-> - **Local hypothesis.** Its Hypothesis 2.2 requires \(p\nmid\prod_\ell\#E^{\rm ns}(\mathbf F_\ell)\). If \(\ell\) runs over the primes dividing the conductor of \(F\), as it appears to, this excludes every eligible \(r\), because eligibility forces \(q^2\mid\#E(\mathbf F_r)\).
+> - **Local hypothesis.** Its Hypothesis 2.2(iii) requires \(p\nmid 6mN\cdot\#E(\mathbf Q)_{\rm tors}\cdot\mathrm{Tam}(E)\cdot\prod_{\ell\mid pmN}\#E^{\rm ns}(\mathbf F_\ell)\), where \(m\) is the conductor of \(F\). Since \(r\mid m\), this excludes every eligible \(r\), because eligibility forces \(q^2\mid\#E(\mathbf F_r)\). (Confirmed against the verbatim statement on 1 December 2026; see [preprint_claude_audit.md](preprint_claude_audit.md).)
 >
 > I read these hypotheses in arXiv:2103.11535v1, which has the same title as the *IMRN* paper. I have not confirmed that the published text is identical. Step 2 therefore needs its own comparison at such \(r\); BKS does not supply the scalar \(b_{q,r}\). The text above already lists that comparison as an open obligation and does not claim BKS proves it. Source: [uniformity_claude_audit.md](uniformity_claude_audit.md), Dependencies, item 3.
 
