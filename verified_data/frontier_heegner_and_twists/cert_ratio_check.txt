@@ -1,0 +1,7 @@
+48907 c2 9368 (codex 9368 ) R_gamma 42779 (codex 42779 ) eps 26112 (codex 26112 ) two-prec R agree True ratio 1 MATCH
+48947 c2 38129 (codex 38129 ) R_gamma 4303 (codex 4303 ) eps 34464 (codex 34464 ) two-prec R agree True ratio 1 MATCH
+48953 c2 32182 (codex 32182 ) R_gamma 9882 (codex 9882 ) eps 3887 (codex 3887 ) two-prec R agree True ratio 1 MATCH
+48973 c2 11833 (codex 11833 ) R_gamma 16561 (codex 16561 ) eps 11569 (codex 11569 ) two-prec R agree True ratio 1 MATCH
+48989 c2 30518 (codex 30518 ) R_gamma 15729 (codex 15729 ) eps 45839 (codex 45839 ) two-prec R agree True ratio 1 MATCH
+48991 c2 37080 (codex 37080 ) R_gamma 16911 (codex 16911 ) eps 24250 (codex 24250 ) two-prec R agree True ratio 1 MATCH
+49003 c2 5142 (codex 5142 ) R_gamma 35971 (codex 35971 ) eps 40858 (codex 40858 ) two-prec R agree True ratio 1 MATCH
