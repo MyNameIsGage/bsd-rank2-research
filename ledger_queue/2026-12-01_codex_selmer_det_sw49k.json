@@ -1,0 +1,274 @@
+{
+  "id": "codex-selmer-determinant-495-quartets-and-seven-ordinary-exclusions-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Complete all 495 length-four Kurihara sums, derive the prescribed-support determinant under calibrated primitivity, test its unrestricted converse, and extend individual ordinary leading-term bounds past 49000.",
+  "curve": "53295337.a1 at 3; 389a1 at seven ordinary primes and in strict-layer probes; 1141a1 at 5",
+  "report": "synthesis/selmer_determinant_and_sw49k.md",
+  "verification_directory": "verified_data/selmer_determinant_and_sw49k/",
+  "status": "READY FOR CROSS-AUDIT on codex-track",
+  "sha_assumption": false,
+  "census": {
+    "curve": "53295337.a1",
+    "q": 3,
+    "selmer_dimension": 4,
+    "sha_q_dimension": 2,
+    "eligible_slate": [
+      13,
+      19,
+      31,
+      37,
+      43,
+      103,
+      109,
+      157,
+      163,
+      271,
+      307,
+      313
+    ],
+    "all": {
+      "rows": 495,
+      "digits": {
+        "0": 214,
+        "1": 139,
+        "2": 142
+      },
+      "ranks": {
+        "2": 5,
+        "3": 209,
+        "4": 281
+      },
+      "rank_digit_counts": {
+        "2": [
+          5,
+          0,
+          0
+        ],
+        "3": [
+          209,
+          0,
+          0
+        ],
+        "4": [
+          0,
+          139,
+          142
+        ]
+      },
+      "zero": 214,
+      "nonzero": 281,
+      "full_rank_iff_nonzero_mismatches": 0,
+      "weighted_prediction_mismatches": 0,
+      "contributing_pairs": 9049707904,
+      "all_unit_sign_pairs": 45814146264
+    },
+    "new": {
+      "rows": 333,
+      "digits": {
+        "0": 134,
+        "1": 94,
+        "2": 105
+      },
+      "ranks": {
+        "2": 2,
+        "3": 132,
+        "4": 199
+      },
+      "rank_digit_counts": {
+        "2": [
+          2,
+          0,
+          0
+        ],
+        "3": [
+          132,
+          0,
+          0
+        ],
+        "4": [
+          0,
+          94,
+          105
+        ]
+      },
+      "zero": 134,
+      "nonzero": 199,
+      "full_rank_iff_nonzero_mismatches": 0,
+      "weighted_prediction_mismatches": 0,
+      "contributing_pairs": 8930718848,
+      "all_unit_sign_pairs": 45211764168
+    },
+    "earlier_recomputed": 162,
+    "largest_conductor": 4244627743,
+    "lower_residual_zeros": 298,
+    "quartic_hecke_marginals": 53460,
+    "quartic_fricke_equalities": 40095,
+    "prior_cells_reproduced": 13122
+  },
+  "determinant": {
+    "statement": "For k=dim Sel_q, D_I=(det U_I)^2 times the product of the local Tate weights, and delta_I=delta_ref D_I/D_ref. U_I uses the whole classical Selmer group.",
+    "hypotheses": "Classical self-duality, canonical relaxation of core rank one, residual stub rigidity and core connectivity with nonzero edge maps, integral modular reciprocity with a common same-length unit, and one transverse unit reference.",
+    "supersingular_application": "On 53295337.a1 at 3 the reference 13*31*37*43=641173 has digit 2, determinant 2 and product of local weights 2. The scalar is 1 for the recorded bases. The proof gives the unit equivalence for every eligible quartet on the curve.",
+    "proofs": [
+      "theory/determinant.md",
+      "theory/reciprocity.md"
+    ],
+    "source_scope": "New signed cofactor and integral supersingular deductions for audit, using published core-graph and integral Euler-system theorems; Kim's p>=5 elliptic comparison is not invoked at 3."
+  },
+  "counterexample": {
+    "curve": "1141a1",
+    "q": 5,
+    "tamagawa_product": 5,
+    "local_primes": [
+      71,
+      311
+    ],
+    "local_rows": [
+      [
+        4,
+        0
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "determinant": 2,
+    "mixed_integer": 1955,
+    "residue": 0,
+    "selmer_dimension": 2,
+    "sha_5_primary_order": 1,
+    "v5_c2": 3,
+    "v5_normalized_regulator": 2,
+    "v5_tamagawa": 1,
+    "conclusion": "Full classical localization can coexist with a zero Kurihara digit."
+  },
+  "fixed_primes": [
+    {
+      "prime": 48907,
+      "trace": -226,
+      "c2": 9368,
+      "regulator": 42779,
+      "euler": 26112,
+      "leading_unit_ratio": 1,
+      "c3": 16277,
+      "saturation_determinant": 16332,
+      "unit_disks": 2391845742
+    },
+    {
+      "prime": 48947,
+      "trace": -135,
+      "c2": 38129,
+      "regulator": 4303,
+      "euler": 34464,
+      "leading_unit_ratio": 1,
+      "c3": 932,
+      "saturation_determinant": 42599,
+      "unit_disks": 2395759862
+    },
+    {
+      "prime": 48953,
+      "trace": 90,
+      "c2": 32182,
+      "regulator": 9882,
+      "euler": 3887,
+      "leading_unit_ratio": 1,
+      "c3": 12415,
+      "saturation_determinant": 4575,
+      "unit_disks": 2396347256
+    },
+    {
+      "prime": 48973,
+      "trace": 119,
+      "c2": 11833,
+      "regulator": 16561,
+      "euler": 11569,
+      "leading_unit_ratio": 1,
+      "c3": 41290,
+      "saturation_determinant": 7465,
+      "unit_disks": 2398305756
+    },
+    {
+      "prime": 48989,
+      "trace": 322,
+      "c2": 30518,
+      "regulator": 15729,
+      "euler": 45839,
+      "leading_unit_ratio": 1,
+      "c3": 10277,
+      "saturation_determinant": 17059,
+      "unit_disks": 2399873132
+    },
+    {
+      "prime": 48991,
+      "trace": -226,
+      "c2": 37080,
+      "regulator": 16911,
+      "euler": 24250,
+      "leading_unit_ratio": 1,
+      "c3": 18210,
+      "saturation_determinant": 26773,
+      "unit_disks": 2400069090
+    },
+    {
+      "prime": 49003,
+      "trace": -207,
+      "c2": 5142,
+      "regulator": 35971,
+      "euler": 40858,
+      "leading_unit_ratio": 1,
+      "c3": 36841,
+      "saturation_determinant": 22626,
+      "unit_disks": 2401245006
+    }
+  ],
+  "deduction": "For each listed p on 389a1, the Stein–Wuthrich ordinary leading-term inequality gives Sha[p^infty]=0. All seven c2/(epsilon R_gamma) ratios equal 1 in F_p.",
+  "discovery": {
+    "kummer": "Full residual image gives joint translation image E[q]^k over Q(E[q]). Projection to the rational coordinates gives the same Frobenius row distribution for any larger Selmer dimension.",
+    "probes": "Strict-layer rational transversality coexists with an extra Selmer plane on 53295337.a1 at 3. Rational transverse pairs also occur at 37, 41, 1009 and 49003 on 389a1.",
+    "prospective_mixed_sums": [
+      {
+        "q": 37,
+        "primes": [
+          15541,
+          17539
+        ],
+        "determinant": 5,
+        "full_integer": -767640,
+        "full_digit": 36,
+        "weight_normalized_ratio": 1
+      },
+      {
+        "q": 41,
+        "primes": [
+          11399,
+          16319
+        ],
+        "determinant": 9,
+        "full_integer": -6214717,
+        "full_digit": 22,
+        "weight_normalized_ratio": 1
+      }
+    ],
+    "cofactor_finite_field_checks": {
+      "edge_comparisons": 5364,
+      "complementary_minors": 249,
+      "dimensions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "characteristics": [
+        3,
+        5,
+        7
+      ]
+    }
+  },
+  "verification": "4234 sparse windows, scalar controls and complete integral Hecke/Fricke replay. Two independent cyclotomic summations cover 16783445844 unit disks, 342763 histogram reflections and 210 PARI cusp controls; two height precisions, independent Cartier/sigma digits, and finite group saturation checks. Bounded discovery runs and four versioned offline verification entry points.",
+  "scope": "The 495 numerical results concern all four-subsets of twelve primes. The separately derived theorem covers every eligible quartet on this particular supersingular curve using one unit reference. A general uncalibrated converse is false. Cofinite length-two nonvanishing and the large-q dimension bound remain open."
+}

@@ -1,0 +1,3 @@
+# Prime selection and checks
+
+Enumerate every prime strictly above 48889 through the first good ordinary prime greater than 49000. For every selected prime, test whether the full-real quadratic coefficient is a unit and whether it equals the ordinary Euler factor times the normalized regulator modulo that prime. A failed identity is retained and the primary bound is decided from valuations. Compute the regulator twice, prove local saturation, and test surjectivity. Check the all-disk moment sums with an independent numerator-ordered integer histogram. Each PARI call is limited to 65 seconds, and separate native blocks keep the calculations bounded.

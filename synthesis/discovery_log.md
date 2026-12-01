@@ -77,3 +77,27 @@ The original entry above records Claude's observation. Its final inference is su
 - **[Smallest-conductor follow-up]** Before claiming a minimum by conductor, enumerate every eligible prime through 100 using exact group invariants, bound any unseen fourth prime using the three smallest possible factors, and check all products at or below 641173. This extends the established minimum by length.
 
 - **[Least auxiliary conductor]** PARI found exactly 13, 19, 31, 37, 43 eligible through 100. The only four-factor products up to 641173 have digits 0, 0, 0, 2 at 283309, 329251, 392977, 641173. A prime above 100 or any fifth factor forces a larger conductor. Together with the global lower-length theorem this proves 641173 is the least eligible conductor with a unit. [Enumeration](../verified_data/length4_and_sw_extension/quartets/minimum_conductor.json)
+
+## General Selmer determinant and ordinary certificates past 49,000
+
+Before computing the new tests we registered the full-image rational minor criterion (G1) and the unrestricted converse at a Tamagawa divisor (G2). [Plan and results](selmer_determinant_and_sw49k.md)
+
+- **Prime selection.** Seven consecutive primes after 48889 are good ordinary on 389a1 through the first one above 49000: 48907, 48947, 48953, 48973, 48989, 48991 and 49003. [Selection and receipts](../verified_data/selmer_determinant_and_sw49k/large_q/)
+
+- **G2 · unrestricted converse falsified.** On 1141a1 at 5 the local determinant at 71,311 is 2, while the exact mixed sum is 1955 ≡ 0. The cyclotomic c₂ is 375 mod 625 and 2875 mod 3125, of valuation 3. Subtracting regulator valuation 2 and Tamagawa valuation 1 gives Sha[5∞]=0, so these two rows span the entire classical Selmer dual. [Exact GP calculation](../verified_data/selmer_determinant_and_sw49k/discovery/G2.json)
+
+- **Ordinary certificates 1–4.** The quadratic coefficients 9368, 38129, 32182 and 11833 at 48907, 48947, 48953 and 48973 each equal the Euler factor times the normalized regulator modulo the prime. [Arithmetic](../verified_data/selmer_determinant_and_sw49k/large_q/)
+
+- **G1 · rational criterion falsified.** Requiring exact q-divisibility of both ℓ−1 and the local group order still gives transverse rational rows at 13 and 31 on 53295337.a1, where two additional Selmer directions survive. On 389a1 similarly restricted rows span the rational dual at 37, 41, 1009 and 49003. This Frobenius condition alone cannot bound the dimension of the full Selmer group. [Finite-field probes](../verified_data/selmer_determinant_and_sw49k/discovery/G1.json)
+
+- **Ordinary certificates 5–7.** The full c₂ values at 48989, 48991 and 49003 are 30518, 37080 and 5142. Two height precisions and two independent saturation reductions per prime give zero-slack bounds at all seven primes. [Arithmetic](../verified_data/selmer_determinant_and_sw49k/large_q/)
+
+- **Census progress.** The sparse sum uses exactly 8,930,718,848 contributing sign pairs for the 333 new supports. All 67 additional lower-conductor grids passed. The first 437 complete quartet grids passed every Fricke reflection and frozen determinant prediction. [Checkpoint receipts](../verified_data/selmer_determinant_and_sw49k/quartets/)
+
+- **Tamagawa-unit control and prime replay.** At q=5 on 389a1 the prescribed pair 41,61 has determinant 1 and full-period residual digit 2, in contrast to the certified Tamagawa-divisible example. All seven large-prime results passed independent summation over 16,783,445,844 unit disks and independent height checks modulo p². [GP control](../verified_data/selmer_determinant_and_sw49k/discovery/G2control.json) · [Fixed-prime summary](../verified_data/selmer_determinant_and_sw49k/large_q/summary.json)
+
+- **Cofactor check and corrected converse.** The common signed cofactor section agrees on all 5,364 finite-field edges tested; all 249 selected minors gave the calibrated weighted square in dimensions one through six. The corrected theorem uses one nonzero analytic reference. The benchmark supplies it at 641173. [Algebraic proof](../verified_data/selmer_determinant_and_sw49k/theory/determinant.md) · [Finite-field sign checks](../verified_data/selmer_determinant_and_sw49k/discovery/Cofactors.json)
+
+- **Exhaustive census complete.** All 495 direct analytic sums agree with the weighted determinant. All 281 full-rank quartets give units (139 ones, 142 twos); 209 rank-three and five rank-two quartets give zeros. The 333 new cases split into 199 units and 134 zeros. All 40,095 integral Fricke equalities, 53,460 Hecke marginals, and 13,122 old grid cells passed. [Complete CSV](../verified_data/selmer_determinant_and_sw49k/quartets/rows.csv)
+
+- **Two prospective analytic tests.** The strict pairs on 389a1 at 37 and 41 gave signed full-period integers −767640 and −6214717, with residues 36 and 22. Both equal the frozen weighted determinant, including the scalar +1. All 36 direct cusp controls passed. [New mixed sums](../verified_data/selmer_determinant_and_sw49k/discovery/strict_pairs/README.md)
