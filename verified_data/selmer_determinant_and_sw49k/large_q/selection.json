@@ -1,0 +1,17 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/selmer_determinant_and_sw49k/large_q/selection.gp",
+  "q": null,
+  "returncode": 0,
+  "stdout": [
+    "prime [48907, -226, 1]",
+    "prime [48947, -135, 1]",
+    "prime [48953, 90, 1]",
+    "prime [48973, 119, 1]",
+    "prime [48989, 322, 1]",
+    "prime [48991, -226, 1]",
+    "prime [49003, -207, 1]"
+  ],
+  "stderr": [],
+  "elapsed_seconds": 0.039
+}

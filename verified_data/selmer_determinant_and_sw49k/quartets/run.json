@@ -1,0 +1,11 @@
+{
+  "kernel_sha256": "daddbbb178e626fdbd36a7ae73befa5343bb7d9ce35b3915966d4ea2ec5a4df6",
+  "paired_edge_sha256": "942ffc39b36faa34d83adc684d31aedbc14f2ea3cb5666de56f17bfdf793beb4",
+  "inverse_sha256": "44ce1ad3aa2b68129c855c3d7e75bfeae8df3f732b1d188c760ae9421c860eb8",
+  "window_maximum": 12000000,
+  "deadline_seconds": 80,
+  "workers": 8,
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "last_invocation_seconds": 534.794
+}

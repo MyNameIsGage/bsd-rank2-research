@@ -1,0 +1,34 @@
+{
+  "prime": 48907,
+  "trace": -226,
+  "c2": 9368,
+  "normalized_regulator_mod_q": 42779,
+  "normalized_regulator_mod_q2": 608886022,
+  "normalized_regulator_valuation": 0,
+  "ordinary_euler_factor_mod_q": 26112,
+  "ratio": 1,
+  "frobenius": [
+    2,
+    -2,
+    -4,
+    -1
+  ],
+  "saturation_rows": [
+    [
+      585593,
+      [
+        1,
+        41745
+      ]
+    ],
+    [
+      1271201,
+      [
+        1,
+        9170
+      ]
+    ]
+  ],
+  "saturation_determinant_mod_q": 16332,
+  "compiler": "clang version 23.1.1"
+}

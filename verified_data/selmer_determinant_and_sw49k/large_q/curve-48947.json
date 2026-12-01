@@ -1,0 +1,13 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/kurihara_length2_codex_audit/large_q/curve.gp",
+  "q": 48947,
+  "returncode": 0,
+  "stdout": [
+    "model [389, 389, 1, 5, 2, 2, 1, 2]",
+    "height [48947, -135, 3, 0, 906502743]",
+    "frobenius [2, -2, -4, -1]"
+  ],
+  "stderr": [],
+  "elapsed_seconds": 5.531
+}
