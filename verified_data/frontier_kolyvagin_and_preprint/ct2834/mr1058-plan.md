@@ -1,0 +1,1 @@
+Check the published rational basis, the coefficient of gamma minus its inverse, and the square-class invariants of Mazur–Rubin Example 9.1.3. Independently expand the canonical sigma series through degree four in the formal parameter to recover all three printed digits. Test the integral shear and unit suggested by the earlier modular comparison. Hard GP deadline 70 seconds.

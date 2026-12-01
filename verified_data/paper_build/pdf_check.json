@@ -1,222 +1,316 @@
 {
-  "pdf_sha256": "541dab536f99cc73b3808b4d44a21f12df03541e9582b2d6706ab9a907a3970d",
-  "pages": 15,
-  "render_dpi": 75,
-  "paper_points": [
-    612,
-    792
-  ],
-  "checks": "Poppler rendered every page. Extractable text on each page, no unresolved ??, all rendered content within page boundaries.",
+  "pdf_sha256": "594d6abee2f12a853bc6082d2bb390e1e52c0524360af064d714fb99fa51ac06",
+  "pages": 22,
+  "render_dpi": 72,
+  "checks": "Poppler rendered and pypdf extracted every page. Text present, no unresolved ??, ink inside margins.",
   "page_checks": [
     {
       "page": 1,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        122,
-        558,
-        777
+        76,
+        118,
+        536,
+        746
       ],
-      "characters_extracted": 2790
+      "characters_extracted": 2883
     },
     {
       "page": 2,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        558,
-        777
+        75,
+        78,
+        536,
+        746
       ],
-      "characters_extracted": 3272
+      "characters_extracted": 3188
     },
     {
       "page": 3,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        559,
-        777
+        76,
+        78,
+        536,
+        746
       ],
-      "characters_extracted": 3204
+      "characters_extracted": 2638
     },
     {
       "page": 4,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        81,
-        558,
-        777
+        76,
+        78,
+        537,
+        746
       ],
-      "characters_extracted": 2951
+      "characters_extracted": 3249
     },
     {
       "page": 5,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        559,
-        777
+        76,
+        78,
+        536,
+        746
       ],
-      "characters_extracted": 2690
+      "characters_extracted": 2721
     },
     {
       "page": 6,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        559,
-        777
+        76,
+        78,
+        536,
+        746
       ],
-      "characters_extracted": 3925
+      "characters_extracted": 2957
     },
     {
       "page": 7,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        81,
-        558,
-        777
+        76,
+        78,
+        537,
+        746
       ],
-      "characters_extracted": 3421
+      "characters_extracted": 3824
     },
     {
       "page": 8,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        560,
-        777
+        76,
+        78,
+        536,
+        746
       ],
-      "characters_extracted": 3564
+      "characters_extracted": 3631
     },
     {
       "page": 9,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        80,
-        559,
-        777
+        76,
+        78,
+        538,
+        746
       ],
-      "characters_extracted": 2547
+      "characters_extracted": 3349
     },
     {
       "page": 10,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        89,
-        558,
-        777
+        76,
+        76,
+        536,
+        746
       ],
-      "characters_extracted": 2876
+      "characters_extracted": 3552
     },
     {
       "page": 11,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
+        76,
         78,
-        89,
-        558,
-        777
+        536,
+        746
       ],
-      "characters_extracted": 2557
+      "characters_extracted": 2234
     },
     {
       "page": 12,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        558,
-        777
+        76,
+        78,
+        536,
+        746
       ],
-      "characters_extracted": 3100
+      "characters_extracted": 3336
     },
     {
       "page": 13,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        558,
-        777
+        76,
+        85,
+        536,
+        746
       ],
-      "characters_extracted": 3672
+      "characters_extracted": 2722
     },
     {
       "page": 14,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        79,
-        82,
-        558,
-        777
+        76,
+        78,
+        537,
+        746
       ],
-      "characters_extracted": 2657
+      "characters_extracted": 3805
     },
     {
       "page": 15,
-      "rendered_pixels": [
-        638,
-        825
+      "pixels": [
+        612,
+        792
       ],
       "ink_bbox": [
-        81,
-        82,
-        559,
-        777
+        76,
+        76,
+        537,
+        746
       ],
-      "characters_extracted": 1649
+      "characters_extracted": 3567
+    },
+    {
+      "page": 16,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        75,
+        76,
+        537,
+        746
+      ],
+      "characters_extracted": 3161
+    },
+    {
+      "page": 17,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        76,
+        78,
+        537,
+        746
+      ],
+      "characters_extracted": 3062
+    },
+    {
+      "page": 18,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        76,
+        78,
+        537,
+        746
+      ],
+      "characters_extracted": 4038
+    },
+    {
+      "page": 19,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        76,
+        78,
+        536,
+        746
+      ],
+      "characters_extracted": 3505
+    },
+    {
+      "page": 20,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        76,
+        76,
+        537,
+        746
+      ],
+      "characters_extracted": 2943
+    },
+    {
+      "page": 21,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        76,
+        78,
+        537,
+        746
+      ],
+      "characters_extracted": 2629
+    },
+    {
+      "page": 22,
+      "pixels": [
+        612,
+        792
+      ],
+      "ink_bbox": [
+        78,
+        78,
+        537,
+        746
+      ],
+      "characters_extracted": 868
     }
   ]
 }

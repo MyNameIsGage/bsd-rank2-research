@@ -1,0 +1,36 @@
+b=5 q=3 inert=-1 a_b=-3 v_q(b+1)=1 v_q(a_b)=1
+  #twist=3 order(T)=3 [#twist/q]T=[1, 2] T has q-preimage=0
+  rational kernel nonzero vectors: [[0, 1], [0, 2]]
+b=17 q=3 inert=-1 a_b=-6 v_q(b+1)=2 v_q(a_b)=1
+  #twist=12 order(T)=2 [#twist/q]T=[0] T has q-preimage=1
+  rational kernel nonzero vectors: [[1, 1], [2, 2]]
+b=41 q=3 inert=-1 a_b=-3 v_q(b+1)=1 v_q(a_b)=1
+  #twist=39 order(T)=39 [#twist/q]T=[9, 19] T has q-preimage=0
+  rational kernel nonzero vectors: [[1, 1], [2, 2]]
+b=19 q=5 inert=-1 a_b=5 v_q(b+1)=1 v_q(a_b)=1
+  #twist=25 order(T)=25 [#twist/q]T=[5, 11] T has q-preimage=0
+  rational kernel nonzero vectors: [[1, 4], [2, 3], [3, 2], [4, 1]]
+b=419 q=5 inert=-1 a_b=-35 v_q(b+1)=1 v_q(a_b)=1
+  #twist=385 order(T)=385 [#twist/q]T=[74, 230] T has q-preimage=0
+  rational kernel nonzero vectors: [[1, 1], [2, 2], [3, 3], [4, 4]]
+b=349 q=5 inert=-1 a_b=-10 v_q(b+1)=2 v_q(a_b)=1
+  #twist=340 order(T)=68 [#twist/q]T=[0] T has q-preimage=1
+  rational kernel nonzero vectors: [[1, 2], [2, 4], [3, 1], [4, 3]]
+  r=809 P=[108, 95] [160]P=[126, 472] has 5-preimage=0
+  r=809 P=[108, 713] [160]P=[126, 336] has 5-preimage=0
+  r=809 P=[278, 494] [160]P=[126, 336] has 5-preimage=0
+  r=809 P=[278, 314] [160]P=[126, 472] has 5-preimage=0
+  r=809 P=[503, 546] [160]P=[126, 336] has 5-preimage=0
+  r=809 P=[503, 262] [160]P=[126, 472] has 5-preimage=0
+  r=809 P=[508, 454] [160]P=[126, 472] has 5-preimage=0
+  r=809 P=[508, 354] [160]P=[126, 336] has 5-preimage=0
+  r=809 P=[698, 63] [160]P=[126, 472] has 5-preimage=0
+  r=809 P=[698, 745] [160]P=[126, 336] has 5-preimage=0
+r=809 order=800 num roots=5 nondivisible signs=10/10
+r=991 order=1045 num roots=5 nondivisible signs=0/10
+r=1093 order=1115 num roots=5 nondivisible signs=10/10
+r=1619 order=1655 num roots=5 nondivisible signs=10/10
+r=1723 order=1760 num roots=5 nondivisible signs=0/10
+r=2153 order=2125 num roots=5 nondivisible signs=10/10
+r=2377 order=2400 num roots=5 nondivisible signs=10/10
+r=2473 order=2540 num roots=5 nondivisible signs=10/10

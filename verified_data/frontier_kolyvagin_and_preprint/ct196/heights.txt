@@ -1,0 +1,26 @@
+PARI [2, 19, 1]
+PREC 8
+F gram mod 125 [5, 102, 4; 102, 0, 61; 4, 61, 57]
+F det mod 125 18
+E height mod 125 Mat(1)
+marked E gram mod 5 [1, 2, 0; 2, 0, 4; 0, 4, 0]
+det marked E gram mod 5 4
+1058C1 gram mod 125 [68, 12; 12, 26]
+1058C1 sigma control mod 5 [3, 2; 2, 1]
+37a1 recovered MST h5(P) mod 3125 1547 published 1547
+direct height restriction difference mod 5 0
+determinant and rational height [4, 1]
+independent sigma E Mat(1) F [0, 2, 4; 2, 0, 1; 4, 1, 2]
+PREC 12
+F gram mod 125 [5, 102, 4; 102, 0, 61; 4, 61, 57]
+F det mod 125 18
+E height mod 125 Mat(1)
+marked E gram mod 5 [1, 2, 0; 2, 0, 4; 0, 4, 0]
+det marked E gram mod 5 4
+1058C1 gram mod 125 [68, 12; 12, 26]
+1058C1 sigma control mod 5 [3, 2; 2, 1]
+37a1 recovered MST h5(P) mod 3125 1547 published 1547
+direct height restriction difference mod 5 0
+determinant and rational height [4, 1]
+independent sigma E Mat(1) F [0, 2, 4; 2, 0, 1; 4, 1, 2]
+PASS

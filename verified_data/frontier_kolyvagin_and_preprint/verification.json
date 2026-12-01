@@ -1,0 +1,53 @@
+{
+  "baseline_revision": "f9cd67ae1aa5683d20b150660d165251a09efe05",
+  "arithmetic_replays": [
+    {
+      "script": "verified_data/frontier_kolyvagin_and_preprint/verify_tables.py",
+      "arguments": [],
+      "exit_code": 0
+    },
+    {
+      "script": "verified_data/frontier_kolyvagin_and_preprint/ct2834/verify.py",
+      "arguments": [],
+      "exit_code": 0
+    },
+    {
+      "script": "verified_data/selmer_determinant_and_sw49k/quartets/verify.py",
+      "arguments": [],
+      "exit_code": 0
+    },
+    {
+      "script": "verified_data/selmer_determinant_and_sw49k/large_q/verify.py",
+      "arguments": [],
+      "exit_code": 0
+    },
+    {
+      "script": "verified_data/frontier_calibration_and_iwasawa/rank1/verify.py",
+      "arguments": [],
+      "exit_code": 0
+    },
+    {
+      "script": "verified_data/frontier_calibration_and_iwasawa/bridge/verify.py",
+      "arguments": [],
+      "exit_code": 0
+    },
+    {
+      "script": "verified_data/paper_build/verify_evidence.py",
+      "arguments": [
+        "--manuscript",
+        "paper/rank2_bsd_389a1.tex"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "manuscript": "paper/rank2_bsd_389a1.tex",
+  "source_sha256_lf": "33813eead27c25bbb5a3fa5e93921f4052f63563cc004618c8828a964f99b4e3",
+  "pdf_sha256": "594d6abee2f12a853bc6082d2bb390e1e52c0524360af064d714fb99fa51ac06",
+  "pages_rendered_and_visually_reviewed": 22,
+  "queue_protocol": "Repository queue processor accepted the two objects on an isolated copy. The second pass appended zero entries.",
+  "queue_ids": [
+    "codex-crossaudit-claude-389a1-kappa5-mod3-2026-12-01",
+    "codex-389a1-heegner-transfer-marked-ct-squares-and-frontier-preprint-2026-12-01"
+  ],
+  "ledger_sha256_worktree_bytes": "183a7df553214099c1bbc934c30a7b700afb8826769071f19be7866922a9f4a7"
+}

@@ -1,0 +1,6 @@
+R=[-1, -2] translated orbit factor degrees [5, 5]
+division factor degrees: [5, 120]
+quintic for x(Q): x^5 - 100*x^4 + 20929*x^3 + 5538*x^2 + 124208*x + 87969
+field: y^5 - 100*y^4 + 20929*y^3 + 5538*y^2 + 124208*y + 87969; x(Q)=y, y(Q)=-21/668267*y^4 + 2300/668267*y^3 - 493236/668267*y^2 - 860415/668267*y - 1573943/668267
+P=[5]Q+R has the required quintic x(P) and both points are on E
+division factor degrees: [125]

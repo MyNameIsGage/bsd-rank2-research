@@ -44,7 +44,9 @@ specified \(q\) on \(E\). Component-normalized symbols and finite-field
 Kummer pairings also test a leading-unit prediction on six curves, including
 two pre-registered predictions at 7. Length-two Kurihara derivatives
 are nonzero for the first admissible pair at each \(q=17,\ldots,31\).
-We isolate the additional assertions in
+Over \(\Q(\sqrt{-7})\) we compare three one-prime Heegner derivatives.
+Independent cyclotomic computations determine the Cassels--Tate
+squares on two marked visible 5-Selmer bases. We isolate the additional assertions in
 varying \(q\) that would be needed to control the prime support of \(\Sha\).
 \end{abstract}
 
@@ -89,7 +91,7 @@ normalization. Section~\ref{sec:wall} explains why neither a bounded
 regulator census nor a positive density in the variable \(r\) answers
 the question in the variable \(q\). Appendix~\ref{sec:obstructions} records what level raising and paired derivatives establish about this problem.
 
-\section{The cyclotomic certificate at \(p=16\,231\)}\label{sec:cyclo}
+\section{The cyclotomic certificate at \texorpdfstring{\(p=16\,231\)}{p = 16,231}}\label{sec:cyclo}
 
 Let \(E\) be the minimal model \(y^2+y=x^3+x^2-2x\). Write
 \(P=(0,0)\), \(Q=(1,0)\) for its Mordell--Weil basis.
@@ -190,10 +192,11 @@ The independently calculated height digit below also agrees with
 \cite[Rem.~12.4]{SW}. This resolves the good ordinary exception left
 in \cite[Thm.~12.3]{SW}.
 
-\paragraph{The first five primes beyond the published range.}
+\paragraph{Ordinary certificates through \(49\,003\).}
 \cite[Thm.~12.3]{SW} covers the good ordinary primes \(p<48\,859\).
-The next five primes, \(48\,859\), \(48\,869\), \(48\,871\), \(48\,883\) and
-\(48\,889\), are all good ordinary and nonanomalous:
+The table lists every prime from the endpoint \(48\,859\) through
+\(49\,003\), inclusive. All twelve are good ordinary and nonanomalous.
+In particular, \(48\,893=13\cdot3761\) is composite.
 \begin{center}
 \begin{tabular}{rrrrrr}\toprule
 \(q\)&\(a_q\)&\(c_2\)&\(R_\gamma\)&\((1-\alpha^{-1})^2\)&\(c_2/((1-\alpha^{-1})^2R_\gamma)\)\\\midrule
@@ -201,10 +204,17 @@ The next five primes, \(48\,859\), \(48\,869\), \(48\,871\), \(48\,883\) and
 48\,869&\(-400\)&7270&17402&35300&1\\
 48\,871&203&2073&33029&19117&1\\
 48\,883&\(-178\)&8140&15261&47929&1\\
-48\,889&\(-237\)&11365&46193&17495&1\\\bottomrule
+48\,889&\(-237\)&11365&46193&17495&1\\
+48\,907&\(-226\)&9368&42779&26112&1\\
+48\,947&\(-135\)&38129&4303&34464&1\\
+48\,953&90&32182&9882&3887&1\\
+48\,973&119&11833&16561&11569&1\\
+48\,989&322&30518&15729&45839&1\\
+48\,991&\(-226\)&37080&16911&24250&1\\
+49\,003&\(-207\)&5142&35971&40858&1\\\bottomrule
 \end{tabular}
 \end{center}
-All entries are taken modulo \(q\). How each entry was obtained:
+All entries after the trace are residues modulo \(q\).
 \begin{itemize}\raggedright
 \item \emph{The two methods for \(c_2\).} The first sums the full-period
 measure over all \(q(q-1)\) unit discs modulo \(q^2\). The second uses
@@ -214,20 +224,24 @@ This reduces \(c_2\bmod q\) to
 \(\tfrac12\alpha^{-2}\sum_{b\in(\mathbb Z/q^2)^\times}\binom{\ell(b)}{2}s(b/q^2)\).
 That reduction reproduces the residues of Table~\ref{tab:units} at
 \(5,7,11,13\) and gives \(0\) at \(16\,231\).
-\item \emph{Coverage.} Both methods give \(c_2\) at the last four primes.
-At \(48\,859\) only the second method has been run.
+\item \emph{Coverage.} Both methods give \(c_2\) at all twelve primes. At \(48\,859\)
+the full sum covers \(2\,387\,153\,022\) disks. Each of the 24,429
+paired parents satisfies its Hecke identity; 30 cusps were checked
+directly against PARI.
 \item \emph{The regulator.} PARI's \texttt{ellpadicregulator}, at two
 precisions, and the Cartier and \(\sigma\)-function census of
-Section~\ref{sec:census} give the same \(R_\gamma\bmod q^2\) at all five
-primes.
+Section~\ref{sec:census} give the same \(R_\gamma\bmod q^2\) at the first five primes. For each of the last seven primes an
+independent GP run matched the regulator at two precisions and
+two fresh reduction rows certified saturation.
 \item \emph{Residual image.} An irreducible Frobenius exists at each prime:
 at 2 for \(48\,859\), \(48\,871\) and \(48\,883\); at 3 for \(48\,869\); at 19
-for \(48\,889\). With the \(I_1\) transvection at 389, this gives
-surjectivity.
+for \(48\,889\). Each of the last seven records also supplies a
+Frobenius with irreducible characteristic polynomial modulo \(q\).
+Together with the \(I_1\) transvection at 389 this gives surjectivity.
 \end{itemize}
 The torsion and Tamagawa product are trivial. So \eqref{eq:swbound},
 with all three valuations zero, gives
-\(\Sha(E/\mathbb Q)[q^\infty]=0\) at all five primes.
+\(\Sha(E/\mathbb Q)[q^\infty]=0\) at all twelve primes.
 
 At the distinct split multiplicative prime 389, the exceptional zero
 gives the extra factor \(T\) in the integral divisibility. The
@@ -585,12 +599,13 @@ the convention of Table~\ref{tab:kur}, are
 \item \emph{Rank of the localization.} At \(641\,173\) the four classes
 \(P,Q,A_1,A_2\) of \(\Sel_3\) localize to an invertible matrix over
 \(\F_3\). At the other three quartets the matrix has rank three.
-\item \emph{A weighted determinant.} In all 162 quartets of the first
-computation the digit equals \(\prod b_\ell\cdot(\det U_n)^2\), as for the
-length-two formula. Those quartets have conductor at most
-\(2\cdot10^7\) and are built from twelve eligible primes. In 82 the
-localization has full rank, and the digit is nonzero; in the other 80
-it is deficient, and the digit is zero.
+\item \emph{All four-element subsets of twelve primes.} Take
+\(13,19,31,37,43,103,109,157,163,271,307,313\).
+For each of the \(\binom{12}{4}=495\) supports \(I\), the directly
+summed digit equals \(\prod_{\ell\in I} b_\ell(\det U_I)^2\).
+The 281 rank-four matrices give 139 ones and 142 twos.
+The 209 rank-three and five rank-two matrices all give zero.
+The earlier conductor cutoff \(2\cdot10^7\) selected 162 of these cases.
 \end{itemize}
 A second summation code recomputed the four quartets above and 16 more,
 sampled with a fixed seed. All 20 signed integers agree.
@@ -602,7 +617,17 @@ conductor at most 43. The local rows of \(P,Q\) and the Tate weights were
 recomputed independently; the rows of the two Sha classes come from the
 3-descent.
 
-The claim that the minimal length is exactly four rests on Kurihara's
+For general eligible quartets on this curve the prescribed-support
+argument uses the four-dimensional full Selmer group. Under the
+residual reciprocity and connected-core-graph hypotheses, transport
+along a core path compares any two full-rank supports. Poitou--Tate
+duality gives complementary minors in the relaxed group, so the ratio
+of the two digits is the ratio of the two Tate-weighted squared
+determinants. Rank deficiency gives a strict class and zero digit.
+The unit at \(13\cdot31\cdot37\cdot43\) fixes the common factor at 1.
+The extension from the finite census to arbitrary eligible supports
+uses the characteristic-three comparison detailed in the companion
+proof. The claim that the minimal length is exactly four rests on Kurihara's
 injectivity theorem and a signed \(\mu\)-invariant computation at
 conductor 27. That theoretical input has not been independently audited.
 
@@ -861,6 +886,225 @@ dependent control.}\label{tab:blind}
 \bottomrule\end{tabular}
 \end{table}
 
+\section{One-prime Heegner derivatives over \texorpdfstring{\(\Q(\sqrt{-7})\)}{Q(sqrt(-7))}}
+\label{sec:heegner}
+Let \(K=\Q(\sqrt{-7})\), \(E=389\mathrm a1\), and let \(q\) be 3 or 5.
+The class number of \(K\) is one and 389 splits. Write \(K[\ell]\)
+for the ring class field and \(y_\ell\) for the image of the CM point
+under the optimal parametrization. For an inert good prime
+\(\ell\nmid qN\) with \(q\mid(\ell+1,a_\ell)\), choose a generator
+\(\sigma\) of \(\Gal(K[\ell]/K)\). The derivative
+\(\sum_{i=0}^{\ell}i\sigma^iy_\ell\) gives, by Kummer and descent, the
+class \(\kappa_\ell\in H^1(K,E[q])\).
+The base Heegner class vanishes: \(E(K)\) has rank three and the
+base trace has height zero by Gross--Zagier (rank two on \(E/\Q\));
+its torsion image in the odd-primary Kummer group is zero.
+The rational basis is \(P,Q\) as in Section~\ref{sec:cyclo}.
+The twist point \(U=(16,22)\) generates the saturated rank-one
+lattice at 3 and 5 on the model \([0,-7,7,-98,-98]\).
+
+\begin{center}
+\begin{tabular}{rrrcll}\toprule
+\(q\)&\(\ell\)&\(a_\ell\)&rational kernel in \((P,Q)\)&
+order of \(\bar U\)&\(\kappa_\ell\)\\\midrule
+3&5&\(-3\)&\(\langle(0,1)\rangle\)&3 in group of order 3&nonzero\\
+3&17&\(-6\)&\(\langle(1,1)\rangle\)&2 in group of order 12&zero\\
+5&19&5&\(\langle(1,-1)\rangle\)&25 in group of order 25&nonzero\\
+\bottomrule\end{tabular}
+\end{center}
+
+At conductor 5 we started from the sextic point in \cite[\S2.3]{JLS}.
+Exact arithmetic in its compositum with \(K\) gives trace zero.
+Replacing each derivative weight by its centred residue modulo 3
+gives \(D'\) with the same Kummer class. The primitive polynomial
+of \(x(D')\) has coefficients in descending order
+\[
+(97260426905281600,\;-166148568145218000,\;
+27955500125903640,\;-22661011203303609).
+\]
+Factoring the tripling equation in the full degree-twelve field and
+checking ordinates gives \(D'\notin3E(K[5])\) and \(D'+2Q\in3E(K[5])\)
+for the generator used here. This verifies the field arithmetic
+starting from the reported CM coordinates. An independent
+characteristic-\(\ell\) computation identifies the actual nonzero
+class at conductor 5 and the zero class at 17
+\cite[Rem.~2.2, Tables 8.2--8.3]{SteinK}. There is also a local explanation for vanishing at 17. Pair
+\(\kappa_{5\cdot17}\) with \(\delta U\). Its local invariant at 17 is
+zero since \(\bar U\) is a triple there. At 5, \(\bar U\) is nonzero
+in the finite minus line, so reciprocity and perfectness force the
+transverse localization to vanish. The edge relation then kills
+\(\operatorname{loc}_5\kappa_{17}\); the own-prime localization at
+17 is zero since \(\kappa_1=0\). These two localizations are jointly
+injective on the rational 3-Selmer plane, as their kernels in the
+table are distinct. Here the rational Selmer identification follows
+from \cite[Prop.~5.8, Thm.~5.11]{SteinK} and the independent
+conductor-five witness. The corresponding cubic for a division point of the reconstructed conductor-17 derivative is
+\(64x^3-336x^2+792x-513\). Reductions that all admit division would
+by themselves leave global divisibility undecided.
+
+\paragraph{A nonvanishing criterion with a reference localization.}
+Let \(a,b\) be distinct Kolyvagin primes of residual exponent one
+for the classical Heegner system at an odd \(q\).
+Suppose that the finite localization of \(\kappa_a\) at \(b\) is
+nonzero. Suppose also that a classical global Kummer class \(u\)
+in the same conjugation eigenspace as \(\kappa_{ab}\) has nonzero
+finite localization at \(b\). Then \(\kappa_b\ne0\).
+Indeed the finite--singular relation
+\cite[Prop.~1.7.4]{Howard} carries the first localization to a
+nonzero transverse localization of \(\kappa_{ab}\) at \(b\).
+In the fixed eigenspace the finite and transverse lines are in perfect
+local Tate duality. Thus the local invariant of \(\kappa_{ab}\cup u\)
+is nonzero at \(b\). At all places other than \(a,b\) both classes
+satisfy the self-annihilating finite condition. Global reciprocity
+forces a nonzero invariant at \(a\). Applying the edge relation there
+gives \(\operatorname{loc}_a\kappa_b\ne0\).
+This sufficient criterion uses a measured reference at the same \(q\)
+and requires no finiteness assertion about \(\Sha\).
+
+For \(q=5\), take \(a=419,b=19,u=\delta U\).
+Stein's nonzero entry is the reduction of the \emph{conductor-419}
+class at 19 \cite[Table 8.2]{SteinK}. The prime of \(K\) over 19
+splits completely in \(K[419]/K\) since its ideal has the rational
+generator 19. Thus this entry measures precisely the finite
+localization in the criterion. Both primes have
+\(v_5(\ell+1)=v_5(a_\ell)=1\), and
+\([5]\bar U=(5,11)\ne O\) at 19. This proves nonvanishing at conductor
+19. Independently, two CM evaluations reconstruct the same quintic for
+the centred derivative. At 809, one reduction is \((108,95)\);
+multiplication by \(800/5\) gives \((126,472)\ne O\).
+All ten choices above the five roots fail 5-division. An exact
+quintic-field calculation realizes one point of the reconstructed orbit
+as \(5S+(P-Q)\). Thus its marked class is \(\pm(P-Q)\) in the chosen
+orbit; the finite--singular proof establishes nonvanishing of the
+actual class independently of complex recognition. At 349 the twist
+point is locally divisible by 5 whereas it survives at 419. The
+argument used at 17 now gives zero at conductor 349: the rational
+kernel lines at \(349,419\) are \(\langle(1,2)\rangle\) and
+\(\langle(1,1)\rangle\).
+
+The corank consequence uses \cite[Thm.~3.4, arXiv version]{JLS}.
+A nonzero one-prime class gives first nonzero order at most one.
+Order zero would give corank at most one, contrary to the three
+independent rational and twist points. At order one the two
+eigenspaces have coranks 2 and 1. Kummer exactness then gives
+finiteness of \(\Sha(E/K)[q^\infty]\) at the indicated \(q\).
+Obtaining reference localizations for varying \(q\) is a separate
+problem.
+
+\section{Two marked Cassels--Tate squares at five}\label{sec:ct}
+Write \(A\) for each target and \(F\) for its visible partner.
+Fisher's 5-congruence \cite{Fisher} \(\phi:F[5]\to A[5]\) has nonsquare Weil
+multiplier; we take \(d=2\). Set \(V_i=\phi_*\delta(P_i)\).
+On \(2834\mathrm d1\) take \(F=2834\mathrm c1\) and
+\(P_1=(-10,109),P_2=(-28,45)\). On \(196794\mathrm{cd}1\) take
+\(F=196794\mathrm{bj}1\) and \(P_1=(2,26),P_2=(-1,5),P_3=(29,161)\).
+Choose the sign so that \(\delta R=2V_1+V_2+V_3\) for
+\(R=(-14967,7490)\) on \(A\). The latter relation follows by eliminating
+all but the two opposite coordinate vectors using localization at
+\(11,31,131,181,241\). In each case the images of \(V_1,V_2\)
+form an ordered basis of \(\Sha[5^\infty]\simeq(\Z/5)^2\).
+Define \(t\in\F_5\) by
+\(\langle\bar V_1,\bar V_2\rangle_{\rm CT}=t/5\bmod\Z\).
+With positive logarithms and the full real period the tame calibration
+predicts \(t^2=1,4\), respectively. We compute these squares using
+only cyclotomic coefficients and height pairings.
+
+Put \(r=\operatorname{rank} A(\Q)\), \(k=r+2\), and take
+\(T=\gamma-1\) in the Iwasawa algebra, with
+\(\chi_{\rm cyc}(\gamma)=6\). Let \(H\) be the residual cyclotomic
+Bockstein pairing in the basis consisting of the free generator, if
+present, followed by \(V_1,V_2\). Denote its restriction to the free
+lattice by \(H_{\rm MW}\), with empty determinant 1. In these examples
+\[
+       t^2=\frac{c_r/25}{c_k}\,
+                  \frac{\det H}{\det H_{\rm MW}}\pmod5,
+       \qquad c_j=[T^j]L_5(A,T).
+\]
+To see the cancellation, take the minimal self-dual organizing matrix
+\(M(T)\) of \cite[Thm.~7.7, Prop.~7.12]{MRorg} over \(\Z_5[[T]]\).
+Use lifts of the marked basis, with the free part in \(\ker M(0)\).
+The constant matrix on the two remaining coordinates is \(5B\),
+where \(B\bmod5\) is alternating. The vertical connecting map sends
+a residual representative \(x\) to \(M(0)x/5\). Evaluation of the
+linking form on these images gives the Cassels--Tate numerator
+\(\pm x^{\mathrm t}By\bmod5\), by self-duality. Hence
+\(\det\bar B=t^2\). At \(T^r\) the determinant is
+\(25\det B\) times the determinant of the free first derivative.
+Modulo 5 the entire matrix starts with \(TH\), giving
+\([T^k]\det M\bmod5=\det H\).
+Kato's integral divisibility writes \(L_5=g(T)\det M\);
+the matching valuations at \(T^r\) give \(g(0)\in\Z_5^\times\).
+Both leading coefficients therefore acquire the same unit modulo 5.
+The common sign convention for heights disappears in the ratio since
+\(k-r=2\).
+
+For the height calculation, reduce the cyclotomic Selmer complex over
+\(\F_5[T]/T^2\). The first-order twist is functorial in \(A[5]\);
+the ordinary line at 5 is distinguished by inertia and the
+unramified quotient has no invariants. Away from 5 the unramified
+local complexes commute with reduction in these examples: the
+multiplicative indices are prime to 5, and the additive inertia
+conditions at 3 and 29 in conductor \(196794\) have no residual
+invariants. Thus \(\phi\) identifies the local complexes and connecting
+maps, while Weil duality scales the resulting pairing by \(d\)
+\cite[\S\S10--11]{Nek}. On the partner all the classes come from
+rational points. Its ordinary heights divided by \(\log_5(6)\)
+therefore give the whole residual form by transport. Independent
+formal-group evaluation of the diagonal uses the bilinear height
+\(2\log_5(d_P/\sigma(P))/\log_5(6)\) on common multiples in the
+kernel of reduction, with \(d_P\) the denominator of the point.
+Polarization recovers the off-diagonal entries \cite{MST}. The
+companion receipts compare the divisor-height conventions and a
+published \(37\mathrm a1\) control. An auxiliary comparison on
+\(1058\mathrm c1\) does not reproduce the matrix in the printed basis
+of \cite[Ex.~9.1.3]{MRorg}; neither square below uses that matrix.
+\[
+\begin{array}{c|rrrrr}
+ A&c_r/25&c_k&\det H&\det H_{\rm MW}&t^2\\\hline
+ 2834\mathrm d1&4&4&1&1&1\\
+ 196794\mathrm{cd}1&1&1&4&1&4
+\end{array}
+\]
+For the first partner the height matrix modulo 5 is
+\(\left(\begin{smallmatrix}1&4\\4&0\end{smallmatrix}\right)\).
+For the second target the transported matrix in the marked basis is
+\(\left(\begin{smallmatrix}1&2&0\\2&0&4\\0&4&0\end{smallmatrix}\right)\).
+These are independent tests of the predicted squares at exponent five.
+They determine the pairing numerator up to sign on each ordered basis.
+The general graded BSD-unit formula and a uniform comparison with
+tame derivatives remain open.
+
+For context, write \(\kappa_{\rm tame}(A;B)\) for a full-period
+Kurihara digit divided by its Tate-weighted squared localization
+determinant on a marked basis \(B\). In the conventions above the
+conjectural product of this scalar with the determinants of the
+Cassels--Tate forms on the successive exponent layers is
+\((-1)^k\#\Sha_{5'}\prod c_\ell/\#A(\Q)_{\rm tors}^2\bmod5\).
+This BSD interpretation presupposes finite total \(\Sha\).
+The two present calculations use only finiteness of the indicated
+primary group and the recorded visible markings. At exponent 25, for
+example on \(423801.\mathrm{ci}1\) with 5-primary group
+\((\Z/25)^2\), the restriction of CT to \(\Sha[5]\) vanishes:
+both inputs are multiples of five. The exponent layer matters.
+
+\paragraph{A rank-two cyclotomic comparison.}
+At \(q=5,7,11,13,17,19,23,29,31,37,41\) on \(389\mathrm a1\) the
+full-period tame scalar is 1. Independently,
+\(c_2/(\epsilon R_\gamma)\equiv1\bmod q^2\) at all eleven primes.
+The two-place specialization in the companion proof uses the integral
+determinant inclusion \cite{BB}, the cyclotomic generalized Rubin
+formula \cite{BKSK}, and trivial fixed-primary Sha. In particular one
+must divide before reducing. At 16231 the fourth coefficient is
+\(12954\bmod16231\), with all lower coefficients zero modulo 16231.
+On \(433\mathrm a1\) at 13 the quadratic and quartic coefficients are
+\(39\bmod169\) and \(12\bmod13\), and the tame digit at
+\(2081\cdot3433\) is 3. In both examples the matched leading
+valuations make the Kato quotient a unit, and the algebraic and
+analytic cyclotomic \(\lambda\)-invariants both equal 4.
+On \(1141\mathrm a1\) at 5, lifting the two transverse supports
+\(3701\cdot5501\) and \(7151\cdot7451\) gives scalar \(5\bmod25\)
+at each, agreeing with the divided cyclotomic value \(5\bmod125\).
+
 \section{What the formalization proves}\label{sec:lean}
 The file \arch{RankTwoBSD/Audit.lean} checks two logically independent
 mathematical implications. The witness theorem accepts a descended class,
@@ -995,11 +1239,23 @@ All 28 pairs among the first eight admissible primes at each of these
 \(q\) give 140 residues, 10 of them zero. In all 140, the residue
 vanishes exactly when the images of \(P,Q\) in
 \(E(\F_{\ell_1})/q\oplus E(\F_{\ell_2})/q\) are proportional. This
-observation is not proved, and its derivation presupposes
-\(\Sel_q=\langle P,Q\rangle\). It cannot by itself yield the cofinite
-assertion below. It also fails when \(q\) divides the Tamagawa product:
+observation has a calibrated explanation on prescribed supports
+under the core-graph and reciprocity hypotheses. Its application to
+these two columns requires \(\Sel_q=\langle P,Q\rangle\).
+A new coefficient prime requires its own calibration. The cofinite
+assertion below remains open. The unrestricted converse fails at a
+Tamagawa divisor. For example,
 on \(1141\mathrm a1\) at \(q=5\) (\(c_7=5\)), all 21 tested pairs vanish,
-including 17 with distinct slopes. That curve lies outside the
+including 17 with distinct slopes. At \(71,311\) the independent
+full-period CRT sum with primitive roots \(7,17\) is \(1955\equiv0\).
+On the generators \((9,20),(23,97)\), the two kernels are generated
+by \((0,1)\) and \((1,3)\) modulo 5. They intersect trivially.
+At 5 the cyclotomic and regulator digits are \(2875,2050\bmod3125\),
+of valuations 3 and 2. With \(v_5(c_7)=1\), the ordinary bound gives
+\(v_5(\#\Sha[5^\infty])\le 3-2-1=0\).
+These generators thus exhaust the classical Selmer group. Full
+localization rank alone can coexist with a zero digit.
+That curve lies outside the
 hypotheses of the following formula, which excludes \(q\mid\prod c_\ell\).
 
 On \(389\mathrm a1\) the residues fit a weighted determinant. Choose a
@@ -1019,6 +1275,32 @@ It would give finite prime support. Finiteness of the primary groups
 at the finitely many exceptions would still be needed for finiteness
 of \(\Sha(E/\Q)\). It would also leave the oriented scalar in
 \eqref{eq:wall} to determine.
+
+\paragraph{A length-three unit with nontrivial primary Sha.}
+Let \(A=196794\mathrm{cd}1\), of rank one, and \(q=5\).
+The first eligible primes are \(11,31,131\), of group orders
+\(10,35,120\); take primitive roots \(2,3,2\).
+The full-period signed sum at \(11\cdot31\cdot131=44671\) is
+\(44452\equiv2\), or \(4\) in connected periods.
+Fricke-split Fourier integration encloses each paired symbol in an
+interval containing a single point of \(\frac1{81}\Z\). The bound on
+the period denominator comes from the optimal Manin constant and the
+modular degree. The singletons give \(265,145,380\); the pairs give
+\(6545,1205,-33495\).
+For minimality, the rational generator and the two independent visible
+quotient classes give three independent classes in \(\Sel_5(A)\).
+At an eligible support with a residual unit, localization is injective
+into one finite line per prime (ordinary residual reciprocity and the
+core-vertex criterion; see \cite{Kim}). Hence every unit has at least
+three factors. The triple realizes \(k_{\min}=3\).
+The residual image is full (an irreducible Frobenius at 7 and an
+\(I_2\) transvection at 13), \(a_5=2\), and \(c(A)=4\).
+The linear coefficient is \(25\bmod125\), whereas \(R_\gamma\equiv
+1126\bmod3125\) is a unit. The ordinary upper bound and the two
+independent quotient classes give
+\(\Sha(A/\Q)[5^\infty]\simeq(\Z/5)^2\).
+This agrees with the example in \cite[\S8(4)]{Kim}; the middle
+auxiliary prime in the reconstruction is 31.
 
 \paragraph{What the bounded tests can detect.}
 Across complete intervals at twelve coefficient primes \(5\) through
@@ -1144,9 +1426,16 @@ comparison and the witnesses at 139 and 149 are in
 \arch{claude-kurihara-length2-q17-31-and-tame-witness-q139-149-2026-12-01},
 which postdates the pinned revision. The Tamagawa and Sha controls
 and the manuscript audit are in \arch{verified_data/preprint_claude_audit/}.
-The certificates at \(48\,859\) and \(48\,869\) and the determinant check
+The initial certificates at \(48\,859\) and \(48\,869\) and the determinant check
 are in \arch{verified_data/kurihara_length2_codex_audit/large_q/} and
 \arch{verified_data/determinant_and_sw_claude_audit/}.
+\item The complete quartet table, the large-prime rows and their
+hypothesis checks are in \arch{verified_data/selmer_determinant_and_sw49k/}.
+The rank-one Fourier enclosures, visible bases and cyclotomic measures
+are in \arch{verified_data/frontier_calibration_and_iwasawa/}.
+See \arch{verified_data/frontier_kolyvagin_and_preprint/} for the
+independent field arithmetic, the CRT sum, the full-disk replay
+at \(48\,859\) and the marked pairings.
 \item For the formal proof, use the pinned Lake package under
 \arch{RankTwoBSD/} and the verifier in
 \arch{verified_data/lean_witness_audit/}. For the manuscript build,
@@ -1161,11 +1450,15 @@ text have received internal cross-audits. This includes the rows
 the weighted determinant. The following additions await an independent
 cross-audit:
 \begin{itemize}\raggedright
-\item the certificate at \(48\,859\) (one \(c_2\) computation);
 \item the minimal-length argument for \(53295337.\mathrm a1\) (Kurihara's injectivity theorem and the signed \(\mu\) input);
 \item the theoretical derivation of the weighted-determinant formula;
-\item the \(1141\mathrm a1\) control.
+\item the general core-graph specialization, the new conductor-19
+transfer and the marked Cassels--Tate square calculations.
 \end{itemize}
+The \(1141\mathrm a1\) integer, the boundary certificate at \(48\,859\),
+and the seven primes from \(48\,907\) through \(49\,003\) have
+independent arithmetic checks.
+
 No external referee report is assumed.
 
 \begin{thebibliography}{99}
@@ -1190,6 +1483,29 @@ Res. Not. (2025). \href{https://doi.org/10.1093/imrn/rnaf012}{doi:10.1093/imrn/r
 \bibitem{CS} F. Castella and T. Sano, \emph{On refined nonvanishing
 conjectures by Kurihara and Kolyvagin}, preprint (2026).
 \href{https://arxiv.org/abs/2601.14504v1}{arXiv:2601.14504v1}.
+\bibitem{Fisher} T. Fisher, \emph{Invariant theory for the elliptic
+normal quintic, I. Twists of \(X(5)\)}, and accompanying
+\href{https://www.dpmms.cam.ac.uk/~taf1000/g1data/order5.html}{tables
+of visible elements of order 5}.
+\href{https://www.dpmms.cam.ac.uk/~taf1000/papers/invenqI.pdf}{Example 6.7}.
+\bibitem{JLS} D. Jetchev, K. Lauter and W. Stein, \emph{Explicit
+Heegner points: Kolyvagin's conjecture and non-trivial elements in the
+Shafarevich--Tate group}, J. Number Theory 129 (2009), 284--302.
+\href{https://doi.org/10.1016/j.jnt.2008.05.007}{Publisher's version}.
+Numbering for the corank theorem follows
+\href{https://arxiv.org/abs/0707.0032}{arXiv:0707.0032v1}.
+\bibitem{SteinK} W. Stein, \emph{Kolyvagin's conjecture for specific
+higher rank elliptic curves}, manuscript, 2011.
+\href{https://www.wstein.org/papers/kolyconj2/kolyconj.pdf}{Tables 8.2--8.3}.
+\bibitem{Howard} B. Howard, \emph{The Heegner point Kolyvagin system},
+Compos. Math. 140 (2004), 1439--1472.
+\href{https://doi.org/10.1112/S0010437X04000569}{Publisher's version}.
+\bibitem{MRorg} B. Mazur and K. Rubin, \emph{Organizing the arithmetic
+of elliptic curves}, Adv. Math. 198 (2005), 504--546.
+\href{https://www.math.uci.edu/~krubin/preprints/organization.pdf}{Author's copy}.
+\bibitem{Nek} J. Nekov\'a\v r, \emph{Selmer complexes},
+Ast\'erisque 310 (2006).
+\href{https://www.numdam.org/item/AST_2006__310__R1_0/}{Publisher's version}.
 \bibitem{Kato} K. Kato, \emph{\(p\)-adic Hodge theory and values of zeta
 functions of modular forms}, Ast\'erisque \textbf{295} (2004), 117--290.
 \href{https://www.numdam.org/item/AST_2004__295__117_0/}{Publisher's text}.

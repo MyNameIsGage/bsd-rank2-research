@@ -1,0 +1,169 @@
+{
+  "id": "codex-389a1-heegner-transfer-marked-ct-squares-and-frontier-preprint-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "report": "synthesis/frontier_kolyvagin_and_preprint.md",
+  "verification_directory": "verified_data/frontier_kolyvagin_and_preprint/",
+  "sha_assumption": false,
+  "task": "Derived Heegner class transfer, independent marked Cassels-Tate squares, bounded certificate audits and manuscript revision",
+  "derived_classes": {
+    "curve": "389a1",
+    "D": -7,
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rows": [
+      {
+        "q": 3,
+        "ell": 5,
+        "line": [
+          0,
+          1
+        ]
+      },
+      {
+        "q": 3,
+        "ell": 17,
+        "zero": true
+      },
+      {
+        "q": 5,
+        "ell": 19,
+        "line": [
+          1,
+          -1
+        ]
+      },
+      {
+        "q": 5,
+        "ell": 349,
+        "zero": true
+      }
+    ],
+    "exact_reference_at_5": "Stein Table 8.2, conductor 419 read out at 19; finite-singular reciprocity and the twist Kummer point prove nonvanishing at conductor 19.",
+    "independent_CM_19": {
+      "precisions": [
+        370,
+        530
+      ],
+      "witness_r": 809,
+      "group_order": 800,
+      "reduced_point": [
+        108,
+        95
+      ],
+      "multiple_160": [
+        126,
+        472
+      ],
+      "detected_primes": 6,
+      "primes_checked": 8,
+      "exact_translate": "5S+P-Q realizes the numerically reconstructed quintic orbit"
+    },
+    "fixed_prime_finiteness": "3- and 5-primary Sha over K finite, without a total-Sha hypothesis"
+  },
+  "marked_CT": {
+    "q": 5,
+    "sign": "determined up to sign; t/5 in Q/Z",
+    "method": "ordinary cyclotomic coefficients from the same series and transported residual height; classical CT linking via Mazur-Rubin/Nekovar; independent of tame calibration",
+    "columns": [
+      "c_r_over_25",
+      "c_k",
+      "det_H",
+      "det_H_MW",
+      "t_squared"
+    ],
+    "rows": {
+      "2834d1": [
+        4,
+        4,
+        1,
+        1,
+        1
+      ],
+      "196794cd1": [
+        1,
+        1,
+        4,
+        1,
+        4
+      ]
+    },
+    "unresolved_control": "Historical basis and scalar for Mazur-Rubin 1058C1 height example; excluded from deduction"
+  },
+  "tamagawa_1141a1": {
+    "q": 5,
+    "auxiliary": [
+      71,
+      311
+    ],
+    "positive_log_generators": [
+      7,
+      17
+    ],
+    "full_period_integer": 1955,
+    "residue": 0,
+    "local_kernels": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "c2_mod_3125": 2875,
+    "R_gamma_mod_3125": 2050,
+    "c7": 5,
+    "sha_5_primary_order": 1
+  },
+  "ordinary_48859": {
+    "c2": 48157,
+    "unit_disks": 2387153022,
+    "paired_hecke_identities": 24429
+  },
+  "preprint": {
+    "tex": "paper/rank2_bsd_389a1.tex",
+    "pdf": "paper/rank2_bsd_389a1.pdf",
+    "engine": "Tectonic",
+    "pages": 22,
+    "prime_range": [
+      48869,
+      49003
+    ],
+    "inclusive_primes": [
+      48869,
+      48871,
+      48883,
+      48889,
+      48907,
+      48947,
+      48953,
+      48973,
+      48989,
+      48991,
+      49003
+    ],
+    "composite": [
+      48893,
+      13,
+      3761
+    ],
+    "quartets": 495,
+    "rank_four_units": 281,
+    "rank_three_zeros": 209,
+    "rank_two_zeros": 5,
+    "rank_one_minimum": 3,
+    "rank_one_signed_integer": 44452
+  },
+  "status": "Arithmetic verified. The field-transfer and pairing deductions and frontier manuscript revision are ready for independent cross-audit.",
+  "scope": "No varying-prime reference, proof of cofinite length-two nonvanishing, uniform oriented singleton unit, or general graded BSD-unit identity."
+}

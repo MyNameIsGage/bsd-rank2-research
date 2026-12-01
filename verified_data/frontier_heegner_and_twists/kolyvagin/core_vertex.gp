@@ -9,7 +9,9 @@ E = ellinit([0,1,1,-2,0]); G = [[0,0],[1,0]];
 corev(D, p, ells) =
 {
   my(ED = ellinit(elltwist(E, D)), r = ellrank(ED), gD);
-  gD = r[3]; print("E^D (D=", D, "): ", ED[1..5], "  N=", ellglobalred(ED)[1], "  ellrank -> ", r[1..2], "  gens ", gD);
+  gD = r[4]; if (r[1] != 1 || r[2] != 1, error("expected rank bounds [1, 1]"));
+  if (!#gD, gD = [ellheegner(ED)]; if (gD[1]==[0] || !ellisoncurve(ED,gD[1]), error("rank-one point search failed")));
+  print("E^D (D=", D, "): ", ED[1..5], "  N=", ellglobalred(ED)[1], "  ellrank -> ", r[1..2], "  gens ", gD);
   gD = ellsaturation(ED, gD, 100); print("  saturated gens: ", gD, "  heights ", [ellheight(ED, g) | g <- gD]);
   foreach(ells, l, my(El = ellinit(E, l), EDl = ellinit(ED, l));
     my(tp = !(in_pE(El, G[1], p) && in_pE(El, G[2], p)), tm = !in_pE(EDl, gD[1], p));

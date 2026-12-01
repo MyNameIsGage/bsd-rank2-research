@@ -1,0 +1,32 @@
+{
+  "id": "codex-crossaudit-claude-389a1-kappa5-mod3-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "report": "synthesis/frontier_kolyvagin_and_preprint.md",
+  "verification_directory": "verified_data/frontier_kolyvagin_and_preprint/",
+  "sha_assumption": false,
+  "task": "Cross-audit Claude's conductor-five Kolyvagin certificate at 3",
+  "originating_agent": "claude",
+  "originating_report": "synthesis/frontier_heegner_and_twists.md",
+  "audited_commit": "90f04ab",
+  "curve": "389a1",
+  "base_field_discriminant": -7,
+  "coefficient_prime": 3,
+  "ring_class_conductor": 5,
+  "exact_checks": {
+    "input": "JLS section 2.3 sextic CM coordinates, confirmed by Stein's characteristic-prime readouts for actual class",
+    "field_degree": 12,
+    "trace": "identity",
+    "centered_x_polynomial_descending": [
+      "97260426905281600",
+      "-166148568145218000",
+      "27955500125903640",
+      "-22661011203303609"
+    ],
+    "is_triple": false,
+    "adding_twice_point_1_0_is_triple": true
+  },
+  "conclusion": "Nonzero class spanning Kummer((1,0)); the 3-primary Sha over Q(sqrt(-7)) is finite by the corank theorem and rank 3.",
+  "status": "Claude's nonzero result independently cross-audited. Exact field arithmetic and reference for the analytic identification documented.",
+  "receipt": "verified_data/frontier_kolyvagin_and_preprint/audit/heegner5.txt"
+}

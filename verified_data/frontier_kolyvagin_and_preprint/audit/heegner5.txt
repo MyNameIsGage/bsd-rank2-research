@@ -1,0 +1,4 @@
+class field y^12 - 3*y^11 + 4*y^10 - 3*y^7 - y^6 + 3*y^5 + 4*y^2 + 3*y + 1; generator order 6; exact trace [0]
+primitive x polynomial 97260426905281600*x^3 - 166148568145218000*x^2 + 27955500125903640*x - 22661011203303609
+3-divisible P: 0; P+(1,0), P+2(1,0): [0, 1]
+PASS

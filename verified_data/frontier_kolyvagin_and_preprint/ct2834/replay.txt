@@ -1,0 +1,2 @@
+Exact sigma control: Gram [1,4;4,0], det=4 mod 5
+CT numerator squared = 1 mod 5 (ratio from ordinary coefficients)
