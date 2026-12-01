@@ -1,0 +1,222 @@
+{
+  "pdf_sha256": "541dab536f99cc73b3808b4d44a21f12df03541e9582b2d6706ab9a907a3970d",
+  "pages": 15,
+  "render_dpi": 75,
+  "paper_points": [
+    612,
+    792
+  ],
+  "checks": "Poppler rendered every page. Extractable text on each page, no unresolved ??, all rendered content within page boundaries.",
+  "page_checks": [
+    {
+      "page": 1,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        122,
+        558,
+        777
+      ],
+      "characters_extracted": 2790
+    },
+    {
+      "page": 2,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        558,
+        777
+      ],
+      "characters_extracted": 3272
+    },
+    {
+      "page": 3,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        559,
+        777
+      ],
+      "characters_extracted": 3204
+    },
+    {
+      "page": 4,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        81,
+        558,
+        777
+      ],
+      "characters_extracted": 2951
+    },
+    {
+      "page": 5,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        559,
+        777
+      ],
+      "characters_extracted": 2690
+    },
+    {
+      "page": 6,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        559,
+        777
+      ],
+      "characters_extracted": 3925
+    },
+    {
+      "page": 7,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        81,
+        558,
+        777
+      ],
+      "characters_extracted": 3421
+    },
+    {
+      "page": 8,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        560,
+        777
+      ],
+      "characters_extracted": 3564
+    },
+    {
+      "page": 9,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        80,
+        559,
+        777
+      ],
+      "characters_extracted": 2547
+    },
+    {
+      "page": 10,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        89,
+        558,
+        777
+      ],
+      "characters_extracted": 2876
+    },
+    {
+      "page": 11,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        78,
+        89,
+        558,
+        777
+      ],
+      "characters_extracted": 2557
+    },
+    {
+      "page": 12,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        558,
+        777
+      ],
+      "characters_extracted": 3100
+    },
+    {
+      "page": 13,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        558,
+        777
+      ],
+      "characters_extracted": 3672
+    },
+    {
+      "page": 14,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        79,
+        82,
+        558,
+        777
+      ],
+      "characters_extracted": 2657
+    },
+    {
+      "page": 15,
+      "rendered_pixels": [
+        638,
+        825
+      ],
+      "ink_bbox": [
+        81,
+        82,
+        559,
+        777
+      ],
+      "characters_extracted": 1649
+    }
+  ]
+}

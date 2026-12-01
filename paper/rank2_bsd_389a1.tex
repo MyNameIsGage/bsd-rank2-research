@@ -1,0 +1,1067 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\newcommand{\Sha}{\mathop{\mathrm{Sha}}\nolimits}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Reg}{\operatorname{Reg}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Frob}{\operatorname{Fr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\cO}{\mathcal O}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{theorem}[proposition]{Theorem}
+\newtheorem{criterion}[proposition]{Criterion}
+\newtheorem{computation}[proposition]{Computation}
+\newcommand{\arch}[1]{\nolinkurl{#1}}
+\DeclareMathOperator{\Gal}{Gal}
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{1.5em}
+\title{Cyclotomic certificates and tame quadratic witnesses\\
+for the rank-two elliptic curve of conductor 389}
+\author{BSD Blackboard research collaboration}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the curve \(E\colon y^2+y=x^3+x^2-2x\), we compute the quadratic
+coefficient of the trivial-branch cyclotomic \(p\)-adic \(L\)-function at
+\(p=16231\). In full real periods it is \(9534p\bmod p^2\). The ordinary
+leading-term bound gives \(\Sha(E/\Q)[p^\infty]=0\), resolving the exceptional
+ordinary prime in the conductor-389 calculation of Stein and Wuthrich.
+A Cartier and \(p\)-adic sigma-function census finds exactly one positive
+normalized regulator valuation among the 78,423 good ordinary primes between
+5 and \(10^6\). A separate conductor census resolves all 24 positive-valuation
+pairs for rank-two curves of conductor at most 1000 and primes below 50,000.
+For a fixed good \(q>3\), we give the hypotheses under which vanishing of
+\(\Sha(E/\Q)[q]\) is equivalent to a nonzero quadratic tame Mazur--Tate
+coefficient. An oriented determinant comparison gives its residue for five
+specified \(q\) on \(E\). Component-normalized symbols and finite-field
+Kummer pairings also test a leading-unit prediction on six curves, including
+two pre-registered predictions at 7. We isolate the additional assertions in
+varying \(q\) that would be needed to control the prime support of \(\Sha\).
+\end{abstract}
+
+\section{The curve and the arithmetic question}
+The model \(E=389\mathrm{a}1\) has minimal discriminant \(389\),
+N\'eron differential \(dx/(2y+1)\), conductor \(389\), split fibre
+\(I_1\) at 389, trivial rational torsion and two real components.
+Its rational group has basis \(P=(0,0)\), \(Q=(1,0)\). The complex
+Taylor coefficient \(L''(E,1)/2=0.75931650028842677\ldots\) and the
+real regulator \(0.15246017794314375\ldots\) give a BSD quotient within
+\(10^{-84}\) of one in the archived real computation. The algebraic
+order of the entire Tate--Shafarevich group is unknown here. We ask
+which individual primes can be excluded from its support, what a
+tame witness measures at such a prime, and what is still needed to
+pass to almost all primes. See \cite{SW,LMFDB,MT}.
+
+For an elliptic curve \(A/\Q\), \(\Sha(A/\Q)\) denotes the kernel of
+\(H^1(\Q,A)\to\prod_v H^1(\Q_v,A)\). Its \(q\)-primary subgroup
+vanishes exactly when its \(q\)-torsion vanishes. We write \(\Omega_0\)
+for the positive real period of the identity component,
+\(c_\infty=\#\pi_0(A(\mathbf R))\), and
+\(\Omega_{\rm full}=c_\infty\Omega_0\). For a rank-two curve our
+analytic comparison uses
+\begin{equation}
+ S_{\rm an}(A)=
+ \frac{L''(A,1)/2}{\Omega_{\rm full}\Reg_{\mathbf R}(A)}
+ \frac{T_A^2}{c(A)},\qquad
+ T_A=\#A(\Q)_{\rm tors},\quad c(A)=\prod_{\ell\mid N_A}c_\ell .
+ \label{eq:sha-an}
+\end{equation}
+We also write \(\#\Sha_{\rm an}\) for the numerical order recognized
+from this quotient. A reduction modulo \(q\) of a real BSD prediction
+below refers to its specified rational candidate. Each measured
+modular-symbol digit itself is exact.
+
+There are three distinct uses of local information in this paper.
+The ordinary bound compares a cyclotomic integral with a \(p\)-adic
+height at the same prime. The tame criterion (Section~\ref{sec:witness})
+detects a fixed primary group using auxiliary primes \(r\). The exact
+tame digit (Section~\ref{sec:unit}) also depends on an oriented
+normalization. Section~\ref{sec:wall} explains why neither a bounded
+regulator census nor a positive density in the variable \(r\) answers
+the question in the variable \(q\). Appendix~\ref{sec:obstructions} records what level raising and paired derivatives establish about this problem.
+
+\section{The cyclotomic certificate at \(p=16\,231\)}\label{sec:cyclo}
+
+Let \(E\) be the minimal model \(y^2+y=x^3+x^2-2x\). Write
+\(P=(0,0)\), \(Q=(1,0)\) for its Mordell--Weil basis.
+Its conductor and minimal discriminant are both 389, its rational torsion
+is trivial, and \(c_{389}=1\). In this section \(L_p(E,T)\) denotes the
+trivial cyclotomic branch in the coordinate \(T=(1+p)^{s-1}-1\),
+normalized by the full real N\'eron period. Put \(c_2=[T^2]L_p(E,T)\).
+
+\paragraph{Analytic certificate.}
+At \(p=16\,231\) we obtain the absolute congruence
+\begin{equation}
+ c_2\equiv 154\,746\,354=9\,534p\pmod{p^2},
+ \qquad p^2=263\,445\,361.                         \label{eq:fixedc2}
+\end{equation}
+Here \(a_p=128\), \(\#E(\mathbb F_p)=16\,104\), and the unit root of
+\(X^2-128X+p\) satisfies \(\alpha\equiv179\,060\,520\bmod p^2\).
+Write \(s(x)\) for the plus symbol on the path \(\infty\to x\) divided
+by the positive real identity-component period. The two real components
+of \(E\) account for the denominator~2 in the measure
+\[
+ \mu(b+p^k\mathbb Z_p)=
+ \frac{\alpha^{-k}s(b/p^k)-\alpha^{-k-1}s(b/p^{k-1})}{2}
+ \qquad(p\nmid b).
+\]
+The 390 tame Manin symbols are integral. Thus \(\mu\) is bounded with
+values in \(\mathbb Z_p\). Put \(F(y)=y(y-1)/2\) and
+\(\ell(x)=\log_p(x/\omega(x))/\log_p(1+p)\), with \(\omega\) the
+Teichm\"uller character. The coefficient \(c_2\) is the integral of
+\(F\circ\ell\) against \(\mu\) on \(\mathbb Z_p^\times\)
+\cite[\S3]{SW}. The integrand is constant modulo \(p^2\) on discs
+of depth three.
+
+For \(y=\ell(b)\), expansion at \(b+p^2t\) gives
+\(\ell(b+p^2t)\equiv y+pt/b\bmod p^2\). By distribution of \(\mu\)
+and \(\sum_{t\in\mathbb F_p}t=0\) in \(\mathbb F_p\), the full
+contribution of the parent \(b+p^2\mathbb Z_p\) is
+\[
+ F(y)\mu(b+p^2\mathbb Z_p)
+ +\frac{p\alpha^{-3}}{2b}(y-\tfrac12)S_b \pmod{p^2},
+ \qquad
+ S_b=\sum_{t=0}^{p-1}t\,s\big((b/p^2+t)/p\big)\pmod p.
+\]
+The evaluation of \(S_b\) uses 390 rows, indexed by
+\(\Gamma_0(389)\backslash\mathrm{SL}_2(\mathbb Z)\). Let \(D_0\) denote
+the edge \(\infty\to0\), let \(v\) represent a coset, and put
+\(B_u=s(\gamma_u vD_0)\), where
+\(\gamma_t=\left(\begin{smallmatrix}1&t\\0&p\end{smallmatrix}\right)\)
+and \(\gamma_\infty=\mathrm{diag}(p,1)\). For each \(v\), the check
+\(\sum_{u\in\mathbb P^1(\mathbb F_p)}B_u=a_p s(vD_0)\) holds over
+the integers. The cyclic convolution of the finite row with
+\(K(j)=-1/j\), \(K(0)=0\), gives
+\(H_x=\sum_{u\in\mathbb F_p,\,u\ne x}B_u/(u-x)\).
+Indeed, for a Farey edge \(gD_0\), write \(gv^{-1}=
+\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)
+\in\Gamma_0(389)\), the Hecke label is \(u=(B+tD)/(A+tC)\).
+If \(C\ne0\bmod p\), the inverse weight is
+\(t=-A/C-1/(C^2(u-D/C))\) away from the pole. The label
+\(u=\infty\) has weight \(-A/C\) and the label \(D/C\) is omitted.
+For \(C=0\bmod p\) the inverse is linear. Ordinary and first row sums
+together with \(H_x\) therefore suffice on each continued-fraction edge.
+
+Pairing entire parents at \(b,-b\) leaves \(131\,714\,565\) unit pairs.
+The constant terms contribute \(34\,442\,182\bmod p^2\) and the linear
+terms contribute \(7\,412p\bmod p^2\). Their sum gives
+\eqref{eq:fixedc2}. A second integrator accumulated the first and second
+raw log moments over all parents in the component-period convention,
+obtaining \(0\) and \(92\,094\,694\bmod p^2\). Division of their
+difference by \(2!\cdot2\) recovers the same coefficient. These
+integrators share the classical symbol and its period. The archived
+PARI check rebuilds all \(6\,330\,090\) finite Hecke entries and their
+reciprocal sums. The manuscript replay recomputed the full integral from
+the released row table. A separate layer gives the coefficients through
+degree four modulo \(p\) as \(0,0,0,0,12\,954\), hence
+\((\mu_{\mathrm{Iw}},\lambda_{\mathrm{Iw}})=(0,4)\).
+
+\paragraph{Application to the primary group.}
+Frobenius at 2 has discriminant \(-4\), a nonsquare modulo \(p\).
+Multiplicative reduction of type \(I_1\) at 389 supplies an inertia
+transvection. Residual irreducibility supplies a conjugate with another
+fixed line. Their powers generate \(\mathrm{SL}_2(\mathbb F_p)\), and
+the cyclotomic determinant is surjective. Proposition~7.2 of
+\cite{SW} now gives full \(p\)-adic image. Write \(f_E(T)\) for the
+characteristic series of the dual ordinary cyclotomic Selmer group.
+In this good ordinary case Kato's integral divisibility gives
+\(L_p=f_Ed\), \(d\in\mathbb Z_p[[T]]\)
+\cite[Thm.~17.4]{Kato}\cite[Thm.~7.3]{SW}.
+The algebraic leading-term theorem gives \(\operatorname{ord}_T f_E\ge2\)
+\cite[Thm.~6.1]{SW}. Equation~\eqref{eq:fixedc2} forces equality,
+which implies finiteness of \(\Sha(E/\mathbb Q)[p^\infty]\).
+Writing \(R_\gamma=\operatorname{Reg}_p/\log_p(1+p)^2\), the
+leading-term valuation, the unit Euler factor
+\((1-\alpha^{-1})^2\), and the torsion and Tamagawa data yield
+\begin{equation}
+ 0\le v_p(\#\Sha(E/\mathbb Q)[p^\infty])
+ \le v_p(c_2)-v_p(R_\gamma)=1-1=0.                 \label{eq:swbound}
+\end{equation}
+The independently calculated height digit below also agrees with
+\cite[Rem.~12.4]{SW}. This resolves the good ordinary exception left
+in \cite[Thm.~12.3]{SW}.
+
+At the distinct split multiplicative prime 389, the exceptional zero
+gives the extra factor \(T\) in the integral divisibility. The
+full-period cubic coefficient is \(355\bmod389\) from a sum over 150\,932
+units modulo \(389^2\). The normalized Tate multiplier and Schneider
+regulator have residues 191 and 232, both units. The multiplicative
+case of the same bound gives \(\Sha(E/\mathbb Q)[389^\infty]=0\)
+\cite[Thms.~6.1 and 7.3]{SW}.
+
+\section{Ordinary regulators and the conductor census}\label{sec:census}
+
+\paragraph{Conductor 389 through one million.}
+For good ordinary \(q\ge5\), put \(m=q+1-a_q\), \(L=\log_q(1+q)\),
+\(f=x^3+x^2-2x+1/4\) and \(j=(q-1)/2\).
+In the differential \(dx/(2y+1)\), the Cartier coefficients
+\(A=[x^{q-1}]f^j\) and \(B=[x^{q-2}]f^j\) give
+\(a_q\equiv A\) and the Katz value \(e\equiv 4+12B/A\bmod q\).
+For \(U=P,Q,P+Q\) write
+\(mU=(A_U/d_U^2,B_U/d_U^3)\) in reduced global coordinates and put
+\(t_U=-A_Ud_U/B_U\). The sigma formula of \cite{MST} gives the
+normalized height
+\[
+ H_U=\frac{2}{m^2L}\log_q\!\left(\frac{d_U}{\sigma_q(t_U)}\right).
+\]
+For \(q\nmid m\) one uses
+\(\sigma_q(t)/t=1+(8+e)t^2/24+O(t^3)\) through the required
+precision. Polarizing the three heights determines
+\(R_\gamma=H_PH_Q-(H_{P+Q}-H_P-H_Q)^2/4\bmod q^2\).
+At an anomalous prime \(m=q\) in this dataset. The computation instead
+uses \(q^2H_U\bmod q^3\), retaining the cubic sigma term.
+The scaled determinant \(q^4R_\gamma\bmod q^3\) is affine in the next
+unknown splitting digit. Its values at digits 0 and 1 coincide in all
+26 cases and have valuation two.
+
+Among the \(78\,496\) primes \(5\le q\le10^6\), 72 are supersingular
+and 389 is split multiplicative. Of the \(78\,423\) good ordinary
+regulators, \(78\,396\) have valuation zero, 26 have valuation \(-2\),
+and one has valuation one. At that prime, \(q=16\,231\), the canonical
+regulator satisfies
+\[
+ R_\gamma\equiv 1930q+3981q^2\pmod{q^3}.
+\]
+The release checks every trace and projects PARI vector heights at every
+ordinary prime. The two-digit comparison generally shares the first
+Cartier splitting digit. A separate audit using PARI's canonical scalar
+regulator with its own splitting completed 517 of 546 selected primes,
+including 24 of the 26 anomalous primes. It matched every completed
+valuation and 492 two-digit comparisons. The other 29 exceeded its PARI
+stack limit. The exhaustive count comes from the full enumeration.
+
+The differential identity \(\theta E_2=(E_2^2-E_4)/12\) does not give
+a uniform bound on height valuations. On \(17856\mathrm{j}1\) at 757
+and \(65088\mathrm{bm}1\) at 5 the values of \(\theta E_2\) are
+respectively \(297\bmod757\) and \(1\bmod5\), while the normalized
+regulator valuations are 2 and 5. A regulator at a further prime
+requires its own analytic leading coefficient for an application of
+\eqref{eq:swbound}.
+
+\paragraph{All rank-two classes of conductor at most 1000.}
+The pinned Cremona generator tables contain 18 rational isomorphism
+classes in this range. The scan covers all 5133 primes \(p<50\,000\)
+for each class, with 91\,918 good ordinary pairs among 92\,394 pairs.
+The \(p=2\) normalization uses \(\log_2(5)\). The three ordinary
+2-adic valuations are \(-4,-3,-2\). The odd ordinary valuations have
+counts \(191,3,91\,697,23,1\) at \(-2,-1,0,1,2\), respectively.
+For every positive row Table~\ref{tab:exclusions} gives the actual first
+nonzero analytic digit. The heights select the targets. The modular
+symbol integrals determine the digits independently of those heights.
+
+\begin{table}[htbp]
+\centering
+\caption{All positive regulator valuations with \(N\le1000\) and
+\(p<50\,000\). Each entry gives \(v=v_p(R_\gamma)=v_p(c_2)\) and
+\(u=c_2/p^v\bmod p\).}\label{tab:exclusions}
+\small
+\begin{tabular}{lrrr@{\qquad}lrrr}
+\toprule
+Curve & \(p\) & \(v\) & \(u\) & Curve & \(p\) & \(v\) & \(u\)\\
+\midrule
+389a1 & 16231 & 1 & 9534 & 707a1 & 29 & 1 & 14\\
+433a1 & 13 & 1 & 3 & 709a1 & 5 & 1 & 2\\
+446d1 & 7 & 1 & 1 & 709a1 & 7 & 2 & 2\\
+446d1 & 3001 & 1 & 796 & 718b1 & 7 & 1 & 1\\
+563a1 & 4723 & 1 & 4683 & 718b1 & 307 & 1 & 124\\
+563a1 & 15773 & 1 & 2764 & 794a1 & 5437 & 1 & 1433\\
+571b1 & 4211 & 1 & 3683 & 817a1 & 101 & 1 & 95\\
+655a1 & 7 & 1 & 4 & 817a1 & 4201 & 1 & 1071\\
+655a1 & 31 & 1 & 13 & 916c1 & 5 & 1 & 4\\
+655a1 & 18013 & 1 & 7229 & 944e1 & 35393 & 1 & 19144\\
+655a1 & 23819 & 1 & 20744 & 997c1 & 37 & 1 & 18\\
+664a1 & 59 & 1 & 41 & 997c1 & 811 & 1 & 786\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At each tame level the Manin rows are indexed by primitive bottom rows
+modulo \(N\) up to a unit. The denominator of the component-period
+symbol times the real component count is prime to each target \(p\).
+The same parent-disc computation therefore has absolute precision
+\(p^2\). For \(709\mathrm a1\) at 7 that precision gives zero. A direct
+integral over \(6\cdot7^3=2058\) unit classes modulo \(7^4\) instead
+gives \(c_2\equiv98=2\cdot7^2\bmod343\).
+For all 24 pairs the local receipts exhibit a nonsquare Frobenius
+discriminant and a multiplicative inertia transvection. They also
+establish that the ordinary multiplier and Tamagawa product are units
+and the rational torsion is trivial. Thus \eqref{eq:swbound}, with the
+corresponding valuations, proves primary vanishing for each listed
+pair. Higher-precision controls cover 172 selected heights, including
+every positive row. Direct ungrouped integrals cover the 12 targets
+with \(p\le101\). The direct and grouped integrals use the same
+classical plus symbol. Fourteen rows with \(p<1000\) overlap a prior
+vanishing theorem \cite[Thm.~1.1]{SW}.
+
+\section{A tame witness at one coefficient prime}\label{sec:witness}
+
+Return to \(E=389\mathrm a1\). Fix a prime \(q>3\), \(q\ne389\), and put
+\(k=\mathbb F_q\), \(W=E[q]\). A prime \(r\nmid389q\) is \emph{eligible}
+if \(q^2\mid r-1\) and arithmetic Frobenius at \(r\) is the identity
+on \(W\). Let \(g\) be the least positive primitive root modulo \(r\),
+\(\sigma\) its image in the degree-\(q\) quotient of the ray group,
+and \(Y=\sigma^{-1}-1\). Normalize the plus modular symbol \(M^+(a/r)\)
+by the oriented path \(\infty\to a/r\) and the positive real
+identity-component period \(\Omega_0\). Explicitly, for the normalized newform \(f_E\),
+\[
+ M^+(a/r)=\frac{\operatorname{Re}\bigl(2\pi i
+   \int_{i\infty}^{a/r} f_E(z)\,dz\bigr)}{\Omega_0}.
+\]
+The unhalved sum over all units defines the projected primitive Mazur--Tate element \(\theta_r\)
+\cite{MT}. Its quadratic digit is
+\begin{equation}
+ B_i=\sum_{\substack{1\le a<r\\ \log_g(a)\equiv i\ (q)}} M^+(a/r),
+ \qquad h_r=[Y^2]\bar\theta_r
+     =\sum_{i=0}^{q-1}\binom{[-i]_q}{2}B_i \quad\text{in } k ,
+ \label{eq:moment}
+\end{equation}
+where \([j]_q\in\{0,\ldots,q-1\}\). This follows by expanding
+\(\sigma^i=(1+Y)^{-i}\) in \(k[Y]/(Y^q)\). Projection from the full
+\(q\)-primary ray group preserves the quadratic digit.
+
+\begin{criterion}[Fixed-prime tame witness]\label{thm:witness}
+For \(E=389\mathrm a1\) and each good \(q>3\), using the integral
+cyclotomic main-conjecture and determinant results specified below,
+\[
+ \Sha(E/\mathbb Q)[q]=0
+ \quad\Longleftrightarrow\quad
+ h_r\ne0\ \text{for some eligible }r.
+\]
+If these conditions hold, the witnesses contain a set of positive
+Chebotarev density. There is no assumption on the order of the full
+Tate--Shafarevich group.
+\end{criterion}
+
+The hypotheses on this curve include rank two on a saturated basis,
+a \(q\)-unit Manin constant (the optimal semistable curve in a
+singleton isogeny class), \(c_{389}=1\), and full \(q\)-adic image.
+For \(q\ge11\) use semistability and the large-image criterion of
+\cite[Rem.~1.3]{BH}. For \(q=5,7\), good Frobenius discriminants at
+\(3,2\) are respectively \(2\bmod5,3\bmod7\), both nonsquares.
+Inertia at 389 then supplies the transvection used in
+Section~\ref{sec:cyclo}.
+
+\paragraph{A witness bounds the residual Selmer group.}
+Put \(S=\Sel_q(E/\mathbb Q)\), \(s=\dim_k S\) and \(L_v\) for the
+local Kummer subspace. The Kummer exact sequence gives
+\(s=2+\dim_k\Sha(E/\mathbb Q)[q]\).
+Let \(F\subset\mathbb Q(\mu_r)\) have degree \(q\), write
+\(G=\mathrm{Gal}(F/\mathbb Q)\), and set
+\(X=\Sel_{q^\infty}(E/F)^\vee\).
+Full residual image gives \(E(F)[q]=0\). Restriction of Kummer classes
+and local functoriality embed \(S\) into
+\((X/\mathfrak mX)^\vee\), where \(\mathfrak m=(q,Y)\).
+A minimal presentation over \(\mathbb Z_q[G]\) consequently gives
+\(\mathrm{Fitt}^0(X)\subseteq\mathfrak m^s\).
+Bullach--Honnor put the involution of their Mazur--Tate element in
+this Fitting ideal \cite[Thm.~1.4(b)]{BH}. Their Hypothesis 1.2
+applies with full image, good reduction at \(q\), and totally real
+\(F\) unramified at \(q\). The real-period factor is a \(q\)-unit
+and inversion preserves \((Y^s)\). Thus
+\(\bar\theta_r\in(Y^s)\). A nonzero quadratic digit forces \(s=2\),
+hence \(\Sha[q]=0\), which is equivalent to \(\Sha[q^\infty]=0\).
+
+\paragraph{The Ota--Rubin proof of the forward implication.}
+Here we give the separate Euler-system argument for the nonanomalous
+local hypotheses of the numerical sweep. The only input at \(q\) is
+a one-dimensional \(L_q\) generated by Ota's formal point \(u_q\),
+with \(\log_E u_q=q/\#E(\mathbb F_q)\). Write \(K_r\) for the full
+\(q\)-primary ray field of degree \(d=(r-1)_q\), lift \(\sigma\) to
+its generator defined by \(g\), and use
+\[
+ D_{j,r}=\sum_{i=0}^{d-1}\binom ij\sigma^i
+\]
+on the integral Kato system \(z_r\). Rubin's squarefree comparison
+at \(r\) has zero finite--singular operator since Frobenius is the
+identity. If the descended first derivative were nonzero, choose a
+nonzero rational Kummer class strict at \(q\) (localization at \(q\)
+is zero), then a nonidentity-unipotent prime detecting both classes.
+Pairing the next squarefree derivative with this Kummer class would
+leave a single nonzero term at that prime in global reciprocity.
+Hence \(D_{1,r}\bar z_r=0\). The relation
+\((\sigma-1)D_{2,r}=\binom d2-\sigma D_{1,r}\) gives invariance,
+and \(W^{G_{K_r}}=0\) gives a unique descent \(c_r\).
+Rubin's local comparison and Ota's semilocal reciprocity formula give,
+with the point first in the local Tate pairing,
+\[
+ h_r=-\langle u_q,(c_r)_q\rangle_q,\qquad
+ \langle x_r,\partial_rc_r\rangle_r=\lambda(x)h_r,\qquad
+ x_q=\lambda(x)u_q\quad(x\in S).
+\]
+Here \(\partial_r\) denotes passage to the singular local quotient.
+The trace of the ray formal point contributes the minus sign
+\cite[Ch.~IV, \S5]{Rubin}\cite[\S5]{Ota}.
+
+Suppose \(h_r\ne0\) and \(s\ge3\). Since \(\dim L_r=2\), choose
+\(0\ne\eta\in S\) strict at \(r\). The displayed identity makes
+\(\eta\) strict at \(q\) as well. Choose a unipotent prime \(t\)
+split in \(K_r\) detecting \(\eta,c_r\). These simultaneous choices
+follow by Chebotarev. On the torsion field each nonzero residual
+class restricts to a surjective translation into \(W\) (use the
+central scalar \(-I\) and irreducibility). Requiring either
+evaluation to vanish modulo the unipotent image removes a proper
+affine hyperplane, and two such hyperplanes do not exhaust a vector
+space over \(k\). The ray field is disjoint from the torsion field
+by ramification at \(r\). Next choose \(0\ne\xi\in S\) strict at
+\(q,t\), which each impose at most one condition. If the lower mixed
+derivative at \(rt\) survived, another unipotent prime \(u\) detecting
+it and \(\xi\) would give a single nonzero local term at \(u\) after
+squarefree comparison at \(rtu\). Thus the lower mixed derivative
+vanishes. The norm relations now descend \(D_{2,r}D_{1,t}\bar z_{rt}\).
+Ota's higher comparison at the added prime \(t\) gives it a nonzero
+singular localization there, because \((c_r)_t\ne0\)
+\cite[Thm.~3.19]{Ota}. Pairing with \(\eta\) leaves only this nonzero
+local term, again a contradiction. The cyclic finite--singular
+comparison enters at \(t\), where the local finite space is a line.
+Strictness at \(q,r\) and the off-support Kummer condition at 389
+suffice even when \(q=97\) divides 388. This proves \(s=2\) from
+the moment without using parity or a prior Selmer bound.
+
+\paragraph{Constructing witnesses from the Selmer hypothesis.}
+Suppose now \(\Sha[q]=0\). Fix \(K_0=\mathbb Q(W)\). The translations
+of \(q\)-division points of \(P,Q\) over \(K_0\) fill \(W^2\).
+Indeed, a proper submodule would give a nontrivial \(k\)-linear
+combination of the Kummer classes vanishing over \(K_0\), contrary to
+inflation--restriction with \(-I\) and the independence of \(P,Q\).
+Over \(K_0\), prescribe independent translations, the matrix
+\(I+q\,\mathrm{diag}(1,-1)\) on \(E[q^2]\), and trivial action on
+\(q^{1/q},389^{1/q}\). Scalars \(aI\) act trivially on the matrix
+kernel and as \(a^2\) on the radical kernel. The scalar \(-I\) separates both
+from the translations. These prescriptions therefore coexist and
+Chebotarev gives a positive-density set of \(r\). At such \(r\),
+\(q^2\mid r-1\), \(v_q(\#E(\mathbb F_r))=2\), the two reductions
+span \(L_r\), and \(q,389\) split in \(F\).
+
+Let \(\chi\) be faithful on \(G\), \(\mathcal O=\mathbb Z_q[\zeta_q]\),
+\(\pi=\zeta_q-1\), \(e=q-1\). For each twist \(T_\chi=T_qE\otimes
+\mathcal O(\chi^{\pm1})\), the local conditions at \(q,389\) pull
+back to the usual ones since both primes split. At \(r\) the boundary
+of the discrete invariants \(W\) is transverse to the unramified
+Kummer plane, since its value on tame inertia is multiplication by
+\((\chi^{\pm1}(\tau)-1)/\pi\), a unit. The relaxed-at-\(r\) residual
+Selmer group has dimension \(s+2-\dim\mathrm{loc}_r(S)=2\) by
+Poitou--Tate. Its two rational classes map isomorphically onto the
+unramified plane, hence the residual Selmer groups for the twists
+vanish. Vanishing of their discrete Selmer groups follows by
+\(\pi\)-torsion and global irreducibility. With the set of places
+\(\{\infty,q,389,r\}\), integral duality gives rank-one global
+\(H^1\) and
+\[
+ d_\chi=\operatorname{length}_{\mathcal O}H^2
+        =2+e(t_q+t_{389}),\qquad
+ t_v=v_q(\#E(\mathbb Q_v)[q^\infty]),\quad t_{389}=v_q(388).
+\]
+The contribution two is the local invariant plane at \(r\).
+
+Here the integral theorem inputs are essential. The cyclotomic
+main conjecture supplies a base determinant generator in the
+ordinary and squarefree supersingular cases
+\cite[Thm.~1.1.2]{BCS}\cite[Prop.~2.2.3 and proof of Thm.~B]{CS}.
+Over the cyclotomic group ring enlarged by \(G\), the determinant
+image contains the Kato class \cite[Thm.~9.4]{BB}. Enlarging the
+base set of places by \(r\) multiplies both determinant image and
+corestricted class by
+\(1-(a_r/r)\gamma_r^{-1}+r^{-1}\gamma_r^{-2}\), where \(\gamma_r\)
+is cyclotomic Frobenius. This is a nonzero power series.
+Injectivity of the base determinant map (rank one and weak Leopoldt)
+therefore identifies the specialization of the lift with the enlarged
+base generator. Nakayama's lemma makes the lift primitive. After
+derived base change to the faithful character, the maximal minors of
+the differential give
+\(\mathcal O z_{\chi}=\pi^{d_\chi}H^1\).
+Explicit reciprocity removes the local Euler factors and identifies
+the primitive character value. At \(q\) the dual-exponential lattice
+is \(\#E(\mathbb F_q)/(q\,q^{t_q})\,\mathcal O\) and the Euler
+factor is \(\#E(\mathbb F_q)/q\). At 389 the Euler factor is
+\(1-1/389\), and at the ramified \(r\) it is 1. The Gauss sum and the
+change of real period are \(q\)-units
+\cite[Lem.~3.3]{Kim}\cite[Thm.~2.8]{BH}. Consequently
+\[
+ v_\pi(\chi(\theta_r))=d_\chi-e t_q-e t_{389}=2.
+\]
+As \(v_\pi(q)=q-1>2\) and \(v_\pi(\chi(\sigma)^{-1}-1)=1\),
+this gives \(h_r\ne0\). In a set of 14 character-value checks, thirteen had valuation two.
+The zero-digit control at \(q=7,\ r=29827183\) instead had valuation
+four. A prescribed independent test at \(q=5,\ r=2715851\) gave
+\(h_r=3\) and valuation two. The residue of \(\pi^{-2}\chi(\theta_r)\) requires an oriented
+comparison. In particular the cyclotomic result at \(16\,231\)
+implies the existence of an eligible witness under these inputs,
+without identifying a numerical conductor.
+
+\paragraph{Numerical range and the benchmark in characteristic three.}
+The progression search found a witness for each of the 23 ordinary
+primes \(5\le q\le97\), and for the supersingular prime 107. For
+\(q=5\) the first eligible \(r=13\,001\) has \(h_r=0\). The next,
+\(116\,201\), gives \(h_r=3\). For \(q=7,11,13\) the smallest witnesses
+\((r,h_r)\) are \((38\,711,6),(2\,678\,941,9),(6\,016\,063,6)\).
+At \(q=107\), \(a_q=0\) and \((r,h_r)=(354\,132\,545\,293,13)\).
+Each row records the finite group and exact symbol sums. The
+full set of digit receipts was reconciled in the manuscript replay.
+
+For the distinct curve \(53295337.\mathrm{a}1\) at \(q=3\), the
+descent gives \(\dim_{\mathbb F_3}\Sel_3=4\) and
+\(\dim_{\mathbb F_3}\Sha[3]=2\). Every eligible \(r\) has \(h_r=0\).
+Here a nonzero Selmer class strict at both \(3,r\) exists before any
+moment is considered. Ota's later comparison at an added unipotent
+prime kills the second derivative \cite[Props.~4.5--4.6 and
+Thm.~6.9]{Ota2}. In changing Euler systems the potentially exceptional
+\(\binom{d}{3}\) vanishes modulo 3 because \(9\mid d\).
+For the primitive plus period the possible integral trace correction
+is a multiple of \(Y^{d-1}\) modulo 3, which preserves the quadratic
+coefficient. Direct evaluations at \(r=811,2377,2521,2593\) all
+give zero. The criterion above assumes \(q>3\). The benchmark uses
+this separate argument.
+
+\section{The oriented leading unit at a fixed prime}\label{sec:unit}
+Set \(D=E(\F_r)\) and \(A=E(\Q)\) for the conductor-389 curve.
+For \(R=P,Q\), choose any \(q\)-division point of its reduction and put
+\(u_R=(\Frob_r-1)(\bar R/q)\in W\). Since \(\Frob_r\) fixes \(W\),
+the choice does not affect \(u_R\). The Kummer map \(D/qD\to W\)
+is an isomorphism. In the root-of-unity coordinate
+\(\zeta=g^{(r-1)/q}\) define
+\[
+ w_r=\log_\zeta e_q(u_P,u_Q),\qquad
+ B=\ker(A\to D),\quad d=[A:B],\quad J=\#D/d.
+\]
+Thus \(w_r\ne0\) precisely when the two translations are independent.
+Changing \(g\) to \(g^b\) scales \(w_r^2\) and the leading quadratic
+digit by \(b^{-2}\). With an oriented basis of \(B\), the mixed tame
+height matrix \(H\) pairs the basis \(P,Q\) against this strict basis.
+
+\begin{proposition}[Index in the residual height]\label{prop:height}
+In the component and torsion normalization of \(389\mathrm{a}1\),
+\(J\det H=w_r^2\) in \(\F_q\).
+\end{proposition}
+\begin{proof}
+On the independent stratum \(A/qA\to D/qD\) is bijective. If \(U\)
+is the strict-basis matrix in \(P,Q\), then \(q\mid U\) entrywise
+and \(\det U=d\). In a symplectic Tate basis put \(C=\Frob_r-1\).
+Lift the Kummer columns to \(V\) so that the reductions of \(P,Q\)
+are \(C^{-1}V\) modulo the Tate lattice. The integral matrix
+\(S=C^{-1}VU\) reduces to the columns representing the strict
+generators divided by \(q\). The tame biextension pairing on a
+strict generator reduces to the Weil pairing against this column by taking the reduced Tate pairing with the section before
+multiplication by \(q\). The component group at 389 is trivial,
+so there is no further lattice factor. Up to a simultaneous sign,
+\(H=\bar V^{\,t}\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)\bar S\).
+Since \(\det C=\#D=J\det U\), taking determinants in \(CS=VU\)
+and cancelling \(\det U\) integrally gives \(J\det S=\det V\).
+Reduction gives the claim since \(\det\bar V=w_r\). On the
+dependent stratum \(q\mid J\), because a proper image in \(D/qD\)
+has index divisible by \(q\), and both sides vanish. This computation
+allows \(q^3\mid\#D\).
+\end{proof}
+
+\begin{proposition}[Tame specialization]\label{prop:unit}
+On \(E=389\mathrm{a}1\), for each \(q\) in the set \(\{5,7,11,13,16231\}\) and
+every eligible \(r\) with \(w_r\ne0\), the integral determinant
+comparison described below yields
+\[
+ h_r/w_r^2=-2\overline{U_q}=-2 \quad\text{in }\F_q,\qquad
+ U_q=\frac{[X^2]L_q^{\rm full}(E,X)}
+ {(1-\alpha_q^{-1})^2\Reg_\gamma(E)} .
+\]
+Here \(X=\gamma-1\), the cyclotomic character sends \(\gamma\)
+to \(1+q\), and \(\alpha_q\) is the ordinary unit root. The
+statement uses the preprint input \cite[Thm.~9.4]{BB} and the
+cyclotomic height identities in \cite[Thms.~5.6, 6.2]{BKSK}.
+The five fixed-primary vanishings are inputs to this comparison.
+\end{proposition}
+
+\begin{proof}
+Let \(F\) be the degree-\(q\) real subfield of \(\Q(\mu_r)\) and \(G=\Gal(F/\Q)\). Put
+\(R=\Z_q[\Gal(F/\Q)]\), \(\Sigma=\{\infty,q,389,r\}\).
+Use the same omitted places on the tame and cyclotomic branches.
+There are two scalar computations.
+
+First, pair the localization of global cochains at \(q\) with Ota's
+semilocal formal point \(c_F\). Its corrected formal logarithm is
+\(\operatorname{Tr}_{\Q(\mu_r)/F}\zeta_r\). For
+\(e_q=\#E(\F_q)/q\) its trace to the base has
+\(\log_\omega(Nc_F)=-1/e_q\). This follows from the cyclotomic
+trace \(-1\) and the local Euler polynomial at 1. At these five
+nonanomalous primes the logarithm identifies the local formal
+lattice with \(q\cO_{F,q}\). The conjugates of the corrected
+logarithm give a normal basis. Evaluation is therefore an integral
+row. Adjoin it to a two-term free presentation of global
+cochains. Expansion of the resulting square determinant along
+this row evaluates the cohomological minors map. Use the
+unrestricted condition at \(r\) and the strict condition on the
+dual side. At the base the classical finite cohomology lattices
+are \(A_q\) and \(A_q^*\), \(A_q=A\otimes\Z_q\), because
+\(\Sha[q^\infty]=0\). At 389 the extra local quotient is acyclic since none of the five primes divides \(388\). Independence gives a surjection of \(A_q\)
+onto \(D[q^\infty]\), so the strict lattice is \(B_q=B\otimes\Z_q\)
+and the relaxed cone has lattices \(A_q,B_q^*\).
+In these bases the reduced cone differential is \(YH+O(Y^2)\).
+Indeed, local trivialization of each strict generator divided by
+\(q\) gives its torsion column, and the Bockstein pairs this column
+with the restricted Kummer class. This is the height in
+Proposition~\ref{prop:height}. If \(x=P\wedge Q\) and
+\(y=dx\), a base section with coordinate \(s(a)\) on \(x\otimes y\)
+therefore satisfies
+\[
+  \operatorname{rec}_{F,\Sigma}(a)
+    =\overline{s(a)}\det H\,Y^2 \pmod{(q,Y^3)}.                 \tag{*}
+\]
+
+Second, take the integral lift of Kato's section over the product
+of the cyclotomic and ray extensions supplied by \cite{BB}. Both
+augmentations give the same base section. On the cyclotomic branch
+the additional Euler polynomial at \(r\) has rational value
+\(\#D/r\) at augmentation. Write \(e_N=388/389\).
+The imprimitive quadratic Taylor coefficient is consequently
+\(e_N(\#D/r)[X^2]L_q^{\rm full}\), since the two lower primitive
+coefficients vanish. In the rational base wedge the Bockstein
+derivative of the section is its coordinate \(t_\Sigma\) times
+the cyclotomic regulator vector. The height identities in
+\cite{BKSK} evaluate these two vectors against a point of
+nonzero logarithm and give the ratio
+\(t_\Sigma=e_q e_N(\#D/r)U_q\). Here the two Frobenius roots
+\(\alpha_q,\beta_q\) satisfy
+\((1-\alpha_q^{-1})(1-\beta_q^{-1})=e_q\). Multiplying by
+\(\log_\omega(Nc_F)\) and passing to the strict wedge gives
+\[
+ s(a_F)=t_\Sigma\frac{-1/e_q}{d}
+       =-\frac{e_N}{r}J\,U_q .
+\]
+All divisions of indices take place over \(\Q_q\) before reduction.
+In particular \((\#D/r)/d=J/r\) is integral and a unit here.
+The primitive full-period conversion on the quadratic graded
+piece has multiplier \(r/e_N\). Indeed the bad-prime factor has
+augmentation \(e_N\), and the conductor weight
+\(1+((r-1)/q)\sum_{s\in G}s\) has augmentation \(r\).
+Only these augmentations act on \(I^2/I^3\), for \(I=(Y)\) after
+reduction, and the correction involving the level-one value vanishes
+in positive rank \cite[\S2, \S5]{BKSMT}.
+The factor \(J\) now cancels with the mixed height determinant.
+The component-period digit is twice the full-period digit, giving
+\(-2\overline{U_q}w_r^2\). Table~\ref{tab:units} gives the
+independent cyclotomic determination of \(\overline{U_q}\).
+\end{proof}
+
+\begin{table}[htbp]\centering
+\caption{Cyclotomic determination of the tame unit on \(389\mathrm{a}1\).
+The three central columns are taken modulo \(q^2\).}\label{tab:units}
+\begin{tabular}{rrrrl}\toprule
+\(q\)&\([X^2]L_q^{\rm full}\)&\(\Reg_\gamma\)&\((1-\alpha_q^{-1})^2\)&\(U_q\)\\\midrule
+5&24&16&14&\(1\bmod25\)\\
+7&33&48&16&\(1\bmod49\)\\
+11&42&4&71&\(1\bmod121\)\\
+13&81&113&74&\(1\bmod169\)\\
+16231&154746354&31325830&83178464&\(1\bmod16231\)\\\bottomrule
+\end{tabular}
+\end{table}
+At \(16231\) numerator and regulator both have valuation one, so
+division consumes one digit. The result there is a deduction for
+eligible independent \(r\). No tame conductor at \(q=16231\) was
+evaluated. On the first four rows there are 80 independent tame
+measurements and 25 dependent controls. The latter lie outside
+the independent-stratum specialization in Proposition~\ref{prop:unit}.
+
+\section{Leading-unit measurements on six curves}\label{sec:curves}
+For a rank-two elliptic curve \(A\), the component-period prediction
+at an independent eligible prime, when the rational candidate is \(q\)-integral, is
+\begin{equation}
+ \frac{h_r}{w_r^2}\equiv
+ -c_\infty\,\#\Sha_{\rm an}\,\frac{c(A)}{T_A^2}\pmod q .
+ \label{eq:prediction}
+\end{equation}
+Its cross-multiplied version predicts \(h_r=0\) when \(w_r=0\).
+Substitution of \eqref{eq:sha-an} gives the candidate
+\(-L''(A,1)/(2\Omega_0\Reg_{\mathbf R}(A))\). Thus the
+prediction tests an analytic normalization against an exact finite
+residue. A single curve cannot distinguish the four factors of the
+product separately. Passing to a lattice of index \(m\) prime to \(q\) multiplies the
+regulator and \(w_r^2\) by \(m^2\). The comparison uses the same
+ordered generators on both sides.
+
+\begin{table}[htbp]\centering
+\caption{The measured component-period constant. The last two columns
+count independent rows satisfying \eqref{eq:prediction} and dependent
+rows with zero digit. The two \(389\mathrm a1\) samples overlap.}
+\label{tab:curves}
+\small
+\begin{tabular}{l l r r r r r r r}\toprule
+Curve &\(q\)&\(c_\infty\)&\(c\)&\(T_A\)&\(\#\Sha_{\rm an}\)&
+Candidate& Indep.& Dep.\\\midrule
+389a1 &5,7,11,13 &2&1&1&1&\(-2\)&80&25\\
+194040.cu1 &5,7 &2&4&2&4&\(-8\)&40&8\\
+53295337.a1 &5,7 &1&1&1&9&\(-9\)&40&8\\
+389a1 &7, extended &2&1&1&1&\(-2\)&1003&186\\
+2045c1 &7 &1&3&1&1&\(-3\)&31&10\\
+1325e1 &7 &2&3&1&1&\(-6\)&26&2\\
+13120, model below &7 &1&2&2&1&\(-1/2\)&18&5\\\bottomrule
+\end{tabular}
+\end{table}
+
+For each of the eight curve--prime pairs in the first three rows
+of Table~\ref{tab:curves}, the scan ends at the twentieth independent
+prime and retains every earlier eligible prime. All 160 independent
+and 41 dependent cases agree. The rule \(-2\#\Sha_{\rm an}\) fails
+on all 40 independent cases of \(53295337.\mathrm a1\). Both 5 and 7
+divide the conductor \(194040\), so its rows are tests of finite
+symbols and pairings outside the good-coefficient-prime hypothesis
+of Proposition~\ref{prop:unit}. On its degree-two isogenous
+neighbour the finite factor is \(128/4^2=8\) and the predicted
+constant is \(-16\). All twenty independent \(q=5\) cases distinguish
+this from \(-2\). The two constants coincide at 7.
+
+The larger \(389\mathrm a1\) scan is the complete eligible prefix
+through \(r=300702319\). The \(2045\mathrm c1\) scan ends at
+\(12000000\). Actual division points over \(\F_r\) or \(\F_{r^7}\)
+and an independent Weil pairing implementation agreed on the pairings
+in all 1230 rows. Two evaluations of the full integer symbol sums
+agreed in 72 rows, including every \(2045\mathrm c1\) row.
+In the three-curve determinant audit, the finite-field arithmetic
+was recomputed and the analytic digit rederived from archived
+symbol bins. These checks have different degrees of independence.
+
+\paragraph{Two blind predictions and an independent spot-check.}
+The two remaining curves have minimal models
+\[
+\begin{array}{c|c|cc}
+ N &[a_1,a_2,a_3,a_4,a_6]& P& Q\\ \hline
+1325 &[0,1,1,-8,-6]&(-2,2)&(8,22)\\
+13120 &[0,0,0,-7,36]&(0,6)&(9/4,45/8).
+\end{array}
+\]
+The models, points, prime 7, primitive-root convention, upper bound
+\(r\le6\cdot10^6\) and predicted units were recorded before the first
+modular-symbol evaluation. On \(1325\mathrm e1\) the factor
+\(-2\cdot3\) gives \(1\bmod7\). On the second curve the nontrivial
+torsion contributes \(2^2\) in the denominator and \(-2/4\) gives
+\(3\bmod7\). The reported blind experiment covered all 51 eligible
+primes. Its pre-registration digest and the independent replay are
+documented in the companion audit. The replay constructed fresh
+Farey-edge tables, calibrated the symbol against Fourier integrals
+of the newform, and computed \(w_r^2\) using reduced Tate pairings.
+The independent run retained the first six eligible primes on
+\(1325\mathrm e1\) and the first nine on the other curve, in each
+case through five independent reductions and at least one dependent
+control. All ten defined ratios agreed, and all five zero controls
+had \(h_r=0\). These rows are a subset of the 51 in the original run.
+For example \(H_{78401}=-110\equiv2\) and \(w_{78401}^2=2\)
+on the first curve, whereas \(H_{2274287}=2007\equiv5\)
+and \(w_{2274287}^2=4\) on the second.
+\begin{table}[htbp]\centering
+\caption{Independent \(q=7\) spot-check. \(H_r\) is the integer binomial
+moment in the chosen section, \(h_r=H_r\bmod7\), and \(w_r^2\) is
+in \(\F_7\). A zero in the last column of either group marks a
+dependent control.}\label{tab:blind}
+\small
+\begin{tabular}{rrrr@{\qquad}rrrr}\toprule
+\multicolumn{4}{c}{1325e1} & \multicolumn{4}{c}{Conductor 13120}\\
+\cmidrule(lr){1-4}\cmidrule(lr){5-8}
+\(r\)&\(H_r\)&\(h_r\)&\(w_r^2\)&\(r\)&\(H_r\)&\(h_r\)&\(w_r^2\)\\\midrule
+\(78401\) & \(-110\) & \(2\) & \(2\) & \(165523\) & \(-294\) & \(0\) & \(0\) \\
+\(235789\) & \(-6824\) & \(1\) & \(1\) & \(187573\) & \(2026\) & \(3\) & \(1\) \\
+\(443941\) & \(8192\) & \(2\) & \(2\) & \(463247\) & \(8015\) & \(0\) & \(0\) \\
+\(715303\) & \(-798\) & \(0\) & \(0\) & \(739117\) & \(1680\) & \(0\) & \(0\) \\
+\(948053\) & \(12720\) & \(1\) & \(1\) & \(949621\) & \(-743\) & \(6\) & \(2\) \\
+\(1315553\) & \(-11976\) & \(1\) & \(1\) & \(1314377\) & \(-728\) & \(0\) & \(0\) \\
+ & & &  & \(1367101\) & \(-47132\) & \(6\) & \(2\) \\
+ & & &  & \(1684327\) & \(-11992\) & \(6\) & \(2\) \\
+ & & &  & \(2274287\) & \(2007\) & \(5\) & \(4\) \\
+\bottomrule\end{tabular}
+\end{table}
+
+\section{What the formalization proves}\label{sec:lean}
+The file \arch{RankTwoBSD/Audit.lean} checks two logically independent
+mathematical implications. The witness theorem accepts a descended class,
+its point-first local evaluation, local Kummer coordinates, a mixed
+Euler-system comparison, and global reciprocity. For a nonzero \(h_r\),
+these data preclude Selmer excess. Lean then proves surjectivity of
+the rank-two Kummer image and iterates the exact sequence to obtain
+vanishing of the classical \(q\)-primary subgroup. The exported theorem
+is \arch{RankTwoBSD.TameWitness.sha_primary_eq_bot}.
+The comparison hypothesis includes the auxiliary-prime step. Supplying
+it for an elliptic curve is the arithmetic content of
+Section~\ref{sec:witness}.
+
+The other theorem, \arch{RankTwoBSD.SplitHeight.splitPrime_height_det},
+formalizes the determinant cancellation in Proposition~\ref{prop:height}
+over an integral domain before residual reduction. Its dependent case
+uses the index of an image in a finite group. The geometric comparison
+of \(H\) with the biextension and the identification of the symbol
+and pairing tables are hypotheses. For example, at \(q=5\) the
+recorded rows at \(r=303551,762901\) give
+\[
+ 2\det\begin{pmatrix}4&2\\4&4\end{pmatrix}=1^2,\qquad
+ \det\begin{pmatrix}3&4\\1&1\end{pmatrix}=2^2\quad\text{in }\F_5 .
+\]
+At the second prime \(v_5(\#D)=5\). The archived library build,
+examples build, and warnings-as-errors audit all succeeded with
+Lean 4.36.0. The axiom reports for the nine exported witness and
+height results contain \arch{propext}, \arch{Classical.choice} and
+\arch{Quot.sound}. This formalizes the implications from the stated
+inputs. The analytic comparison and the existence of a varying-prime
+family remain arithmetic questions.
+
+\section{The uniformity wall}\label{sec:wall}
+
+\paragraph{An exact unit for one ray.}
+For simplicity take \(q>389\). For eligible \(r\) let \(\Theta_F\)
+be the primitive \emph{full}-period element and let \(\chi\) be a
+faithful character of its degree-\(q\) real ray field. With
+\(\pi=\chi(\sigma^{-1})-1\) the reduction of \(\chi(\Theta_F)/\pi^2\)
+is \(h_r/2\). Indeed the first two coefficients vanish modulo \(q\)
+and \(v_\pi(q)=q-1>2\). The minimal exact-unit assertion is
+\begin{equation}
+ \begin{gathered}
+ \text{For every sufficiently large prime }q
+ \text{ there is an eligible }r\text{ with }w_r\ne0\\[-2pt]
+ \text{such that}\qquad
+ \chi(\Theta_F)\equiv-w_r^2\pi^2\pmod{\pi^3}.
+ \end{gathered}                                                   \label{eq:wall}
+\end{equation}
+The choice of \(r\) can depend on \(q\). Existence of a primitive
+quadratic digit already implies \(\Sha[q]=0\). Even after proving
+this for a given \(q\), knowledge of \(v_\pi=2\) leaves every
+residue unit possible. The additional coordinate required in the
+strict wedge of Section~\ref{sec:unit} is
+\(b_{q,r}=-\overline{e_N\#D/(rd)}\). Proposition~\ref{prop:unit}
+calculates this coordinate at five \(q\)'s using the cyclotomic unit.
+A proof that it takes this value on one ray for every sufficiently
+large \(q\) is open.
+
+\paragraph{A primitive derivative of length two.}
+Call \(\ell\nmid389q\) admissible when \(\ell\equiv1\bmod q\)
+and \(a_\ell\equiv\ell+1\bmod q\). Identity Frobenius is not
+required. For squarefree \(n=\ell_1\ell_2\) define
+\(\bar\delta_n\) by summing the full-period plus symbols at \(a/n\)
+over units \(a\), weighted by one residue discrete logarithm at
+each of the two primes. The choice of generators affects the
+derivative by a unit and preserves nonvanishing.
+Kim's structure theorem \cite[Thm.~1.8]{Kim} uses \(q\ge5\),
+surjective residual representation, \(q\)-unit Manin constant and
+finite order of the family of Kurihara numbers. The determinant
+form of the cyclotomic main conjecture, as used in
+\cite[Thm.~B]{CS}, gives \(\mathcal M_\infty=v_q(c(E))=0\)
+in the good ordinary case and the good supersingular squarefree
+case. These conditions apply to this optimal conductor-389 curve.
+With these inputs one obtains, at a fixed good \(q\ge5\),
+\begin{equation}
+ \Sha(E/\Q)[q]=0
+ \quad\Longleftrightarrow\quad
+ \exists\,\ell_1\ne\ell_2\ \text{admissible},\
+          \bar\delta_{\ell_1\ell_2}\ne0 .                          \label{eq:length}
+\end{equation}
+Indeed the least length of a nonzero derivative over its defining
+\(q\)-power quotient is the Selmer corank, at least two. A two-factor
+unit forces corank two and \(\mathcal M_2=0\). The length of Selmer
+modulo its divisible subgroup is \(\mathcal M_2-\mathcal M_\infty=0\).
+The two rational generators already account for its divisible part.
+Conversely \(\Sha[q]=0\) forces this same corank and zero finite
+quotient, so the length formula gives a two-factor unit. Existence of
+a primitive derivative of unspecified length leaves this bound on
+the length to prove.
+
+\begin{table}[htbp]\centering
+\caption{Length-two controls on \(389\mathrm a1\). The integer sum
+uses both signs, component periods and logarithms in \([0,q-1]\).
+Its residue is twice the full-period residue.}\label{tab:kur}
+\begin{tabular}{rrrrr}\toprule
+\(q\)&\(\ell_1\)&\(\ell_2\)&Integer&Residue\\\midrule
+5&41&61&\(-6\)&4\\
+7&113&281&\(-2730\)&0\\
+7&113&673&1668&2\\
+11&397&991&37852&1\\
+13&131&911&3256&6\\\bottomrule
+\end{tabular}
+\end{table}
+In every nonzero row of Table~\ref{tab:kur} both fixed spaces have
+dimension one. The zero row uses a split second factor. Kim already
+discusses \(n=41\cdot61\) at \(q=5\) as a rank-two example \cite[\S8]{Kim}.
+The cofinite length-two assertion asks for the right side of
+\eqref{eq:length} for every sufficiently large \(q\). It is open.
+It would give finite prime support. Finiteness of the primary groups
+at the finitely many exceptions would still be needed for finiteness
+of \(\Sha(E/\Q)\). It would also leave the oriented scalar in
+\eqref{eq:wall} to determine.
+
+\paragraph{What the bounded tests can detect.}
+Across complete intervals at twelve coefficient primes \(5\) through
+\(43\), 107 independent and 25 dependent eligible primes obey the
+predicted relation. A second audit reproduced all 73 rows at
+\(q=5,7,17,19,23\), the five mixed integers above and three theta
+controls. Fourteen rows at \(q=29,\ldots,43\) and the joint
+\(5\times5\) bin matrices were outside that audit. The \(q=11,13\)
+samples have separate determinant checks. In eleven of the twelve
+intervals a pair of integer lifts generates \(2\Z\). At \(q=5\), for instance,
+\(-175\cdot838+121\cdot1212=2\).
+Such a combination proves primitivity at its specified prime.
+An individual ratio is a stronger requirement. Replacing an integer
+representative of a ray element by adding a multiple of the ray
+relation changes lifted quadratic coefficients without changing the
+element. Consequently an average of arbitrarily lifted coefficients
+does not supply the oriented residual scalar. Chebotarev counts the
+independent Kummer translations, of relative density
+\(\#\mathrm{GL}_2(\F_q)/q^4\) among eligible primes, but leaves the
+symbol-dependent digits undetermined.
+
+\paragraph{External hypotheses.}
+The determinant-image inclusion in \cite[Thm.~9.4]{BB}, the
+Fitting-ideal inclusion in \cite[Thm.~1.4(b)]{BH} and the
+minimum-divisibility theorem in \cite[Thm.~B]{CS} are preprint inputs
+in the versions cited. The converse uses the integral base main
+conjecture in its ordinary or squarefree supersingular range.
+Bullach and Honnor explicitly distinguish the stronger positive-rank
+leading-term comparison from their rank-zero congruence
+\cite[Rem.~1.8(b)]{BH}.
+The full Mazur--Tate theorem of \cite[Thm.~1.1, Hyp.~2.2]{BKSMT}
+assumes BSD over \(\Q\) and, in positive rank, generalized
+Perrin--Riou. Its local unit condition includes the orders of the
+nonsingular reductions at primes of the ray conductor. An eligible
+\(r\) has \(q\mid\#E(\F_r)\), violating this condition.
+Section~\ref{sec:unit} uses the cofactor and cyclotomic height
+identities, with the strict Mordell--Weil lattice retained at \(r\).
+
+\appendix
+\section{Obstructions in the level-raising and derivative approaches}
+\label{sec:obstructions}
+At the nine tested full levels \(389\,v_1v_2 r\), Ribet's
+level-raising congruences hold \cite{Ribet}. For \(q=7,11,13\)
+the auxiliary pairs were \((23,31),(103,373),(7,127)\) and the
+residual packet spans had dimensions \(1,2,1\), respectively.
+All three \(q=7\) full characteristic-zero dimensions are four.
+The remaining six were not determined. At \((13,203659)\) the
+intermediate level has rank four and the possible full ranks are four
+or at least six. At \(r=214033\) the stored computation stopped at
+step \(326264\) of \(5220214\). No assertion here uses its unfinished
+output.
+
+For the proposed matrix-field construction a central lift of \(-I\)
+acts trivially on the Galois group by conjugation and as \(-1\) on
+\(E[q]\). Thus multiplication by 2 kills its first cohomology with
+these coefficients, so the elliptic singular image in this
+construction is zero for odd \(q\). Differences of lifts instead
+define classes in \(H^1(\operatorname{ad}^0 W)\). Cupping them
+with Kummer classes lands in \(H^2(W)\). On the three tested rows
+at \(r=281,258919,203659\) the two local obstruction columns have
+ranks \(1,2,2\). The first kernel is spanned by \(2P+Q\). The
+latter two use weak characters modulo \(q^2\), and have zero kernel.
+None gives a lift of either named generator. Independent division
+of the reduced points reproduced all six Kummer columns. In the
+earlier density argument the surjectivity density for the
+\emph{whole} relaxed group, with the stated auxiliary conditions,
+is \(q^{-2\dim_k\Sha[q]}\) among residual-split primes. The matrix
+fields provide no independent classes meeting a positive threshold.
+
+For \(q=7,11,13\), the bare descended product of two first derivatives
+at distinct eligible split primes vanishes. Both singular residues
+are zero by the split Frobenius operator. Global vanishing uses an
+additional unipotent prime, a rational class strict at \(q\), and
+reciprocity. The auxiliary-projected untwisted product also vanishes.
+In contrast, a single second derivative can have nonzero digit.
+Its singular localization at \(q\) can be cancelled between two
+conductors using the multiplier in the final column.
+\[
+\begin{array}{r|rr|rr|r}
+q&r_1&r_2&h_{r_1}&h_{r_2}&h_{r_1}/h_{r_2}\\\hline
+7&38711&1655123&6&5&4\\
+11&2678941&4080847&9&9&1\\
+13&6016063&8089693&6&5&9
+\end{array}
+\]
+The differences retain nonzero tame residues at both indicated
+primes and satisfy the finite local condition at \(q\).
+At the prescribed auxiliary pairs the measured finite-at-\(q\)
+residue span is zero. Pairwise cancellation leaves Selmer excess undetermined. The added-prime comparison of Section~\ref{sec:witness}
+is what rules it out. In a further \(q=7\) control, the primes
+\(29827183,27992819\) have the same integer trace and leading
+cyclotomic logarithm. With the common primitive root 28 their digits
+are \(0,5\), respectively. The varying conductor class carries more
+information than these Frobenius data alone.
+
+\section*{Computations and reproducibility}
+The companion repository is \arch{MyNameIsGage/bsd-rank2-research}.
+Paths below are relative to its root. The input ledger is fixed at
+revision \arch{f2f286cf20d0ba102dff0c5263cef3e2f0318956}.
+\begin{itemize}\raggedright
+\item \arch{REPRODUCE.md} gives the full cyclotomic replay. The
+tables and exact coefficient receipts are under
+\arch{verified_data/prime16231/} and \arch{verified_data/sw_exclusions/}.
+The million-prime catalogue and its precision checks are in
+\arch{verified_data/uniformity_lemma/census/}.
+\item The smallest eligible witnesses and character controls are in
+\arch{verified_data/mt_sweep/} and \arch{verified_data/mt_converse_audit/}.
+For the local index, normalized ratios and proof details see
+\arch{synthesis/equation_star_proof.md},
+\arch{verified_data/refined_mt/comparison.csv}, and
+\arch{verified_data/equation_star_audit/audit_receipt.json}.
+\item The extended \(q=7\) rows, original blind report and independent
+spot-check are indexed by \arch{synthesis/independent_w_test.md},
+\arch{synthesis/uniformity_claude_audit.md} and
+\arch{synthesis/uniformity_codex_crossaudit.md}, respectively.
+The mixed controls are in \arch{verified_data/uniformity_lemma/kurihara/}.
+\item For the formal proof, use the pinned Lake package under
+\arch{RankTwoBSD/} and the verifier in
+\arch{verified_data/lean_witness_audit/}. For the manuscript build,
+checks on the archived data, and the ledger-to-section index, see
+\arch{verified_data/paper_build/}.
+\end{itemize}
+The computations share specified period conventions and, in several
+cases, a classical symbol. The mathematical deductions have received
+internal cross-audits. No external referee report is assumed.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{BB} D. Bullach and D. Burns, \emph{On Euler systems and
+Nekov\'a\v r--Selmer complexes}, preprint, v2 (2026).
+\href{https://arxiv.org/abs/2509.13894v2}{arXiv:2509.13894v2}.
+\bibitem{BH} D. Bullach and M. H. L. Honnor, \emph{On the refined
+\lq Birch--Swinnerton-Dyer type\rq\ conjectures of Mazur and Tate},
+preprint (2025). \href{https://arxiv.org/abs/2511.07203v1}{arXiv:2511.07203v1}.
+\bibitem{BCS} A. Burungale, F. Castella and C. Skinner, \emph{Base
+change and Iwasawa main conjectures for \(\mathrm{GL}_2\)},
+Int. Math. Res. Not. (2025).
+\href{https://doi.org/10.1093/imrn/rnaf082}{doi:10.1093/imrn/rnaf082}.
+\bibitem{BKSK} D. Burns, M. Kurihara and T. Sano, \emph{On derivatives
+of Kato's Euler system for elliptic curves}.
+\href{https://arxiv.org/abs/1910.07404v2}{arXiv:1910.07404v2}.
+\bibitem{BKSMT} D. Burns, M. Kurihara and T. Sano, \emph{On derivatives
+of Kato's Euler system and the Mazur--Tate conjecture}, Int. Math.
+Res. Not. (2025). \href{https://doi.org/10.1093/imrn/rnaf012}{doi:10.1093/imrn/rnaf012}.
+\bibitem{CS} F. Castella and T. Sano, \emph{On refined nonvanishing
+conjectures by Kurihara and Kolyvagin}, preprint (2026).
+\href{https://arxiv.org/abs/2601.14504v1}{arXiv:2601.14504v1}.
+\bibitem{Kato} K. Kato, \emph{\(p\)-adic Hodge theory and values of zeta
+functions of modular forms}, Ast\'erisque \textbf{295} (2004), 117--290.
+\href{https://www.numdam.org/item/AST_2004__295__117_0/}{Publisher's text}.
+\bibitem{Kim} C.-H. Kim, \emph{The structure of Selmer groups and the
+Iwasawa main conjecture for elliptic curves}, v6 (2025).
+\href{https://arxiv.org/abs/2203.12159v6}{arXiv:2203.12159v6}.
+\bibitem{LMFDB} The LMFDB Collaboration, \emph{Elliptic curve
+\(389.\mathrm a1\) over \(\Q\)}, curve data and arithmetic invariants.
+\href{https://www.lmfdb.org/EllipticCurve/Q/389/a/1}{LMFDB record}.
+\bibitem{MST} B. Mazur, W. Stein and J. Tate, \emph{Computation of
+\(p\)-adic heights and log convergence}, Doc. Math., Extra Volume
+Coates (2006), 577--614.
+\href{https://doi.org/10.4171/dms/4/17}{doi:10.4171/dms/4/17}.
+\bibitem{MT} B. Mazur and J. Tate, \emph{Refined conjectures of the
+\lq\lq Birch and Swinnerton-Dyer type\rq\rq}, Duke Math. J. \textbf{54} (1987).
+\href{https://doi.org/10.1215/S0012-7094-87-05431-7}{Publisher's text}.
+\bibitem{Ota} K. Ota, \emph{Kato's Euler system and the Mazur--Tate
+refined conjecture of BSD type}. Theorem numbering follows
+\href{https://arxiv.org/abs/1509.00682v1}{arXiv:1509.00682v1}.
+\bibitem{Ota2} K. Ota, \emph{On the rank-part of the Mazur--Tate refined
+conjecture for higher weight modular forms}, Ann. Inst. Fourier (2023).
+\href{https://doi.org/10.5802/aif.3557}{doi:10.5802/aif.3557}.
+\bibitem{Ribet} K. Ribet, \emph{Raising the levels of modular
+representations}, in \emph{S\'eminaire de Th\'eorie des Nombres,
+Paris 1987--88}. \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{Author's text}.
+\bibitem{Rubin} K. Rubin, \emph{Euler Systems}, Annals of Mathematics
+Studies \textbf{147}, Princeton Univ. Press, 2000, especially Ch.~IV.
+\bibitem{SW} W. Stein and C. Wuthrich, \emph{Algorithms for the arithmetic
+of elliptic curves using Iwasawa theory}, Math. Comp. \textbf{82}
+(2013), 1757--1792.
+\href{https://doi.org/10.1090/S0025-5718-2012-02649-4}{doi:10.1090/S0025-5718-2012-02649-4}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,9 @@
+Archived evidence checks passed; all 16 baseline entries covered.
+
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "rank2_bsd_389a1.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `<build-dir>\rank2_bsd_389a1.pdf` (173.9501953125 KiB)
+note: Writing `<build-dir>\rank2_bsd_389a1.log` (12.130859375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

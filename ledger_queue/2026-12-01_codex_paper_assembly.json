@@ -1,0 +1,68 @@
+{
+  "id": "codex-blind-split-prime-crossaudit-and-rank2-bsd-paper-assembly-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Independent q=7 spot-check of the two blind split-prime predictions and assembly of the rank-two BSD manuscript",
+  "report": "synthesis/uniformity_codex_crossaudit.md",
+  "verification_directory": "verified_data/uniformity_codex_crossaudit/",
+  "audited_document": "synthesis/uniformity_claude_audit.md (Part 2)",
+  "audited_commit": "6eb784bd0887212470a3f6add3d650f1307620a1",
+  "curve": "1325e1 and conductor 13120 (blind cross-audit); 389a1 (manuscript focus)",
+  "model": "[0,1,1,-8,-6]; [0,0,0,-7,36]; [0,1,1,-2,0]",
+  "status": "Blind predictions pass the independent 15-row spot-check. Manuscript ready for Claude cross-audit.",
+  "audit": {
+    "manuscript": "paper/rank2_bsd_389a1.tex",
+    "pdf": "paper/rank2_bsd_389a1.pdf",
+    "build_receipt": "verified_data/paper_build/build.json",
+    "archive_checks": "verified_data/paper_build/evidence.json",
+    "new_hecke_replay": "verified_data/paper_build/hecke_replay.json",
+    "baseline_commit": "f2f286cf20d0ba102dff0c5263cef3e2f0318956",
+    "ledger_entries_synthesized": 16,
+    "fixed_prime": {
+      "p": 16231,
+      "c2_mod_p2": 154746354,
+      "modulus": 263445361,
+      "sha_primary_order": 1
+    },
+    "census": {
+      "good_ordinary_through_1e6": 78423,
+      "positive": [
+        16231
+      ],
+      "N_le_1000_positive_pairs": 24
+    },
+    "formalization": "Conditional witness and height implications in RankTwoBSD/Audit.lean. The archived Lean logs were checked.",
+    "uniformity": "The singleton exact-unit lemma and cofinite length-two nonvanishing are open. The general fixed-q converse uses integral main-conjecture and preprint inputs."
+  },
+  "blind_test": {
+    "q": 7,
+    "prediction_sha256_as_reported": "4abd982b95e22a5f6225388bdcd7f0d42713d6bea70fb4189d3eef9305d3f70a",
+    "rule": "All eligible primes in ascending order through at least five independent rows and one dependent control per curve.",
+    "rows": "verified_data/uniformity_codex_crossaudit/rows.csv",
+    "curves": {
+      "1325e1": {
+        "highest_r": 1315553,
+        "eligible": 6,
+        "independent": 5,
+        "observed_unit": 1,
+        "dependent_zero": 1
+      },
+      "13120[0,0,0,-7,36]": {
+        "highest_r": 2274287,
+        "eligible": 9,
+        "independent": 5,
+        "observed_unit": 3,
+        "dependent_zero": 4
+      }
+    },
+    "published_examples_checked": 6,
+    "original_total": 51
+  },
+  "key_findings": [
+    "All ten independent ratios match the pre-registered units. All five controls have w²=h=0.",
+    "The signed analytic unit deduction on 389a1 is limited to the five specified coefficient primes. The six-curve table reports finite evidence with analytic BSD quotients.",
+    "The fresh Hecke integral from the archived row cache gives the same 9534p mod p²."
+  ],
+  "novelty": "Independent arithmetic spot-check on previously tested primes and synthesis of existing results. No new uniformity theorem or priority claim.",
+  "verification": "New PARI/GP 2.19.1 Farey tables, continued fractions, finite-field pairings and numerical period controls; transcript arithmetic replayed in Python. The manuscript has complete ledger coverage and a successful local TeX build."
+}

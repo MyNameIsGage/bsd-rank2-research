@@ -1,0 +1,269 @@
+{
+  "scope": "Arithmetic on archived row data, bins and block sums; inspection of historical Lean logs. These checks do not generate new symbol values, pairings, regulator heights or proof objects.",
+  "ledger": {
+    "entries": 16,
+    "sha256_first_16_lines_lf": "d420391343ceaa8b7249b99f3558dd592682fbab98d3fc501688b70386b1beb6",
+    "crosswalk": {
+      "389a1-ribet-2026-11-30": {
+        "section": "sec:obstructions",
+        "claim": "Nine Ribet tests, three exact full levels and the central-involution obstruction."
+      },
+      "389a1-ribet-2026-11-30-safe-stop": {
+        "section": "sec:obstructions",
+        "claim": "Incomplete level 214033 checkpoint and six undetermined full characteristic-zero ranks."
+      },
+      "389a1-16231-coefficient-2026-11-30": {
+        "section": "sec:cyclo",
+        "claim": "Full-real-period quadratic coefficient and the fixed-prime Stein–Wuthrich bound."
+      },
+      "389a1-adjoint-and-mixed-derivative-2026-11-30": {
+        "section": "sec:obstructions",
+        "claim": "Adjoint cups land in degree two. Two bare singular images vanish in the tested characteristics."
+      },
+      "389a1-lifting-and-single-second-derivative-2026-11-30": {
+        "section": "sec:obstructions",
+        "claim": "Local lifting obstruction and failure of the single quadratic derivative to be finite at q in three rows."
+      },
+      "389a1-paired-q-cancellation-2026-11-30": {
+        "section": "sec:witness",
+        "claim": "Paired local cancellation and the role of the full Euler-system comparison in a fixed-prime deduction."
+      },
+      "ota-rubin-reciprocity-and-sha9-audit-2026-11-30": {
+        "section": "sec:witness",
+        "claim": "Nonzero tame moment implication and the four zero controls on the Sha[3] benchmark."
+      },
+      "389a1-split-prime-mt-converse-2026-11-30": {
+        "section": "sec:witness",
+        "claim": "Fixed-prime witness converse with its hypotheses, and Kummer-pairing interpretation of the weighted discriminant."
+      },
+      "389a1-adjoint-direct-division-and-bare-two-prime-2026-11-30": {
+        "section": "sec:obstructions",
+        "claim": "Direct division checks and the strengthened vanishing argument for two bare first derivatives."
+      },
+      "389a1-mt-converse-independent-audit-2026-11-30": {
+        "section": "sec:witness",
+        "claim": "Independent finite replays and the distinction between positive witness density and an exact leading coefficient."
+      },
+      "sw-rank2-regulator-exclusions-N1000-p50000-2026-11-30": {
+        "section": "sec:census",
+        "claim": "The 18-curve census and precision of the 24 positive-valuation exclusions."
+      },
+      "refined-mt-good-split-three-curves-2026-11-30": {
+        "section": "sec:curves",
+        "claim": "Three component-period normalizations and failure of the bare factor on the Sha_an=9 curve."
+      },
+      "independent-w-test-389a1-q7-and-2045c1-2026-11-30": {
+        "section": "sec:curves",
+        "claim": "The extended 389a1 census at 7 and the pre-registered 2045c1 experiment."
+      },
+      "gemini-equation-star-audit-and-sha4-sha9-extension-2026-11-30": {
+        "section": "sec:unit",
+        "claim": "The 201 finite congruences, the oriented scalar at five primes on 389a1 and the open general comparison."
+      },
+      "claude-uniformity-lemma-audit-and-blind-rank2-split-prime-test-2026-11-30": {
+        "section": "sec:wall",
+        "claim": "Independent sample coverage, two blind curve summaries and the distinction between length-two nonvanishing and singleton normalization."
+      },
+      "split-prime-lean-witness-audit-2026-11-30": {
+        "section": "sec:lean",
+        "claim": "Conditional witness implication, determinant algebra and archived axiom/build receipts."
+      }
+    }
+  },
+  "cyclotomic": {
+    "p": 16231,
+    "modulus": 263445361,
+    "blocks": 48,
+    "residue": 154746354,
+    "unit_mod_p": 9534,
+    "valuation": 1,
+    "archived_cache_sha256": "cdb6a02398f294b7f9f0664820bed195fc386aa07761f6530431ad600dbb178b"
+  },
+  "million_prime_census": {
+    "prime_rows": 78496,
+    "reductions": {
+      "ordinary": 78397,
+      "supersingular": 72,
+      "bad": 1,
+      "anomalous": 26
+    },
+    "ordinary_including_anomalous": 78423,
+    "valuations": {
+      "0": 78396,
+      "-2": 26,
+      "1": 1
+    },
+    "positive": [
+      {
+        "q": 16231,
+        "a_q": 128,
+        "valuation": 1,
+        "det_mod_q2": 31325830
+      }
+    ]
+  },
+  "18_curve_exclusions": {
+    "curves": 18,
+    "curve_prime_rows": 92394,
+    "good_ordinary": 91918,
+    "positive": 24,
+    "valuation_counts": {
+      "1": 23,
+      "2": 1
+    },
+    "709a1_at_7": {
+      "precision": 3,
+      "residue": 98
+    }
+  },
+  "three_curve_split_prime_sample": {
+    "rows": 201,
+    "independent": {
+      "389a1": 80,
+      "194040.cu1": 40,
+      "53295337.a1": 40
+    },
+    "dependent": {
+      "389a1": 25,
+      "194040.cu1": 8,
+      "53295337.a1": 8
+    },
+    "independent_counterexamples_to_bare_minus_twice_Sha_an": {
+      "389a1": 0,
+      "194040.cu1": 0,
+      "53295337.a1": 40
+    }
+  },
+  "389a1_q7": {
+    "through": 300702319,
+    "eligible": 1189,
+    "independent": 1003,
+    "dependent": 186,
+    "unit_mod_7": 5
+  },
+  "2045c1_q7": {
+    "through": 12000000,
+    "eligible": 41,
+    "independent": 31,
+    "dependent": 10,
+    "unit_mod_7": 4
+  },
+  "fixed_prime_witnesses": {
+    "ordinary_primes": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97
+    ],
+    "supersingular": {
+      "q": 107,
+      "r": 354132545293,
+      "h": 13
+    },
+    "positive_rows": 24,
+    "zero_controls": 1
+  },
+  "mixed_kurihara": {
+    "period": "real identity component",
+    "columns": [
+      "q",
+      "l1",
+      "l2",
+      "mixed_integer",
+      "mod_q"
+    ],
+    "rows": [
+      [
+        5,
+        41,
+        61,
+        -6,
+        4
+      ],
+      [
+        7,
+        113,
+        281,
+        -2730,
+        0
+      ],
+      [
+        7,
+        113,
+        673,
+        1668,
+        2
+      ],
+      [
+        11,
+        397,
+        991,
+        37852,
+        1
+      ],
+      [
+        13,
+        131,
+        911,
+        3256,
+        6
+      ]
+    ]
+  },
+  "two_blind_curves": {
+    "source": "Ledger metadata only; independent row recomputation is recorded separately.",
+    "prediction_sha256_as_recorded": "4abd982b95e22a5f6225388bdcd7f0d42713d6bea70fb4189d3eef9305d3f70a",
+    "curves": {
+      "1325e1": {
+        "eligible": 28,
+        "independent": 26,
+        "unit_mod_7": 1
+      },
+      "13120[0,0,0,-7,36]": {
+        "eligible": 23,
+        "independent": 18,
+        "unit_mod_7": 3
+      }
+    }
+  },
+  "lean": {
+    "status": "archived successful library, example and warnings-as-errors audit runs",
+    "version": "4.36.0",
+    "new_theorems": [
+      "RankTwoBSD.SplitHeight.LatticePresentation.height_det",
+      "RankTwoBSD.SplitHeight.LatticePresentation.index_mul_det",
+      "RankTwoBSD.SplitHeight.ReductionImage.dvd_index_of_dependent",
+      "RankTwoBSD.SplitHeight.kummerWedge_eq_det",
+      "RankTwoBSD.SplitHeight.mixedPairing_det",
+      "RankTwoBSD.SplitHeight.splitPrime_height_det",
+      "RankTwoBSD.TameWitness.kummer_surjective",
+      "RankTwoBSD.TameWitness.selmer_finrank_le_two",
+      "RankTwoBSD.TameWitness.sha_primary_eq_bot"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scope": "conditional arithmetic and local-identification inputs"
+  }
+}
