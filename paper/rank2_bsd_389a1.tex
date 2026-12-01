@@ -190,15 +190,18 @@ The independently calculated height digit below also agrees with
 \cite[Rem.~12.4]{SW}. This resolves the good ordinary exception left
 in \cite[Thm.~12.3]{SW}.
 
-\paragraph{The first two primes beyond the published range.}
+\paragraph{The first five primes beyond the published range.}
 \cite[Thm.~12.3]{SW} covers the good ordinary primes \(p<48\,859\).
-The next two primes, \(48\,859\) and \(48\,869\), are both good ordinary
-and nonanomalous:
+The next five primes, \(48\,859\), \(48\,869\), \(48\,871\), \(48\,883\) and
+\(48\,889\), are all good ordinary and nonanomalous:
 \begin{center}
 \begin{tabular}{rrrrrr}\toprule
 \(q\)&\(a_q\)&\(c_2\)&\(R_\gamma\)&\((1-\alpha^{-1})^2\)&\(c_2/((1-\alpha^{-1})^2R_\gamma)\)\\\midrule
 48\,859&96&48157&17273&12115&1\\
-48\,869&\(-400\)&7270&17402&35300&1\\\bottomrule
+48\,869&\(-400\)&7270&17402&35300&1\\
+48\,871&203&2073&33029&19117&1\\
+48\,883&\(-178\)&8140&15261&47929&1\\
+48\,889&\(-237\)&11365&46193&17495&1\\\bottomrule
 \end{tabular}
 \end{center}
 All entries are taken modulo \(q\). How each entry was obtained:
@@ -211,20 +214,20 @@ This reduces \(c_2\bmod q\) to
 \(\tfrac12\alpha^{-2}\sum_{b\in(\mathbb Z/q^2)^\times}\binom{\ell(b)}{2}s(b/q^2)\).
 That reduction reproduces the residues of Table~\ref{tab:units} at
 \(5,7,11,13\) and gives \(0\) at \(16\,231\).
-\item \emph{Coverage.} At \(48\,869\), which was selected in advance as the
-first such prime above \(48\,859\) with a unit normalized regulator, both
-methods give \(c_2\). At \(48\,859\) only the second method has been run.
+\item \emph{Coverage.} Both methods give \(c_2\) at the last four primes.
+At \(48\,859\) only the second method has been run.
 \item \emph{The regulator.} PARI's \texttt{ellpadicregulator}, at two
 precisions, and the Cartier and \(\sigma\)-function census of
-Section~\ref{sec:census} give the same \(R_\gamma\bmod q^2\) at both primes.
-\item \emph{Residual image.} Frobenius at 2 (discriminant \(-4\)) and at 3
-(discriminant \(-8\)) is irreducible modulo \(48\,859\) and \(48\,869\)
-respectively. With the \(I_1\) transvection at 389, this gives
+Section~\ref{sec:census} give the same \(R_\gamma\bmod q^2\) at all five
+primes.
+\item \emph{Residual image.} An irreducible Frobenius exists at each prime:
+at 2 for \(48\,859\), \(48\,871\) and \(48\,883\); at 3 for \(48\,869\); at 19
+for \(48\,889\). With the \(I_1\) transvection at 389, this gives
 surjectivity.
 \end{itemize}
 The torsion and Tamagawa product are trivial. So \eqref{eq:swbound},
 with all three valuations zero, gives
-\(\Sha(E/\mathbb Q)[q^\infty]=0\) at both primes.
+\(\Sha(E/\mathbb Q)[q^\infty]=0\) at all five primes.
 
 At the distinct split multiplicative prime 389, the exceptional zero
 gives the extra factor \(T\) in the integral divisibility. The
@@ -567,6 +570,41 @@ is a multiple of \(Y^{d-1}\) modulo 3, which preserves the quadratic
 coefficient. Direct evaluations at \(r=811,2377,2521,2593\) all
 give zero. The criterion above assumes \(q>3\). The benchmark uses
 this separate argument.
+
+The mod-3 Kurihara numbers of \(53295337.\mathrm a1\) were then examined.
+Its eligible primes \(\ell\) have \(\ell\equiv1\bmod3\) and
+\(\dim E(\F_\ell)/3=1\); those up to 100 are \(13,19,31,37,43\). Four
+results:
+\begin{itemize}\raggedright
+\item \emph{Lengths below four.} No eligible product of fewer than four
+primes is nonzero modulo 3 among those tested.
+\item \emph{The four quartets up to \(641\,173\).} Their integer sums, in
+the convention of Table~\ref{tab:kur}, are
+\(-9048,1707,-3603,5507\) at \(283\,309\), \(329\,251\), \(392\,977\) and
+\(641\,173=13\cdot31\cdot37\cdot43\). The digits are \(0,0,0,2\).
+\item \emph{Rank of the localization.} At \(641\,173\) the four classes
+\(P,Q,A_1,A_2\) of \(\Sel_3\) localize to an invertible matrix over
+\(\F_3\). At the other three quartets the matrix has rank three.
+\item \emph{A weighted determinant.} In all 162 quartets of the first
+computation the digit equals \(\prod b_\ell\cdot(\det U_n)^2\), as for the
+length-two formula. Those quartets have conductor at most
+\(2\cdot10^7\) and are built from twelve eligible primes. In 82 the
+localization has full rank, and the digit is nonzero; in the other 80
+it is deficient, and the digit is zero.
+\end{itemize}
+A second summation code recomputed the four quartets above and 16 more,
+sampled with a fixed seed. All 20 signed integers agree.
+The digits use a Fourier-certified edge table at level \(53\,295\,337\).
+Two Euclidean summation codes give the same four signed integers. The
+table also matches PARI's twisted \(L\)-values
+\(\tau(\chi)L(E,\bar\chi,1)/\Omega\) for 18 even characters of prime
+conductor at most 43. The local rows of \(P,Q\) and the Tate weights were
+recomputed independently; the rows of the two Sha classes come from the
+3-descent.
+
+The claim that the minimal length is exactly four rests on Kurihara's
+injectivity theorem and a signed \(\mu\)-invariant computation at
+conductor 27. That theoretical input has not been independently audited.
 
 \section{The oriented leading unit at a fixed prime}\label{sec:unit}
 Set \(D=E(\F_r)\) and \(A=E(\Q)\) for the conductor-389 curve.
@@ -1119,11 +1157,12 @@ The computations share specified period conventions and, in several
 cases, a classical symbol. The mathematical deductions of the assembled
 text have received internal cross-audits. This includes the rows
 \(q\ge17\) of Table~\ref{tab:kur}, the 140-pair data, the witnesses at
-139 and 149, the certificate at \(48\,869\), and the numerical fit of
+139 and 149, the certificates at \(48\,869\), \(48\,871\), \(48\,883\) and \(48\,889\), the four quartic sums on \(53295337.\mathrm a1\), and the numerical fit of
 the weighted determinant. The following additions await an independent
 cross-audit:
 \begin{itemize}\raggedright
-\item the certificate at \(48\,859\);
+\item the certificate at \(48\,859\) (one \(c_2\) computation);
+\item the minimal-length argument for \(53295337.\mathrm a1\) (Kurihara's injectivity theorem and the signed \(\mu\) input);
 \item the theoretical derivation of the weighted-determinant formula;
 \item the \(1141\mathrm a1\) control.
 \end{itemize}

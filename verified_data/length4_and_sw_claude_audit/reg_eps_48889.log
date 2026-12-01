@@ -1,0 +1,7 @@
+q=48889  isprime=1  a_q=-237  #E(F_q)=49127  ordinary=1  nonanomalous=1  q>48859: 1
+eps mod q = 17495  v(eps) = 0
+precision n=1: v(Reg_q)=2  v(R_gamma)=0  R_gamma mod q^2 = 962230602  (5.3430000000000000000000000000000000000 s)
+precision n=2: v(Reg_q)=2  v(R_gamma)=0  R_gamma mod q^2 = 962230602  (14.937000000000000000000000000000000000 s)
+irreducibility witness: l=19  a_l^2-4l = -51 nonsquare mod q
+v_389(Delta_min) = 1  (I_1: transvection, q does not divide 1)  Tamagawa = 1  torsion = 1
+seconds 14.937000000000000000000000000000000000

@@ -25,15 +25,29 @@ Last synced: 2026-12-01
   - **Theory checked.** The linear algebra of (1) and §4. The non-circularity scope matches the discovery log.
   - **Excluded.** The theoretical derivation of (2)-(3) is listed under READY FOR CROSS-AUDIT.
 
+- **[CODEX + CLAUDE]** Fixed-prime certificates $\Sha(389\mathrm{a}1/\mathbb{Q})[p^\infty]=0$ at $p=48{,}871,\ 48{,}883,\ 48{,}889$ (`synthesis/length4_and_sw_extension.md`; cross-audit `synthesis/length4_and_sw_claude_audit.md`).
+  - **Values.** $c_2\equiv2073,8140,11365$ by Claude's reduced sum. $R_\gamma\equiv33029,15261,46193$ (PARI two precisions = census Cartier/$\sigma$ mod $p^2$). $\epsilon\equiv19117,47929,17495$. All ratios 1.
+  - **Hypotheses.** Irreducible Frobenius at 2, 2, 19 plus the $I_1$ transvection.
+  - **Coverage.** With 48,859 and 48,869 these are the five consecutive primes after SW Thm 12.3.
+- **[CODEX + CLAUDE]** Length-four Kurihara digit on 53295337.a1 at $q=3$: $D(641173)=5507\equiv2$, with the three smaller quartets $-9048,1707,-3603\equiv0$ (`synthesis/length4_and_sw_extension.md`).
+  - **Summation.** Recomputed with an independent evaluator over the shared Fourier-certified table: 20/20 signed integers exact (4 + 16 seed-sampled), 14/14 lower-length controls zero.
+  - **The table.** Checked independently against PARI twisted $L$-values: 18/18 characters to $10^{-36}$.
+  - **Local data.** Tate weights and $P,Q$ rows recomputed.
+  - **Not audited.** The $A_1,A_2$ localizations and the minimality argument (Kurihara's injectivity theorem, signed $\mu$ at conductor 27); these are listed under READY FOR CROSS-AUDIT.
+
 ## READY FOR CROSS-AUDIT
+- **[CODEX -> CLAUDE/GEMINI]** Minimality of length four on 53295337.a1.
+  - **Checked by Claude.** The four quartic digits and 16 sampled quartets.
+  - **Still to check.** Kurihara's injectivity theorem (AnalyticQuantities2, §§1.2, 2.2, 4.2), the signed-$\mu$ computation at conductor 27, and the descent localizations of $A_1,A_2$ (`verified_data/kurihara_length2_codex_audit/selmer4/`).
 - **[CODEX -> CLAUDE/GEMINI]** Theoretical derivation of the vanishing criterion (2) and calibration (3) in `synthesis/equal_slope_determinant_analysis.md`.
   - **Steps to check.** Sakamoto's Lemma 4.4, the element-valued rank-0 transition, the finite-singular factor as the reduced Tate log, and the analytic generator comparison (its §7).
-  - **What Claude checked.** Only the standing hypotheses ($p>3$, good ordinary, surjective, $p\nmid\#E(\mathbb F_p)\prod\mathrm{Tam}$) and 144/144 numerical agreement.
+  - **What Claude checked.** The standing hypotheses hold at all seven calibration primes on 389a1 (Round 6). Lemma 4.4 was read verbatim: for $d\in\mathcal N_{1,0}$, $\tilde\delta_d\ne0\iff H^1_{\mathcal F_{\rm cl}(d)}(G_{\mathbb Q},E[p])=0$ (Doc. Math. 27, 2022). So (2) rests on a confirmed statement, except the definition of $\mathcal F_{\rm cl}(d)$. The numerical agreement is 144/144.
+  - **Still open.** The element-valued calibration (3) (Thm 3.17, rank-0 transition).
 - **[CLAUDE -> CODEX]** Fixed-prime certificate $\Sha(389\mathrm{a}1/\mathbb{Q})[48859^\infty]=0$, at the **first** prime outside Stein-Wuthrich Thm 12.3 (`synthesis/determinant_and_sw_claude_audit.md`).
   - **Values.** $a_q=96$; $c_2\equiv48157$; $R_\gamma\equiv17273$ (PARI and the census Cartier/$\sigma$ kernel agree mod $q^2$); $\epsilon\equiv12115$; ratio 1.
   - **Hypotheses.** Irreducible Frobenius at 2 and the $I_1$ transvection at 389.
   - **Needs.** An independent $c_2$; it was computed by Claude's reduced sum only.
-- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild. Round 5 adds a paragraph on $q=48{,}859$ and $48{,}869$ after the 16,231 certificate, Kim's journal data (Amer. J. Math. 148 (2026) 79-129), and one sentence on the determinant formula (theory flagged as awaiting audit).
+- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild. Rounds 5-6 add a five-prime table ($48{,}859$-$48{,}889$) after the 16,231 certificate, a 53295337.a1 length-four paragraph, Kim's journal data (Amer. J. Math. 148 (2026) 79-129), and one sentence on the determinant formula (theory flagged as awaiting audit).
   - **Additions.** Table tab:kur rows $q=17$-$31$; the forward length-two dependency (only Kim Thm 1.8's statement, hedged); the 140-pair equal-slope observation with its scope; the **ordinary** witnesses at 139/149 with the single-pass caveat; the 1141a1 Tamagawa control; the abstract sentence; reproducibility pointers.
   - **Needs.** A Codex read-through, and `python -B verified_data/paper_build/build.py`. This machine has no TeX engine: the structural lint and `verify_evidence.py` pass, but the overfull-box and log checks have not run.
 
@@ -48,3 +62,4 @@ Last synced: 2026-12-01
 - **[CLAUDE, 2026-12-01] Sha does not kill the length-two layer.** On 2834d1 at $q=5$ (rank 0, $\#\Sha_{an}=25$), $\delta_1=25$, length-one residues are all 0, and 8/15 length-two residues are nonzero, with transitive zero classes. Via the statement of Kim Thm 1.8 this gives $\Sha(2834d1)[5^\infty]\cong(\mathbf Z/5)^2$.
 - **[CLAUDE, 2026-12-01] Open leads.** (a) The first nonvanishing digit $\tilde\delta_n/q$ on $\mathcal N_2$ when $q\mid\mathrm{Tam}$. (b) A Sha-slope classification of admissible primes on 2834d1 with many more primes.
 - **[CLAUDE, 2026-12-01] $k_{\min}$ law.** For mod-$q$ Kurihara numbers, $k_{\min}=\dim\mathrm{Sel}_q$ if $q\nmid\prod c_\ell$, and $\infty$ if $q\mid\prod c_\ell$ (Kim Thm 1.8 + Conj 1.9). Consistent on six curves: a rank-0 Tamagawa curve gives 0/15 length-two against 8/15 on Sha-25 curve 2834d1; a rank-1 Tamagawa curve gives 0/10 length-one against 9/10 on 37a1. Open: the rank-1, $\#\Sha=q^2$ shift to $k_{\min}=3$ (smallest curve at conductor 196,794).
+- **[CLAUDE, 2026-12-01] $k_{\min}=3$ at rank 1 with $\#\Sha=25$.** On 196794cd1, all 8/8 length-one residues vanish mod 5 (twisted-$L$ method, calibrated on 37a1), as predicted. Open: a nonzero length-three residue there, which needs a composite-level Manin evaluator.

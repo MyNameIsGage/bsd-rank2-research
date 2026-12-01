@@ -1,0 +1,483 @@
+{
+ "table_sha256": "942ffc39b36faa34d83adc684d31aedbc14f2ea3cb5666de56f17bfdf793beb4",
+ "expected_sha256": "942ffc39b36faa34d83adc684d31aedbc14f2ea3cb5666de56f17bfdf793beb4",
+ "inverse_table_seconds": 0.4,
+ "calibration": [
+  {
+   "mode": 0,
+   "rows": [
+    {
+     "r": 811,
+     "bins_all_units": [
+      252,
+      -126,
+      -126
+     ],
+     "all_even": true,
+     "half": [
+      126,
+      -63,
+      -63
+     ],
+     "want": [
+      126,
+      -63,
+      -63
+     ],
+     "plus": true,
+     "minus": false
+    },
+    {
+     "r": 2377,
+     "bins_all_units": [
+      -12,
+      6,
+      6
+     ],
+     "all_even": true,
+     "half": [
+      -6,
+      3,
+      3
+     ],
+     "want": [
+      -6,
+      3,
+      3
+     ],
+     "plus": true,
+     "minus": false
+    },
+    {
+     "r": 2521,
+     "bins_all_units": [
+      84,
+      -42,
+      -42
+     ],
+     "all_even": true,
+     "half": [
+      42,
+      -21,
+      -21
+     ],
+     "want": [
+      42,
+      -21,
+      -21
+     ],
+     "plus": true,
+     "minus": false
+    },
+    {
+     "r": 2593,
+     "bins_all_units": [
+      -84,
+      42,
+      42
+     ],
+     "all_even": true,
+     "half": [
+      -42,
+      21,
+      21
+     ],
+     "want": [
+      -42,
+      21,
+      21
+     ],
+     "plus": true,
+     "minus": false
+    }
+   ],
+   "all_plus": true,
+   "all_minus": false
+  },
+  {
+   "mode": 1,
+   "rows": [
+    {
+     "r": 811,
+     "bins_all_units": [
+      -252,
+      126,
+      126
+     ],
+     "all_even": true,
+     "half": [
+      -126,
+      63,
+      63
+     ],
+     "want": [
+      126,
+      -63,
+      -63
+     ],
+     "plus": false,
+     "minus": true
+    },
+    {
+     "r": 2377,
+     "bins_all_units": [
+      12,
+      -6,
+      -6
+     ],
+     "all_even": true,
+     "half": [
+      6,
+      -3,
+      -3
+     ],
+     "want": [
+      -6,
+      3,
+      3
+     ],
+     "plus": false,
+     "minus": true
+    },
+    {
+     "r": 2521,
+     "bins_all_units": [
+      -84,
+      42,
+      42
+     ],
+     "all_even": true,
+     "half": [
+      -42,
+      21,
+      21
+     ],
+     "want": [
+      42,
+      -21,
+      -21
+     ],
+     "plus": false,
+     "minus": true
+    },
+    {
+     "r": 2593,
+     "bins_all_units": [
+      84,
+      -42,
+      -42
+     ],
+     "all_even": true,
+     "half": [
+      42,
+      -21,
+      -21
+     ],
+     "want": [
+      -42,
+      21,
+      21
+     ],
+     "plus": false,
+     "minus": true
+    }
+   ],
+   "all_plus": false,
+   "all_minus": true
+  }
+ ],
+ "conventions_matching_controls": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   -1
+  ]
+ ],
+ "quartets": [
+  {
+   "mode": 0,
+   "sign": 1,
+   "primes": [
+    13,
+    19,
+    31,
+    37
+   ],
+   "conductor": 283309,
+   "gens": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "D": -9048,
+   "digit": 0,
+   "sum_bins": 0,
+   "seconds": 0.03
+  },
+  {
+   "mode": 0,
+   "sign": 1,
+   "primes": [
+    13,
+    19,
+    31,
+    43
+   ],
+   "conductor": 329251,
+   "gens": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "D": 1707,
+   "digit": 0,
+   "sum_bins": 0,
+   "seconds": 0.02
+  },
+  {
+   "mode": 0,
+   "sign": 1,
+   "primes": [
+    13,
+    19,
+    37,
+    43
+   ],
+   "conductor": 392977,
+   "gens": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "D": -3603,
+   "digit": 0,
+   "sum_bins": 0,
+   "seconds": 0.02
+  },
+  {
+   "mode": 0,
+   "sign": 1,
+   "primes": [
+    13,
+    31,
+    37,
+    43
+   ],
+   "conductor": 641173,
+   "gens": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "D": 5507,
+   "digit": 2,
+   "sum_bins": 0,
+   "seconds": 0.03
+  },
+  {
+   "mode": 1,
+   "sign": -1,
+   "primes": [
+    13,
+    19,
+    31,
+    37
+   ],
+   "conductor": 283309,
+   "gens": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "D": -9048,
+   "digit": 0,
+   "sum_bins": 0,
+   "seconds": 0.02
+  },
+  {
+   "mode": 1,
+   "sign": -1,
+   "primes": [
+    13,
+    19,
+    31,
+    43
+   ],
+   "conductor": 329251,
+   "gens": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "D": 1707,
+   "digit": 0,
+   "sum_bins": 0,
+   "seconds": 0.02
+  },
+  {
+   "mode": 1,
+   "sign": -1,
+   "primes": [
+    13,
+    19,
+    37,
+    43
+   ],
+   "conductor": 392977,
+   "gens": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "D": -3603,
+   "digit": 0,
+   "sum_bins": 0,
+   "seconds": 0.03
+  },
+  {
+   "mode": 1,
+   "sign": -1,
+   "primes": [
+    13,
+    31,
+    37,
+    43
+   ],
+   "conductor": 641173,
+   "gens": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "D": 5507,
+   "digit": 2,
+   "sum_bins": 0,
+   "seconds": 0.05
+  }
+ ],
+ "lower_length_controls_at_641173": [
+  {
+   "primes": [
+    13
+   ],
+   "D": 0,
+   "digit": 0
+  },
+  {
+   "primes": [
+    31
+   ],
+   "D": 0,
+   "digit": 0
+  },
+  {
+   "primes": [
+    37
+   ],
+   "D": 0,
+   "digit": 0
+  },
+  {
+   "primes": [
+    43
+   ],
+   "D": 0,
+   "digit": 0
+  },
+  {
+   "primes": [
+    13,
+    31
+   ],
+   "D": -15,
+   "digit": 0
+  },
+  {
+   "primes": [
+    13,
+    37
+   ],
+   "D": 138,
+   "digit": 0
+  },
+  {
+   "primes": [
+    13,
+    43
+   ],
+   "D": -3,
+   "digit": 0
+  },
+  {
+   "primes": [
+    31,
+    37
+   ],
+   "D": -12,
+   "digit": 0
+  },
+  {
+   "primes": [
+    31,
+    43
+   ],
+   "D": 60,
+   "digit": 0
+  },
+  {
+   "primes": [
+    37,
+    43
+   ],
+   "D": 3,
+   "digit": 0
+  },
+  {
+   "primes": [
+    13,
+    31,
+    37
+   ],
+   "D": -1464,
+   "digit": 0
+  },
+  {
+   "primes": [
+    13,
+    31,
+    43
+   ],
+   "D": 102,
+   "digit": 0
+  },
+  {
+   "primes": [
+    13,
+    37,
+    43
+   ],
+   "D": -639,
+   "digit": 0
+  },
+  {
+   "primes": [
+    31,
+    37,
+    43
+   ],
+   "D": 411,
+   "digit": 0
+  }
+ ]
+}
