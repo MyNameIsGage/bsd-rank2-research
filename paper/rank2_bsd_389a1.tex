@@ -480,11 +480,10 @@ the differential give
 \(\mathcal O z_{\chi}=\pi^{d_\chi}H^1\).
 Explicit reciprocity removes the local Euler factors and identifies
 the primitive character value. At \(q\) the dual-exponential lattice
-is \(\#E(\mathbb F_q)/(q\,q^{t_q})\,\mathcal O\) and the Euler
-factor is \(\#E(\mathbb F_q)/q\). At 389 the Euler factor is
+is \(\#E(\mathbb F_q)/(q\,q^{t_q})\,\mathcal O\) \cite[Lem.~3.3]{Kim}
+and the Euler factor is \(\#E(\mathbb F_q)/q\). At 389 the Euler factor is
 \(1-1/389\), and at the ramified \(r\) it is 1. The Gauss sum and the
-change of real period are \(q\)-units
-\cite[Lem.~3.3]{Kim}\cite[Thm.~2.8]{BH}. Consequently
+change of real period are \(q\)-units \cite[Thm.~2.8]{BH}. Consequently
 \[
  v_\pi(\chi(\theta_r))=d_\chi-e t_q-e t_{389}=2.
 \]
@@ -877,12 +876,14 @@ The two rational generators already account for its divisible part.
 Conversely \(\Sha[q]=0\) forces this same corank and zero finite
 quotient, so the length formula gives a two-factor unit. Existence of
 a primitive derivative of unspecified length leaves this bound on
-the length to prove. The forward implication needs only the statement
+the length to prove. The forward implication uses only the statement
 of \cite[Thm.~1.8]{Kim}. A nonzero two-factor residue verifies the
 hypothesis \(\ord(\tilde\delta)<\infty\) directly. Since Kim defines
 \(\partial^{(\infty)}\) as \(\min_i\partial^{(i)}\), it also forces
-\(\partial^{(2)}=\partial^{(\infty)}=0\). The input \cite[Thm.~B]{CS}
-and the main conjecture enter only the converse.
+\(\partial^{(2)}=\partial^{(\infty)}=0\). As stated, this direction does
+not invoke \cite[Thm.~B]{CS} or the main conjecture. The proof of
+\cite[Thm.~1.8]{Kim} has not been audited here, so other inputs to that
+proof are not excluded.
 
 \begin{table}[htbp]\centering
 \caption{Length-two controls on \(389\mathrm a1\). The integer sum
@@ -956,7 +957,9 @@ symbol-dependent digits undetermined.
 The determinant-image inclusion in \cite[Thm.~9.4]{BB}, the
 Fitting-ideal inclusion in \cite[Thm.~1.4(b)]{BH} and the
 minimum-divisibility theorem in \cite[Thm.~B]{CS} are preprint inputs
-in the versions cited. The converse uses the integral base main
+in the versions cited. So is the structure theorem \cite[Thm.~1.8]{Kim},
+which underlies \eqref{eq:length} and the rows \(q\ge17\) of
+Table~\ref{tab:kur}. Its statement is used and its proof was not audited. The converse uses the integral base main
 conjecture in its ordinary or squarefree supersingular range.
 Bullach and Honnor explicitly distinguish the stronger positive-rank
 leading-term comparison from their rank-zero congruence
@@ -1060,8 +1063,15 @@ checks on the archived data, and the ledger-to-section index, see
 \arch{verified_data/paper_build/}.
 \end{itemize}
 The computations share specified period conventions and, in several
-cases, a classical symbol. The mathematical deductions have received
-internal cross-audits. No external referee report is assumed.
+cases, a classical symbol. The mathematical deductions of the assembled
+text have received internal cross-audits. The following additions
+await an independent cross-audit:
+\begin{itemize}\raggedright
+\item the rows \(q\ge17\) of Table~\ref{tab:kur} and the 140-pair observation;
+\item the witnesses at 139 and 149;
+\item the \(1141\mathrm a1\) control.
+\end{itemize}
+No external referee report is assumed.
 
 \begin{thebibliography}{99}
 \small

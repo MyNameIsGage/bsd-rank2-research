@@ -10,7 +10,12 @@
   - 51 arithmetic and PARI checks;
   - 11 quoted tame digits, recomputed from scratch;
   - all 15 rows of the blind spot-check table, against the original receipts.
-- **Corrections.** I patched eight items: one grammatical fragment, one ambiguous paragraph, two incomplete bibliography entries, and four content updates. The content updates are the forward-direction dependency, the length-two rows at \(q=17\)–\(31\), the ordinary witnesses at 139 and 149, and the scope of the equal-slope observation.
+- **Corrections.** I patched eleven items:
+  - one grammatical fragment and one ambiguous paragraph;
+  - two incomplete bibliography entries and one misplaced citation (Kim Lem 3.3);
+  - Kim Thm 1.8 added to "External hypotheses", and the closing claim that everything was cross-audited qualified;
+  - four content updates: the forward-direction dependency (hedged: Kim's proof not audited), the length-two rows at \(q=17\)–\(31\), the ordinary witnesses at 139 and 149, and the scope of the equal-slope observation.
+- **Cross-audit still needed.** My additions to the paper are *not* themselves cross-audited. The paper now says so, and the board lists them under READY FOR CROSS-AUDIT.
 - **PDF not rebuilt.** No TeX engine exists on this machine; the original build used Tectonic 0.17.0, which is no longer on disk. In its place I ran a structural lint (braces, environments, math delimiters, references, citations) and the project's own `verify_evidence.py`, and both pass. The PDF in `paper/` is now stale and must be rebuilt with `python -B verified_data/paper_build/build.py`.
 
 **Discovery probes.** Both hypotheses survived.
@@ -72,7 +77,7 @@ The spot-check table (tab:blind) matches the original blind-run CSVs in \(r\), \
 - **Dependent counts.** 41 zero controls and 1,230 pairing rows.
 - **Observed units.** 194040.cu1 gives \(2,6\) and 53295337.a1 gives \(1,5\) at \(q=5,7\), which equal \(-8\) and \(-9\) reduced mod 5 and 7.
 
-### 1c. Citations, read at the source
+### 1c. Citations checked at source (a subset; see the list below the table)
 
 | Claim | Source check | Result |
 |---|---|---|
@@ -84,6 +89,31 @@ The spot-check table (tab:blind) matches the original blind-run CSVs in \(r\), \
 | Bibliography: Ota (1509.00682) | numdam reference list: *Amer. J. Math.* **140** (2018), no. 2, 495–542 | journal data **missing** → added |
 | Bibliography: BKSK (1910.07404) | author's page: *J. Math. Soc. Japan* **76** (2024), no. 3, 855–919 | journal data **missing** → added |
 | BB (2509.13894v2), BCS (accepted in IMRN), Ota2 (aif.3557) | arXiv and numdam pages | ✓ titles; the BCS DOI was not opened |
+| SW Thm 1.1, cited for the "fourteen rows" overlap (l.300) | verbatim: rank \(\ge2\), \(N\le30{,}000\), good ordinary \(5\le p<1000\), surjective | ✓ supports the overlap |
+| Kim Lem 3.3, cited for "Gauss sum and change of real period are \(q\)-units" (l.485) | verbatim: the dual-exponential lattice \(\#\tilde E(\mathbf F_p)/p^{1+t}\cdot\mathbf Z_p\) | **misplaced**: it supports the preceding dual-exponential sentence, so the citation was moved there. The unit claim keeps BH Thm 2.8 (not opened) |
+
+**Which cited results I actually opened.** Read verbatim this time or in my earlier audits:
+
+- **Kim:** Thm 1.8, Lem 3.3, the 41·61 line, §§1.4–1.5 definitions.
+- **BKS:** Hyp 2.2, Thm 1.1 hypotheses.
+- **SW:** Thm 1.1, Thm 12.3.
+- **BH:** Thm 1.4(b), Hyp 1.2, Rem 1.8(b), Thm 2.10, Prop 2.4.
+- **CS:** Thm B.
+- **Ota:** Lemma 5.5, Def. 5.6, Prop. 5.7, Cor. 5.13, via the board's sweep audit.
+
+**Not opened by me.** The text attributes each of these consistently with the board's cross-audits, but I have not checked them:
+
+- **SW:** Thm 6.1, Thm 7.3, Prop 7.2, Rem 12.4, §3.
+- **BH:** Thm 2.8, Rem 1.3. The PDF query failed this session.
+- **Other preprints:** BB Thm 9.4; BCS Thm 1.1.2; CS Prop 2.2.3; BKSK Thms 5.6, 6.2.
+- **Ota:** Thm 3.19; Ota2 Props 4.5–4.6, Thm 6.9.
+- **Others:** Kato Thm 17.4; Kim "§8" (the statement is present, the section number unconfirmed).
+
+### 1e. Ledger and receipt comparisons
+
+- **Table 1 (tab:exclusions)** against `verified_data/sw_exclusions/certificate.json`: **24 of 24** rows match in \(v_p(R_\gamma)=v_p(c_2)\) and \(u\), with no pair missing on either side ([audit_table1.py](../verified_data/preprint_claude_audit/audit_table1.py), [audit_table1.json](../verified_data/preprint_claude_audit/audit_table1.json)).
+- **Isogenous-neighbour control** (`verified_data/refined_mt/isogeny_control/control.json`). There are 20 independent rows at each of 5 and 7, all with unit \(\equiv-16\) (4 mod 5, 5 mod 7), plus 4 and 4 dependent rows with \(h=0\). This confirms my rewritten sentence.
+- **Relied on the project verifier only.** The secondary §2 numbers (degree-four coefficient 12,954; 355, 191, 232 at 389) and the appendix level-raising figures were checked only through Codex's `verify_evidence.py`, not by me.
 
 ### 1d. Logic and non-circularity
 
@@ -106,6 +136,9 @@ The spot-check table (tab:blind) matches the original blind-run CSVs in \(r\), \
 | Abstract | One sentence on the length-two rows. | content |
 | Bibliography | Journal data for Ota (*Amer. J. Math.* 2018) and BKSK (*J. Math. Soc. Japan* 2024). | citation |
 | Reproducibility | Pointers to `verified_data/kurihara_length2/` and to this audit. The ledger entry postdates the pinned revision `f2f286c`. | content |
+| §4, explicit reciprocity | Moved `[Kim, Lem 3.3]` to the dual-exponential-lattice sentence it actually supports | citation |
+| §8, External hypotheses | Added Kim Thm 1.8 (preprint; statement used, proof not audited) | content |
+| Reproducibility, last paragraph | "Internal cross-audits" now excludes the not-yet-cross-audited additions (q ≥ 17 rows, 139/149, 1141a1) | accuracy |
 
 **Not re-audited.** I did not recompute:
 

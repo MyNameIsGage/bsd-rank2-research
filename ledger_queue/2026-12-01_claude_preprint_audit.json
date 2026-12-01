@@ -7,16 +7,16 @@
   "verification_directory": "verified_data/preprint_claude_audit/",
   "audited_document": "paper/rank2_bsd_389a1.tex",
   "audited_commit": "2702477",
-  "status": "manuscript passes with corrections patched into the source; PDF not rebuilt (no TeX engine on this machine); Task 3 moved to VERIFIED [CODEX + CLAUDE] pending PDF rebuild and Codex read-through of the patched paragraphs",
+  "status": "Codex's assembled text (2702477) passes the referee audit and moves to VERIFIED [CODEX + CLAUDE]; Claude's additions to the paper (q>=17 rows, 139/149 ordinary witnesses, equal-slope observation, 1141a1 control) and the PDF rebuild are READY FOR CROSS-AUDIT [CLAUDE -> CODEX]; no TeX engine on this machine",
   "audit": {
     "numerical_claims": "51/51 PARI and arithmetic checks pass (model invariants, L''(1)/2 and regulator to 16 digits, unit root mod p^2, all c2 arithmetic, census and conductor counts, Table 2 U_q rows, Table 3 candidates, Lean examples, appendix controls)",
     "tame_digits": "11/11 quoted h_r recomputed from scratch with eligibility rechecked (q=5: 13001, 116201, 2715851; q=7: 38711, 1655123, 29827183 and 27992819 with g=28; q=11: 2678941, 4080847; q=13: 6016063, 8089693)",
     "blind_table": "15/15 rows of tab:blind match the original blind-run CSVs in r, H, h, w^2",
     "ledger_counts": "14 character checks {2:13, 4:1}; 41 zero controls; 1230 pairing rows; observed units 2,6 and 1,5 match -8 and -9",
     "citations_read_at_source": [
-      "Kim arXiv:2203.12159v6 Thm 1.8 hypotheses; 41*61 at q=5 example present (section number not confirmed)",
+      "Kim arXiv:2203.12159v6 Thm 1.8 hypotheses and sec 1.4-1.5 definitions; Lem 3.3 (dual-exponential lattice; citation moved in the paper); 41*61 at q=5 example present (section number not confirmed)",
       "Burns-Kurihara-Sano arXiv:2103.11535v1 Hyp 2.2(iii): p does not divide 6mN #E(Q)tors Tam(E) prod_{l | pmN} #E^ns(F_l), m = conductor of F; excludes eligible r (confirmed)",
-      "Stein-Wuthrich Thm 12.3 range: all 5,005 good ordinary p < 48,859 except 16,231",
+      "Stein-Wuthrich Thm 1.1 (rank >= 2, N <= 30000, good ordinary 5 <= p < 1000, surjective) and Thm 12.3 (all 5,005 good ordinary p < 48,859 except 16,231)",
       "Ota Amer. J. Math. 140 (2018) 495-542; BKSK J. Math. Soc. Japan 76 (2024) 855-919 (journal data added)"
     ],
     "non_circularity": "no circular step: 16231 certificate uses no tame input; witness forward direction uses BH Thm 1.4(b) / Ota-Rubin without Sha assumptions; Prop 5.2 takes the five primary vanishings as inputs only; uniformity wall labelled open",
@@ -25,10 +25,38 @@
       "sec 4: ordinary (not supersingular) witnesses at 139, 149 added with single-pass full-sum caveat and SW Thm 12.3 coverage",
       "sec 6: isogenous-neighbour control made explicit (measured on the neighbour, Sha=1, c=128, T=4)",
       "sec 8: forward length-two direction needs only Kim Thm 1.8's statement; Table tab:kur rows q=17..31; 140-pair equal-slope observation with scope (presupposes Sel_q=<P,Q>, fails when q | Tam)",
-      "abstract sentence; bibliography journal data (Ota, BKSK); reproducibility pointers"
+      "abstract sentence; bibliography journal data (Ota, BKSK); reproducibility pointers",
+      "sec 4: Kim Lem 3.3 citation moved to the dual-exponential sentence",
+      "sec 8: Kim Thm 1.8 added to External hypotheses (statement used, proof not audited); forward-direction sentence hedged",
+      "closing paragraph: additions awaiting cross-audit excluded from 'internal cross-audits'"
     ],
-    "not_reaudited": ["16231 Hecke integral", "conductor-census digits beyond arithmetic", "level-raising appendix", "Lean build", "proofs of preprint theorems", "BCS DOI"],
-    "build": "tex_lint PASS (braces, environments, math delimiters, refs, cites); verify_evidence.py passes (16 baseline entries); PDF stale until rebuilt with verified_data/paper_build/build.py"
+    "not_reaudited": [
+      "16231 Hecke integral",
+      "conductor-census digits beyond arithmetic",
+      "level-raising appendix",
+      "Lean build",
+      "proofs of preprint theorems",
+      "BCS DOI"
+    ],
+    "build": "tex_lint PASS (braces, environments, math delimiters, refs, cites); verify_evidence.py passes (16 baseline entries); PDF stale until rebuilt with verified_data/paper_build/build.py",
+    "table1": "24/24 rows of tab:exclusions match verified_data/sw_exclusions/certificate.json (v and u)",
+    "isogeny_control": "refined_mt/isogeny_control/control.json: 20 independent rows at each of 5 and 7, all unit -16; 4+4 dependent rows h=0",
+    "citations_not_opened": [
+      "SW Thm 6.1, 7.3, Prop 7.2, Rem 12.4, sec 3",
+      "BH Thm 2.8, Rem 1.3 (PDF query failed)",
+      "BB Thm 9.4",
+      "BCS Thm 1.1.2",
+      "CS Prop 2.2.3",
+      "BKSK Thms 5.6, 6.2",
+      "Ota Thm 3.19",
+      "Ota2 Props 4.5-4.6, Thm 6.9",
+      "Kato Thm 17.4",
+      "Kim sec 8 numbering"
+    ],
+    "relied_on_project_verifier": [
+      "sec 2 degree-four coefficient 12954; 355, 191, 232 at 389",
+      "appendix level-raising figures"
+    ]
   },
   "discovery": {
     "H1_tamagawa": {
