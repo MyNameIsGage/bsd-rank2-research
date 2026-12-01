@@ -1,0 +1,1 @@
+On 194040.cu1, the first 18 good primes with l=1 mod q and v_q(#E(F_l))=1 at each q=13,17 will exhibit both repeated and distinct nonzero projective evaluations on P,Q. Record every qualifying row, including any zero evaluations, and normalize each local weight as the reduced Tate logarithm of ([#E/q]M,M) to the root g^((l-1)/q); scan to 70000 with a 75-second process limit.

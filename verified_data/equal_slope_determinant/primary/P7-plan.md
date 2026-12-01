@@ -1,0 +1,2 @@
+## P7 — Prospective fixed-pair calibration at q=29
+Before computing local Tate weights or the mixed integer for this probe: we predict the exact component-period two-log derivative modulo 29 at (12007, 18329) equals +2 times the reduced Tate-log product and squared localization determinant. The pair was selected in the separate localization exercise R1, so its exact residue under this weighted formula is the target. Check both archived direct GP integer controls in the same exact Manin kernel, then evaluate the full sum. Combined subprocess budget 76 seconds.

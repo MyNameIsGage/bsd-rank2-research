@@ -1,0 +1,4 @@
+{"control_twice_symbols_matched":46,"edge_sha256":"c8585514e29d0dd06bbad8559c4f290b203f4b721673c8495ac47569ea0291dc","compiler":"clang version 23.1.1","python":"3.13.16","q":17}
+{"q":17,"l":647,"m":27847,"n":18017009,"det":0,"tau_product":null,"weight":0,"mixed_component_integer":-34549168,"component":0,"full":0,"component_ratio":null,"seconds":0.31}
+{"q":17,"l":647,"m":122027,"n":78951469,"det":7,"tau_product":5,"weight":7,"mixed_component_integer":-61216400,"component":5,"full":11,"component_ratio":8,"seconds":1.365}
+{"q":17,"l":647,"m":127331,"n":82383157,"det":2,"tau_product":11,"weight":10,"mixed_component_integer":4268032,"component":12,"full":6,"component_ratio":8,"seconds":4.124}

@@ -1,0 +1,1 @@
+At q=17 join l=647 with the three S4 rows 27847, 122027, 127331. Predict that the full-period mixed digit vanishes at the zero evaluation row and equals +4 times the two reduced Tate scalars times squared determinant at both transverse higher-valuation rows; compute all three direct sums within 75 seconds.

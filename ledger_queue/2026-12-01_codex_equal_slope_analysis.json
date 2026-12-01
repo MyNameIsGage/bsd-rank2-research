@@ -1,0 +1,48 @@
+{
+  "id": "389a1-equal-slope-kurihara-determinant-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "curve": "389a1; comparative experiments on 194040.cu1",
+  "report": "synthesis/equal_slope_determinant_analysis.md",
+  "verification_directory": "verified_data/equal_slope_determinant/",
+  "status": "New fixed-q calibrated determinant deduction and Kummer density argument ready for independent cross-audit.",
+  "sha_assumption": false,
+  "normalization": "Two-prime all-unit first-log product, component Néron period, same primitive root in the tame log and reduced Tate pairing. Full real period divides by c_infinity.",
+  "key_findings": [
+    "Under Sakamoto's standing hypotheses and primitivity, the digit at a prescribed pair is nonzero exactly when Sha[q]=0 and the two rational evaluations have rank two.",
+    "The element-valued Stark-system regulator and self-dual Poitou–Tate give the two complementary determinants. The calibrated formula is delta_ij = delta_ab D_ij/D_ab for D_ij=b_i b_j det(v_i,v_j)^2.",
+    "For full residual image and two independent rational Kummer classes, each admissible projective slope occurs with conditional density (q-1)/q^2. A zero evaluation has density 1/q^2. The conditions hold on 389a1 for all sufficiently large q.",
+    "The rational slope theorem alone supplies no cofinite vanishing result for Sha[q]."
+  ],
+  "audit": {
+    "coefficient_primes_389a1": [
+      5,
+      7,
+      17,
+      19,
+      23,
+      29,
+      31
+    ],
+    "distinct_pairs_389a1": 44,
+    "primary_transverse": 40,
+    "primary_equal_nonzero_lines": 4,
+    "component_multiplier_389a1": 2,
+    "full_multiplier_389a1": 1,
+    "coefficient_primes_194040cu1": [
+      13,
+      17
+    ],
+    "distinct_pairs_194040cu1": 13,
+    "secondary_transverse": 10,
+    "secondary_equal_nonzero_lines": 2,
+    "secondary_zero_row": 1,
+    "observed_secondary_component_multiplier": 8,
+    "observed_secondary_full_multiplier": 4,
+    "conditional_fixed_q_formula": "Derived for the ordinary setup; seven nonzero reference pairs certify primitivity in their respective characteristics and set the component scalar to +2 on 389a1.",
+    "original_140": "Historical discovery summary only. The individual 140 primes and rows were unavailable in the checked-out evidence."
+  },
+  "verification": "15 bounded processes, maximum observed time 68.617 s. Direct PARI and continued-fraction sums, reduced Tate logs and local groups. Python replay of 57 distinct archived pairs, nine reference calibrations, all process limits. Secondary curve shares archived modular-symbol edges.",
+  "scope": "Cofinite two-prime analytic nonvanishing, uniform absolute multiplier, and singleton exact-unit lemma remain open. No prior Sha order enters the primary calibration.",
+  "novelty": "New explanation and calibrated comparison submitted for peer audit; no priority claim."
+}

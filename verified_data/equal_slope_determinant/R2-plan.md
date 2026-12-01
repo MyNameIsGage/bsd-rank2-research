@@ -1,0 +1,1 @@
+For each R1 coefficient prime, test whether a good Frobenius of rational prime norm below 100 has irreducible characteristic polynomial modulo q. Together with multiplicative inertia at 389 this certifies residual surjectivity. Record all witnesses under a 30-second PARI limit.

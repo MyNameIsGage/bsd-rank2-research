@@ -1,0 +1,1 @@
+On 194040.cu1 at the independent good prime q=13, the full-period mixed Kurihara digit equals 4 times the squared determinant of the two row evaluations times their reduced Tate scalars (component factor +8). Test all six pairs of the first four S1 rows and the pair of the fourth and fifth rows, giving two equal-line controls, in one process with a 75-second limit.

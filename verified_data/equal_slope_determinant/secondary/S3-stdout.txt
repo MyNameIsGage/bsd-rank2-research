@@ -1,0 +1,8 @@
+{"control_twice_symbols_matched":46,"edge_sha256":"c8585514e29d0dd06bbad8559c4f290b203f4b721673c8495ac47569ea0291dc","compiler":"clang version 23.1.1","python":"3.13.16","q":13}
+{"q":13,"l":3407,"m":5903,"n":20111521,"det":1,"tau_product":5,"weight":5,"mixed_component_integer":90513632,"component":1,"full":7,"component_ratio":8,"seconds":0.264}
+{"q":13,"l":3407,"m":7411,"n":25249277,"det":1,"tau_product":3,"weight":3,"mixed_component_integer":28023552,"component":11,"full":12,"component_ratio":8,"seconds":0.333}
+{"q":13,"l":3407,"m":9127,"n":31095689,"det":4,"tau_product":4,"weight":12,"mixed_component_integer":63673472,"component":5,"full":9,"component_ratio":8,"seconds":0.414}
+{"q":13,"l":5903,"m":7411,"n":43747133,"det":0,"tau_product":11,"weight":0,"mixed_component_integer":44469568,"component":0,"full":0,"component_ratio":null,"seconds":0.596}
+{"q":13,"l":5903,"m":9127,"n":53876681,"det":12,"tau_product":6,"weight":6,"mixed_component_integer":8647856,"component":9,"full":11,"component_ratio":8,"seconds":0.747}
+{"q":13,"l":7411,"m":9127,"n":67640197,"det":12,"tau_product":1,"weight":1,"mixed_component_integer":-5554944,"component":8,"full":4,"component_ratio":8,"seconds":3.37}
+{"q":13,"l":9127,"m":10427,"n":95167229,"det":0,"tau_product":8,"weight":0,"mixed_component_integer":5241392,"component":0,"full":0,"component_ratio":null,"seconds":5.885}
