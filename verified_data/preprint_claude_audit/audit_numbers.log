@@ -1,0 +1,59 @@
+PASS  l.50 minimal discriminant 389, conductor 389
+PASS  l.52 trivial torsion
+PASS  l.52 two real components (disc > 0)
+PASS  l.95 c_389 = 1, I_1
+   L''(E,1)/2 = 0.759316500288426770230192607894722019078097516494924351585805
+PASS  l.54 L''(E,1)/2 = 0.75931650028842677...
+   real regulator = 0.152460177943143751624324757049455823243727077486630817840281
+PASS  l.55 regulator 0.15246017794314375...
+   BSD quotient L''/2 / (Omega_full Reg) = 1.00000000000000000000000000000000000000000000000000000000000  (also via E.omega: 2.00000000000000000000000000000000000000000000000000000000000)
+PASS  l.105 a_p = 128, #E(F_p) = 16104
+   unit root mod p^2 = 179060520
+PASS  l.106 alpha = 179060520 mod p^2
+PASS  l.102 154746354 = 9534 p, p^2 = 263445361
+PASS  l.152 131714565 = p(p-1)/2 unit pairs
+PASS  l.153-155 34442182 + 7412 p = 9534 p mod p^2
+PASS  l.157-158 (92094694 - 0)/(2!*2) = 9534 p mod p^2
+PASS  l.167 Frobenius at 2 has discriminant -4, nonsquare mod 16231
+PASS  l.193 150932 = 389*388 units mod 389^2
+PASS  l.185 eps = (1-1/alpha)^2 = 83178464 mod p^2 (Table 2)
+PASS  l.224 78496 primes 5..10^6
+PASS  l.37/226 78423 = 78396 + 26 + 1
+PASS  l.224 72 supersingular in [5,10^6] (direct count)
+PASS  l.250 5133 primes p < 50000
+PASS  l.251 92394 = 18 * 5133
+PASS  l.251-254 91918 = 3 + 191+3+91697+23+1
+PASS  l.254 24 positive rows = 23 + 1 (table has 24 entries)
+PASS  l.290 2058 = 6*7^3 and 98 = 2*7^2 < 343
+PASS  Table 2 row q=5: U == 1 mod q^2
+PASS  Table 2 row q=7: U == 1 mod q^2
+PASS  Table 2 row q=11: U == 1 mod q^2
+PASS  Table 2 row q=13: U == 1 mod q^2
+PASS  Table 2 row 16231: valuations 1,1; U = (c2/q)/((Reg/q) eps) == 1 mod q
+PASS  Reg/q = 1930 (census digit)
+PASS  Table 2 eps at q=5 == (1-1/alpha)^2 mod q^2
+PASS  Table 2 eps at q=7 == (1-1/alpha)^2 mod q^2
+PASS  Table 2 eps at q=11 == (1-1/alpha)^2 mod q^2
+PASS  Table 2 eps at q=13 == (1-1/alpha)^2 mod q^2
+PASS  l.347 q=5: a_3^2-12 = 2 mod 5 nonsquare
+PASS  l.347 q=7: a_2^2-8 = 3 mod 7 nonsquare
+PASS  l.499 23 primes 5 <= q <= 97 all ordinary
+PASS  l.504 a_107 = 0
+PASS  l.424/599 388 = 4*97; none of 5,7,11,13,16231 divide 388
+PASS  l.510 Sha(53295337.a1)[3] dim 2 from #Sha=9, Sel_3 dim 4
+PASS  Table 3 candidates -2,-8,-9,-2,-3,-6,-1/2
+PASS  l.706-707 160 = 80+40+40 independent, 41 = 25+8+8 dependent
+PASS  l.712-714 neighbour -2*8 = -16; -16 = -2 mod 7, -16 != -2 mod 5
+PASS  l.720 1230 = 1189 + 41 (2045c1: 31 + 10)
+PASS  l.740 51 = 28 + 23 blind eligible
+PASS  l.738-740 -6 = 1 mod 7, -1/2 = 3 mod 7
+PASS  l.750 H=-110 = 2 mod 7; H=2007 = 5 mod 7
+PASS  tab:curves 194040 = 2^3 3^2 5 7^2 11 (5 and 7 bad)
+   r=303551 prime 1  r-1 mod 25 = 0  E(F_r) = [60570, 5]  v_5(#D) = 2
+   r=762901 prime 1  r-1 mod 25 = 0  E(F_r) = [152500, 5]  v_5(#D) = 5
+PASS  l.796 2*det[4,2;4,4] = 1^2 and det[3,4;1,1] = 2^2 in F_5
+PASS  l.799 v_5(#E(F_762901)) = 5
+PASS  appendix ratios 6/5=4 mod 7, 9/9=1 mod 11, 6/5=9 mod 13
+   r=29827183 prime 1 a_r=-8034 E(F_r)=[4262174, 7] (r-1) mod 98 = 0 28 primitive root: 1
+   r=27992819 prime 1 a_r=-8034 E(F_r)=[4000122, 7] (r-1) mod 98 = 0 28 primitive root: 1
+PASS  l.978 29827183 and 27992819 have the same a_r

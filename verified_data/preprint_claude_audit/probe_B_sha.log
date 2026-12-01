@@ -1,0 +1,26 @@
+N=2834 factor [2, 1; 13, 1; 109, 1] Tamagawa 1 torsion 1 disc sign -1
+analytic rank 0  Sha_an = L*T^2/(c_inf Om0 Tam) = 25.000000000000000000000000000000000000
+a_5 2  #E(F_5) 4  irr witness [3, 2]
+calibration [max error, nonzero paths] over 16 closed paths: [6.623396501892958516 E-27, 15]
+B1 delta_1 = M+(0) = 25  (L/Om0 = 25.000000000000000000000000000000000000)  v_5 = 2  SURVIVES
+admissible [l, a_l, dim E(F_l)[q]]: [[71, 7, 1], [211, -13, 1], [431, -3, 1], [631, -38, 1], [701, -33, 1], [751, 12, 1]]
+B2 length-one residues: [0, 0, 0, 0, 0, 0]  SURVIVES
+  pair 71 211  D=-2048  D mod 5=2
+  pair 71 431  D=-8618  D mod 5=2
+  pair 211 431  D=25865  D mod 5=0
+  pair 71 631  D=-20559  D mod 5=1
+  pair 211 631  D=64597  D mod 5=2
+  pair 431 631  D=53277  D mod 5=2
+  pair 71 701  D=-21365  D mod 5=0
+  pair 211 701  D=65570  D mod 5=0
+  pair 431 701  D=49860  D mod 5=0
+  pair 631 701  D=178830  D mod 5=0
+  pair 71 751  D=2050  D mod 5=0
+  pair 211 751  D=-29877  D mod 5=3
+  pair 431 751  D=-10102  D mod 5=3
+  pair 631 751  D=-34356  D mod 5=4
+  pair 701 751  D=-48015  D mod 5=0
+H2 nonzero length-two residues: 8 of 15  SURVIVES
+H2' universal vertices [5]  non-transitive ordered triples 0  SURVIVES
+zero matrix [0, 0, 0, 0, 1, 1; 0, 0, 1, 0, 1, 0; 0, 1, 0, 0, 1, 0; 0, 0, 0, 0, 1, 0; 1, 1, 1, 1, 0, 1; 1, 0, 0, 0, 1, 0]
+seconds 58.125000000000000000000000000000000000

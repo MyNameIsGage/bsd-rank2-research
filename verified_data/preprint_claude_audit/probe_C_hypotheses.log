@@ -1,0 +1,4 @@
+2834d1: multiplicative primes [l, v_l(Delta_min), q does not divide v] at q=5: [[2, 1, 1], [13, 1, 1], [109, 3, 1]]  (an I_n fibre with 5 not dividing n gives a transvection; with irreducibility the image contains SL_2(F_5))
+1141a1: multiplicative primes [l, v_l(Delta_min), q does not divide v] at q=5: [[7, 5, 0], [163, 1, 1]]  (an I_n fibre with 5 not dividing n gives a transvection; with irreducibility the image contains SL_2(F_5))
+index of Gamma_0(N): 389 -> 390, 1141 -> 1312, 2834 -> 4620, 194040 -> 580608, 53295337 -> 53295338
+msinit(194040,2,1) within 85 s: finished  (82.640000000000000000000000000000000000 s)

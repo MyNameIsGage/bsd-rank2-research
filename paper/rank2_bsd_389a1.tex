@@ -42,7 +42,9 @@ For a fixed good \(q>3\), we give the hypotheses under which vanishing of
 coefficient. An oriented determinant comparison gives its residue for five
 specified \(q\) on \(E\). Component-normalized symbols and finite-field
 Kummer pairings also test a leading-unit prediction on six curves, including
-two pre-registered predictions at 7. We isolate the additional assertions in
+two pre-registered predictions at 7. Length-two Kurihara derivatives
+are nonzero for the first admissible pair at each \(q=17,\ldots,31\).
+We isolate the additional assertions in
 varying \(q\) that would be needed to control the prime support of \(\Sha\).
 \end{abstract}
 
@@ -215,7 +217,7 @@ For \(q\nmid m\) one uses
 \(\sigma_q(t)/t=1+(8+e)t^2/24+O(t^3)\) through the required
 precision. Polarizing the three heights determines
 \(R_\gamma=H_PH_Q-(H_{P+Q}-H_P-H_Q)^2/4\bmod q^2\).
-At an anomalous prime \(m=q\) in this dataset. The computation instead
+At an anomalous prime of this dataset \(m=q\), and the computation instead
 uses \(q^2H_U\bmod q^3\), retaining the cubic sigma term.
 The scaled determinant \(q^4R_\gamma\bmod q^3\) is affine in the next
 unknown splitting digit. Its values at digits 0 and 1 coincide in all
@@ -504,6 +506,18 @@ primes \(5\le q\le97\), and for the supersingular prime 107. For
 At \(q=107\), \(a_q=0\) and \((r,h_r)=(354\,132\,545\,293,13)\).
 Each row records the finite group and exact symbol sums. The
 full set of digit receipts was reconciled in the manuscript replay.
+A later run extended the check to the \emph{ordinary} nonanomalous
+primes \(139\) and \(149\) (\(a_{139}=16\), \(a_{149}=10\); the
+supersingular primes below 3000 are \(107,599,1049,2957\)). Complete
+scans of \(r\equiv1\bmod 2q^2\) through \(10^{13}\) give 11 and 4
+eligible primes. At the smallest,
+\((r,h_r)=(611\,181\,424\,853,57)\) and \((1\,042\,156\,455\,871,126)\).
+Each of these two digits comes from a single exact pass of a
+Fricke-reduced Manin evaluator. That evaluator was calibrated on eleven
+earlier rows and spot-checked against PARI at the same \(r\), but no
+second full evaluation at these \(r\) was made. Both primes already lie
+in the range of \cite[Thm.~12.3]{SW}, so these rows are consistency
+checks.
 
 For the distinct curve \(53295337.\mathrm{a}1\) at \(q=3\), the
 descent gives \(\dim_{\mathbb F_3}\Sel_3=4\) and
@@ -708,10 +722,12 @@ and 41 dependent cases agree. The rule \(-2\#\Sha_{\rm an}\) fails
 on all 40 independent cases of \(53295337.\mathrm a1\). Both 5 and 7
 divide the conductor \(194040\), so its rows are tests of finite
 symbols and pairings outside the good-coefficient-prime hypothesis
-of Proposition~\ref{prop:unit}. On its degree-two isogenous
-neighbour the finite factor is \(128/4^2=8\) and the predicted
-constant is \(-16\). All twenty independent \(q=5\) cases distinguish
-this from \(-2\). The two constants coincide at 7.
+of Proposition~\ref{prop:unit}. A separate control was measured on its degree-two isogenous
+neighbour, which has \(\#\Sha_{\rm an}=1\), \(c=128\) and \(T=4\). There
+the finite factor is \(128/4^2=8\) and the predicted constant is
+\(-16\), which held in all twenty independent cases at each of 5 and 7.
+At \(q=5\) these cases separate \(-16\) from the bare value \(-2\).
+At \(q=7\) the two constants coincide.
 
 The larger \(389\mathrm a1\) scan is the complete eligible prefix
 through \(r=300702319\). The \(2045\mathrm c1\) scan ends at
@@ -861,23 +877,53 @@ The two rational generators already account for its divisible part.
 Conversely \(\Sha[q]=0\) forces this same corank and zero finite
 quotient, so the length formula gives a two-factor unit. Existence of
 a primitive derivative of unspecified length leaves this bound on
-the length to prove.
+the length to prove. The forward implication needs only the statement
+of \cite[Thm.~1.8]{Kim}. A nonzero two-factor residue verifies the
+hypothesis \(\ord(\tilde\delta)<\infty\) directly. Since Kim defines
+\(\partial^{(\infty)}\) as \(\min_i\partial^{(i)}\), it also forces
+\(\partial^{(2)}=\partial^{(\infty)}=0\). The input \cite[Thm.~B]{CS}
+and the main conjecture enter only the converse.
 
 \begin{table}[htbp]\centering
 \caption{Length-two controls on \(389\mathrm a1\). The integer sum
 uses both signs, component periods and logarithms in \([0,q-1]\).
-Its residue is twice the full-period residue.}\label{tab:kur}
+Its residue is twice the full-period residue. The rows for
+\(q\ge17\) are the first pair in the scan order of the text.}\label{tab:kur}
 \begin{tabular}{rrrrr}\toprule
 \(q\)&\(\ell_1\)&\(\ell_2\)&Integer&Residue\\\midrule
 5&41&61&\(-6\)&4\\
 7&113&281&\(-2730\)&0\\
 7&113&673&1668&2\\
 11&397&991&37852&1\\
-13&131&911&3256&6\\\bottomrule
+13&131&911&3256&6\\
+17&1667&5237&\(-455596\)&4\\
+19&2243&3877&\(-160090\)&4\\
+23&1289&3727&269830&17\\
+29&12007&18329&4765778&5\\
+31&2791&9859&\(-1541380\)&2\\\bottomrule
 \end{tabular}
 \end{table}
 In every nonzero row of Table~\ref{tab:kur} both fixed spaces have
-dimension one. The zero row uses a split second factor. Kim already
+dimension one. The zero row uses a split second factor.
+
+For \(q=17,19,23,29,31\) the admissible pairs were scanned by
+increasing larger factor, then increasing smaller factor. At each of
+these \(q\) the first pair, the two smallest admissible primes, is
+already nonzero. Two evaluations produced identical \(q\times q\) integer
+bin matrices: a continued-fraction Manin evaluator, and PARI evaluating
+every unit directly. The integer norm relations also hold. By the
+forward implication these rows reprove \(\Sha(E/\Q)[q^\infty]=0\) at
+five primes already covered by \cite[Thm.~12.3]{SW}.
+
+All 28 pairs among the first eight admissible primes at each of these
+\(q\) give 140 residues, 10 of them zero. In all 140, the residue
+vanishes exactly when the images of \(P,Q\) in
+\(E(\F_{\ell_1})/q\oplus E(\F_{\ell_2})/q\) are proportional. This
+observation is not proved, and its derivation presupposes
+\(\Sel_q=\langle P,Q\rangle\). It cannot by itself yield the cofinite
+assertion below. It also fails when \(q\) divides the Tamagawa product:
+on \(1141\mathrm a1\) at \(q=5\) (\(c_7=5\)), all 21 tested pairs vanish,
+including 17 with distinct slopes. Kim already
 discusses \(n=41\cdot61\) at \(q=5\) as a rank-two example \cite[\S8]{Kim}.
 The cofinite length-two assertion asks for the right side of
 \eqref{eq:length} for every sufficiently large \(q\). It is open.
@@ -1001,6 +1047,12 @@ spot-check are indexed by \arch{synthesis/independent_w_test.md},
 \arch{synthesis/uniformity_claude_audit.md} and
 \arch{synthesis/uniformity_codex_crossaudit.md}, respectively.
 The mixed controls are in \arch{verified_data/uniformity_lemma/kurihara/}.
+The rows for \(q=17,\ldots,31\) of Table~\ref{tab:kur}, the 140-pair
+comparison and the witnesses at 139 and 149 are in
+\arch{verified_data/kurihara_length2/}. They are recorded in the ledger entry
+\arch{claude-kurihara-length2-q17-31-and-tame-witness-q139-149-2026-12-01},
+which postdates the pinned revision. The Tamagawa and Sha controls
+and the manuscript audit are in \arch{verified_data/preprint_claude_audit/}.
 \item For the formal proof, use the pinned Lake package under
 \arch{RankTwoBSD/} and the verifier in
 \arch{verified_data/lean_witness_audit/}. For the manuscript build,
@@ -1024,7 +1076,8 @@ change and Iwasawa main conjectures for \(\mathrm{GL}_2\)},
 Int. Math. Res. Not. (2025).
 \href{https://doi.org/10.1093/imrn/rnaf082}{doi:10.1093/imrn/rnaf082}.
 \bibitem{BKSK} D. Burns, M. Kurihara and T. Sano, \emph{On derivatives
-of Kato's Euler system for elliptic curves}.
+of Kato's Euler system for elliptic curves}, J. Math. Soc. Japan
+\textbf{76} (2024), no.~3, 855--919. Theorem numbering follows
 \href{https://arxiv.org/abs/1910.07404v2}{arXiv:1910.07404v2}.
 \bibitem{BKSMT} D. Burns, M. Kurihara and T. Sano, \emph{On derivatives
 of Kato's Euler system and the Mazur--Tate conjecture}, Int. Math.
@@ -1049,7 +1102,8 @@ Coates (2006), 577--614.
 \lq\lq Birch and Swinnerton-Dyer type\rq\rq}, Duke Math. J. \textbf{54} (1987).
 \href{https://doi.org/10.1215/S0012-7094-87-05431-7}{Publisher's text}.
 \bibitem{Ota} K. Ota, \emph{Kato's Euler system and the Mazur--Tate
-refined conjecture of BSD type}. Theorem numbering follows
+refined conjecture of BSD type}, Amer. J. Math. \textbf{140} (2018),
+no.~2, 495--542. Theorem numbering follows
 \href{https://arxiv.org/abs/1509.00682v1}{arXiv:1509.00682v1}.
 \bibitem{Ota2} K. Ota, \emph{On the rank-part of the Mazur--Tate refined
 conjecture for higher weight modular forms}, Ann. Inst. Fourier (2023).

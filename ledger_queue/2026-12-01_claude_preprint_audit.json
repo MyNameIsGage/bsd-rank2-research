@@ -1,0 +1,52 @@
+{
+  "id": "claude-preprint-referee-audit-and-tamagawa-sha-kurihara-probes-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "claude",
+  "task": "Cross-audit of Task 3 (paper/rank2_bsd_389a1.tex): line-by-line referee audit against ledger.jsonl and synthesis reports; open-discovery probes of length-two Kurihara vanishing under nontrivial Tamagawa factor and nontrivial Sha",
+  "report": "synthesis/preprint_claude_audit.md",
+  "verification_directory": "verified_data/preprint_claude_audit/",
+  "audited_document": "paper/rank2_bsd_389a1.tex",
+  "audited_commit": "2702477",
+  "status": "manuscript passes with corrections patched into the source; PDF not rebuilt (no TeX engine on this machine); Task 3 moved to VERIFIED [CODEX + CLAUDE] pending PDF rebuild and Codex read-through of the patched paragraphs",
+  "audit": {
+    "numerical_claims": "51/51 PARI and arithmetic checks pass (model invariants, L''(1)/2 and regulator to 16 digits, unit root mod p^2, all c2 arithmetic, census and conductor counts, Table 2 U_q rows, Table 3 candidates, Lean examples, appendix controls)",
+    "tame_digits": "11/11 quoted h_r recomputed from scratch with eligibility rechecked (q=5: 13001, 116201, 2715851; q=7: 38711, 1655123, 29827183 and 27992819 with g=28; q=11: 2678941, 4080847; q=13: 6016063, 8089693)",
+    "blind_table": "15/15 rows of tab:blind match the original blind-run CSVs in r, H, h, w^2",
+    "ledger_counts": "14 character checks {2:13, 4:1}; 41 zero controls; 1230 pairing rows; observed units 2,6 and 1,5 match -8 and -9",
+    "citations_read_at_source": [
+      "Kim arXiv:2203.12159v6 Thm 1.8 hypotheses; 41*61 at q=5 example present (section number not confirmed)",
+      "Burns-Kurihara-Sano arXiv:2103.11535v1 Hyp 2.2(iii): p does not divide 6mN #E(Q)tors Tam(E) prod_{l | pmN} #E^ns(F_l), m = conductor of F; excludes eligible r (confirmed)",
+      "Stein-Wuthrich Thm 12.3 range: all 5,005 good ordinary p < 48,859 except 16,231",
+      "Ota Amer. J. Math. 140 (2018) 495-542; BKSK J. Math. Soc. Japan 76 (2024) 855-919 (journal data added)"
+    ],
+    "non_circularity": "no circular step: 16231 certificate uses no tame input; witness forward direction uses BH Thm 1.4(b) / Ota-Rubin without Sha assumptions; Prop 5.2 takes the five primary vanishings as inputs only; uniformity wall labelled open",
+    "patches": [
+      "sec 3: sentence fragment on anomalous primes fixed",
+      "sec 4: ordinary (not supersingular) witnesses at 139, 149 added with single-pass full-sum caveat and SW Thm 12.3 coverage",
+      "sec 6: isogenous-neighbour control made explicit (measured on the neighbour, Sha=1, c=128, T=4)",
+      "sec 8: forward length-two direction needs only Kim Thm 1.8's statement; Table tab:kur rows q=17..31; 140-pair equal-slope observation with scope (presupposes Sel_q=<P,Q>, fails when q | Tam)",
+      "abstract sentence; bibliography journal data (Ota, BKSK); reproducibility pointers"
+    ],
+    "not_reaudited": ["16231 Hecke integral", "conductor-census digits beyond arithmetic", "level-raising appendix", "Lean build", "proofs of preprint theorems", "BCS DOI"],
+    "build": "tex_lint PASS (braces, environments, math delimiters, refs, cites); verify_evidence.py passes (16 baseline entries); PDF stale until rebuilt with verified_data/paper_build/build.py"
+  },
+  "discovery": {
+    "H1_tamagawa": {
+      "curve": "1141a1 [1,0,0,-27,94], rank 2, c_7 = 5, q = 5 good ordinary, rho-bar_5 surjective",
+      "hypothesis": "q | Tam forces every length-two residue to vanish, including pairs with distinct local slopes",
+      "result": "21/21 pairs vanish mod 5; 17 have distinct slopes; symbol calibration error 8.5e-28",
+      "status": "survived; equal-slope law requires q not dividing Tam"
+    },
+    "H2_sha": {
+      "curve": "2834d1 [1,-1,1,-8109,-279017], rank 0, Sha_an = 25, semistable, q = 5",
+      "hypothesis": "nontrivial Sha[5] leaves a nonzero length-two layer whose zeros form slope-like classes",
+      "result": "delta_1 = 25 (v_5 = 2); 6/6 length-one residues vanish; 8/15 length-two residues nonzero; zero graph = universal prime 701 plus transitive classes {71,751}, {211,431}, {631}",
+      "consequence": "via the statement of Kim Thm 1.8: Sha(2834d1)[5^infty] = (Z/5)^2",
+      "status": "survived (H2' transitivity test weak: 6 primes)"
+    },
+    "infeasible": "194040.cu1 (msinit alone 82.6 s; 5, 7 bad) and 53295337.a1 (Gamma_0 index 5.3e7) under the 90 s bound",
+    "lead_correction": "the equal-slope route to cofinite nonvanishing is circular: it presupposes Sel_q = <P,Q>, i.e. Sha[q] = 0"
+  },
+  "novelty": "Referee audit; Tamagawa and Sha controls of the length-two vanishing pattern. No literature priority claimed.",
+  "verification": "PARI/GP 2.19.1 and Python 3.13 only; new code; tame digits via the kurihara_length2 evaluator (own code)."
+}
