@@ -1,0 +1,11 @@
+  ***   Warning: new stack size = 1000000000 (953.674 Mbytes).
+  ***   at top-level: print(twsrch([1,0,1,4,-6],"14a1",1200,2600,10^
+  ***                       ^----------------------------------------
+  ***   in function twsrch: ...matdet(ellheightmatrix(E,g[1..2]));s=ar[2]/2/(
+  ***                                                   ^---------------------
+  *** _[_.._]: inconsistent dimensions in _[..].
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+
+? 
+... skipping file 'run_tw2_6.gp'

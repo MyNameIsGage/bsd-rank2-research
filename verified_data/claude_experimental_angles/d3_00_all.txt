@@ -1,0 +1,144 @@
+4305m5;2;1;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+2135e1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8265d1;2;0;skip
+8379h2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+3026b1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+9982e2;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4641a3;2;1;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8005b1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+9063c1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8890o3;3;1;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+9422a1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+7744bg1;3;0;[7744, 1, -2, 0, [3], 3, 0, 1]
+6195e3;2;1;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+5285a1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+4941d1;2;0;skip
+1805a2;3;0;[1805, 1, -2, 2, [2], 2, 0, 1]
+1568g1;3;0;skip
+8680c2;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+5359a1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8265a2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1155h1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8800c1;3;0;[8800, 1, 2, 1, [1], 1, 0, 1]
+8510a1;3;0;skip
+8330x1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+6923a1;2;0;skip
+4947c1;2;0;skip
+8835j1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+175b2;3;0;[175, 1, -1, 2, [1], 1, 0, 1]
+2288i1;3;0;[2288, 1, 1, -1, [1], 1, 0, 1]
+1456g1;3;0;[1456, 1, -1, 1, [2], 2, 0, 1]
+4445a1;2;0;skip
+1975a2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+3267d2;2;0;skip
+1925i2;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+2704a1;3;0;[2704, 1, -1, 1, [3], 3, 0, 2]
+5248d1;3;0;skip
+3267e1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+2121a1;2;0;skip
+2565c1;2;0;skip
+8470bg2;3;0;[8470, 1, -2, -1, [1], 1, 0, 1]
+8957d1;3;0;skip
+1775b1;3;0;skip
+1785j4;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+2925q1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+4675r1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+3122f2;3;0;skip
+784j1;3;0;[784, 1, -2, 0, [2], 2, 0, 1]
+8585c1;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+2295i1;2;0;skip
+735e2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+3423d1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+3170b1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+974f1;3;0;[974, 1, -1, -1, [1], 1, 0, 1]
+5510c2;3;0;skip
+9999c1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1449d1;2;0;skip
+4095g2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+4960e2;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4136d1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+6784c1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+7623i4;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1725q1;2;0;skip
+9225y2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+269a1;3;0;skip
+8218c1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+3280f4;3;0;skip
+185c1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+5785b1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+637d1;2;0;skip
+1421a1;3;0;[1421, 1, -2, 0, [2], 2, 0, 1]
+8930c1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+6026c1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4059b1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+6685b1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+2429a1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+2093g1;3;0;[2093, 1, 1, 0, [2], 2, 0, 1]
+2365d1;3;0;[2365, 1, -1, 0, [1], 1, 0, 1]
+3136r2;3;0;skip
+5775j1;2;0;skip
+869a1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8085q1;2;0;skip
+7973a1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4105c1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+8450g3;3;0;[8450, 1, 2, 2, [1], 1, 0, 1]
+5385c1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8865f1;2;0;skip
+171b2;2;0;skip
+425a4;3;0;skip
+8458b1;3;0;err error("the PARI stack overflows !\n  current stack size: 250000000 (238.419 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+431a1;3;0;[431, 1, 1, 0, [2], 2, 0, 1]
+6825f1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+7779a1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+4845b3;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+7450n1;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+674a1;3;0;[674, 1, 1, -1, [1], 1, 0, 1]
+5692b1;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+1089g4;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+4557g1;2;0;skip
+765c1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1435a1;3;0;skip
+1925j1;3;0;skip
+8950e1;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4017a2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+9009n1;2;0;skip
+4507a1;2;0;skip
+8440d1;3;0;err error("the PARI stack overflows !\n  current stack size: 250000000 (238.419 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+6032c2;3;0;err error("the PARI stack overflows !\n  current stack size: 250000000 (238.419 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4930g3;3;0;err error("the PARI stack overflows !\n  current stack size: 250000000 (238.419 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+6307a2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+8505d1;2;0;skip
+9765d3;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+7400d1;3;0;err error("the PARI stack overflows !\n  current stack size: 250000000 (238.419 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+3674a1;3;0;err error("the PARI stack overflows !\n  current stack size: 250000000 (238.419 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+82a2;3;0;[82, 1, -2, -1, [1], 1, 0, 1]
+6975o1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1323m2;2;0;skip
+5679a1;2;0;skip
+7952d3;3;0;skip
+2545a1;3;0;[2545, 1, -1, 1, [2], 2, 0, 1]
+6448i2;3;0;[6448, 1, 1, -1, [1], 1, 0, 1]
+7943e1;2;0;skip
+3525b3;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1785o1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+3130d1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+8966c1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+1802b2;3;0;[1802, 1, 2, 1, [1], 1, 0, 1]
+609b5;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+2505a1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+429b2;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+6286b1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+7510b1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+3325g3;3;0;skip
+8289j1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+7605s1;2;0;skip
+2925i1;2;0;err error("domain error in hyperellpadicfrobenius: H is singular at 2")
+1186a1;3;0;skip
+800h1;3;0;skip
+3458b1;3;0;err error("the PARI stack overflows !\n  current stack size: 1000000000 (953.674 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+4509b1;2;0;skip
+2775h1;2;0;skip
+4961c1;2;0;skip
+5956b1;3;0;skip
+5510j2;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+6650u1;3;0;err error("the PARI stack overflows !\n  current stack size: 500000000 (476.837 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")

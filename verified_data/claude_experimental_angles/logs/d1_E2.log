@@ -1,0 +1,4 @@
+rank0 train 3228 (Sha>1: 1059) test 1483 (Sha>1: 614)
+{"experiment": "E2_main_seed0", "formula": "((sq(logtam) + sq(logtam)) - logH)", "size": null, "train": -0.6229839870943071, "test": -0.6200284145245724}
+{"experiment": "E2_main_seed1", "formula": "(logtam - sqrt(((logH * 2.0) - nbad)))", "size": null, "train": -0.626108995911359, "test": -0.6318667441438749}
+{"experiment": "E2_main_seed2", "formula": "((sqrt((logH / sqrt(tors))) + logtam) / logH)", "size": null, "train": -0.6709892036898869, "test": -0.651087623687545}

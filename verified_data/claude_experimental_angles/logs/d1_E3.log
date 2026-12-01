@@ -1,0 +1,5 @@
+rank0 train 3228 (Sha>1: 1059) test 1483 (Sha>1: 614)
+{"experiment": "E3_null_seed0", "formula": "sq(log((ap3 + logmaxiso)))", "size": null, "train": -0.0669040103542778, "test": 0.03910190486204889}
+{"experiment": "E3_null_seed1", "formula": "(log(log(ap2)) / szpiro)", "size": null, "train": 0.05469581342130135, "test": 0.031159147528810528}
+{"experiment": "E3_null_seed2", "formula": "ns2", "size": null, "train": 0.04862371092087364, "test": -0.03250223613283366}
+{"experiment": "E3_null_seed3", "formula": "(ap11 - ap13)", "size": null, "train": -0.05725331087261635, "test": -0.024433673267976914}
