@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "prime": 48907,
+      "trace": -226,
+      "c2": 9368,
+      "regulator": 42779,
+      "euler": 26112,
+      "leading_unit_ratio": 1,
+      "c3": 16277,
+      "saturation_determinant": 16332,
+      "unit_disks": 2391845742
+    },
+    {
+      "prime": 48947,
+      "trace": -135,
+      "c2": 38129,
+      "regulator": 4303,
+      "euler": 34464,
+      "leading_unit_ratio": 1,
+      "c3": 932,
+      "saturation_determinant": 42599,
+      "unit_disks": 2395759862
+    },
+    {
+      "prime": 48953,
+      "trace": 90,
+      "c2": 32182,
+      "regulator": 9882,
+      "euler": 3887,
+      "leading_unit_ratio": 1,
+      "c3": 12415,
+      "saturation_determinant": 4575,
+      "unit_disks": 2396347256
+    },
+    {
+      "prime": 48973,
+      "trace": 119,
+      "c2": 11833,
+      "regulator": 16561,
+      "euler": 11569,
+      "leading_unit_ratio": 1,
+      "c3": 41290,
+      "saturation_determinant": 7465,
+      "unit_disks": 2398305756
+    },
+    {
+      "prime": 48989,
+      "trace": 322,
+      "c2": 30518,
+      "regulator": 15729,
+      "euler": 45839,
+      "leading_unit_ratio": 1,
+      "c3": 10277,
+      "saturation_determinant": 17059,
+      "unit_disks": 2399873132
+    },
+    {
+      "prime": 48991,
+      "trace": -226,
+      "c2": 37080,
+      "regulator": 16911,
+      "euler": 24250,
+      "leading_unit_ratio": 1,
+      "c3": 18210,
+      "saturation_determinant": 26773,
+      "unit_disks": 2400069090
+    },
+    {
+      "prime": 49003,
+      "trace": -207,
+      "c2": 5142,
+      "regulator": 35971,
+      "euler": 40858,
+      "leading_unit_ratio": 1,
+      "c3": 36841,
+      "saturation_determinant": 22626,
+      "unit_disks": 2401245006
+    }
+  ],
+  "n_certificates": 7,
+  "total_unit_disks": 16783445844,
+  "exact_reflected_bins": 342763,
+  "direct_pari_cusp_checks": 210,
+  "statement": "Sha(389a1/Q)[p^infty] is trivial at each listed p."
+}

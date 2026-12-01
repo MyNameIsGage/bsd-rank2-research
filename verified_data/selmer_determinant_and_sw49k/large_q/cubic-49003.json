@@ -1,0 +1,28 @@
+{
+  "q": 49003,
+  "trace": -207,
+  "J": 24590,
+  "coefficients_mod_q": [
+    0,
+    0,
+    5142,
+    36841
+  ],
+  "cubic_prediction": 36841,
+  "exact_reflection_failures": 0,
+  "checked_integer_bins": 49003,
+  "finesum_integer_0_through_3": [
+    0,
+    -770229154,
+    -17459924313376,
+    -281560784587977632
+  ],
+  "all_integer_quadratic_controls_matched": true,
+  "count_unit_residue_classes": 2401245006,
+  "file": "histogram-49003.i32le.zlib",
+  "encoding": "zlib compressed signed little-endian int32",
+  "uncompressed_sha256": "7a5b246a76f4135bb8c97e1cd5b67918ecc072fff9dbde3ab09010fbae243fe7",
+  "compiler": "clang version 23.1.1",
+  "max_block_seconds": 1.323,
+  "elapsed_seconds": 18.618
+}

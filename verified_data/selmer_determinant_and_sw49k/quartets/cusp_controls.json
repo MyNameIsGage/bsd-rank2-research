@@ -1,0 +1,1894 @@
+{
+  "method": "Python integer Euclidean path, built-in modular inverse for each nonexceptional edge, separate numerator-log table. Compare each individual C bin and count.",
+  "prime_level": 53295337,
+  "cases": [
+    {
+      "n": 2459064781,
+      "path_argument": 53295337,
+      "cell": 15,
+      "symbol": -5,
+      "euclidean_steps": 13,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 72325434,
+      "cell": 9,
+      "symbol": 10,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 106590674,
+      "cell": 10,
+      "symbol": -8,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 144650864,
+      "cell": 0,
+      "symbol": -2,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 159886011,
+      "cell": -1,
+      "symbol": 9,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 213181348,
+      "cell": -1,
+      "symbol": 5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 216976293,
+      "cell": 7,
+      "symbol": -3,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 266476685,
+      "cell": 5,
+      "symbol": -3,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 289301737,
+      "cell": 14,
+      "symbol": 0,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 319772022,
+      "cell": 7,
+      "symbol": 1,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 361627173,
+      "cell": 1,
+      "symbol": 1,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 373067359,
+      "cell": -1,
+      "symbol": -3,
+      "euclidean_steps": 24,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 426362696,
+      "cell": 15,
+      "symbol": 9,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 433952608,
+      "cell": 4,
+      "symbol": 1,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 479658033,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 506278042,
+      "cell": 7,
+      "symbol": 9,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 532953370,
+      "cell": 0,
+      "symbol": 3,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 578603477,
+      "cell": 11,
+      "symbol": 10,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 586248707,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 639544044,
+      "cell": 2,
+      "symbol": -6,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 650928911,
+      "cell": 12,
+      "symbol": -2,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 692839381,
+      "cell": -1,
+      "symbol": 9,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 723254343,
+      "cell": 15,
+      "symbol": 4,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 746134718,
+      "cell": -1,
+      "symbol": -7,
+      "euclidean_steps": 25,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 795579781,
+      "cell": 10,
+      "symbol": 1,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 799430055,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 852725392,
+      "cell": 10,
+      "symbol": 2,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 867905212,
+      "cell": 0,
+      "symbol": 4,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 906020729,
+      "cell": 6,
+      "symbol": -5,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 940230650,
+      "cell": 11,
+      "symbol": 2,
+      "euclidean_steps": 12,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 959316066,
+      "cell": -1,
+      "symbol": 2,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1012556084,
+      "cell": 2,
+      "symbol": 3,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1012611403,
+      "cell": -1,
+      "symbol": -6,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1065906740,
+      "cell": -1,
+      "symbol": 7,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1084881501,
+      "cell": 14,
+      "symbol": 2,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1119202077,
+      "cell": -1,
+      "symbol": 13,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1157206946,
+      "cell": 9,
+      "symbol": -11,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1172497414,
+      "cell": -1,
+      "symbol": -4,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1225792751,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2459064781,
+      "path_argument": 1229532388,
+      "cell": 10,
+      "symbol": -2,
+      "euclidean_steps": 5,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 53295337,
+      "cell": 11,
+      "symbol": 6,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 78887881,
+      "cell": 3,
+      "symbol": 5,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 106590674,
+      "cell": -1,
+      "symbol": 9,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 157775767,
+      "cell": 14,
+      "symbol": -6,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 159886011,
+      "cell": -1,
+      "symbol": 6,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 213181348,
+      "cell": -1,
+      "symbol": 7,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 236663648,
+      "cell": 14,
+      "symbol": 9,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 266476685,
+      "cell": 5,
+      "symbol": 5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 315551538,
+      "cell": 11,
+      "symbol": -2,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 319772022,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 373067359,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 394439423,
+      "cell": 15,
+      "symbol": 5,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 426362696,
+      "cell": 11,
+      "symbol": 1,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 473327307,
+      "cell": 6,
+      "symbol": 6,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 479658033,
+      "cell": 10,
+      "symbol": -3,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 532953370,
+      "cell": 8,
+      "symbol": 11,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 552215192,
+      "cell": 11,
+      "symbol": -2,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 586248707,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 631103077,
+      "cell": 4,
+      "symbol": 5,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 639544044,
+      "cell": 6,
+      "symbol": -5,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 692839381,
+      "cell": 8,
+      "symbol": 7,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 709990960,
+      "cell": 8,
+      "symbol": 3,
+      "euclidean_steps": 12,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 746134718,
+      "cell": -1,
+      "symbol": 6,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 788878838,
+      "cell": 5,
+      "symbol": -22,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 799430055,
+      "cell": -1,
+      "symbol": 10,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 852725392,
+      "cell": -1,
+      "symbol": -5,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 867766732,
+      "cell": 5,
+      "symbol": 11,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 906020729,
+      "cell": 6,
+      "symbol": -5,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 946654616,
+      "cell": 11,
+      "symbol": 5,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 959316066,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1012611403,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 25,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1025542501,
+      "cell": 10,
+      "symbol": 9,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1065906740,
+      "cell": -1,
+      "symbol": 8,
+      "euclidean_steps": 25,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1104430379,
+      "cell": 8,
+      "symbol": -13,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1119202077,
+      "cell": -1,
+      "symbol": 4,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1172497414,
+      "cell": -1,
+      "symbol": 5,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1183318270,
+      "cell": 8,
+      "symbol": -4,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1225792751,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1262206155,
+      "cell": 13,
+      "symbol": 7,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1279088088,
+      "cell": -1,
+      "symbol": 1,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1332383425,
+      "cell": -1,
+      "symbol": 6,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2682188083,
+      "path_argument": 1341094039,
+      "cell": 6,
+      "symbol": 7,
+      "euclidean_steps": 4,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 53295337,
+      "cell": 11,
+      "symbol": 14,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 83483294,
+      "cell": 11,
+      "symbol": 3,
+      "euclidean_steps": 4,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 106590674,
+      "cell": -1,
+      "symbol": 14,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 159886011,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 166966583,
+      "cell": 8,
+      "symbol": -2,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 213181348,
+      "cell": -1,
+      "symbol": 5,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 250449876,
+      "cell": 0,
+      "symbol": -13,
+      "euclidean_steps": 12,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 266476685,
+      "cell": 5,
+      "symbol": 10,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 319772022,
+      "cell": -1,
+      "symbol": 1,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 333933181,
+      "cell": 1,
+      "symbol": -4,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 373067359,
+      "cell": -1,
+      "symbol": 8,
+      "euclidean_steps": 26,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 417416476,
+      "cell": 13,
+      "symbol": 7,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 426362696,
+      "cell": 11,
+      "symbol": 8,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 479658033,
+      "cell": -1,
+      "symbol": -6,
+      "euclidean_steps": 23,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 500899760,
+      "cell": 7,
+      "symbol": -7,
+      "euclidean_steps": 11,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 532953370,
+      "cell": 0,
+      "symbol": 4,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 584383067,
+      "cell": 0,
+      "symbol": 8,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 586248707,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 639544044,
+      "cell": 6,
+      "symbol": -9,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 667866363,
+      "cell": 0,
+      "symbol": -12,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 692839381,
+      "cell": 0,
+      "symbol": -4,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 746134718,
+      "cell": -1,
+      "symbol": 11,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 751349631,
+      "cell": 15,
+      "symbol": 6,
+      "euclidean_steps": 13,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 799430055,
+      "cell": -1,
+      "symbol": 2,
+      "euclidean_steps": 25,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 834832953,
+      "cell": 6,
+      "symbol": -5,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 852725392,
+      "cell": -1,
+      "symbol": 1,
+      "euclidean_steps": 13,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 906020729,
+      "cell": 14,
+      "symbol": -3,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 918316249,
+      "cell": 3,
+      "symbol": 5,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 959316066,
+      "cell": -1,
+      "symbol": -9,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1001799545,
+      "cell": 13,
+      "symbol": 8,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1012611403,
+      "cell": 11,
+      "symbol": 0,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1065906740,
+      "cell": -1,
+      "symbol": 5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1085282832,
+      "cell": 5,
+      "symbol": -6,
+      "euclidean_steps": 13,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1119202077,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1168766132,
+      "cell": 11,
+      "symbol": 11,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1172497414,
+      "cell": -1,
+      "symbol": -6,
+      "euclidean_steps": 24,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1225792751,
+      "cell": -1,
+      "symbol": -9,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1252249423,
+      "cell": 13,
+      "symbol": 18,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1279088088,
+      "cell": -1,
+      "symbol": -9,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1332383425,
+      "cell": -1,
+      "symbol": 2,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1335732725,
+      "cell": 3,
+      "symbol": -8,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1385678762,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 2838432049,
+      "path_argument": 1419216022,
+      "cell": 14,
+      "symbol": 2,
+      "euclidean_steps": 4,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 53295337,
+      "cell": 11,
+      "symbol": 6,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 106590674,
+      "cell": -1,
+      "symbol": 8,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 120246572,
+      "cell": 14,
+      "symbol": 4,
+      "euclidean_steps": 5,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 159886011,
+      "cell": -1,
+      "symbol": 9,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 213181348,
+      "cell": -1,
+      "symbol": -4,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 240493162,
+      "cell": 4,
+      "symbol": 9,
+      "euclidean_steps": 5,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 266476685,
+      "cell": 5,
+      "symbol": 5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 319772022,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 360739721,
+      "cell": 2,
+      "symbol": -12,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 373067359,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 13,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 426362696,
+      "cell": 11,
+      "symbol": -4,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 479658033,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 480986325,
+      "cell": 5,
+      "symbol": -5,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 532953370,
+      "cell": 0,
+      "symbol": -1,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 586248707,
+      "cell": -1,
+      "symbol": -4,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 601232902,
+      "cell": 14,
+      "symbol": -2,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 639544044,
+      "cell": 6,
+      "symbol": -4,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 692839381,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 721479485,
+      "cell": 15,
+      "symbol": 9,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 746134718,
+      "cell": -1,
+      "symbol": 9,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 799430055,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 841726071,
+      "cell": 13,
+      "symbol": -4,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 852725392,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 23,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 906020729,
+      "cell": 6,
+      "symbol": 5,
+      "euclidean_steps": 23,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 959316066,
+      "cell": -1,
+      "symbol": 1,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 961972653,
+      "cell": 0,
+      "symbol": -8,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1012611403,
+      "cell": 3,
+      "symbol": 2,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1065906740,
+      "cell": -1,
+      "symbol": -7,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1082219234,
+      "cell": 14,
+      "symbol": -9,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1119202077,
+      "cell": -1,
+      "symbol": 6,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1172497414,
+      "cell": -1,
+      "symbol": -5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1202465815,
+      "cell": 14,
+      "symbol": -4,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1225792751,
+      "cell": -1,
+      "symbol": -5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1279088088,
+      "cell": -1,
+      "symbol": -7,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1322712397,
+      "cell": 3,
+      "symbol": -5,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1332383425,
+      "cell": -1,
+      "symbol": 6,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1385678762,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1438974099,
+      "cell": 11,
+      "symbol": -3,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1442958970,
+      "cell": 10,
+      "symbol": -2,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1492269436,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1545564773,
+      "cell": -1,
+      "symbol": 12,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1563205559,
+      "cell": 11,
+      "symbol": 4,
+      "euclidean_steps": 12,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1598860110,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1652155447,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1683452142,
+      "cell": 8,
+      "symbol": 6,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1705450784,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1758746121,
+      "cell": -1,
+      "symbol": 2,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1803698722,
+      "cell": 8,
+      "symbol": -4,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1812041458,
+      "cell": -1,
+      "symbol": -1,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1865336795,
+      "cell": 3,
+      "symbol": 4,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1918632132,
+      "cell": -1,
+      "symbol": -5,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1923945302,
+      "cell": 0,
+      "symbol": 1,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 1971927469,
+      "cell": -1,
+      "symbol": 4,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 2025222806,
+      "cell": -1,
+      "symbol": -6,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4088383777,
+      "path_argument": 2044191886,
+      "cell": 14,
+      "symbol": -3,
+      "euclidean_steps": 3,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 53295337,
+      "cell": 11,
+      "symbol": 6,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 106590674,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 124841991,
+      "cell": 11,
+      "symbol": -4,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 159886011,
+      "cell": -1,
+      "symbol": -3,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 213181348,
+      "cell": -1,
+      "symbol": 0,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 249683979,
+      "cell": 5,
+      "symbol": 0,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 266476685,
+      "cell": 13,
+      "symbol": 2,
+      "euclidean_steps": 14,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 319772022,
+      "cell": -1,
+      "symbol": -7,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 373067359,
+      "cell": -1,
+      "symbol": 7,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 374525977,
+      "cell": 14,
+      "symbol": 2,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 426362696,
+      "cell": 11,
+      "symbol": -10,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 479658033,
+      "cell": 2,
+      "symbol": 2,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 499367960,
+      "cell": 5,
+      "symbol": -1,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 532953370,
+      "cell": 0,
+      "symbol": -6,
+      "euclidean_steps": 13,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 586248707,
+      "cell": -1,
+      "symbol": 7,
+      "euclidean_steps": 22,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 624209957,
+      "cell": 12,
+      "symbol": -8,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 639544044,
+      "cell": 6,
+      "symbol": 1,
+      "euclidean_steps": 21,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 692839381,
+      "cell": 8,
+      "symbol": -5,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 746134718,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 749051951,
+      "cell": 9,
+      "symbol": 3,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 799430055,
+      "cell": -1,
+      "symbol": 3,
+      "euclidean_steps": 16,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 852725392,
+      "cell": -1,
+      "symbol": -8,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 873893946,
+      "cell": 6,
+      "symbol": 9,
+      "euclidean_steps": 7,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 906020729,
+      "cell": 14,
+      "symbol": -1,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 959316066,
+      "cell": -1,
+      "symbol": -12,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 998735938,
+      "cell": 11,
+      "symbol": -1,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1012611403,
+      "cell": -1,
+      "symbol": 8,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1065906740,
+      "cell": -1,
+      "symbol": -5,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1119202077,
+      "cell": -1,
+      "symbol": 2,
+      "euclidean_steps": 23,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1123577928,
+      "cell": 3,
+      "symbol": -7,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1172497414,
+      "cell": -1,
+      "symbol": 4,
+      "euclidean_steps": 29,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1225792751,
+      "cell": -1,
+      "symbol": 10,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1248419924,
+      "cell": 8,
+      "symbol": 4,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1279088088,
+      "cell": -1,
+      "symbol": 1,
+      "euclidean_steps": 15,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1332383425,
+      "cell": -1,
+      "symbol": -5,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1373261915,
+      "cell": 12,
+      "symbol": 17,
+      "euclidean_steps": 5,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1385678762,
+      "cell": -1,
+      "symbol": -3,
+      "euclidean_steps": 23,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1438974099,
+      "cell": 11,
+      "symbol": -10,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1492269436,
+      "cell": -1,
+      "symbol": -3,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1498103907,
+      "cell": 6,
+      "symbol": -8,
+      "euclidean_steps": 8,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1545564773,
+      "cell": -1,
+      "symbol": 8,
+      "euclidean_steps": 18,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1598860110,
+      "cell": 9,
+      "symbol": -7,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1622945901,
+      "cell": 5,
+      "symbol": 2,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1652155447,
+      "cell": -1,
+      "symbol": -7,
+      "euclidean_steps": 23,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1705450784,
+      "cell": -1,
+      "symbol": 1,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1747787893,
+      "cell": 3,
+      "symbol": 2,
+      "euclidean_steps": 6,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1758746121,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 24,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1812041458,
+      "cell": -1,
+      "symbol": 8,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1865336795,
+      "cell": 3,
+      "symbol": 2,
+      "euclidean_steps": 25,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1872629877,
+      "cell": 6,
+      "symbol": 8,
+      "euclidean_steps": 10,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1918632132,
+      "cell": 15,
+      "symbol": -12,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1971927469,
+      "cell": -1,
+      "symbol": -2,
+      "euclidean_steps": 19,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 1997471875,
+      "cell": 5,
+      "symbol": -2,
+      "euclidean_steps": 9,
+      "denominators_zero_mod_level": 0
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 2025222806,
+      "cell": -1,
+      "symbol": 7,
+      "euclidean_steps": 20,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 2078518143,
+      "cell": -1,
+      "symbol": -3,
+      "euclidean_steps": 17,
+      "denominators_zero_mod_level": 1
+    },
+    {
+      "n": 4244627743,
+      "path_argument": 2122313869,
+      "cell": 6,
+      "symbol": 2,
+      "euclidean_steps": 4,
+      "denominators_zero_mod_level": 0
+    }
+  ]
+}

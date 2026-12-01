@@ -1,0 +1,122 @@
+{
+  "all": {
+    "rows": 495,
+    "digits": {
+      "0": 214,
+      "1": 139,
+      "2": 142
+    },
+    "ranks": {
+      "2": 5,
+      "3": 209,
+      "4": 281
+    },
+    "rank_digit_counts": {
+      "2": [
+        5,
+        0,
+        0
+      ],
+      "3": [
+        209,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        139,
+        142
+      ]
+    },
+    "zero": 214,
+    "nonzero": 281,
+    "full_rank_iff_nonzero_mismatches": 0,
+    "weighted_prediction_mismatches": 0,
+    "contributing_pairs": 9049707904,
+    "all_unit_sign_pairs": 45814146264
+  },
+  "previously_measured": {
+    "rows": 162,
+    "digits": {
+      "0": 80,
+      "1": 45,
+      "2": 37
+    },
+    "ranks": {
+      "2": 3,
+      "3": 77,
+      "4": 82
+    },
+    "rank_digit_counts": {
+      "2": [
+        3,
+        0,
+        0
+      ],
+      "3": [
+        77,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        45,
+        37
+      ]
+    },
+    "zero": 80,
+    "nonzero": 82,
+    "full_rank_iff_nonzero_mismatches": 0,
+    "weighted_prediction_mismatches": 0,
+    "contributing_pairs": 118989056,
+    "all_unit_sign_pairs": 602382096
+  },
+  "new": {
+    "rows": 333,
+    "digits": {
+      "0": 134,
+      "1": 94,
+      "2": 105
+    },
+    "ranks": {
+      "2": 2,
+      "3": 132,
+      "4": 199
+    },
+    "rank_digit_counts": {
+      "2": [
+        2,
+        0,
+        0
+      ],
+      "3": [
+        132,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        94,
+        105
+      ]
+    },
+    "zero": 134,
+    "nonzero": 199,
+    "full_rank_iff_nonzero_mismatches": 0,
+    "weighted_prediction_mismatches": 0,
+    "contributing_pairs": 8930718848,
+    "all_unit_sign_pairs": 45211764168
+  },
+  "largest_conductor": 4244627743,
+  "window_count": 4234,
+  "longest_window_seconds": 3.6889,
+  "full_grids_sha256": "b75f1d7c0204469daa57e3a9189921ad4935f006e1848d389f9478bb2a31b55d",
+  "full_grid_encoding": "zlib-compressed little-endian signed int64; 81 cells in base-3 lexicographic order per quartet, ascending conductor",
+  "lower_nonempty_grids": 298,
+  "lower_residual_zeros": 298,
+  "lower_hecke_marginal_checks": 6348,
+  "isolated_large_conductor_path_controls": 236,
+  "intersection_check_cells": 13122,
+  "quartic_fricke_equalities": 40095,
+  "quartic_hecke_marginal_equalities": 53460
+}
