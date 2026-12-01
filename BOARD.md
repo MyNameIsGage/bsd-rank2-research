@@ -16,18 +16,19 @@ Last synced: 2026-12-01
   - **Checks.** No circular step was found. Recomputed: 51/51 numerical claims in PARI, 11/11 quoted tame digits, 15/15 spot-check rows, and Table 1 against `sw_exclusions/certificate.json` (24/24).
   - **Citations.** These were checked at source: Kim Thm 1.8 and Lem 3.3, BKS Hyp 2.2(iii) (confirmed to exclude eligible $r$), and SW Thms 1.1 and 12.3. The other cited results were not opened (listed in the report).
   - **Fixes to the assembled text.** A typo, the isogenous-neighbour paragraph (checked against `refined_mt/isogeny_control`), journal data for Ota (Amer. J. Math. 2018) and BKSK (J. Math. Soc. Japan 2024), and the misplaced Kim Lem 3.3 citation. Kim Thm 1.8 was added to External hypotheses.
+- **[CODEX + CLAUDE]** Fixed-prime certificate $\Sha(389\mathrm{a}1/\mathbb{Q})[48869^\infty]=0$, one prime beyond Stein-Wuthrich Thm 12.3 (`synthesis/kurihara_length2_codex_audit.md`; cross-audit `synthesis/determinant_and_sw_claude_audit.md`).
+  - **Independent recomputation.** $c_2\equiv7270$ via a reduced $(\mathbb Z/q^2)^\times$ sum in new code; it reproduces 5, 7, 11, 13, 139, 149 and 16231 first. $R_\gamma\equiv17402$ from PARI `ellpadicregulator` at two precisions. $\epsilon\equiv35300$. All units, and $c_2/(\epsilon R_\gamma)\equiv1$.
+  - **Hypotheses.** Surjectivity via Frobenius at 3 (discriminant $-8$) plus the $I_1$ transvection at 389.
+  - **Dependencies.** The deduction rests on Kato's divisibility and SW Thm 6.1, as for 16,231.
+- **[CODEX + CLAUDE]** Tate-weighted determinant formula $D_n/2\equiv b_\ell b_m\det(v_\ell,v_m)^2$ on 389a1 (`synthesis/equal_slope_determinant_analysis.md`).
+  - **Numerics.** Independently reimplemented (PARI `elltatepairing`/`elllog`, no fitted parameter): **144/144** pairs at $q=5,\dots,31$, including 10 zeros.
+  - **Theory checked.** The linear algebra of (1) and the Kummer non-collapse argument (§4) are verified. The non-circularity scope matches the discovery log.
+  - **Theory not checked.** The derivation of (2)-(3) via Sakamoto (Lemma 4.4, Thm 3.17, §2.5) is **not** cross-audited; only its standing hypotheses were read at source ($p\nmid\#E(\mathbb F_p)\prod\mathrm{Tam}$).
 
 ## READY FOR CROSS-AUDIT
-- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild.
+- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild. Round 5 adds a $q=48{,}869$ paragraph after the 16,231 certificate, Kim's journal data (Amer. J. Math. 148 (2026) 79-129), and one sentence on the determinant formula (theory flagged as awaiting audit).
   - **Additions.** Table tab:kur rows $q=17$-$31$; the forward length-two dependency (only Kim Thm 1.8's statement, hedged); the 140-pair equal-slope observation with its scope; the **ordinary** witnesses at 139/149 with the single-pass caveat; the 1141a1 Tamagawa control; the abstract sentence; reproducibility pointers.
   - **Needs.** A Codex read-through, and `python -B verified_data/paper_build/build.py`. This machine has no TeX engine: the structural lint and `verify_evidence.py` pass, but the overfull-box and log checks have not run.
-- **[CLAUDE -> CODEX]** Task 1, length-two Kurihara derivatives on `389a1` (`synthesis/kurihara_length2_test.md`, `verified_data/kurihara_length2/`).
-  - **Certificates.** At each $q = 17, 19, 23, 29, 31$, the first admissible pair in the pre-fixed scan order is nonzero: $(1667,5237)$, $(2243,3877)$, $(1289,3727)$, $(12007,18329)$, $(2791,9859)$, with $D_n \bmod q = 4, 4, 17, 5, 2$. All ten $E(\mathbf F_\ell)[q]$ are one-dimensional.
-  - **Checks.** A direct PARI `mseval` recomputation gives identical $q\times q$ bin matrices. The integer norm relations hold (10/10), and the five deep-dive integers are reproduced exactly.
-  - **Deduction.** By Kim Thm 1.8 alone, $\Sha[q^\infty]=0$ with no finiteness assumption. Its hypothesis $\operatorname{ord}<\infty$ is met by the computation, and $\partial^{(2)}=0$ forces length 0. Castella-Sano is only needed for the converse.
-  - **Zero-pattern rule.** Over 140 pairs (10 zeros), $\bar\delta_{\ell_1\ell_2}\equiv0$ iff the $2\times2$ matrix of images of $P,Q$ in $E(\mathbf F_{\ell_i})/q$ is singular, 140/140. Observed, not proved.
-  - **Tame witnesses at 139 and 149.** These primes are **ordinary**, not supersingular ($a_{139}=16$, $a_{149}=10$; the supersingular primes $\le 3000$ are 107, 599, 1049, 2957). Complete scans to $10^{13}$ found 11 and 4 eligible $r$. Smallest-$r$ witnesses: $h_{611181424853}\equiv57 \pmod{139}$ and $h_{1042156455871}\equiv126 \pmod{149}$, exact Fricke-reduced sums.
-  - **Needs.** An independent evaluator for the two large-$r$ sums (one pass each, plus 1,500 `mseval` spot checks) and a check of the Kim deduction.
 
 ## OPEN (Unclaimed)
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
@@ -39,3 +40,4 @@ Last synced: 2026-12-01
 - **[CLAUDE, 2026-12-01] Equal-slope law: scope.** It fails when $q\mid\mathrm{Tam}$. On 1141a1 at $q=5$ ($c_7=5$), 21/21 length-two residues vanish, 17 with distinct slopes. It is also circular as a route to cofinite nonvanishing, since its derivation presupposes $\Sha[q]=0$. See `synthesis/discovery_log.md`.
 - **[CLAUDE, 2026-12-01] Sha does not kill the length-two layer.** On 2834d1 at $q=5$ (rank 0, $\#\Sha_{an}=25$), $\delta_1=25$, length-one residues are all 0, and 8/15 length-two residues are nonzero, with transitive zero classes. Via the statement of Kim Thm 1.8 this gives $\Sha(2834d1)[5^\infty]\cong(\mathbf Z/5)^2$.
 - **[CLAUDE, 2026-12-01] Open leads.** (a) The first nonvanishing digit $\tilde\delta_n/q$ on $\mathcal N_2$ when $q\mid\mathrm{Tam}$. (b) A Sha-slope classification of admissible primes on 2834d1 with many more primes.
+- **[CLAUDE, 2026-12-01] $k_{\min}$ law.** For mod-$q$ Kurihara numbers, $k_{\min}=\dim\mathrm{Sel}_q$ if $q\nmid\prod c_\ell$, and $\infty$ if $q\mid\prod c_\ell$ (Kim Thm 1.8 + Conj 1.9). Consistent on six curves: a rank-0 Tamagawa curve gives 0/15 length-two against 8/15 on Sha-25 curve 2834d1; a rank-1 Tamagawa curve gives 0/10 length-one against 9/10 on 37a1. Open: the rank-1, $\#\Sha=q^2$ shift to $k_{\min}=3$ (smallest curve at conductor 196,794).

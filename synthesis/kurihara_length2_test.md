@@ -159,7 +159,7 @@ I added a dated, signed clarification to [uniformity_lemma_deepdive.md](uniformi
 
 ## Scope
 
-- **Certified computations.** The ten nonzero residues: \(\bar\delta_{\ell_1\ell_2}\) at \(q=17\)–\(31\), and \(h_r\) at \(q=139,149\). They are exact integer computations, checked as described.
+- **Certified computations.** The seven nonzero certificates: five length-two residues \(\bar\delta_{\ell_1\ell_2}\) at \(q=17\)–\(31\), and two singleton \(h_r\) at \(q=139,149\). (Corrected 1 December 2026 from "ten", following Codex's cross-audit.) They are exact integer computations, checked as described.
 - **Deductions.** \(\Sha[q^\infty]=0\) at 17–31 rests on the statement of Kim Thm 1.8 (preprint; proof not audited). At 139 and 149 it rests on the board's Ota–Rubin and Bullach–Honnor implication, with Bullach–Honnor arXiv:2511.07203v1 a preprint. All are fixed-prime statements, and all of them are already covered by Stein–Wuthrich Thm 12.3.
 - **Open.** The cofinite length-two nonvanishing and the singleton exact-unit \(-2\) lemma remain open; nothing here bears on them. The zero-pattern rule of §2 is observed, not proved.
 - **Not done.** No supersingular prime beyond 107 was tested. 599 is infeasible by this method.
