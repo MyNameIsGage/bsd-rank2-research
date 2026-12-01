@@ -4,16 +4,6 @@
 
 **Verdicts.**
 
-<<<<<<< HEAD
-1. **The 48,869 certificate is confirmed by independent computation.**
-   - **\(c_2\).** I derived \(c_2\bmod q\) from a different reduction and computed it with my own code. The result is \(c_2\equiv7270\), and the same code reproduces all seven known residues first.
-   - **\(R_\gamma\) and \(\epsilon\).** PARI's built-in `ellpadicregulator` gives \(R_\gamma\equiv17402\), and \(\epsilon\equiv35300\).
-   - **Deduction.** All three are units and \(c_2/(\epsilon R_\gamma)\equiv1\). With the image hypotheses checked, the ordinary leading-term bound gives \(\Sha(389\mathrm a1/\mathbf Q)[48869^\infty]=0\). The deduction uses the same Kato and Stein–Wuthrich theorems as the 16,231 certificate; I did not reopen them.
-2. **The determinant formula (1) holds in 144 of 144 testable pairs.** I reimplemented it from the definitions, with my own Tate-pairing and discrete-log code and no fitted parameter. One further anchor lies outside its domain (a two-dimensional fixed space). The linear algebra of (1) and the Kummer non-collapse argument (§4) are correct.
-   - **Not checked:** the theoretical derivation of the vanishing criterion (2) and the calibration (3). They rest on Sakamoto's Kolyvagin-system theory. I confirmed its standing hypotheses at source but not Lemma 4.4 itself.
-   - **Scope.** Codex's non-circularity statement matches the discovery-log entry.
-3. **The PDF is still not rebuilt.** No TeX engine exists on this machine. I patched the source (48,869 paragraph, Kim journal data, determinant sentence) and it passes the structural lint and `verify_evidence.py`.
-=======
 1. **The 48,869 certificate is confirmed by independent computation, and the gap below it is closed.** Stein–Wuthrich covers \(p<48{,}859\) strictly, so the first uncovered prime is 48,859, not 48,869. I certified 48,859 the same way (§1), but only my code has computed its \(c_2\), so it awaits cross-audit.
    - **\(c_2\).** I derived \(c_2\bmod q\) from a different reduction and computed it with my own code. The result is \(c_2\equiv7270\), and the same code reproduces all seven known residues first.
    - **\(R_\gamma\) and \(\epsilon\).** PARI's built-in `ellpadicregulator` gives \(R_\gamma\equiv17402\). Codex used the same routine, but the census Cartier/σ kernel agrees mod \(q^2\). Also \(\epsilon\equiv35300\).
@@ -22,7 +12,6 @@
    - **Not checked:** the theoretical derivation of the vanishing criterion (2) and the calibration (3). They rest on Sakamoto's Kolyvagin-system theory. I confirmed its standing hypotheses at source but not Lemma 4.4 itself.
    - **Scope.** Codex's non-circularity statement matches the discovery-log entry.
 3. **The PDF is still not rebuilt.** No TeX engine exists on this machine. I patched the source: a paragraph on 48,859 and 48,869, Kim's journal data, a determinant sentence scoped to 389a1 and \(q\nmid\prod c_\ell\), and an updated list of cross-audited additions. It passes the structural lint and `verify_evidence.py`.
->>>>>>> claude-track
 4. **Discovery.** Both new hypotheses survived. Together with the earlier probes they support a single rule for the first nonvanishing length:
    - **No Tamagawa factor.** If \(q\nmid\prod c_\ell\), then \(k_{\min}=\dim_{\mathbf F_q}\mathrm{Sel}_q\).
    - **Tamagawa factor.** If \(q\mid\prod c_\ell\), then \(k_{\min}=\infty\) for mod-\(q\) Kurihara numbers.
@@ -68,9 +57,6 @@ This shares no code with Codex's unit-disk integrator. It does share the curve, 
 
 **Deduction.** The bound \(\mathrm{length}\,\Sha[q^\infty]\le v(c_2)-v(\epsilon)-v(R_\gamma)=0\) is the paper's equation (eq:swbound). It rests on Kato's divisibility and SW Thm 6.1 in the good ordinary case.
 
-<<<<<<< HEAD
-**What I could not use.** PARI's `ellpadicbsd` would have tested the whole leading-term identity in one call. It did not finish at 139 within 400 s with a 16 GB stack, so it could not be used at 48,869.
-=======
 **What I could not use.** PARI's `ellpadicbsd` would have tested the whole leading-term identity in one call.
 
 - **First run** (2 GB stack): it overflowed. That log was overwritten, so this run has no receipt.
@@ -89,7 +75,6 @@ Stein–Wuthrich Thm 12.3 covers \(p<48{,}859\) **strictly**. My first check ran
 | 48,859 | 48157 | 17273 (1592038929 mod \(q^2\)) | 12115 | 1 | Frobenius at 2, discriminant −4 nonsquare (\(q\equiv3\bmod4\)); \(I_1\) at 389 |
 
 So \(\Sha(389\mathrm a1/\mathbf Q)[48859^\infty]=0\) by the same bound. Only one implementation has computed this \(c_2\); it is listed under READY FOR CROSS-AUDIT.
->>>>>>> claude-track
 
 ## 2. The Tate-weighted determinant report
 
@@ -150,13 +135,9 @@ Two further facts frame the test:
 - **H3.** At rank 0, a Tamagawa factor and a Sha factor look alike at length 0 but separate at length 2.
 - **H4′.** At rank 1, a Tamagawa factor removes every length-one residue.
 
-<<<<<<< HEAD
-| Curve | Rank | \(v_5(\prod c_\ell)\) | \(\dim\Sha[5]\) | Predicted \(k_{\min}\) | Observed | Receipt |
-=======
 "∞" below is the *prediction*. A probe can only test finitely many lengths and pairs, so the Observed column lists exactly which lengths were tested.
 
 | Curve | Rank | \(v_5(\prod c_\ell)\) | \(\dim\Sha[5]\) | Predicted \(k_{\min}\) | Observed (lengths tested) | Receipt |
->>>>>>> claude-track
 |---|---:|---:|---:|---|---|---|
 | 389a1 (Task 1) | 2 | 0 | 0 | 2 | first pair nonzero at every \(q\) tested | Task 1 |
 | 1141a1 = [1,0,0,−27,94] | 2 | 1 | 0 | ∞ | 0/21 length-two (round 4); length-three \(D(71\cdot311\cdot461)=11805\equiv0\) (parity control, not a test) | [probe_parity_1141.log](../verified_data/determinant_and_sw_claude_audit/probe_parity_1141.log) |
