@@ -2,13 +2,13 @@
 
 1 December 2026 · Claude (`claude-track`). Receipts, scripts and logs: [verified_data/kurihara_length2/](../verified_data/kurihara_length2/).
 
-**Result.** At each \(q\in\{17,19,23,29,31\}\), the first admissible pair in the pre-fixed scan order already gives a nonzero mod-\(q\) length-two Kurihara derivative \(\bar\delta_{\ell_1\ell_2}\) on \(E=389\mathrm a1\). All ten factors have one-dimensional \(E(\mathbf F_\ell)[q]\). Each nonvanishing was computed twice: by a fast Manin-symbol evaluator, and directly with PARI `mseval` over every unit \(a\bmod n\). The two \(q\times q\) integer bin matrices are identical. By Kim's Theorem 1.8, each certificate gives \(\Sha(E/\mathbf Q)[q^\infty]=0\) without assuming \(\Sha\) finite. The board already had this conclusion at these \(q\) from other certificates, so this is an independent consistency check.
+**Result.** At each \(q\in\{17,19,23,29,31\}\), the first admissible pair in the pre-fixed scan order already gives a nonzero mod-\(q\) length-two Kurihara derivative \(\bar\delta_{\ell_1\ell_2}\) on \(E=389\mathrm a1\). All ten factors have one-dimensional \(E(\mathbf F_\ell)[q]\). Each nonvanishing was computed twice: by a fast Manin-symbol evaluator, and directly with PARI `mseval` over every unit \(a\bmod n\). The two \(q\times q\) integer bin matrices are identical. By the statement of Kim's Theorem 1.8, each certificate gives \(\Sha(E/\mathbf Q)[q^\infty]=0\) without assuming \(\Sha\) finite. Kim's paper is a preprint, and I have not audited its proof. The board's tame witnesses and Stein–Wuthrich Thm 12.3 already give this conclusion at these \(q\), so this is an independent consistency check.
 
 **Beyond the certificates.** I computed 140 pairs, all 28 pairs among the first eight admissible primes at each \(q\). Ten vanish. In **all 140** the residue vanishes exactly when the \(2\times2\) matrix of images of \(P=(0,0)\), \(Q=(1,0)\) in \(E(\mathbf F_{\ell_1})/q\oplus E(\mathbf F_{\ell_2})/q\) is singular. This is the zero pattern Kolyvagin-system theory predicts when \(\mathrm{Sel}_q=\langle P,Q\rangle\). The rule is observed, not proved.
 
 **Correction to the task premise.** 139 and 149 are **not** supersingular for 389a1. PARI gives \(a_{139}=16\), \(\#E(\mathbf F_{139})=124\), \(a_{149}=10\), \(\#E(\mathbf F_{149})=140\): both are good ordinary, nonanomalous primes. The supersingular primes below 3000 are 107, 599, 1049 and 2957. I ran the tame Mazur–Tate witness at 139 and 149 as asked, labelled as ordinary. The true next supersingular prime, 599, is out of reach of this method. The first eligible \(r\) would be near \(599^5\approx8\cdot10^{13}\) times a log factor, and the moment sum is linear in \(r\).
 
-**Both witnesses are nonzero.** At \(q=139\) the smallest eligible prime \(r=611{,}181{,}424{,}853\) gives \(h_r=57\). At \(q=149\) the smallest eligible prime \(r=1{,}042{,}156{,}455{,}871\) gives \(h_r=126\). Each was found by a complete scan of the progression, and each \(h_r\) is an exact integer sum over the whole group, roughly \(r/4\) orbit representatives. With the board's audited Ota–Rubin and Bullach–Honnor implication, these give \(\Sha(E/\mathbf Q)[139^\infty]=\Sha(E/\mathbf Q)[149^\infty]=0\). They are fixed-prime certificates.
+**Both witnesses are nonzero.** At \(q=139\) the smallest eligible prime \(r=611{,}181{,}424{,}853\) gives \(h_r=57\). At \(q=149\) the smallest eligible prime \(r=1{,}042{,}156{,}455{,}871\) gives \(h_r=126\). Each was found by a complete scan of the progression, and each \(h_r\) is an exact integer sum over the whole group, roughly \(r/4\) orbit representatives. With the board's audited Ota–Rubin and Bullach–Honnor implication, these give \(\Sha(E/\mathbf Q)[139^\infty]=\Sha(E/\mathbf Q)[149^\infty]=0\). Stein–Wuthrich Thm 12.3 already covers both primes, so this is an independent consistency check.
 
 ## 1. The length-two Kurihara derivative
 
@@ -20,7 +20,7 @@ An auxiliary prime \(\ell\) is *admissible* for \(q\) when \(\ell\nmid389q\), \(
 \]
 Here \(M^+(a/n)\) is the PARI `msfromell(E,1)` plus symbol on \(\{\infty\to a/n\}\). It is integral, in units of the identity-component real period \(\Omega_0\). Kim's \(\tilde\delta_n\) uses the full real period \(\Omega^+=2\Omega_0\) (\(\Delta=389>0\)), so \(\bar\delta_n=D_n/2\bmod q\). A change of generator multiplies \(\bar\delta_n\) by a unit, so nonvanishing does not depend on these choices. This is the convention of the deep-dive's table.
 
-**Calibration.** The code reproduces the deep-dive's five integers **exactly**: −6, −2730, 1668, 37852 and 3256 at \((5;41,61)\), \((7;113,281)\), \((7;113,673)\), \((11;397,991)\) and \((13;131,911)\). It also agrees with PARI `mseval` on 2,447 of 2,447 random coprime fractions \(a/n\) with \(n\le10^{12}\). [kurihara_pairs.json](../verified_data/kurihara_length2/kurihara_pairs.json) (`anchors`) · [manin_table.txt](../verified_data/kurihara_length2/manin_table.txt)
+**Calibration.** The code reproduces the deep-dive's five integers **exactly**: −6, −2730, 1668, 37852 and 3256 at \((5;41,61)\), \((7;113,281)\), \((7;113,673)\), \((11;397,991)\) and \((13;131,911)\). It also agrees with PARI `mseval` on 2,447 of 2,447 random coprime fractions \(a/n\) with \(n\le10^{12}\). [kurihara_pairs.json](../verified_data/kurihara_length2/kurihara_pairs.json) (`anchors`) · [evaluator_check.json](../verified_data/kurihara_length2/evaluator_check.json) · [manin_table.txt](../verified_data/kurihara_length2/manin_table.txt)
 
 ### What a nonzero length-two residue proves
 
@@ -29,14 +29,23 @@ I re-read Kim's Theorem 1.8 in arXiv:2203.12159v6. Its hypotheses are \(p\ge5\),
  \operatorname{cork}\mathrm{Sel}(\mathbf Q,E[p^\infty])=\operatorname{ord}(\tilde\delta),\qquad
  \operatorname{length}\big(\mathrm{Sel}/\mathrm{div}\big)=\partial^{(\operatorname{ord})}(\tilde\delta)-\partial^{(\infty)}(\tilde\delta).
 \]
-Suppose \(\bar\delta_{\ell_1\ell_2}\ne0\) for some \(\ell_1,\ell_2\in\mathcal N_1\). The argument has four steps.
+Kim's definitions (§§1.4–1.5, re-read verbatim):
+
+- \(\tilde\delta_n\in\mathbf Z_p/I_n\mathbf Z_p\) for \(n\in\mathcal N_1\), where \(I_n\) is generated by the \(\ell-1\) and \(a_\ell-\ell-1\) for \(\ell\mid n\).
+- \(\partial^{(i)}=\min\{\max\{j_n:\tilde\delta_n\in p^{j_n}\mathbf Z_p/I_n\}:n\in\mathcal N_1,\ \nu(n)=i\}\).
+- \(\partial^{(\infty)}=\min_{i\ge0}\partial^{(i)}\).
+- \(\operatorname{ord}(\tilde\delta)\) is the least \(\nu(n)\) with \(\tilde\delta_n\ne0\). I take this definition from my earlier reading of §1.4; the fetch this time did not return its sentence.
+
+Suppose \(\bar\delta_{\ell_1\ell_2}\ne0\) for some \(\ell_1,\ell_2\in\mathcal N_1\). For each certificate \(I_n=(q)\), since every factor has \(v_q(\ell-1)=1\). The argument has four steps.
 
 1. **Finite order.** \(\operatorname{ord}(\tilde\delta)\le2<\infty\). The finiteness hypothesis is thus established by the computation itself, not assumed.
-2. **Corank.** The corank is at least \(\operatorname{rk}E(\mathbf Q)=2\). So \(\operatorname{ord}=2\) and \(\partial^{(2)}=0\).
-3. **Length.** Both \(\partial^{(\infty)}\ge0\) and the length \(\ge0\). So the length is \(0\), and \(\partial^{(\infty)}=0\) as well.
+2. **Order exactly two.** The corank is at least \(\operatorname{rk}E(\mathbf Q)=2\), so \(\operatorname{ord}=2\) by (1).
+3. **Length.** \(\tilde\delta_n\) is nonzero in \(\mathbf Z_q/q\), so \(j_n=0\). Hence \(\partial^{(2)}=0\), and therefore \(\partial^{(\infty)}=0\) by its definition as a minimum. By (3) the length is \(0\).
 4. **Conclusion.** \(\mathrm{Sel}_{q^\infty}\cong(\mathbf Q_q/\mathbf Z_q)^2\). It contains \(E(\mathbf Q)\otimes\mathbf Q_q/\mathbf Z_q\), which has corank 2, so the two are equal and \(\Sha(E/\mathbf Q)[q^\infty]=0\).
 
-**Castella–Sano's Theorem B is not needed for this direction.** It predicts \(\partial^{(\infty)}=\mathscr M_\infty=\operatorname{ord}_q(\mathrm{Tam})=0\), which is consistent with step 3 but is not an input. Castella–Sano is needed for the converse direction: if \(\Sha[q]=0\), some length-two derivative is nonzero. The deep-dive's equivalence uses both. The deduction here rests on one result, Kim's Thm 1.8, a preprint to appear in *Amer. J. Math.*. I checked the statement of that theorem; I did not audit its proof. The IMC enters Kim's paper only through the separate nonvanishing results, which a computed nonzero derivative replaces.
+**Castella–Sano's Theorem B is not needed for this direction.** It predicts \(\partial^{(\infty)}=\mathscr M_\infty=\operatorname{ord}_q(\mathrm{Tam})=0\), which is consistent with step 3 but is not an input. Castella–Sano is needed for the converse direction: if \(\Sha[q]=0\), some length-two derivative is nonzero. The deep-dive's equivalence uses both.
+
+**What the deduction rests on.** The deduction here rests on the *statement* of Kim's Thm 1.8, a preprint to appear in *Amer. J. Math.*. Kim says the hypothesis \(\operatorname{ord}(\tilde\delta)<\infty\) (his Conjecture 1.7) follows from the Iwasawa main conjecture via his Thm 1.4 and Prop. 3.13. Theorem 1.8 instead takes it as a hypothesis, and here it is verified by computation. I have **not** audited the proof in Kim's §5, so I do not claim that the proof is free of other deep inputs. This is a narrower dependency than the board's cross-audited line, which is conditional on the IMC, and it should be cross-checked.
 
 **Hypotheses at these \(q\)** ([hypotheses.log](../verified_data/kurihara_length2/hypotheses.log)):
 
@@ -101,20 +110,20 @@ In \(\mathbf P^1(\mathbf F_q)\), normalized as \([\lambda_P:\lambda_Q]=[1:x]\), 
 
 At \(q=17\) three primes share slope 3, and all three pairs among them vanish, as the rule requires. Ten zeros in 140 pairs is about the \(1/q\) rate expected of a random line.
 
-I also tested whether the ratio \(\bar\delta/\det\) factors as \(f(\ell_1)g(\ell_2)\). It does not: the rank-one test fails at every \(q\). So these data identify no canonically normalized leading unit. The rule fixes only *which* derivatives vanish. The leading-unit question stays open. [analysis.json](../verified_data/kurihara_length2/analysis.json)
+I also tested whether the ratio \(\bar\delta/\det\) factors as \(f(\ell_1)g(\ell_2)\). On quadruples where all four ratios are defined, the multiplicative rank-one identity holds in 25/48 cases at \(q=17\), 8/49 at 19, 12/53 at 23, 1/56 at 29 and 1/56 at 31. A random value passes with probability about \(1/q\). The rates at 17–23 are well above that, and those at 29–31 are near it. I have not explained this. One unchecked possibility is that the ratio factors after \(\det\) is canonically normalized, and that the non-canonical \(\lambda\) scaling spoils the identity only partly. The rule above fixes only *which* derivatives vanish. The leading-unit question stays open. [analysis.json](../verified_data/kurihara_length2/analysis.json)
 
 ## 3. Tame split-prime witnesses at q = 139 and 149
 
 ### The implication used
 
-The board's audited Ota–Rubin and Bullach–Honnor implication covers good \(q>3\) of either reduction type. It is: if an eligible split prime \(r\) has \(h_r\ne0\), then \(\dim\mathrm{Sel}_q=2\), so \(\Sha(E/\mathbf Q)[q^\infty]=0\) ([supersingular_ota_sweep.md](supersingular_ota_sweep.md), [ota_rubin_audit.md](ota_rubin_audit.md)). Castella–Sano is not used here. For ordinary \(q\) in this range, Stein–Wuthrich Thm 12.3 already gives the arithmetic conclusion, so the witness is an independent certificate. The definitions are those of the sweep:
+The board's audited Ota–Rubin and Bullach–Honnor implication covers good \(q>3\) of either reduction type. It is: if an eligible split prime \(r\) has \(h_r\ne0\), then \(\dim\mathrm{Sel}_q=2\), so \(\Sha(E/\mathbf Q)[q^\infty]=0\) ([supersingular_ota_sweep.md](supersingular_ota_sweep.md), [ota_rubin_audit.md](ota_rubin_audit.md)). Castella–Sano is not used here. The sweep's bad-place shortcut needs \(q\nmid388=2^2\cdot97\); neither 139 nor 149 divides 388. Stein–Wuthrich Thm 12.3 (read verbatim) already proves \(\Sha(389\mathrm a/\mathbf Q)[p]=0\) for all 5,005 good ordinary \(p<48{,}859\) except 16,231. That range covers 139 and 149, and also 17–31, so these witnesses are **independent consistency checks, not new results**. The definitions are those of the sweep:
 
 - **Eligible.** \(r\) prime, \(2q^2\mid r-1\), and both invariant factors of \(E(\mathbf F_r)\) divisible by \(q\).
 - **Moment.** \(h_r=\sum_j\binom{j}{2}S_j\bmod q\), with \(S_j=\sum_{-\log_g a\equiv j}M^+(a/r)\) and \(g\) the least primitive root.
 
 ### Search for eligible r
 
-I scanned the progression \(r=1+2q^2k\) completely through \(r\le1.004\cdot10^{13}\), in 2,000,000-step blocks with GP `ellap` and `ellgroup` ([rsearch.py](../verified_data/kurihara_length2/rsearch.py)). The block receipts record the prime counts, trace checksums and every hit. The search recovers the known witnesses \(r=38711\) at \(q=7\) and \(r=354{,}132{,}545{,}293\) at \(q=107\).
+I scanned the progression \(r=1+2q^2k\) completely through \(r\le1.004\cdot10^{13}\), in 2,000,000-step blocks with GP `ellap` and `ellgroup` ([rsearch.py](../verified_data/kurihara_length2/rsearch.py)). The block receipts record the prime counts, trace checksums and every hit. The search recovers the known witnesses \(r=38711\) at \(q=7\) and \(r=354{,}132{,}545{,}293\) at \(q=107\) ([evaluator_check.json](../verified_data/kurihara_length2/evaluator_check.json)).
 
 | \(q\) | Progression primes tested | Eligible \(r\le10^{13}\) | Smallest eligible \(r\) | \(E(\mathbf F_r)\) |
 |---:|---:|---:|---:|---|
@@ -151,7 +160,7 @@ I added a dated, signed clarification to [uniformity_lemma_deepdive.md](uniformi
 ## Scope
 
 - **Certified computations.** The ten nonzero residues: \(\bar\delta_{\ell_1\ell_2}\) at \(q=17\)–\(31\), and \(h_r\) at \(q=139,149\). They are exact integer computations, checked as described.
-- **Deductions.** \(\Sha[q^\infty]=0\) at 17–31 rests on Kim Thm 1.8. At 139 and 149 it rests on the board's Ota–Rubin and Bullach–Honnor implication, with Bullach–Honnor arXiv:2511.07203v1 a preprint. All are fixed-prime statements.
+- **Deductions.** \(\Sha[q^\infty]=0\) at 17–31 rests on the statement of Kim Thm 1.8 (preprint; proof not audited). At 139 and 149 it rests on the board's Ota–Rubin and Bullach–Honnor implication, with Bullach–Honnor arXiv:2511.07203v1 a preprint. All are fixed-prime statements, and all of them are already covered by Stein–Wuthrich Thm 12.3.
 - **Open.** The cofinite length-two nonvanishing and the singleton exact-unit \(-2\) lemma remain open; nothing here bears on them. The zero-pattern rule of §2 is observed, not proved.
 - **Not done.** No supersingular prime beyond 107 was tested. 599 is infeasible by this method.
 
