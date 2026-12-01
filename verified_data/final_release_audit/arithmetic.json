@@ -1,0 +1,394 @@
+{
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "brackets": {
+    "anchor": 19,
+    "bound": 10000,
+    "nonzero": 30,
+    "zero": 8,
+    "both": 26,
+    "second_only": 4,
+    "exact_comparison": "Verified 38 point and projective bracket records and 22 ordinary reference rows.",
+    "independent_sweep": "All columns agree on 39 admissible rows. All 25 plus combinations and the twist fifth-preimage test agree at [19, 349, 419, 509, 1049, 2789]."
+  },
+  "heights_1058c1": "two precisions match archived output",
+  "sha2": [
+    {
+      "label": "R2_01242",
+      "ainvs": [
+        0,
+        -1,
+        0,
+        -263,
+        -224
+      ],
+      "conductor": 24493528,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_11697",
+      "ainvs": [
+        1,
+        -1,
+        1,
+        95,
+        110
+      ],
+      "conductor": 63183133,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_02953",
+      "ainvs": [
+        0,
+        -1,
+        0,
+        125,
+        -168
+      ],
+      "conductor": 65452760,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_07854",
+      "ainvs": [
+        1,
+        0,
+        0,
+        -338,
+        -1812
+      ],
+      "conductor": 91427874,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_12069",
+      "ainvs": [
+        1,
+        -1,
+        0,
+        103,
+        218
+      ],
+      "conductor": 95213593,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_07510",
+      "ainvs": [
+        0,
+        -1,
+        0,
+        -167,
+        -1024
+      ],
+      "conductor": 101888408,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_03855",
+      "ainvs": [
+        0,
+        0,
+        0,
+        840,
+        3568
+      ],
+      "conductor": 113105952,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_14118",
+      "ainvs": [
+        1,
+        -1,
+        0,
+        -381,
+        -2720
+      ],
+      "conductor": 120884913,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_09612",
+      "ainvs": [
+        1,
+        1,
+        0,
+        -30,
+        -554
+      ],
+      "conductor": 124784762,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_02392",
+      "ainvs": [
+        1,
+        1,
+        1,
+        -429,
+        -1281
+      ],
+      "conductor": 205867398,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_11583",
+      "ainvs": [
+        0,
+        1,
+        0,
+        77,
+        -2324
+      ],
+      "conductor": 219430288,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_01541",
+      "ainvs": [
+        0,
+        0,
+        0,
+        171,
+        -1255
+      ],
+      "conductor": 250106076,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_12086",
+      "ainvs": [
+        0,
+        -1,
+        0,
+        -171,
+        438
+      ],
+      "conductor": 259203408,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_01865",
+      "ainvs": [
+        1,
+        1,
+        0,
+        125,
+        -568
+      ],
+      "conductor": 289471943,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_13271",
+      "ainvs": [
+        0,
+        1,
+        0,
+        84,
+        -1099
+      ],
+      "conductor": 293053432,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_15344",
+      "ainvs": [
+        0,
+        0,
+        1,
+        -65,
+        851
+      ],
+      "conductor": 295462675,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    },
+    {
+      "label": "R2_02318",
+      "ainvs": [
+        1,
+        0,
+        1,
+        209,
+        -82
+      ],
+      "conductor": 296278350,
+      "rank_bounds": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "selmer_dimension": 4,
+      "sha2_dimension": 2
+    }
+  ],
+  "normalization": {
+    "completed": 62,
+    "failed": 51,
+    "congruence_modulus": "p^4",
+    "twice_sha": [
+      [
+        "2768c2",
+        3
+      ],
+      [
+        "624c3",
+        5
+      ],
+      [
+        "2704h2",
+        3
+      ],
+      [
+        "384e2",
+        5
+      ],
+      [
+        "1856e2",
+        5
+      ],
+      [
+        "3952c1",
+        5
+      ],
+      [
+        "2768c1",
+        3
+      ],
+      [
+        "3328g2",
+        3
+      ],
+      [
+        "4048k1",
+        5
+      ],
+      [
+        "384g2",
+        5
+      ]
+    ],
+    "even_with_multiplier_one": 46,
+    "rank_one_2704a1": [
+      {
+        "prime": 3,
+        "precision": 6,
+        "residue": 2,
+        "trace": -1
+      },
+      {
+        "prime": 5,
+        "precision": 6,
+        "residue": 2,
+        "trace": 1
+      },
+      {
+        "prime": 7,
+        "precision": 6,
+        "residue": 2,
+        "trace": 5
+      }
+    ]
+  }
+}

@@ -26,10 +26,11 @@ def digest(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--engine", choices=("tectonic", "pdflatex"), help="select the TeX engine explicitly")
     parser.add_argument("--only-cached", action="store_true",
                         help="use Tectonic's local resource bundle cache")
     options = parser.parse_args()
-    engine = shutil.which("pdflatex") or shutil.which("tectonic")
+    engine = shutil.which(options.engine) if options.engine else (shutil.which("pdflatex") or shutil.which("tectonic"))
     if engine is None:
         raise SystemExit("Install or select a TeX engine, then rerun this script.")
     kind = Path(engine).stem.lower()
@@ -83,7 +84,7 @@ def main():
         "engine": version, "pdflatex_on_path": bool(shutil.which("pdflatex")), "commands": commands,
         "exit_code": 0, "pages_by_pdfinfo": pages, "unresolved_citations_or_references": False,
         "overfull_boxes": False, "evidence": check.stdout.strip(),
-        "scope": "Typesetting and archived-data checks. The fresh split-prime computation has separate GP transcripts."
+        "scope": "Typesetting and the original 16 ledger evidence checks. The final release arithmetic and Lean replays are in verified_data/final_release_audit/."
     }
     (HERE / "compiler.txt").write_text("\n\n".join(transcript) + "\n", encoding="utf-8", newline="\n")
     (HERE / "build.json").write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8", newline="\n")

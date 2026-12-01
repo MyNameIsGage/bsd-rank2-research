@@ -1,0 +1,423 @@
+Verified 9 manifest checkouts and scanned 18 Lean sources.
+$ lake env lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[exit 0]
+
+$ lake clean RankTwoBSD
+[exit 0]
+
+$ lake build
+✔ [5590/5622] Built RankTwoBSD.Kummer (5.4s)
+✔ [5592/5622] Built RankTwoBSD.Density (6.7s)
+✔ [5594/5622] Built RankTwoBSD.Primary (6.7s)
+✔ [5596/5622] Built RankTwoBSD.SplitHeight (6.7s)
+✔ [5598/5622] Built RankTwoBSD.PoitouTate (6.8s)
+✔ [5600/5622] Built RankTwoBSD.Translation (8.2s)
+✔ [5602/5622] Built RankTwoBSD.KummerDiagram (5.5s)
+✔ [5604/5622] Built RankTwoBSD.FixedPrime (6.7s)
+✔ [5606/5622] Built RankTwoBSD.Tower (6.0s)
+✔ [5608/5622] Built RankTwoBSD.Arithmetic (9.8s)
+✔ [5610/5622] Built RankTwoBSD.SelmerDeterminant (8.3s)
+✔ [5612/5622] Built RankTwoBSD.LocalMaps (21s)
+✔ [5614/5622] Built RankTwoBSD.ArithmeticKummer (21s)
+✔ [5616/5622] Built RankTwoBSD.Finiteness (17s)
+✔ [5618/5622] Built RankTwoBSD.TameWitness (8.7s)
+✔ [5620/5622] Built RankTwoBSD (7.4s)
+Build completed successfully (5622 jobs).
+[exit 0]
+
+$ lake build RankTwoBSD.Examples
+✔ [5608/5609] Built RankTwoBSD.Examples (7.6s)
+Build completed successfully (5609 jobs).
+[exit 0]
+
+$ lake env lean -DwarningAsError=true Audit.lean
+RankTwoBSD.Arithmetic.ArithmeticKummerSequence {E : WeierstrassCurve ℚ} [E.IsElliptic] {q : ℕ} [Fact (Nat.Prime q)]
+  (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) : Type
+RankTwoBSD.KummerDiagram.selmerSequence.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {F : Type u_1} {MW : Type u_2}
+  {X : Type u_3} {Y : Type u_4} {ι : Type u_5} [Field F] [AddCommGroup MW] [Module F MW] [AddCommGroup X] [Module F X]
+  [AddCommGroup Y] [Module F Y] {Xv : ι → Type u_6} {Yv : ι → Type u_7} [(v : ι) → AddCommGroup (Xv v)]
+  [(v : ι) → Module F (Xv v)] [(v : ι) → AddCommGroup (Yv v)] [(v : ι) → Module F (Yv v)]
+  {g : RankTwoBSD.KummerSequence F MW X Y} (D : RankTwoBSD.KummerDiagram g Xv Yv) :
+  RankTwoBSD.KummerSequence F MW ↥D.selmer ↥D.shaTorsion
+RankTwoBSD.Arithmetic.arithmeticKummerSequenceOfDiagram {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+  (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) (g : RankTwoBSD.Arithmetic.GlobalKummerSequence T D)
+  (forget :
+    (v : RankTwoBSD.Arithmetic.RationalPlace) →
+      ↑(continuousCohomology 1 (T.LocalRep v)).toModuleCat →ₗ[ZMod q]
+        RankTwoBSD.Arithmetic.PrimeTorsion (↑(continuousCohomology 1 (D.localPoints v).rep).toModuleCat) q)
+  (exactLocal : ∀ (v : RankTwoBSD.Arithmetic.RationalPlace), (δ v).range = (forget v).ker)
+  (square :
+    ∀ (v : RankTwoBSD.Arithmetic.RationalPlace) (x : ↑(continuousCohomology 1 T.rep).toModuleCat),
+      (forget v) ((T.localization v) x) = (D.torsionLocalization q v) (g.quotient x))
+  [E.IsElliptic] : RankTwoBSD.Arithmetic.ArithmeticKummerSequence T δ D
+RankTwoBSD.KummerSequence.kernelEquivSha.{u_1, u_2, u_3, u_4, u_5} {F : Type u_1} {MW : Type u_2} {Sel : Type u_3}
+  {Sha : Type u_4} {Aux : Type u_5} [Field F] [AddCommGroup MW] [Module F MW] [AddCommGroup Sel] [Module F Sel]
+  [AddCommGroup Sha] [Module F Sha] [AddCommGroup Aux] [Module F Aux] (d : RankTwoBSD.KummerSequence F MW Sel Sha)
+  (eval : Sel →ₗ[F] Aux) (e : MW ≃ₗ[F] Aux) (h : eval ∘ₗ d.kummer = ↑e) : ↥eval.ker ≃ₗ[F] Sha
+RankTwoBSD.Arithmetic.ResidualCoefficients.kernelCokernelPairing_eq_zero_iff {E : WeierstrassCurve ℚ} {q : ℕ}
+  [Fact (Nat.Prime q)] (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (A : RankTwoBSD.Arithmetic.AuxiliaryPair) (r : Nat.Primes) (pt : T.LocalComparison δ A r)
+  (c : ↥(T.auxiliaryEval δ A).ker) : (T.kernelCokernelPairing δ A r pt) c = 0 ↔ (T.kernelLocalization δ A r) c = 0
+RankTwoBSD.finrank_cokernel_eq_finrank_localization_range.{u_1, u_2, u_3, u_5, u_6} {K : Type u_1} {H : Type u_2}
+  {C : Type u_3} {S : Type u_5} {L : Type u_6} [Field K] [AddCommGroup H] [Module K H] [AddCommGroup C] [Module K C]
+  [AddCommGroup S] [Module K S] [AddCommGroup L] [Module K L] {boundary : H →ₗ[K] S} {localization : C →ₗ[K] L}
+  (comparison : RankTwoBSD.PoitouTateComparison boundary localization) :
+  Module.finrank K (S ⧸ boundary.range) = Module.finrank K ↥localization.range
+RankTwoBSD.quotientLocalizationEquivDual.{u_1, u_2, u_3, u_5, u_6} {K : Type u_1} {H : Type u_2} {C : Type u_3}
+  {S : Type u_5} {L : Type u_6} [Field K] [AddCommGroup H] [Module K H] [AddCommGroup C] [Module K C] [AddCommGroup S]
+  [Module K S] [AddCommGroup L] [Module K L] {boundary : H →ₗ[K] S} {localization : C →ₗ[K] L}
+  (comparison : RankTwoBSD.PoitouTateComparison boundary localization) :
+  (C ⧸ localization.ker) ≃ₗ[K] Module.Dual K (S ⧸ boundary.range)
+RankTwoBSD.surjectiveFrequency_eq_splitFrequency.{u_2, u_4, u_5, u_6, u_7} {q : ℕ} [Fact (Nat.Prime q)] {Sel : Type u_2}
+  {Aux : Type u_4} [AddCommGroup Sel] [Module (ZMod q) Sel] [AddCommGroup Aux] [Module (ZMod q) Aux] {H : ℕ → Type u_5}
+  {S : ℕ → Type u_6} {L : ℕ → Type u_7} [(r : ℕ) → AddCommGroup (H r)] [(r : ℕ) → Module (ZMod q) (H r)]
+  [(r : ℕ) → AddCommGroup (S r)] [(r : ℕ) → Module (ZMod q) (S r)] [(r : ℕ) → AddCommGroup (L r)]
+  [(r : ℕ) → Module (ZMod q) (L r)] (eval : Sel →ₗ[ZMod q] Aux) (boundary : (r : ℕ) → H r →ₗ[ZMod q] S r)
+  (loc : (r : ℕ) → ↥eval.ker →ₗ[ZMod q] L r) (eligible splitUp : Set ℕ)
+  (pt : (r : ℕ) → r ∈ eligible → RankTwoBSD.PoitouTateComparison (boundary r) (loc r))
+  (frobenius : ∀ r ∈ eligible, r ∈ splitUp ↔ loc r = 0) :
+  RankTwoBSD.relativeFrequency eligible {r | Function.Surjective ⇑(boundary r)} =
+    RankTwoBSD.relativeFrequency eligible splitUp
+RankTwoBSD.translation_split_frequency.{u_1, u_2, u_3} (F : Type u_1) (K : Type u_2) (M : Type u_3) [Field F] [Field K]
+  [Field M] [Algebra F K] [Algebra K M] [Algebra F M] [IsScalarTower F K M] [FiniteDimensional F K]
+  [FiniteDimensional K M] [IsGalois K M] {q d : ℕ} (translations : Gal(M/K) ≃ (Fin d → Fin 2 → ZMod q))
+  {ambient eligible topSplit : Set ℕ} (heligible : eligible ⊆ ambient) (htop : topSplit ⊆ eligible)
+  (baseLimit :
+    Filter.Tendsto (RankTwoBSD.relativeFrequency ambient eligible) Filter.atTop (nhds (1 / ↑(Module.finrank F K))))
+  (topLimit :
+    Filter.Tendsto (RankTwoBSD.relativeFrequency ambient topSplit) Filter.atTop (nhds (1 / ↑(Module.finrank F M)))) :
+  Filter.Tendsto (RankTwoBSD.relativeFrequency eligible topSplit) Filter.atTop (nhds (1 / ↑q ^ (2 * d)))
+RankTwoBSD.dimension_zero_of_density_gt {q d : ℕ} (hq : 2 ≤ q) {eligible witnesses zeroPlaces : Set ℕ}
+  (hsub : eligible ∩ witnesses ⊆ zeroPlaces)
+  (hlimit : Filter.Tendsto (RankTwoBSD.relativeFrequency eligible zeroPlaces) Filter.atTop (nhds (1 / ↑q ^ (2 * d))))
+  (hgt : 1 / ↑q ^ 2 < RankTwoBSD.relativeLowerNaturalDensity eligible witnesses) : d = 0
+RankTwoBSD.PrimeTest.killsTorsion {E : WeierstrassCurve ℚ} [E.IsElliptic]
+  {D : RankTwoBSD.Arithmetic.FullPointLocalization E} {q : ℕ} [Fact (Nat.Prime q)] (b : RankTwoBSD.PrimeTest D q) :
+  Subsingleton (RankTwoBSD.Arithmetic.PrimeTorsion (↥D.sha) q)
+RankTwoBSD.finite_classicalSha {E : WeierstrassCurve ℚ} [E.IsElliptic]
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) (S : Finset ℕ) (onlyPrimes : ∀ p ∈ S, Nat.Prime p)
+  (torsion : ∀ (x : ↥D.sha), ∃ n, 0 < n ∧ n • x = 0)
+  (good : ∀ (p : Nat.Primes), ↑p ∉ S → Nonempty (RankTwoBSD.PrimeTest D ↑p))
+  (exceptional : ∀ (p : Nat.Primes), ↑p ∈ S → Nonempty (RankTwoBSD.ExceptionalTest (↥D.sha) p)) : Finite ↥D.sha
+RankTwoBSD.Examples.finite_389a1_of_certificates
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization RankTwoBSD.Examples.E389) (S : Finset ℕ)
+  (onlyPrimes : ∀ p ∈ S, Nat.Prime p) (torsion : ∀ (x : ↥D.sha), ∃ n, 0 < n ∧ n • x = 0)
+  (good : ∀ (p : Nat.Primes), ↑p ∉ S → Nonempty (RankTwoBSD.PrimeTest D ↑p))
+  (exceptional : ∀ (p : Nat.Primes), ↑p ∈ S → Nonempty (RankTwoBSD.ExceptionalTest (↥D.sha) p)) : Finite ↥D.sha
+'RankTwoBSD.KummerSequence.kernelEquivSha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.KummerDiagram.selmerSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Arithmetic.arithmeticKummerSequenceOfDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Arithmetic.ResidualCoefficients.kernelCokernelPairing_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RankTwoBSD.translation_split_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.dimension_zero_of_density_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.translationQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.properStableScalarRelation_of_plane_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.finite_classicalSha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Examples.E389_isElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.Examples.SinglePlace.singlePlaceCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure RankTwoBSD.TameWitness.SplitPrime {E : WeierstrassCurve ℚ} {q : ℕ}
+  (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) : Type
+number of parameters: 3
+fields:
+  RankTwoBSD.TameWitness.SplitPrime.prime : Nat.Primes
+  RankTwoBSD.TameWitness.SplitPrime.large : 3 < q
+  RankTwoBSD.TameWitness.SplitPrime.away : ↑self.prime ≠ q
+  RankTwoBSD.TameWitness.SplitPrime.goodQ : RankTwoBSD.goodModelAt E q
+  RankTwoBSD.TameWitness.SplitPrime.goodR : RankTwoBSD.goodModelAt E ↑self.prime
+  RankTwoBSD.TameWitness.SplitPrime.ray : q ^ 2 ∣ ↑self.prime - 1
+  RankTwoBSD.TameWitness.SplitPrime.split : ∀
+      (σ : Field.absoluteGaloisGroup (RankTwoBSD.Arithmetic.Completion (some self.prime))) (x : ↑T.rep),
+      (T.rep.ρ ((RankTwoBSD.Arithmetic.decompositionMap (some self.prime)) σ)) x = x
+constructor:
+  RankTwoBSD.TameWitness.SplitPrime.mk {E : WeierstrassCurve ℚ} {q : ℕ}
+    {T : RankTwoBSD.Arithmetic.ResidualCoefficients E q} (prime : Nat.Primes) (large : 3 < q) (away : ↑prime ≠ q)
+    (goodQ : RankTwoBSD.goodModelAt E q) (goodR : RankTwoBSD.goodModelAt E ↑prime) (ray : q ^ 2 ∣ ↑prime - 1)
+    (split :
+      ∀ (σ : Field.absoluteGaloisGroup (RankTwoBSD.Arithmetic.Completion (some prime))) (x : ↑T.rep),
+        (T.rep.ρ ((RankTwoBSD.Arithmetic.decompositionMap (some prime)) σ)) x = x) :
+    RankTwoBSD.TameWitness.SplitPrime T
+structure RankTwoBSD.TameWitness.Comparisons {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+  (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (r : RankTwoBSD.TameWitness.SplitPrime T) : Type
+number of parameters: 6
+fields:
+  RankTwoBSD.TameWitness.Comparisons.inverseLog : (ZMod ↑r.prime)ˣ → Fin q
+  RankTwoBSD.TameWitness.Comparisons.symbol : (ZMod ↑r.prime)ˣ → ZMod q
+  RankTwoBSD.TameWitness.Comparisons.derivedClass : ↑(continuousCohomology 1 T.rep).toModuleCat
+  RankTwoBSD.TameWitness.Comparisons.atQ : ↑(continuousCohomology 1
+            (T.LocalRep (RankTwoBSD.TameWitness.atPrime q))).toModuleCat →ₗ[ZMod q]
+      ZMod q
+  RankTwoBSD.TameWitness.Comparisons.otaMoment : RankTwoBSD.TameWitness.quadraticMoment self.inverseLog self.symbol =
+      -self.atQ ((T.localization (RankTwoBSD.TameWitness.atPrime q)) self.derivedClass)
+  RankTwoBSD.TameWitness.Comparisons.finiteLine : ↥(δ (RankTwoBSD.TameWitness.atPrime q)).range ≃ₗ[ZMod q] ZMod q
+  RankTwoBSD.TameWitness.Comparisons.finitePlane : ↥(δ (some r.prime)).range ≃ₗ[ZMod q] Fin 2 → ZMod q
+  RankTwoBSD.TameWitness.Comparisons.pairAtR : ↥(δ (some r.prime)).range →ₗ[ZMod q] ZMod q
+  RankTwoBSD.TameWitness.Comparisons.pointReciprocity : ∀ (x : ↥(T.selmer δ)),
+      self.pairAtR ((T.selmerLocalization δ (some r.prime)) x) =
+        self.finiteLine ((T.selmerLocalization δ (RankTwoBSD.TameWitness.atPrime q)) x) *
+          RankTwoBSD.TameWitness.quadraticMoment self.inverseLog self.symbol
+  RankTwoBSD.TameWitness.Comparisons.localTerms : ↑(continuousCohomology 1 T.rep).toModuleCat →
+      ↥(T.selmer δ) → RankTwoBSD.Arithmetic.RationalPlace →₀ ZMod q
+  RankTwoBSD.TameWitness.Comparisons.globalReciprocity : ∀ (c : ↑(continuousCohomology 1 T.rep).toModuleCat)
+      (x : ↥(T.selmer δ)), ((self.localTerms c x).sum fun x a => a) = 0
+  RankTwoBSD.TameWitness.Comparisons.mixedComparison : 3 ≤ Module.finrank (ZMod q) ↥(T.selmer δ) →
+      self.derivedClass ≠ 0 →
+        ∀ (x : ↥(T.selmer δ)),
+          x ≠ 0 →
+            (T.selmerLocalization δ (RankTwoBSD.TameWitness.atPrime q)) x = 0 →
+              (T.selmerLocalization δ (some r.prime)) x = 0 →
+                ∃ c t a, a ≠ 0 ∧ self.localTerms c x = Finsupp.single (some t) a
+constructor:
+  RankTwoBSD.TameWitness.Comparisons.mk {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+    {T : RankTwoBSD.Arithmetic.ResidualCoefficients E q} {δ : T.LocalKummerMaps}
+    {r : RankTwoBSD.TameWitness.SplitPrime T} (inverseLog : (ZMod ↑r.prime)ˣ → Fin q)
+    (symbol : (ZMod ↑r.prime)ˣ → ZMod q) (derivedClass : ↑(continuousCohomology 1 T.rep).toModuleCat)
+    (atQ : ↑(continuousCohomology 1 (T.LocalRep (RankTwoBSD.TameWitness.atPrime q))).toModuleCat →ₗ[ZMod q] ZMod q)
+    (otaMoment :
+      RankTwoBSD.TameWitness.quadraticMoment inverseLog symbol =
+        -atQ ((T.localization (RankTwoBSD.TameWitness.atPrime q)) derivedClass))
+    (finiteLine : ↥(δ (RankTwoBSD.TameWitness.atPrime q)).range ≃ₗ[ZMod q] ZMod q)
+    (finitePlane : ↥(δ (some r.prime)).range ≃ₗ[ZMod q] Fin 2 → ZMod q)
+    (pairAtR : ↥(δ (some r.prime)).range →ₗ[ZMod q] ZMod q)
+    (pointReciprocity :
+      ∀ (x : ↥(T.selmer δ)),
+        pairAtR ((T.selmerLocalization δ (some r.prime)) x) =
+          finiteLine ((T.selmerLocalization δ (RankTwoBSD.TameWitness.atPrime q)) x) *
+            RankTwoBSD.TameWitness.quadraticMoment inverseLog symbol)
+    (localTerms :
+      ↑(continuousCohomology 1 T.rep).toModuleCat → ↥(T.selmer δ) → RankTwoBSD.Arithmetic.RationalPlace →₀ ZMod q)
+    (globalReciprocity :
+      ∀ (c : ↑(continuousCohomology 1 T.rep).toModuleCat) (x : ↥(T.selmer δ)), ((localTerms c x).sum fun x a => a) = 0)
+    (mixedComparison :
+      3 ≤ Module.finrank (ZMod q) ↥(T.selmer δ) →
+        derivedClass ≠ 0 →
+          ∀ (x : ↥(T.selmer δ)),
+            x ≠ 0 →
+              (T.selmerLocalization δ (RankTwoBSD.TameWitness.atPrime q)) x = 0 →
+                (T.selmerLocalization δ (some r.prime)) x = 0 →
+                  ∃ c t a, a ≠ 0 ∧ localTerms c x = Finsupp.single (some t) a) :
+    RankTwoBSD.TameWitness.Comparisons T δ r
+RankTwoBSD.TameWitness.selmer_finrank_le_two {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+  {T : RankTwoBSD.Arithmetic.ResidualCoefficients E q} {δ : T.LocalKummerMaps} {r : RankTwoBSD.TameWitness.SplitPrime T}
+  (b : RankTwoBSD.TameWitness.Comparisons T δ r)
+  (witness : RankTwoBSD.TameWitness.quadraticMoment b.inverseLog b.symbol ≠ 0) :
+  Module.finrank (ZMod q) ↥(T.selmer δ) ≤ 2
+RankTwoBSD.TameWitness.kummer_surjective {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+  {T : RankTwoBSD.Arithmetic.ResidualCoefficients E q} {δ : T.LocalKummerMaps} {r : RankTwoBSD.TameWitness.SplitPrime T}
+  (b : RankTwoBSD.TameWitness.Comparisons T δ r) [E.IsElliptic] {D : RankTwoBSD.Arithmetic.FullPointLocalization E}
+  [FiniteDimensional (ZMod q) ↥(T.selmer δ)] (seq : RankTwoBSD.Arithmetic.ArithmeticKummerSequence T δ D)
+  (rankTwo : Module.finrank (ZMod q) (RankTwoBSD.Arithmetic.RationalPointQuotient E q) = 2)
+  (witness : RankTwoBSD.TameWitness.quadraticMoment b.inverseLog b.symbol ≠ 0) : Function.Surjective ⇑seq.kummer
+RankTwoBSD.TameWitness.sha_primary_eq_bot {E : WeierstrassCurve ℚ} {q : ℕ} [Fact (Nat.Prime q)]
+  {T : RankTwoBSD.Arithmetic.ResidualCoefficients E q} {δ : T.LocalKummerMaps} {r : RankTwoBSD.TameWitness.SplitPrime T}
+  (b : RankTwoBSD.TameWitness.Comparisons T δ r) [E.IsElliptic] {D : RankTwoBSD.Arithmetic.FullPointLocalization E}
+  [FiniteDimensional (ZMod q) ↥(T.selmer δ)] (seq : RankTwoBSD.Arithmetic.ArithmeticKummerSequence T δ D)
+  (rankTwo : Module.finrank (ZMod q) (RankTwoBSD.Arithmetic.RationalPointQuotient E q) = 2)
+  (witness : RankTwoBSD.TameWitness.quadraticMoment b.inverseLog b.symbol ≠ 0) :
+  AddCommGroup.primaryComponent (↥D.sha) q = ⊥
+'RankTwoBSD.TameWitness.selmer_finrank_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.TameWitness.kummer_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.TameWitness.sha_primary_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure RankTwoBSD.SplitHeight.LatticePresentation.{u_1} {R : Type u_1} [CommRing R] (J : R)
+  (V : RankTwoBSD.SplitHeight.Mat₂ R) : Type u_1
+number of parameters: 4
+fields:
+  RankTwoBSD.SplitHeight.LatticePresentation.frobeniusMinusOne : RankTwoBSD.SplitHeight.Mat₂ R
+  RankTwoBSD.SplitHeight.LatticePresentation.strictBasis : RankTwoBSD.SplitHeight.Mat₂ R
+  RankTwoBSD.SplitHeight.LatticePresentation.division : RankTwoBSD.SplitHeight.Mat₂ R
+  RankTwoBSD.SplitHeight.LatticePresentation.lift : self.frobeniusMinusOne * self.division = V * self.strictBasis
+  RankTwoBSD.SplitHeight.LatticePresentation.index_eq : Matrix.det self.frobeniusMinusOne =
+      Matrix.det self.strictBasis * J
+  RankTwoBSD.SplitHeight.LatticePresentation.oriented_index_ne_zero : Matrix.det self.strictBasis ≠ 0
+constructor:
+  RankTwoBSD.SplitHeight.LatticePresentation.mk.{u_1} {R : Type u_1} [CommRing R] {J : R}
+    {V : RankTwoBSD.SplitHeight.Mat₂ R} (frobeniusMinusOne strictBasis division : RankTwoBSD.SplitHeight.Mat₂ R)
+    (lift : frobeniusMinusOne * division = V * strictBasis)
+    (index_eq : Matrix.det frobeniusMinusOne = Matrix.det strictBasis * J)
+    (oriented_index_ne_zero : Matrix.det strictBasis ≠ 0) : RankTwoBSD.SplitHeight.LatticePresentation J V
+structure RankTwoBSD.SplitHeight.ReductionImage.{u_1} {q : ℕ} (D : Type u_1) [AddCommGroup D] [Finite D]
+  (V : RankTwoBSD.SplitHeight.Mat₂ (ZMod q)) : Type u_1
+number of parameters: 5
+fields:
+  RankTwoBSD.SplitHeight.ReductionImage.points : AddSubgroup D
+  RankTwoBSD.SplitHeight.ReductionImage.toPlane : D →+ Fin 2 → ZMod q
+  RankTwoBSD.SplitHeight.ReductionImage.onto : Function.Surjective ⇑self.toPlane
+  RankTwoBSD.SplitHeight.ReductionImage.inSpan : ∀ x ∈ self.points, ∃ v, Matrix.mulVec V v = self.toPlane x
+constructor:
+  RankTwoBSD.SplitHeight.ReductionImage.mk.{u_1} {q : ℕ} {D : Type u_1} [AddCommGroup D] [Finite D]
+    {V : RankTwoBSD.SplitHeight.Mat₂ (ZMod q)} (points : AddSubgroup D) (toPlane : D →+ Fin 2 → ZMod q)
+    (onto : Function.Surjective ⇑toPlane) (inSpan : ∀ x ∈ points, ∃ v, Matrix.mulVec V v = toPlane x) :
+    RankTwoBSD.SplitHeight.ReductionImage D V
+RankTwoBSD.SplitHeight.LatticePresentation.index_mul_det.{u_1} {R : Type u_1} [CommRing R] [IsDomain R] {J : R}
+  {V : RankTwoBSD.SplitHeight.Mat₂ R} (L : RankTwoBSD.SplitHeight.LatticePresentation J V) :
+  J * Matrix.det L.division = Matrix.det V
+RankTwoBSD.SplitHeight.LatticePresentation.height_det.{u_1, u_2} {R : Type u_1} {k : Type u_2} [CommRing R] [IsDomain R]
+  [CommRing k] {J : R} {V : RankTwoBSD.SplitHeight.Mat₂ R} (L : RankTwoBSD.SplitHeight.LatticePresentation J V)
+  (reduce : R →+* k) (H : RankTwoBSD.SplitHeight.Mat₂ k)
+  (height :
+    H = RankTwoBSD.SplitHeight.mixedPairing (reduce.mapMatrix V) (reduce.mapMatrix L.division) ∨
+      H = -RankTwoBSD.SplitHeight.mixedPairing (reduce.mapMatrix V) (reduce.mapMatrix L.division)) :
+  reduce J * Matrix.det H = RankTwoBSD.SplitHeight.kummerWedge (reduce.mapMatrix V) ^ 2
+RankTwoBSD.SplitHeight.ReductionImage.dvd_index_of_dependent.{u_1} {q : ℕ} [Fact (Nat.Prime q)] {D : Type u_1}
+  [AddCommGroup D] [Finite D] {V : RankTwoBSD.SplitHeight.Mat₂ (ZMod q)}
+  (image : RankTwoBSD.SplitHeight.ReductionImage D V) (hw : RankTwoBSD.SplitHeight.kummerWedge V = 0) :
+  q ∣ image.points.index
+RankTwoBSD.SplitHeight.splitPrime_height_det.{u_1, u_2} {R : Type u_1} [CommRing R] [IsDomain R] {q : ℕ}
+  [Fact (Nat.Prime q)] {D : Type u_2} [AddCommGroup D] [Finite D] (reduce : R →+* ZMod q)
+  (V : RankTwoBSD.SplitHeight.Mat₂ R) (H : RankTwoBSD.SplitHeight.Mat₂ (ZMod q))
+  (image : RankTwoBSD.SplitHeight.ReductionImage D (reduce.mapMatrix V))
+  (independentHeight :
+    RankTwoBSD.SplitHeight.kummerWedge (reduce.mapMatrix V) ≠ 0 →
+      ∃ L,
+        H = RankTwoBSD.SplitHeight.mixedPairing (reduce.mapMatrix V) (reduce.mapMatrix L.division) ∨
+          H = -RankTwoBSD.SplitHeight.mixedPairing (reduce.mapMatrix V) (reduce.mapMatrix L.division)) :
+  ↑image.points.index * Matrix.det H = RankTwoBSD.SplitHeight.kummerWedge (reduce.mapMatrix V) ^ 2
+'RankTwoBSD.SplitHeight.LatticePresentation.index_mul_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SplitHeight.kummerWedge_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SplitHeight.mixedPairing_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SplitHeight.LatticePresentation.height_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SplitHeight.ReductionImage.dvd_index_of_dependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RankTwoBSD.SplitHeight.splitPrime_height_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure RankTwoBSD.SelmerDeterminant.CoreProjection.{u_1} {F : Type u_1} [Field F] {k : ℕ}
+  (U : RankTwoBSD.SelmerDeterminant.LocalMatrix F k) (digit : F) : Type u_1
+number of parameters: 5
+fields:
+  RankTwoBSD.SelmerDeterminant.CoreProjection.strict : ↥(Matrix.mulVecLin U).ker →ₗ[F] F
+  RankTwoBSD.SelmerDeterminant.CoreProjection.strict_injective : Function.Injective ⇑self.strict
+  RankTwoBSD.SelmerDeterminant.CoreProjection.singular : F
+  RankTwoBSD.SelmerDeterminant.CoreProjection.strict_killed : ∀ (x : ↥(Matrix.mulVecLin U).ker),
+      self.singular * self.strict x = 0
+  RankTwoBSD.SelmerDeterminant.CoreProjection.kato : F
+  RankTwoBSD.SelmerDeterminant.CoreProjection.reciprocityUnit : Fˣ
+  RankTwoBSD.SelmerDeterminant.CoreProjection.reciprocity : self.singular * self.kato = ↑self.reciprocityUnit * digit
+constructor:
+  RankTwoBSD.SelmerDeterminant.CoreProjection.mk.{u_1} {F : Type u_1} [Field F] {k : ℕ}
+    {U : RankTwoBSD.SelmerDeterminant.LocalMatrix F k} {digit : F} (strict : ↥(Matrix.mulVecLin U).ker →ₗ[F] F)
+    (strict_injective : Function.Injective ⇑strict) (singular : F)
+    (strict_killed : ∀ (x : ↥(Matrix.mulVecLin U).ker), singular * strict x = 0) (kato : F) (reciprocityUnit : Fˣ)
+    (reciprocity : singular * kato = ↑reciprocityUnit * digit) : RankTwoBSD.SelmerDeterminant.CoreProjection U digit
+structure RankTwoBSD.SelmerDeterminant.CorePath.{u_1, u_2} {F : Type u_1} [Field F] (digit₀ digit D₀ D : F) :
+  Type (max u_1 (u_2 + 1))
+number of parameters: 6
+fields:
+  RankTwoBSD.SelmerDeterminant.CorePath.Vertex : Type u_2
+  RankTwoBSD.SelmerDeterminant.CorePath.edge : self.Vertex → self.Vertex → Prop
+  RankTwoBSD.SelmerDeterminant.CorePath.first : self.Vertex
+  RankTwoBSD.SelmerDeterminant.CorePath.last : self.Vertex
+  RankTwoBSD.SelmerDeterminant.CorePath.path : Relation.ReflTransGen self.edge self.first self.last
+  RankTwoBSD.SelmerDeterminant.CorePath.kato : self.Vertex → F
+  RankTwoBSD.SelmerDeterminant.CorePath.cofactor : self.Vertex → F
+  RankTwoBSD.SelmerDeterminant.CorePath.transport : ∀ {v w : self.Vertex},
+      self.edge v w → ∃ t, self.kato w = ↑t * self.kato v ∧ self.cofactor w = ↑t * self.cofactor v
+  RankTwoBSD.SelmerDeterminant.CorePath.projection₀ : F
+  RankTwoBSD.SelmerDeterminant.CorePath.projection : F
+  RankTwoBSD.SelmerDeterminant.CorePath.reciprocityUnit : Fˣ
+  RankTwoBSD.SelmerDeterminant.CorePath.volumeUnit : Fˣ
+  RankTwoBSD.SelmerDeterminant.CorePath.kato_first : self.projection₀ * self.kato self.first =
+      ↑self.reciprocityUnit * digit₀
+  RankTwoBSD.SelmerDeterminant.CorePath.kato_last : self.projection * self.kato self.last =
+      ↑self.reciprocityUnit * digit
+  RankTwoBSD.SelmerDeterminant.CorePath.cofactor_first : self.projection₀ * self.cofactor self.first =
+      ↑self.volumeUnit * D₀
+  RankTwoBSD.SelmerDeterminant.CorePath.cofactor_last : self.projection * self.cofactor self.last = ↑self.volumeUnit * D
+constructor:
+  RankTwoBSD.SelmerDeterminant.CorePath.mk.{u_1, u_2} {F : Type u_1} [Field F] {digit₀ digit D₀ D : F}
+    (Vertex : Type u_2) (edge : Vertex → Vertex → Prop) (first last : Vertex)
+    (path : Relation.ReflTransGen edge first last) (kato cofactor : Vertex → F)
+    (transport : ∀ {v w : Vertex}, edge v w → ∃ t, kato w = ↑t * kato v ∧ cofactor w = ↑t * cofactor v)
+    (projection₀ projection : F) (reciprocityUnit volumeUnit : Fˣ)
+    (kato_first : projection₀ * kato first = ↑reciprocityUnit * digit₀)
+    (kato_last : projection * kato last = ↑reciprocityUnit * digit)
+    (cofactor_first : projection₀ * cofactor first = ↑volumeUnit * D₀)
+    (cofactor_last : projection * cofactor last = ↑volumeUnit * D) :
+    RankTwoBSD.SelmerDeterminant.CorePath digit₀ digit D₀ D
+RankTwoBSD.SelmerDeterminant.calibrated_det_nonvanishing.{u_1, u_2} {F : Type u_1} [Field F] {k : ℕ}
+  (U₀ U : RankTwoBSD.SelmerDeterminant.LocalMatrix F k) (b₀ b : Fin k → Fˣ) (digit₀ digit : F)
+  (reference_full : Function.Injective (Matrix.mulVec U₀)) (reference_unit : digit₀ ≠ 0)
+  (stub_or_core : digit = 0 ∨ Nonempty (RankTwoBSD.SelmerDeterminant.CoreProjection U digit))
+  (comparison :
+    Function.Injective (Matrix.mulVec U) →
+      Nonempty
+        (RankTwoBSD.SelmerDeterminant.CorePath digit₀ digit
+          (Matrix.det (RankTwoBSD.SelmerDeterminant.pairingMatrix U₀ b₀))
+          (Matrix.det (RankTwoBSD.SelmerDeterminant.pairingMatrix U b)))) :
+  digit =
+      digit₀ / Matrix.det (RankTwoBSD.SelmerDeterminant.pairingMatrix U₀ b₀) *
+        Matrix.det (RankTwoBSD.SelmerDeterminant.pairingMatrix U b) ∧
+    (digit ≠ 0 ↔ Function.Injective (Matrix.mulVec U))
+RankTwoBSD.SelmerDeterminant.calibrated_selmer_localization.{u_3} {k q : ℕ} [Fact (Nat.Prime q)]
+  {E : WeierstrassCurve ℚ} (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (basis : Module.Basis (Fin k) (ZMod q) ↥(T.selmer δ)) (loc₀ loc : ↥(T.selmer δ) →ₗ[ZMod q] Fin k → ZMod q)
+  (b₀ b : Fin k → (ZMod q)ˣ) (digit₀ digit : ZMod q) (reference_full : Function.Injective ⇑loc₀)
+  (reference_unit : digit₀ ≠ 0)
+  (stub_or_core :
+    digit = 0 ∨
+      Nonempty
+        (RankTwoBSD.SelmerDeterminant.CoreProjection (RankTwoBSD.SelmerDeterminant.localizationMatrix basis loc) digit))
+  (comparison :
+    Function.Injective ⇑loc →
+      Nonempty
+        (RankTwoBSD.SelmerDeterminant.CorePath digit₀ digit
+          (Matrix.det
+            (RankTwoBSD.SelmerDeterminant.pairingMatrix (RankTwoBSD.SelmerDeterminant.localizationMatrix basis loc₀)
+              b₀))
+          (Matrix.det
+            (RankTwoBSD.SelmerDeterminant.pairingMatrix (RankTwoBSD.SelmerDeterminant.localizationMatrix basis loc)
+              b)))) :
+  digit =
+      digit₀ /
+          Matrix.det
+            (RankTwoBSD.SelmerDeterminant.pairingMatrix (RankTwoBSD.SelmerDeterminant.localizationMatrix basis loc₀)
+              b₀) *
+        Matrix.det
+          (RankTwoBSD.SelmerDeterminant.pairingMatrix (RankTwoBSD.SelmerDeterminant.localizationMatrix basis loc) b) ∧
+    (digit ≠ 0 ↔ Function.Injective ⇑loc)
+RankTwoBSD.SelmerDeterminant.minimal_length_law.{u_2} {Prime : Type u_2} {q : ℕ} [Fact (Nat.Prime q)]
+  {E : WeierstrassCurve ℚ} [E.IsElliptic] (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
+  (D : RankTwoBSD.Arithmetic.FullPointLocalization E) [Module.Finite (ZMod q) ↥(T.selmer δ)]
+  (K : RankTwoBSD.Arithmetic.ArithmeticKummerSequence T δ D) (rank : ℕ)
+  (rank_points : Module.finrank (ZMod q) (RankTwoBSD.Arithmetic.RationalPointQuotient E q) = rank)
+  (digit : Finset Prime → ZMod q) (tamagawa : ℕ) (content : ↑tamagawa ∈ Ideal.span (Set.range digit))
+  (good : ¬q ∣ tamagawa) (loc : (I : Finset Prime) → ↥(T.selmer δ) →ₗ[ZMod q] ↥I → ZMod q)
+  (minimal_iso : ∀ (I : Finset Prime), digit I ≠ 0 → (∀ J ⊂ I, digit J = 0) → Function.Bijective ⇑(loc I)) :
+  RankTwoBSD.SelmerDeterminant.minimalLength digit ⋯ =
+    rank + Module.finrank (ZMod q) (RankTwoBSD.Arithmetic.PrimeTorsion (↥D.sha) q)
+RankTwoBSD.SelmerDeterminant.no_unit_digit_of_tamagawa_defect.{u_2} {Prime : Type u_2} {q : ℕ} [Fact (Nat.Prime q)]
+  (digit : Finset Prime → ZMod q) (tamagawa : ℕ) (content : Ideal.span (Set.range digit) ≤ Ideal.span {↑tamagawa})
+  (bad : q ∣ tamagawa) (I : Finset Prime) : digit I = 0
+'RankTwoBSD.SelmerDeterminant.pairingMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SelmerDeterminant.CorePath.cross_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SelmerDeterminant.calibrated_det_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SelmerDeterminant.calibrated_selmer_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SelmerDeterminant.minimalLength_eq_selmer_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RankTwoBSD.SelmerDeterminant.minimal_length_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+RankTwoBSD.SelmerDeterminant.minimal_length_law_of_mordell_weil.{u_2, u_3} {Prime : Type u_2} {q : ℕ}
+  [Fact (Nat.Prime q)] {E : WeierstrassCurve ℚ} [E.IsElliptic] (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q)
+  (δ : T.LocalKummerMaps) (D : RankTwoBSD.Arithmetic.FullPointLocalization E) [Module.Finite (ZMod q) ↥(T.selmer δ)]
+  (K : RankTwoBSD.Arithmetic.ArithmeticKummerSequence T δ D) {H : Type u_3} [AddCommGroup H] {rank : ℕ}
+  (basis : Module.Basis (Fin rank) ℤ H) (π : E.toAffine.Point →+ H) (onto : Function.Surjective ⇑π) [Finite ↥π.ker]
+  (no_rational_q_torsion : ∀ (P : E.toAffine.Point), q • P = 0 → P = 0) (digit : Finset Prime → ZMod q) (tamagawa : ℕ)
+  (content : ↑tamagawa ∈ Ideal.span (Set.range digit)) (good : ¬q ∣ tamagawa)
+  (loc : (I : Finset Prime) → ↥(T.selmer δ) →ₗ[ZMod q] ↥I → ZMod q)
+  (minimal_iso : ∀ (I : Finset Prime), digit I ≠ 0 → (∀ J ⊂ I, digit J = 0) → Function.Bijective ⇑(loc I)) :
+  RankTwoBSD.SelmerDeterminant.minimalLength digit ⋯ =
+    rank + Module.finrank (ZMod q) (RankTwoBSD.Arithmetic.PrimeTorsion (↥D.sha) q)
+'RankTwoBSD.SelmerDeterminant.modN_finrank_of_free_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoBSD.SelmerDeterminant.minimal_length_law_of_mordell_weil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RankTwoBSD.SelmerDeterminant.no_unit_digit_of_tamagawa_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[exit 0]
+
+Verified transitive axiom lists for 29 audited theorems.

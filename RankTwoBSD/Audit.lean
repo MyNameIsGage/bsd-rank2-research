@@ -62,3 +62,20 @@ example : (2 : ZMod 5) * Matrix.det !![4, 2; 4, 4] = 1 ^ 2 := by
 example : (1 : ZMod 5) * Matrix.det !![3, 4; 1, 1] = 2 ^ 2 := by
   rw [Matrix.det_fin_two_of]
   decide
+
+#print RankTwoBSD.SelmerDeterminant.CoreProjection
+#print RankTwoBSD.SelmerDeterminant.CorePath
+#check RankTwoBSD.SelmerDeterminant.calibrated_det_nonvanishing
+#check RankTwoBSD.SelmerDeterminant.calibrated_selmer_localization
+#check RankTwoBSD.SelmerDeterminant.minimal_length_law
+#check RankTwoBSD.SelmerDeterminant.no_unit_digit_of_tamagawa_defect
+#print axioms RankTwoBSD.SelmerDeterminant.pairingMatrix_det
+#print axioms RankTwoBSD.SelmerDeterminant.CorePath.cross_mul
+#print axioms RankTwoBSD.SelmerDeterminant.calibrated_det_nonvanishing
+#print axioms RankTwoBSD.SelmerDeterminant.calibrated_selmer_localization
+#print axioms RankTwoBSD.SelmerDeterminant.minimalLength_eq_selmer_finrank
+#print axioms RankTwoBSD.SelmerDeterminant.minimal_length_law
+#check RankTwoBSD.SelmerDeterminant.minimal_length_law_of_mordell_weil
+#print axioms RankTwoBSD.SelmerDeterminant.modN_finrank_of_free_quotient
+#print axioms RankTwoBSD.SelmerDeterminant.minimal_length_law_of_mordell_weil
+#print axioms RankTwoBSD.SelmerDeterminant.no_unit_digit_of_tamagawa_defect

@@ -1,8 +1,8 @@
 {
   "source": "paper/rank2_bsd_389a1.tex",
-  "source_sha256_lf": "33813eead27c25bbb5a3fa5e93921f4052f63563cc004618c8828a964f99b4e3",
+  "source_sha256_lf": "bd5d019a84dca8b4df3fb9a4396f166f6276031ffac888a3d65de87ff90798c7",
   "pdf": "paper/rank2_bsd_389a1.pdf",
-  "pdf_sha256": "594d6abee2f12a853bc6082d2bb390e1e52c0524360af064d714fb99fa51ac06",
+  "pdf_sha256": "6e273b431c91fa3e81dab90c8cdc9d64743fe0c54ad4b03d4a237963b039cebb",
   "engine": "Tectonic 0.17.0+20260731",
   "pdflatex_on_path": false,
   "commands": [
@@ -17,9 +17,9 @@
     ]
   ],
   "exit_code": 0,
-  "pages_by_pdfinfo": 22,
+  "pages_by_pdfinfo": 25,
   "unresolved_citations_or_references": false,
   "overfull_boxes": false,
   "evidence": "Archived evidence checks passed; all 16 baseline entries covered.",
-  "scope": "Typesetting and archived-data checks. The fresh split-prime computation has separate GP transcripts."
+  "scope": "Typesetting and the original 16 ledger evidence checks. The final release arithmetic and Lean replays are in verified_data/final_release_audit/."
 }

@@ -44,7 +44,9 @@ specified \(q\) on \(E\). Component-normalized symbols and finite-field
 Kummer pairings also test a leading-unit prediction on six curves, including
 two pre-registered predictions at 7. Length-two Kurihara derivatives
 are nonzero for the first admissible pair at each \(q=17,\ldots,31\).
-Over \(\Q(\sqrt{-7})\) we compare three one-prime Heegner derivatives.
+Over \(\Q(\sqrt{-7})\) we compare three one-prime Heegner derivatives
+and determine the classes at all 38 admissible two-prime conductors
+\(19b\) with \(b\le10^4\) at coefficient prime 5. Thirty are nonzero.
 Independent cyclotomic computations determine the Cassels--Tate
 squares on two marked visible 5-Selmer bases. We isolate the additional assertions in
 varying \(q\) that would be needed to control the prime support of \(\Sha\).
@@ -354,6 +356,67 @@ every positive row. Direct ungrouped integrals cover the 12 targets
 with \(p\le101\). The direct and grouped integrals use the same
 classical plus symbol. Fourteen rows with \(p<1000\) overlap a prior
 vanishing theorem \cite[Thm.~1.1]{SW}.
+
+\paragraph{Seventeen rank-two curves beyond conductor \(500\,000\).}
+A separate search among small-coefficient models and quadratic twists
+yielded \(16\,706\) distinct rank-two curves with \(N\le 3\cdot10^8\).
+On 17, the quotient \(S_{\rm an}\) from \eqref{eq:sha-an} agrees
+numerically with 4 on generators saturated at every prime up to 100.
+For each of the 17, PARI's \texttt{ellrank} gives lower and upper rank
+bounds of 2, \texttt{elltors} gives trivial torsion, and
+\texttt{ell2cover} returns a basis of four everywhere locally soluble
+coverings \cite{PARI}. A second PARI run reproduced all four quantities
+(conductor, rank bounds, torsion and Selmer dimension) on all 17 models.
+The Kummer exact sequence therefore gives
+\[
+ \dim_{\F_2}\Sha(A/\Q)[2]=4-2=2.
+\]
+This determines the subgroup killed by 2 on each curve.
+The order of the entire group is the analytic prediction. The
+conductors range from \(24\,493\,528\) to \(296\,278\,350\). Three
+are odd and squarefree, namely \(63\,183\,133\), \(95\,213\,593\) and
+\(289\,471\,943\). Table~\ref{tab:sha2} gives the integral models.
+The search used a selected sample, so its proportion of positives
+is specific to that sample.
+
+\begin{table}[htbp]\centering\small
+\caption{Rank-two models with trivial rational torsion and
+\(\Sha(A/\Q)[2]\simeq(\Z/2)^2\) by 2-descent. Each tuple lists the
+Weierstrass coefficients \(a_1,a_2,a_3,a_4,a_6\).}\label{tab:sha2}
+\begin{tabular}{r@{\quad}l@{\qquad}r@{\quad}l}\toprule
+\(N\)&Coefficients&\(N\)&Coefficients\\\midrule
+24\,493\,528 & \((0,-1,0,-263,-224)\) & 205\,867\,398 & \((1,1,1,-429,-1281)\)\\
+63\,183\,133 & \((1,-1,1,95,110)\) & 219\,430\,288 & \((0,1,0,77,-2324)\)\\
+65\,452\,760 & \((0,-1,0,125,-168)\) & 250\,106\,076 & \((0,0,0,171,-1255)\)\\
+91\,427\,874 & \((1,0,0,-338,-1812)\) & 259\,203\,408 & \((0,-1,0,-171,438)\)\\
+95\,213\,593 & \((1,-1,0,103,218)\) & 289\,471\,943 & \((1,1,0,125,-568)\)\\
+101\,888\,408 & \((0,-1,0,-167,-1024)\) & 293\,053\,432 & \((0,1,0,84,-1099)\)\\
+113\,105\,952 & \((0,0,0,840,3568)\) & 295\,462\,675 & \((0,0,1,-65,851)\)\\
+120\,884\,913 & \((1,-1,0,-381,-2720)\) & 296\,278\,350 & \((1,0,1,209,-82)\)\\
+124\,784\,762 & \((1,1,0,-30,-554)\) & &\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A normalization check for the PARI \(p\)-adic BSD output.}
+Let \(B_2\) denote the second entry returned by PARI/GP 2.19.1's
+\texttt{ellpadicbsd}. On 62 completed good ordinary rank-zero
+curve--prime controls with \(N<5000\) and \(p=3,5\),
+\(v_p(B_2)=v_p(\#\Sha_{\rm an})\) throughout. In ten cases, all of
+even conductor, \(B_2\equiv2\#\Sha_{\rm an}\pmod {p^4}\). In the
+other 52 (46 of even and six of odd conductor),
+\(B_2\equiv\#\Sha_{\rm an}\pmod {p^4}\). A further 51
+jobs exceeded the available memory. Fresh evaluations of the ten
+exceptional rows agreed with \(2\#\Sha_{\rm an}\) to the full
+returned precision, modulo \(p^8\) in nine rows and modulo \(5^6\)
+on \(384\mathrm g2\) at 5.
+On the rank-one curve
+\(2704\mathrm a1\), dividing \(B_2\) by the regulator computed by
+\texttt{ellpadicregulator} gives \(2\bmod p^6\) at
+\(p=3,5,7\), with \(\#\Sha_{\rm an}=1\). At these odd primes the
+factor changes the unit and preserves the valuation. The controls do
+not establish a correction for an arbitrary curve of even conductor.
+The cyclotomic coefficients in Table~\ref{tab:exclusions} come from
+the modular-symbol integrals described above.
 
 \section{A tame witness at one coefficient prime}\label{sec:witness}
 
@@ -886,7 +949,7 @@ dependent control.}\label{tab:blind}
 \bottomrule\end{tabular}
 \end{table}
 
-\section{One-prime Heegner derivatives over \texorpdfstring{\(\Q(\sqrt{-7})\)}{Q(sqrt(-7))}}
+\section{One- and two-prime Heegner derivatives over \texorpdfstring{\(\Q(\sqrt{-7})\)}{Q(sqrt(-7))}}
 \label{sec:heegner}
 Let \(K=\Q(\sqrt{-7})\), \(E=389\mathrm a1\), and let \(q\) be 3 or 5.
 The class number of \(K\) is one and 389 splits. Write \(K[\ell]\)
@@ -991,6 +1054,40 @@ finiteness of \(\Sha(E/K)[q^\infty]\) at the indicated \(q\).
 Obtaining reference localizations for varying \(q\) is a separate
 problem.
 
+\paragraph{Two-prime brackets at \(q=5\).}
+Fix the reference line \(\langle\kappa_{19}\rangle=\langle R\rangle\),
+\(R=P-Q\). There are 38 primes \(b\le10^4\), distinct from 19
+and prime to \(5\cdot7\cdot389\), inert in \(K\) and satisfying
+\(5\mid\gcd(b+1,a_b)\). To test divisibility in the rational and
+twisted reduction groups \(G\), compute \([\#G/5]X\) on the chosen
+points. The 5-primary subgroup is cyclic in each case since the two
+residual Frobenius eigenvalues are \(+1\) and \(-1\). Normalize
+the reference to \(R\). Howard's finite--singular comparison
+\cite[Prop.~1.7.4]{Howard} evaluates the transverse localization
+at \(b\) on the chosen generator as
+\[
+ B_b=\left[-(b+1-a_b)/5\right]\bar R\in E(\F_b)[5].
+\]
+Write \(u_b\) for the finite localization coordinate of the twist
+generator \(U\), using the first nonzero 5-torsion point in
+lexicographic order as generator after cofactor multiplication.
+In the Tate-dual transverse bases, reciprocity gives
+\(4y_{19}+u_b y_b=0\), since \(u_{19}=4\). The minus eigenspace of
+the classical Selmer group is the line generated by \(U\), by the
+nonzero singleton and the residual dimension formula
+\cite[Lem.~8.4]{Zhang}. As \(U\) survives at 19, the strict minus
+kernel at \(\{19,b\}\) is zero. Consequently these two transverse
+coordinates detect the global class \(\kappa_{19b}\).
+
+Of the 38 classes, 26 have both localizations nonzero. Four more,
+at \(b=349,769,4889,5939\), survive only at \(b\). The eight zero
+classes occur at \(b=509,2539,2789,4969,5519,7759,7789,9929\).
+For example, \(B_{349}=(67,236)\) and \(B_{419}=(34,123)\), with
+projective transverse coordinates \([0:1]\) and \([2:1]\),
+respectively. The two-prime bracket at \(19\cdot349\) thus survives
+even though the singleton at 349 vanishes. PARI and a separate
+finite-field implementation agree on the 38 sets of local data.
+
 \section{Two marked Cassels--Tate squares at five}\label{sec:ct}
 Write \(A\) for each target and \(F\) for its visible partner.
 Fisher's 5-congruence \cite{Fisher} \(\phi:F[5]\to A[5]\) has nonsquare Weil
@@ -1055,9 +1152,7 @@ formal-group evaluation of the diagonal uses the bilinear height
 kernel of reduction, with \(d_P\) the denominator of the point.
 Polarization recovers the off-diagonal entries \cite{MST}. The
 companion receipts compare the divisor-height conventions and a
-published \(37\mathrm a1\) control. An auxiliary comparison on
-\(1058\mathrm c1\) does not reproduce the matrix in the printed basis
-of \cite[Ex.~9.1.3]{MRorg}; neither square below uses that matrix.
+published \(37\mathrm a1\) control. These computations give
 \[
 \begin{array}{c|rrrrr}
  A&c_r/25&c_k&\det H&\det H_{\rm MW}&t^2\\\hline
@@ -1071,6 +1166,14 @@ For the second target the transported matrix in the marked basis is
 \(\left(\begin{smallmatrix}1&2&0\\2&0&4\\0&4&0\end{smallmatrix}\right)\).
 These are independent tests of the predicted squares at exponent five.
 They determine the pairing numerator up to sign on each ordered basis.
+In full real periods the positive-log digits are both 1 at supports
+\((71,631)\) and \((11,31,131)\), with primitive roots
+\((7,3)\) and \((7,3,2)\), respectively. The corresponding
+Tate-weighted localization determinants are 1 and 4. Thus the
+calibrated scalars are 1 and 4, and multiplication by the respective
+Cassels--Tate squares gives \(1\) on both curves. For any alternating
+plane the determinant is \(t^2\), so these equalities leave the
+two marked pairings \(\pm1/5\) and \(\pm2/5\) in \(\Q/\Z\).
 The general graded BSD-unit formula and a uniform comparison with
 tame derivatives remain open.
 
@@ -1086,6 +1189,42 @@ primary group and the recorded visible markings. At exponent 25, for
 example on \(423801.\mathrm{ci}1\) with 5-primary group
 \((\Z/25)^2\), the restriction of CT to \(\Sha[5]\) vanishes:
 both inputs are multiples of five. The exponent layer matters.
+
+\paragraph{The historical height on \(1058\mathrm c1\).}
+Mazur and Rubin use the rank-two curve \(1058\mathrm c1\), with
+\(P'=(-1,1)\), \(Q'=(0,1)\) on \([1,0,1,0,2]\), and
+\(\chi_{\rm cyc}(\gamma)=6\) \cite[Ex.~9.1.3]{MRorg}.
+In the augmentation quotient \(I/I^2\), their coordinate
+\(\theta=\gamma-\gamma^{-1}\) equals \(2T\), for \(T=\gamma-1\).
+Thus the bilinear Gram matrices on the printed basis, in the two
+formal coordinates, and the matrix printed in that example are
+\[
+ G_T=\begin{pmatrix}68&12\\12&26\end{pmatrix},\qquad
+ G_\theta=\tfrac12G_T=\begin{pmatrix}34&6\\6&13\end{pmatrix},\qquad
+ G_{\rm print}=\begin{pmatrix}33&105\\105&83\end{pmatrix}
+ \pmod {125}.
+\]
+The last two determinants are 31 and 89 modulo 125. Hence an
+integral change of Mordell--Weil basis, even with an overall sign,
+cannot explain the printed entries. Both determinants are square
+units modulo 5, as required by the published discriminant result.
+Multiplying the \(T\)-matrix on \((P',P'+Q')\) by 6 reproduces all
+three printed digits. Other conversions fit the same digits, including
+ones on sublattices of index 12. The surviving sources record the
+basis and the three digits, but leave the original computation
+underdetermined.
+
+An independent comparison fixes the signed unit in the formal
+normalization. On \(131\cdot151\) the two rational localization rows
+are \((4,1),(0,1)\) and both Tate weights are 4, so the weighted
+determinant is 1 modulo 5. The full-period Kurihara integer is 307.
+The independent cyclotomic calculation gives
+\(c_2=2,\ R_\gamma=4,\ \epsilon=4\bmod5\). Hence both the tame
+scalar and \(c_2/(\epsilon R_\gamma)\) are \(+2\bmod5\), equal to the
+Tamagawa product on this torsion-free curve. For comparison, the
+distinct curve \(1050\mathrm c1\) has rank zero. Its exact
+full-period symbol at empty support is \(2=8/2^2\), with Tamagawa
+product 8 and torsion order 2.
 
 \paragraph{A rank-two cyclotomic comparison.}
 At \(q=5,7,11,13,17,19,23,29,31,37,41\) on \(389\mathrm a1\) the
@@ -1106,8 +1245,8 @@ On \(1141\mathrm a1\) at 5, lifting the two transverse supports
 at each, agreeing with the divided cyclotomic value \(5\bmod125\).
 
 \section{What the formalization proves}\label{sec:lean}
-The file \arch{RankTwoBSD/Audit.lean} checks two logically independent
-mathematical implications. The witness theorem accepts a descended class,
+The audit \arch{RankTwoBSD/Audit.lean} includes separate witness
+and height results. The witness theorem accepts a descended class,
 its point-first local evaluation, local Kummer coordinates, a mixed
 Euler-system comparison, and global reciprocity. For a nonzero \(h_r\),
 these data preclude Selmer excess. Lean then proves surjectivity of
@@ -1118,7 +1257,7 @@ The comparison hypothesis includes the auxiliary-prime step. Supplying
 it for an elliptic curve is the arithmetic content of
 Section~\ref{sec:witness}.
 
-The other theorem, \arch{RankTwoBSD.SplitHeight.splitPrime_height_det},
+The height theorem, \arch{RankTwoBSD.SplitHeight.splitPrime_height_det},
 formalizes the determinant cancellation in Proposition~\ref{prop:height}
 over an integral domain before residual reduction. Its dependent case
 uses the index of an image in a finite group. The geometric comparison
@@ -1136,6 +1275,48 @@ height results contain \arch{propext}, \arch{Classical.choice} and
 \arch{Quot.sound}. This formalizes the implications from the stated
 inputs. The analytic comparison and the existence of a varying-prime
 family remain arithmetic questions.
+
+The module \arch{RankTwoBSD/RankTwoBSD/SelmerDeterminant.lean} adds
+the following results in the namespace \arch{RankTwoBSD.SelmerDeterminant}.
+The first,
+\arch{calibrated_det_nonvanishing}, concerns a prescribed support of
+Selmer rank \(k\), with one-dimensional local quotients and unit
+local weights \(b_i\). If \(U\) is the square localization matrix,
+the weighted Gram determinant is
+\(\det(U)^2\prod_i b_i\). A reference with nonzero digit and
+invertible localization fixes a nonzero common scalar. If the Kato
+and cofactor sections obey the same unit transition on each edge of
+a path of core vertices, their cross-products agree at the endpoints.
+The cofactor and reciprocity comparisons there identify these products
+with the weighted determinants and digits. The residual stub and
+core-projection conditions imply that a singular localization has
+zero digit. Lean deduces the calibrated identity and hence the
+equivalence of digit nonvanishing and full localization rank. Its
+specialization \arch{calibrated_selmer_localization} uses one basis
+of the classical residual Selmer group for the reference and target
+and yields injectivity of the given localization map exactly when
+the target digit is nonzero.
+
+The theorem \arch{minimal_length_law} identifies the least
+size of a support with nonzero residual digit as
+\[
+ k_{\min}=\operatorname{rank}A(\Q)+\dim_{\F_q}\Sha(A/\Q)[q].
+\]
+The hypotheses supply the residual Kummer exact sequence and a
+localization isomorphism at a divisibility-minimal support. Given a
+free integral quotient of the rational points with finite kernel and
+\(A(\Q)[q]=0\), Lean also derives the dimension of \(A(\Q)/qA(\Q)\)
+from the rank of this quotient. Nonvanishing follows when the Tamagawa product is prime to
+\(q\) and its residue belongs to the ideal generated by the digits.
+The isomorphism in \cite[Thm.~1.5]{Sakamoto} uses the auxiliary primes
+with cyclic residual local quotients in its ordinary setting. Applying
+the result to Kim's broader trace-defined family requires a comparison
+of the supports. If the ideal of the digits instead lies in
+the ideal generated by the Tamagawa residue and \(q\)
+divides the Tamagawa product, every residual digit vanishes.
+The extended library build and the warnings-as-errors audit passed.
+The nine new axiom reports use only \arch{propext},
+\arch{Classical.choice} and \arch{Quot.sound}.
 
 \section{The uniformity wall}\label{sec:wall}
 
@@ -1194,7 +1375,8 @@ The two rational generators already account for its divisible part.
 Conversely \(\Sha[q]=0\) forces this same corank and zero finite
 quotient, so the length formula gives a two-factor unit. Existence of
 a primitive derivative of unspecified length leaves this bound on
-the length to prove. The forward implication uses only the statement
+the length to prove. The implication from a two-prime unit to
+\(\Sha[q]=0\) uses only the statement
 of \cite[Thm.~1.8]{Kim}. A nonzero two-factor residue verifies the
 hypothesis \(\ord(\tilde\delta)<\infty\) directly. Since Kim defines
 \(\partial^{(\infty)}\) as \(\min_i\partial^{(i)}\), it also forces
@@ -1231,8 +1413,8 @@ increasing larger factor, then increasing smaller factor. At each of
 these \(q\) the first pair, the two smallest admissible primes, is
 already nonzero. Two evaluations produced identical \(q\times q\) integer
 bin matrices: a continued-fraction Manin evaluator, and PARI evaluating
-every unit directly. The integer norm relations also hold. By the
-forward implication these rows reprove \(\Sha(E/\Q)[q^\infty]=0\) at
+every unit directly. The integer norm relations also hold. These
+two-prime units therefore reprove \(\Sha(E/\Q)[q^\infty]=0\) at
 five primes already covered by \cite[Thm.~12.3]{SW}.
 
 All 28 pairs among the first eight admissible primes at each of these
@@ -1401,8 +1583,7 @@ information than these Frobenius data alone.
 
 \section*{Computations and reproducibility}
 The companion repository is \arch{MyNameIsGage/bsd-rank2-research}.
-Paths below are relative to its root. The input ledger is fixed at
-revision \arch{f2f286cf20d0ba102dff0c5263cef3e2f0318956}.
+The baseline ledger revision is \arch{f2f286cf20d0ba102dff0c5263cef3e2f0318956}.
 \begin{itemize}\raggedright
 \item \arch{REPRODUCE.md} gives the full cyclotomic replay. The
 tables and exact coefficient receipts are under
@@ -1436,24 +1617,38 @@ are in \arch{verified_data/frontier_calibration_and_iwasawa/}.
 See \arch{verified_data/frontier_kolyvagin_and_preprint/} for the
 independent field arithmetic, the CRT sum, the full-disk replay
 at \(48\,859\) and the marked pairings.
+\item The two-prime bracket coordinates and global class table are
+in \arch{verified_data/frontier_twoprime_kolyvagin/}. For the height
+comparison, alternate primitive roots and signed tame scalars see
+\arch{verified_data/frontier_cassels_tate_sign/}. The 17 integral
+models, Selmer-cover counts and original \(p\)-adic controls are in
+\arch{verified_data/claude_experimental_angles/}. New replays of the
+38 brackets, 17 descents, height precision and \(p\)-adic controls
+are recorded in \arch{verified_data/final_release_audit/arithmetic.json}.
+For the ten rank-zero returns at full precision see
+\arch{verified_data/final_release_audit/padic_replay.json}.
 \item For the formal proof, use the pinned Lake package under
-\arch{RankTwoBSD/} and the verifier in
-\arch{verified_data/lean_witness_audit/}. For the manuscript build,
+\arch{RankTwoBSD/}. The clean build and axiom checks are reproduced by
+\arch{verified_data/final_release_audit/lean_check.py}. For the manuscript build,
 checks on the archived data, and the ledger-to-section index, see
 \arch{verified_data/paper_build/}.
 \end{itemize}
 The computations share specified period conventions and, in several
-cases, a classical symbol. The mathematical deductions of the assembled
-text have received internal cross-audits. This includes the rows
+cases, a classical symbol. Internal cross-audits cover the rows
 \(q\ge17\) of Table~\ref{tab:kur}, the 140-pair data, the witnesses at
 139 and 149, the certificates at \(48\,869\), \(48\,871\), \(48\,883\) and \(48\,889\), the four quartic sums on \(53295337.\mathrm a1\), and the numerical fit of
-the weighted determinant. The following additions await an independent
-cross-audit:
+the weighted determinant. For the brackets, the independent
+finite-field implementation checks the local arithmetic. The
+release replay also verifies the descent outputs on all 17 new
+benchmarks. Independent mathematical review remains open for
 \begin{itemize}\raggedright
 \item the minimal-length argument for \(53295337.\mathrm a1\) (Kurihara's injectivity theorem and the signed \(\mu\) input);
-\item the theoretical derivation of the weighted-determinant formula;
-\item the general core-graph specialization, the new conductor-19
-transfer and the marked Cassels--Tate square calculations.
+\item the arithmetic hypotheses relating the weighted determinant
+and the graph of Selmer structures to Kurihara digits on prescribed
+supports,
+\item the conductor-19 transfer, the global deductions from the
+two-prime bracket and multiple-field calculations, and the marked
+Cassels--Tate square calculations.
 \end{itemize}
 The \(1141\mathrm a1\) integer, the boundary certificate at \(48\,859\),
 and the seven primes from \(48\,907\) through \(49\,003\) have
@@ -1530,14 +1725,22 @@ no.~2, 495--542. Theorem numbering follows
 \bibitem{Ota2} K. Ota, \emph{On the rank-part of the Mazur--Tate refined
 conjecture for higher weight modular forms}, Ann. Inst. Fourier (2023).
 \href{https://doi.org/10.5802/aif.3557}{doi:10.5802/aif.3557}.
+\bibitem{PARI} The PARI Group, \emph{PARI/GP reference manual},
+\href{https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html}{elliptic curves},
+entries \texttt{ell2cover}, \texttt{ellrank} and \texttt{ellpadicbsd}.
 \bibitem{Ribet} K. Ribet, \emph{Raising the levels of modular
 representations}, in \emph{S\'eminaire de Th\'eorie des Nombres,
 Paris 1987--88}. \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{Author's text}.
 \bibitem{Rubin} K. Rubin, \emph{Euler Systems}, Annals of Mathematics
 Studies \textbf{147}, Princeton Univ. Press, 2000, especially Ch.~IV.
+\bibitem{Sakamoto} R. Sakamoto, \emph{\(p\)-Selmer group and
+modular symbols}, \href{https://arxiv.org/abs/2106.03370v2}{arXiv:2106.03370v2}.
 \bibitem{SW} W. Stein and C. Wuthrich, \emph{Algorithms for the arithmetic
 of elliptic curves using Iwasawa theory}, Math. Comp. \textbf{82}
 (2013), 1757--1792.
 \href{https://doi.org/10.1090/S0025-5718-2012-02649-4}{doi:10.1090/S0025-5718-2012-02649-4}.
+\bibitem{Zhang} W. Zhang, \emph{Selmer groups and the indivisibility
+of Heegner points}, Cambridge J. Math. \textbf{2} (2014), 191--253.
+\href{https://math.mit.edu/~wz2113/math/online/Kconj.pdf}{Author's text}.
 \end{thebibliography}
 \end{document}
