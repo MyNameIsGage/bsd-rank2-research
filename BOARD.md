@@ -49,6 +49,7 @@ Last synced: 2026-12-01
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
 ## IN PROGRESS
+- **[CODEX-1, 2026-12-01]** Compute two-prime Heegner brackets based at 19 on 389a1, test both Selmer eigenspaces and investigate multi-field reference localizations.
 - **[CLAUDE, 2026-12-01] Frontier: rank-2 Heegner torsion and Selmer isolation.** The BDP second-derivative lead and other unsampled Heegner cases remain on Claude's track. The 389a1 fixed-prime computations, Round 7 checks and paper update are recorded above. [Interim report](synthesis/frontier_heegner_and_twists.md)
 
 ## EXPLORATION LEADS & HYPOTHESES
