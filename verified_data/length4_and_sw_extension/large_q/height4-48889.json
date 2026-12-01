@@ -1,0 +1,13 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/length4_and_sw_extension/large_q/height4.gp",
+  "q": 48889,
+  "returncode": 0,
+  "stdout": [
+    "height [48889, -237, 4, 0, 962230602]"
+  ],
+  "stderr": [
+    "  *** ellpadicregulator: Warning: increasing stack size to 1024000000."
+  ],
+  "elapsed_seconds": 12.016
+}

@@ -1,0 +1,14 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/length4_and_sw_extension/large_q/select.gp",
+  "q": null,
+  "returncode": 0,
+  "stdout": [
+    "named [1, 1, 1]",
+    "tested [48871, 203]",
+    "tested [48883, -178]",
+    "tested [48889, -237]"
+  ],
+  "stderr": [],
+  "elapsed_seconds": 0.031
+}

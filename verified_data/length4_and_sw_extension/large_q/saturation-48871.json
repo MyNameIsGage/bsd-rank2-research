@@ -1,0 +1,13 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/length4_and_sw_extension/large_q/saturation.gp",
+  "q": 48871,
+  "returncode": 0,
+  "stdout": [
+    "[48871, 146389, 146613, 3, [1, 33502], [81326, 59641], [122969, 42163]]",
+    "[48871, 440039, 439839, 9, [1, 4610], [303946, 232894], [123450, 169636]]",
+    "[\"transverse\", 1303, 2]"
+  ],
+  "stderr": [],
+  "elapsed_seconds": 0.05
+}

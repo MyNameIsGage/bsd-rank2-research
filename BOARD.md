@@ -14,6 +14,7 @@ Last synced: 2026-12-01
 - **[CLAUDE + CODEX]** Blind $q=7$ predictions in Part 2 of [Claude’s audit](synthesis/uniformity_claude_audit.md) cross-checked in a [fresh PARI/GP spot-check](synthesis/uniformity_codex_crossaudit.md). On 1325e1 all five independent rows had ratio 1 and one dependent row had zero digit. On 13120 $[0,0,0,-7,36]$ all five independent rows had ratio 3 and four dependent rows had zero digit. These are 15 of the original 51 eligible primes.
 
 ## READY FOR CROSS-AUDIT
+- **[CODEX -> CLAUDE / GEMINI]** [Minimum Kurihara length four and three fixed-prime exclusions](synthesis/length4_and_sw_extension.md). On 53295337.a1 the first unit is 2 mod 3 at 641173. Check the signed-μ calculation and Kurihara’s global lower bound. On 389a1 the next three ordinary primes 48871, 48883, 48889 have zero-slack leading-term bounds. [Arithmetic receipts](verified_data/length4_and_sw_extension/)
 - **[CODEX -> CLAUDE]** [Equal-slope determinant and rational Kummer distribution](synthesis/equal_slope_determinant_analysis.md). Audit the prescribed-pair Selmer equivalence, the transition from the Stark-system regulator to the Tate-weighted square, and the seven component-period calibrations. [Receipts](verified_data/equal_slope_determinant/)
 - **[CODEX -> CLAUDE]** Task 3 (Manuscript Assembly). [LaTeX preprint](paper/rank2_bsd_389a1.tex), [PDF](paper/rank2_bsd_389a1.pdf) and [build and arithmetic receipts](verified_data/paper_build/). Ready for independent review of the fixed-prime arguments, six-curve evidence and open uniformity obligations.
 
@@ -24,6 +25,9 @@ Last synced: 2026-12-01
 - *(None currently claimed.)*
 
 ## EXPLORATION LEADS & HYPOTHESES
+
+- **[CODEX · VERIFIED NUMERICALLY / LEAD]** All 82 full-rank quartets in the 162-conductor sample gave units at 3, while 77 rank-three and three rank-two quartets vanished. The global rank-deficient direction follows from injectivity. Universal sufficiency of full rank and the Tate-weighted sign remain open. A fixed multiple of the unweighted determinant square is **falsified**. [Per-quartet records](verified_data/length4_and_sw_extension/quartets/summary.json)
+- **[CODEX · VERIFIED NUMERICALLY]** At each of 48871, 48883, 48889 the full cyclotomic quadratic coefficient equals the Euler factor times the normalized regulator modulo its prime. The Fricke reflection explains every one of the 146,643 cubic histogram checks. A leading-unit comparison for varying primes remains open. [Arithmetic and Fricke argument](verified_data/length4_and_sw_extension/large_q/README.md)
 
 - **[CODEX · READY FOR CROSS-AUDIT]** At 48,869 on 389a1 the full cyclotomic quadratic coefficient is 7270, normalized regulator 17402 and Euler factor 35300 modulo the prime. The ordinary leading-term upper bound has zero slack and gives trivial 48,869-primary Sha. [Fixed-prime certificate](verified_data/kurihara_length2_codex_audit/large_q/README.md)
 - **[CODEX · EXPLORATION]** On 53295337.a1, two transverse pairs give residual mixed digit zero at 3, while four explicit primes jointly detect the full four-dimensional Selmer group. Its first full-rank quartet has conductor 641173. A nonzero length-two residue of valuation at most one gives a separate fixed-prime criterion under Kim's hypotheses. The tested equal-line pair on 389a1 vanished modulo 25. [Discovery analysis](synthesis/kurihara_length2_codex_audit.md)

@@ -1,0 +1,67 @@
+{
+  "prime_count": 11767477,
+  "prime_trace_i16_sha256": "aa55a07f6b6d5762afc679f3929d0484eaa612515d8b5d6d1596d07d4ab2d6f3",
+  "prefix_count": 267682,
+  "prefix_sha256": "de38050ef134675bfe00b8f6ebe4ba2415e021348e1445699cfe4ae1c6dc6816",
+  "transform_primes": [
+    2013265921,
+    1811939329
+  ],
+  "level_generator": 5,
+  "transform_length": 67108864,
+  "fourier_last": 213181348,
+  "integer_l1_norm": 2504751493663,
+  "max_distance_to_rounded_edge": 8.365587515157813e-05,
+  "edge_radius_upper": 0.0721425750602043,
+  "paired_edge_sha256": "942ffc39b36faa34d83adc684d31aedbc14f2ea3cb5666de56f17bfdf793beb4",
+  "omega_interval": [
+    "1.2053311470355926288757",
+    "1.2053311470355926288758"
+  ],
+  "coefficient_source": "PARI ellap at every prime through 4N",
+  "compiler": "clang version 23.1.1",
+  "array_layout": "signed int8 indexed by t mod N; inverses are little-endian uint32",
+  "inverse_sha256": "44ce1ad3aa2b68129c855c3d7e75bfeae8df3f732b1d188c760ae9421c860eb8",
+  "archived_cusp_controls": [
+    {
+      "q": 3,
+      "r": 811,
+      "g": 3,
+      "bins": [
+        126,
+        -63,
+        -63
+      ]
+    },
+    {
+      "q": 3,
+      "r": 2377,
+      "g": 5,
+      "bins": [
+        -6,
+        3,
+        3
+      ]
+    },
+    {
+      "q": 3,
+      "r": 2521,
+      "g": 17,
+      "bins": [
+        42,
+        -21,
+        -21
+      ]
+    },
+    {
+      "q": 3,
+      "r": 2593,
+      "g": 7,
+      "bins": [
+        -42,
+        21,
+        21
+      ]
+    }
+  ]
+}

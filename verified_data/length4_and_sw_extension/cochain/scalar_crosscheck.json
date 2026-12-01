@@ -1,0 +1,40 @@
+[
+  {
+    "auxiliaries": [
+      13,
+      31,
+      37,
+      43
+    ],
+    "conductor": 641173,
+    "least_positive_primitive_roots": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "contributing_sign_pairs": 53760,
+    "weighted_integer_in_inverse_log_representatives": -4,
+    "digit_mod_3": 2,
+    "seconds": 0.225
+  },
+  {
+    "auxiliaries": [
+      13,
+      19,
+      31,
+      37
+    ],
+    "conductor": 283309,
+    "least_positive_primitive_roots": [
+      2,
+      2,
+      3,
+      2
+    ],
+    "contributing_sign_pairs": 23040,
+    "weighted_integer_in_inverse_log_representatives": -4899,
+    "digit_mod_3": 0,
+    "seconds": 0.094
+  }
+]

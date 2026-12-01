@@ -1,0 +1,11 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/length4_and_sw_extension/large_q/fricke.gp",
+  "q": null,
+  "returncode": 0,
+  "stdout": [
+    "fricke [389, 1, -1, [65, 65], 65]"
+  ],
+  "stderr": [],
+  "elapsed_seconds": 0.034
+}

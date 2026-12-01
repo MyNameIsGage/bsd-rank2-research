@@ -1,0 +1,88 @@
+{
+  "id": "codex-length-four-kurihara-at-3-and-three-ordinary-exclusions-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Compute the first quartic residual unit, test the four-dimensional localization prediction, and extend the fixed-prime Stein–Wuthrich certificates.",
+  "report": "synthesis/length4_and_sw_extension.md",
+  "verification_directory": "verified_data/length4_and_sw_extension/",
+  "curve": "53295337.a1 at q=3 and 389a1 at p=48871,48883,48889",
+  "status": "READY FOR CROSS-AUDIT on codex-track",
+  "sha_assumption": false,
+  "kurihara": {
+    "model": [
+      1,
+      -1,
+      0,
+      94,
+      9
+    ],
+    "level": 53295337,
+    "q": 3,
+    "dimension_selmer": 4,
+    "dimension_sha_3_torsion": 2,
+    "minimum_length": 4,
+    "least_eligible_conductor": 641173,
+    "primes": [
+      13,
+      31,
+      37,
+      43
+    ],
+    "primitive_roots": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "signed_integer": 5507,
+    "residue": 2,
+    "determinant_mod3": 2,
+    "counts": {
+      "quartets": 162,
+      "full_rank_units": 82,
+      "rank_three_zeros": 77,
+      "rank_two_zeros": 3,
+      "lower_nonempty": 231,
+      "sign_pairs": 634984977,
+      "hecke_marginal_cells": 22098
+    },
+    "theorem": "Kurihara Theorem 2.1, m=1. Full image, a3=0, signed mu=0 and four independent classical Selmer classes establish the lower bound and deficient vanishing for all eligible indices.",
+    "eligible_family": "Squarefree products of good primes congruent to 1 modulo 3 with one-dimensional E(F_l)/3."
+  },
+  "fixed_primes": [
+    {
+      "p": 48871,
+      "trace": 203,
+      "c2": 2073,
+      "normalized_regulator": 33029,
+      "euler_factor": 19117,
+      "unit_ratio": 1,
+      "c3": 41106
+    },
+    {
+      "p": 48883,
+      "trace": -178,
+      "c2": 8140,
+      "normalized_regulator": 15261,
+      "euler_factor": 47929,
+      "unit_ratio": 1,
+      "c3": 41331
+    },
+    {
+      "p": 48889,
+      "trace": -237,
+      "c2": 11365,
+      "normalized_regulator": 46193,
+      "euler_factor": 17495,
+      "unit_ratio": 1,
+      "c3": 27410
+    }
+  ],
+  "deduction": "At each listed ordinary prime, Stein–Wuthrich Theorems 6.1 and 7.3 give trivial full p-primary Sha on 389a1, with independently checked rank, saturation, full image and nonzero leading terms.",
+  "discovery": [
+    "The calibrated Tate-weighted determinant square matched every tested quartet; a fixed multiple of the unweighted square fails.",
+    "The quadratic leading-unit ratios are 1 at all three primes. A separate numerator-order computation reproduced the sums and the three cubic predictions; the Fricke involution accounts for every integer histogram reflection."
+  ],
+  "scope": "The quartet equivalence is tested in a conductor-bounded family, with its nonzero-to-full-rank direction proved globally for the specified curve. Universal sufficiency and the exact weighted formula remain open. No full Sha finiteness assertion or cofinite fixed-prime conclusion.",
+  "verification": "Exact Fourier enclosure and integer transforms, PARI/GP finite groups, signed conductor-27 replay, mixed integer sums, independent scalar controls, p-adic regulators at two precisions and two cyclotomic summation implementations."
+}
