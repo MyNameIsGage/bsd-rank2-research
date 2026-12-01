@@ -1,0 +1,20 @@
+{
+  "minimal_ainvs": [
+    1,
+    -1,
+    1,
+    -8109,
+    -279017
+  ],
+  "c4": 389217,
+  "discriminant": -33670754,
+  "transvection_prime_and_valuation": [
+    2,
+    1
+  ],
+  "good_prime_trace_and_discriminant_mod_5": [
+    3,
+    3,
+    2
+  ]
+}

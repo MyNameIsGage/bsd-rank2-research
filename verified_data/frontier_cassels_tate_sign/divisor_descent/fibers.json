@@ -1,0 +1,928 @@
+[
+  {
+    "prime": 10529,
+    "row11_roots": [
+      362,
+      3136,
+      4132,
+      6155,
+      7273
+    ],
+    "cocycle_roots": [
+      431,
+      1004
+    ],
+    "evaluation_point": [
+      2,
+      6318
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      10524,
+      2126,
+      6128,
+      3601,
+      5190
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      4585
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 39439,
+    "row11_roots": [
+      3900,
+      8070,
+      15465,
+      18130,
+      33313
+    ],
+    "cocycle_roots": [
+      5885,
+      19118
+    ],
+    "evaluation_point": [
+      2,
+      5114
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      39434,
+      38055,
+      37195,
+      9472,
+      17714
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      5899,
+      34244
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 47869,
+    "row11_roots": [
+      23217,
+      26039,
+      27571,
+      30899,
+      35881
+    ],
+    "cocycle_roots": [
+      5343,
+      7981
+    ],
+    "evaluation_point": [
+      0,
+      33005
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      47864,
+      28307,
+      14941,
+      17805,
+      41404
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      44224
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 63803,
+    "row11_roots": [
+      11770,
+      14583,
+      20298,
+      24517,
+      56438
+    ],
+    "cocycle_roots": [
+      4511,
+      4205
+    ],
+    "evaluation_point": [
+      4,
+      10950
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      63798,
+      52534,
+      59606,
+      17629,
+      30182
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      11341
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 104207,
+    "row11_roots": [
+      29756,
+      41063,
+      66323,
+      76365,
+      99114
+    ],
+    "cocycle_roots": [
+      45217,
+      7174
+    ],
+    "evaluation_point": [
+      0,
+      67191
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      104202,
+      81932,
+      39779,
+      39483,
+      99879
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      87701
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 140143,
+    "row11_roots": [
+      41933,
+      49116,
+      94864,
+      114218,
+      120298
+    ],
+    "cocycle_roots": [
+      32385,
+      13020
+    ],
+    "evaluation_point": [
+      1,
+      3666
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      140138,
+      117288,
+      128874,
+      46109,
+      111824
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      117358
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 158419,
+    "row11_roots": [
+      12082,
+      72485,
+      110718,
+      128138,
+      151834
+    ],
+    "cocycle_roots": [
+      7864,
+      24236
+    ],
+    "evaluation_point": [
+      0,
+      108755
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      158414,
+      132638,
+      124489,
+      65867,
+      157940
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      25824
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 197909,
+    "row11_roots": [
+      37002,
+      59545,
+      136428,
+      163001,
+      197751
+    ],
+    "cocycle_roots": [
+      13767,
+      11862
+    ],
+    "evaluation_point": [
+      0,
+      41731
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      197904,
+      197150,
+      156963,
+      36882,
+      185339
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      6304,
+      18552,
+      162883
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 202973,
+    "row11_roots": [
+      112629,
+      155882,
+      174030,
+      179093,
+      190258
+    ],
+    "cocycle_roots": [
+      14104,
+      14692
+    ],
+    "evaluation_point": [
+      4,
+      132335
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      202968,
+      58892,
+      135119,
+      138178,
+      10405
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      76430,
+      125305,
+      137443
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 240631,
+    "row11_roots": [
+      12581,
+      33115,
+      63495,
+      133820,
+      238251
+    ],
+    "cocycle_roots": [
+      93992,
+      23636
+    ],
+    "evaluation_point": [
+      2,
+      146043
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      240626,
+      202334,
+      185685,
+      121458,
+      41999
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      8971,
+      78879,
+      90998,
+      147868,
+      154551
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 245519,
+    "row11_roots": [
+      68243,
+      79837,
+      152049,
+      191177,
+      245251
+    ],
+    "cocycle_roots": [
+      81631,
+      37087
+    ],
+    "evaluation_point": [
+      1,
+      147442
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      245514,
+      242144,
+      159391,
+      216956,
+      187396
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      47817
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 246739,
+    "row11_roots": [
+      31572,
+      50118,
+      100930,
+      114446,
+      196412
+    ],
+    "cocycle_roots": [
+      114119,
+      65359
+    ],
+    "evaluation_point": [
+      0,
+      127284
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      246734,
+      165103,
+      246022,
+      75448,
+      133788
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      17050
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 311737,
+    "row11_roots": [
+      135905,
+      180019,
+      187796,
+      211679,
+      219812
+    ],
+    "cocycle_roots": [
+      142842,
+      155270
+    ],
+    "evaluation_point": [
+      3,
+      43541
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      311732,
+      134626,
+      169233,
+      284025,
+      303245
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      39495,
+      310133
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 313613,
+    "row11_roots": [
+      63271,
+      69022,
+      254881,
+      256828,
+      296837
+    ],
+    "cocycle_roots": [
+      18086,
+      16111
+    ],
+    "evaluation_point": [
+      1,
+      211639
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      313608,
+      86684,
+      226245,
+      127771,
+      33679
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      213854,
+      214160
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 318473,
+    "row11_roots": [
+      40524,
+      77738,
+      88165,
+      128968,
+      301551
+    ],
+    "cocycle_roots": [
+      10811,
+      19979
+    ],
+    "evaluation_point": [
+      1,
+      194651
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      318468,
+      289188,
+      304817,
+      205915,
+      97010
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      20399,
+      192269
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 323579,
+    "row11_roots": [
+      44990,
+      71921,
+      85849,
+      152957,
+      291441
+    ],
+    "cocycle_roots": [
+      31464,
+      65285
+    ],
+    "evaluation_point": [
+      1,
+      63202
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      323574,
+      231919,
+      299470,
+      81924,
+      180590
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      183,
+      255217
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 331031,
+    "row11_roots": [
+      64931,
+      150420,
+      222547,
+      241599,
+      313596
+    ],
+    "cocycle_roots": [
+      147000,
+      27741
+    ],
+    "evaluation_point": [
+      0,
+      69952
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      331026,
+      16252,
+      10499,
+      64159,
+      261313
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      249097
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 340757,
+    "row11_roots": [
+      151272,
+      174071,
+      190146,
+      238267,
+      268515
+    ],
+    "cocycle_roots": [
+      19116,
+      30162
+    ],
+    "evaluation_point": [
+      0,
+      239669
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      340752,
+      6331,
+      291472,
+      139099,
+      83581
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      250418
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 376847,
+    "row11_roots": [
+      40424,
+      81089,
+      129825,
+      194893,
+      307463
+    ],
+    "cocycle_roots": [
+      6266,
+      6610
+    ],
+    "evaluation_point": [
+      0,
+      281495
+    ],
+    "checked_constants": 125,
+    "checked_cocycle_relations": 625,
+    "all_ones_rank": 5,
+    "scalar_shift_min_rank": 4,
+    "characteristic_polynomial_descending": [
+      1,
+      376842,
+      303393,
+      189684,
+      161773,
+      138707
+    ],
+    "characteristic_polynomial_irreducible": 0,
+    "eigenvalues": [
+      102592,
+      205542
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  }
+]

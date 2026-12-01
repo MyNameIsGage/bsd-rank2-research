@@ -103,6 +103,7 @@
       ]
     ],
     "reconstruction": "Basis (P,P+Q); finite-character conversion of the polarized MST point height fits all digits. Historical provenance unconfirmed.",
+    "historical_evidence": "The contemporary program used polarized heights and automatic generators. A historical table gives the two published points. Neither overall sign on a unimodular basis yields the display; either sign admits an index-12 fit.",
     "mod625_diagonals_candidate": [
       283,
       333
@@ -151,5 +152,90 @@
     "On the rank-one target V2-delta(R) has zero localization at all primes dividing 5N; the nonzero signed sum needs at least one other place for this lift."
   ],
   "verification": "PARI/GP 2.19.1. Exact tame moments from direct small sums and archived large grids; independent GP contractions; marked vertical and explicit torsion-map computations, Frobenius argument order, Pfaffian Hensel lifts, historical height checks and formal determinant tests. Hard 75- or 80-second limit per GP process.",
-  "scope": "Both signed CT invariants await oriented first-cover functions/local evaluations or a global cochain for the order-25 extension. The three-digit historical match is a reconstruction. No unconditional general BSD-unit theorem."
+  "scope": "The input orientations and signed determinant calibrations are specified. Explicit cyclic norm targets still need norm preimages or equivalent divisors on the first curves, a cohomological sign comparison, and local invariant evaluations. The historical calculation on 1058c1 and the general absolute arithmetic comparison remain open.",
+  "signed_covering_models": {
+    "differential": "Fisher–Sadek (3), with the printed Pfaffian matrix and the target minimal Weierstrass differential",
+    "curve_2834": {
+      "row8": [
+        4,
+        0
+      ],
+      "row2": [
+        0,
+        4
+      ],
+      "example_6_7": [
+        2,
+        0
+      ],
+      "checked_split_primes": [
+        4931,
+        5531,
+        6971
+      ]
+    },
+    "curve_196794": {
+      "row8": [
+        1,
+        0,
+        0
+      ],
+      "row2": [
+        0,
+        4,
+        0
+      ],
+      "checked_split_primes": [
+        6451,
+        10301,
+        12491
+      ]
+    },
+    "evidence": "All twelve rows on each curve identified; characteristic-zero isomorphisms, reduced Tate comparisons, exact ordered-pair cocycles and ordered-triple identities."
+  },
+  "cyclic_divisor_descent": {
+    "curve_2834": {
+      "ordered_rows": [
+        11,
+        5
+      ],
+      "pairing_multiplier_mod5": 1,
+      "common_base_degree": 48,
+      "relative_norm_degrees": [
+        1200,
+        240
+      ],
+      "target": "1/F(T), explicit 240 coefficients",
+      "diagonal_fixed_norm_degrees": [600, 120],
+      "generic_solver": "PARI rnfisnorminit reached the 70-second bound for degrees 1200 over 240. On the degree-120 fixed field the 256 MB run exhausted the stack and the 1 GB retry reached 70 seconds before initialization finished.",
+      "split_prime_chord_controls": [
+        [
+          10529,
+          737
+        ],
+        [
+          39439,
+          23897
+        ],
+        [
+          47869,
+          33630
+        ]
+      ],
+      "norm_sieve": "Two independent 240-embedding tests at 240631 and 331031 give column rank 73 and augmented rank 74 for the tested 145 elements modulo fifth powers.",
+      "alternative": "Explicit central simple algebra of dimension 25 over a degree-20 field. The all-ones element has irreducible reduced characteristic polynomial at 2297."
+    },
+    "curve_196794": {
+      "ordered_rows": [
+        8,
+        2
+      ],
+      "pairing_multiplier_mod5": 4,
+      "sections_searched": 430092,
+      "common_base_degree": 576,
+      "norm_target_field_degree": 480,
+      "diagonal_fixed_norm_degrees": [1200, 240],
+      "split_prime_chord_controls": [[34033, 14040], [229799, 165670], [373453, 235491]]
+    }
+  }
 }

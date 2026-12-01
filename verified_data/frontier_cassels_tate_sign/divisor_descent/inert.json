@@ -1,0 +1,172 @@
+[
+  {
+    "prime": 263,
+    "cocycle_roots": [
+      40,
+      33
+    ],
+    "characteristic_polynomial_descending": [
+      1,
+      258,
+      44,
+      48,
+      18,
+      184
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 467,
+    "cocycle_roots": [
+      91,
+      261
+    ],
+    "characteristic_polynomial_descending": [
+      1,
+      462,
+      140,
+      319,
+      454,
+      77
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 653,
+    "cocycle_roots": [
+      24,
+      349
+    ],
+    "characteristic_polynomial_descending": [
+      1,
+      648,
+      420,
+      234,
+      530,
+      614
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 907,
+    "cocycle_roots": [
+      142,
+      62
+    ],
+    "characteristic_polynomial_descending": [
+      1,
+      902,
+      373,
+      615,
+      857,
+      299
+    ],
+    "factor_degrees": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 1663,
+    "cocycle_roots": [
+      316,
+      11
+    ],
+    "characteristic_polynomial_descending": [
+      1,
+      1658,
+      421,
+      187,
+      427,
+      955
+    ],
+    "factor_degrees": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "prime": 2297,
+    "cocycle_roots": [
+      419,
+      425
+    ],
+    "characteristic_polynomial_descending": [
+      1,
+      2292,
+      353,
+      1032,
+      1308,
+      643
+    ],
+    "factor_degrees": [
+      [
+        5,
+        1
+      ]
+    ]
+  }
+]
