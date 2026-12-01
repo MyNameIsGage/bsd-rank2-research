@@ -1,0 +1,450 @@
+{
+ "full_range": {
+  "primes": 78496,
+  "counts": {
+   "ordinary": 78397,
+   "supersingular": 72,
+   "split_multiplicative": 1,
+   "ordinary_anomalous": 26
+  },
+  "counts_above_200000": {
+   "split_multiplicative": 0,
+   "ordinary": 60468,
+   "ordinary_anomalous": 14,
+   "supersingular": 32
+  },
+  "aq_mismatches_vs_project": [],
+  "n_aq_mismatches": 0,
+  "project_rows_missing_here": [],
+  "project_reduction_counts": {
+   "ordinary": 78397,
+   "supersingular": 72,
+   "bad": 1,
+   "anomalous": 26
+  },
+  "project_positive_valuation_ordinary": [
+   16231
+  ]
+ },
+ "sampled": {
+  "n": 447,
+  "errors": [
+   {
+    "q": 859,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 737881).\n"
+   },
+   {
+    "q": 1063,
+    "error": "  ***   at top-level: q=1063;R=ellpadicregulator(E,q,4,V);L=log(1+q+\n  ***                          ^-------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 1103,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  ***   at top-level: q=1103;R=ellpadicregulator(E,q,4,V);L=log(1+q+\n  ***                          ^-------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 1213,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 1471369).\n"
+   },
+   {
+    "q": 1231,
+    "error": "  ***   at top-level: q=1231;R=ellpadicregulator(E,q,4,V);L=log(1+q+\n  ***                          ^-------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 1237,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  ***   at top-level: q=1237;R=ellpadicregulator(E,q,4,V);L=log(1+q+\n  ***                          ^-------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 1279,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  ***   at top-level: q=1279;R=ellpadicregulator(E,q,4,V);L=log(1+q+\n  ***                          ^-------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 1321,
+    "error": "  ***   at top-level: q=1321;R=ellpadicregulator(E,q,4,V);L=log(1+q+\n  ***                          ^-------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 1493,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 2229049).\n"
+   },
+   {
+    "q": 1951,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 3806401).\n"
+   },
+   {
+    "q": 2521,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 6355441).\n"
+   },
+   {
+    "q": 12697,
+    "error": " stack 1500000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 161213809).\n"
+   },
+   {
+    "q": 26821,
+    "error": "ize to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 719366041).\n"
+   },
+   {
+    "q": 34403,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=34403;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 36007,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=36007;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 38747,
+    "error": "e to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 1501330009).\n"
+   },
+   {
+    "q": 48673,
+    "error": "enough memory, new PARI stack 1500000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=48673;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 52361,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=52361;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 70783,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=70783;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 72907,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=72907;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 78787,
+    "error": "to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 6207391369).\n"
+   },
+   {
+    "q": 82349,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=82349;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 92381,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=92381;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 94151,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=94151;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 98543,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=98543;R=ellpadicregulator(E,q,4,V);L=log(1+q\n  ***                           ^------------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 101987,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=101987;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 117209,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: q=117209;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 118633,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=118633;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 119033,
+    "error": "128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: ...v),q^2)),\";\",(v>=0)*lift(Mod(truncate(X),q^2))\n  ***                                             ^---------------------\n  *** Mod: impossible inverse in Fl_inv: Mod(0, 14168855089).\n"
+   },
+   {
+    "q": 120607,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=120607;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 125621,
+    "error": "ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 187500032.\n  ***   at top-level: q=125621;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 187500032 (178.814 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 127037,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=127037;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 133451,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: q=133451;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 137791,
+    "error": "enough memory, new PARI stack 1500000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=137791;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 145069,
+    "error": "*** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 93750016.\n  ***   at top-level: q=145069;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 93750016 (89.407 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 147211,
+    "error": " enough memory, new PARI stack 750000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=147211;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 152717,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=152717;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 153313,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: q=153313;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 155521,
+    "error": "*** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 46875008.\n  ***   at top-level: q=155521;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 46875008 (44.703 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 165983,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=165983;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 171131,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=171131;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 171733,
+    "error": "ing: not enough memory, new PARI stack 1500000000\n  ***   Warning: not enough memory, new PARI stack 750000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=171733;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 177223,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=177223;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 189509,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=189509;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 192263,
+    "error": "llpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 375000000.\n  ***   at top-level: q=192263;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 375000000 (357.628 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 216647,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=216647;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 220757,
+    "error": "  ***   Warning: not enough memory, new PARI stack 1500000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=220757;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 243077,
+    "error": "dicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=243077;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 1500000000 (1430.511 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 243631,
+    "error": "ncreasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=243631;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 252253,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=252253;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 275129,
+    "error": "dicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=275129;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 1500000000 (1430.511 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 309823,
+    "error": "dicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=309823;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 1500000000 (1430.511 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 345307,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=345307;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 350423,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=350423;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 360977,
+    "error": "llpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 375000000.\n  ***   at top-level: q=360977;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 375000000 (357.628 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 365107,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=365107;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 378439,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=378439;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 395147,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=395147;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 398989,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=398989;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 400619,
+    "error": "dicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=400619;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 1500000000 (1430.511 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 426421,
+    "error": "llpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 375000000.\n  ***   at top-level: q=426421;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 375000000 (357.628 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 430553,
+    "error": "875008\n  ***   Warning: not enough memory, new PARI stack 23437504\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 23437504.\n  ***   at top-level: q=430553;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 23437504 (22.352 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 438499,
+    "error": "llpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 375000000.\n  ***   at top-level: q=438499;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 375000000 (357.628 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 440179,
+    "error": "g: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=440179;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 450011,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=450011;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 478871,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=478871;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 486379,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=486379;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 502669,
+    "error": " enough memory, new PARI stack 375000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  ***   at top-level: q=502669;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 506147,
+    "error": "ing: not enough memory, new PARI stack 1500000000\n  ***   Warning: not enough memory, new PARI stack 750000000\n  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=506147;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 516199,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=516199;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 563263,
+    "error": "g: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=563263;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 563501,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=563501;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 563999,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 187500032.\n  ***   at top-level: q=563999;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 580417,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=580417;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 583543,
+    "error": " new PARI stack 93750016\n  ***   Warning: not enough memory, new PARI stack 46875008\n  ***   Warning: not enough memory, new PARI stack 23437504\n  ***   Warning: not enough memory, new PARI stack 11718784\n  ***   at top-level: q=583543;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 11718784 (11.176 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 611833,
+    "error": "ng: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  ***   at top-level: q=611833;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 614749,
+    "error": " new PARI stack 93750016\n  ***   Warning: not enough memory, new PARI stack 46875008\n  ***   Warning: not enough memory, new PARI stack 23437504\n  ***   Warning: not enough memory, new PARI stack 11718784\n  ***   at top-level: q=614749;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 11718784 (11.176 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 621427,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=621427;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 638819,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=638819;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 723913,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: q=723913;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 734303,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=734303;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 742697,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: q=742697;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 744721,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=744721;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 759961,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=759961;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 786173,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=786173;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 795533,
+    "error": "  *** ellpadicregulator: Warning: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  ***   at top-level: q=795533;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 806027,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=806027;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 830419,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=830419;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 844651,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  ***   at top-level: q=844651;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 849733,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=849733;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 854123,
+    "error": ": increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  ***   at top-level: q=854123;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 855713,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=855713;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 900037,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=900037;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 910631,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=910631;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 911063,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=911063;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 915589,
+    "error": "ing: increasing stack size to 16000000.\n  *** ellpadicregulator: Warning: increasing stack size to 32000000.\n  *** ellpadicregulator: Warning: increasing stack size to 64000000.\n  *** ellpadicregulator: Warning: increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  ***   at top-level: q=915589;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 960709,
+    "error": "increasing stack size to 128000000.\n  *** ellpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 1500000000.\n  ***   at top-level: q=960709;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: not enough memory\n"
+   },
+   {
+    "q": 965201,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=965201;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 996461,
+    "error": "llpadicregulator: Warning: increasing stack size to 256000000.\n  *** ellpadicregulator: Warning: increasing stack size to 512000000.\n  *** ellpadicregulator: Warning: increasing stack size to 750000000.\n  ***   at top-level: q=996461;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 750000000 (715.256 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   }
+  ],
+  "val_agree": 447,
+  "ordinary_unit_rows": 446,
+  "first_digit_agree": 446,
+  "two_digits_agree": 446,
+  "cartier_rows": 447,
+  "A_eq_aq": 447,
+  "E2_agree": 447,
+  "E2_zero": [
+   7,
+   2383,
+   18089
+  ],
+  "thetaE2_zero": [
+   7,
+   839
+  ],
+  "anomalous_valuations": [],
+  "positive_valuation": [
+   16231
+  ]
+ }
+}

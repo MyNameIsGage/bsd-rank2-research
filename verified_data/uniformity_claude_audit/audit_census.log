@@ -1,0 +1,172 @@
+{
+ "full_range": {
+  "primes": 78496,
+  "counts": {
+   "ordinary": 78397,
+   "supersingular": 72,
+   "split_multiplicative": 1,
+   "ordinary_anomalous": 26
+  },
+  "counts_above_200000": {
+   "ordinary_anomalous": 14,
+   "supersingular": 32,
+   "split_multiplicative": 0,
+   "ordinary": 60468
+  },
+  "aq_mismatches_vs_project": [],
+  "n_aq_mismatches": 0,
+  "project_rows_missing_here": [],
+  "project_reduction_counts": {
+   "ordinary": 78397,
+   "supersingular": 72,
+   "bad": 1,
+   "anomalous": 26
+  },
+  "project_positive_valuation_ordinary": [
+   16231
+  ]
+ },
+ "sampled": {
+  "n": 517,
+  "errors": [
+   {
+    "q": 395147,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=395147;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 398989,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=398989;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 400619,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=400619;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 430553,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=430553;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 438499,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=438499;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 478871,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=478871;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 506147,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=506147;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 563501,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=563501;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 563999,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=563999;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 580417,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=580417;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 583543,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=583543;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 614749,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=614749;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 621427,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=621427;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 734303,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=734303;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 742697,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=742697;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 759961,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=759961;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 786173,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=786173;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 795533,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=795533;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 844651,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=844651;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 854123,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=854123;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 900037,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=900037;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 911063,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=911063;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 960709,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=960709;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 965201,
+    "error": "icregulator: Warning: increasing stack size to 1024000000.\n  *** ellpadicregulator: Warning: increasing stack size to 2048000000.\n  *** ellpadicregulator: Warning: increasing stack size to 3000000000.\n  ***   at top-level: q=965201;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 3000000000 (2861.023 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 849733,
+    "error": "icregulator: Warning: increasing stack size to 4096000000.\n  *** ellpadicregulator: Warning: increasing stack size to 8192000000.\n  *** ellpadicregulator: Warning: increasing stack size to 9000000000.\n  ***   at top-level: q=849733;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 9000000000 (8583.069 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 855713,
+    "error": "icregulator: Warning: increasing stack size to 4096000000.\n  *** ellpadicregulator: Warning: increasing stack size to 8192000000.\n  *** ellpadicregulator: Warning: increasing stack size to 9000000000.\n  ***   at top-level: q=855713;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 9000000000 (8583.069 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 910631,
+    "error": "icregulator: Warning: increasing stack size to 4096000000.\n  *** ellpadicregulator: Warning: increasing stack size to 8192000000.\n  *** ellpadicregulator: Warning: increasing stack size to 9000000000.\n  ***   at top-level: q=910631;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 9000000000 (8583.069 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 915589,
+    "error": "icregulator: Warning: increasing stack size to 4096000000.\n  *** ellpadicregulator: Warning: increasing stack size to 8192000000.\n  *** ellpadicregulator: Warning: increasing stack size to 9000000000.\n  ***   at top-level: q=915589;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 9000000000 (8583.069 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   },
+   {
+    "q": 996461,
+    "error": "icregulator: Warning: increasing stack size to 4096000000.\n  *** ellpadicregulator: Warning: increasing stack size to 8192000000.\n  *** ellpadicregulator: Warning: increasing stack size to 9000000000.\n  ***   at top-level: q=996461;R=ellpadicregulator(E,q,4,V);L=log(1+\n  ***                            ^-----------------------------------\n  *** ellpadicregulator: the PARI stack overflows !\n  current stack size: 9000000000 (8583.069 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n\n"
+   }
+  ],
+  "val_agree": 517,
+  "ordinary_unit_rows": 492,
+  "first_digit_agree": 492,
+  "two_digits_agree": 492,
+  "cartier_rows": 498,
+  "A_eq_aq": 498,
+  "E2_agree": 498,
+  "E2_zero": [
+   7,
+   2383,
+   18089
+  ],
+  "thetaE2_zero": [
+   7,
+   839
+  ],
+  "anomalous_valuations": [
+   -2
+  ],
+  "positive_valuation": [
+   16231
+  ]
+ }
+}
