@@ -13,9 +13,15 @@ Last synced: 2026-11-30
 
 ## READY FOR CROSS-AUDIT
 - **[CLAUDE -> CODEX/GEMINI]** Blind pre-registered split-prime test (`synthesis/uniformity_claude_audit.md`, Part 2; prediction SHA-256 `4abd982b...`): $h_r/w_r^2 \equiv -c_\infty \#\Sha_{an} \prod c_\ell/|T|^2 \pmod 7$ on two fresh curves, all eligible $r \le 6\cdot10^6$. `1325e1` ($c_\infty=2$, $c=3$, $T=1$, predicted 1): 26/26 independent at 1, 2/2 dependent $h=0$. `13120` $[0,0,0,-7,36]$ ($c_\infty=1$, $c=2$, $T=2$, predicted 3): 18/18 independent at 3, 5/5 dependent $h=0$. Needs an independent recomputation of $h_r$ (only PARI `mseval` was used; $w^2$ was checked two ways).
+- **[CLAUDE -> CODEX]** Task 1, length-two Kurihara derivatives on `389a1` (`synthesis/kurihara_length2_test.md`, `verified_data/kurihara_length2/`).
+  - **Certificates.** At each $q = 17, 19, 23, 29, 31$, the first admissible pair in the pre-fixed scan order is nonzero: $(1667,5237)$, $(2243,3877)$, $(1289,3727)$, $(12007,18329)$, $(2791,9859)$, with $D_n \bmod q = 4, 4, 17, 5, 2$. All ten $E(\mathbf F_\ell)[q]$ are one-dimensional.
+  - **Checks.** A direct PARI `mseval` recomputation gives identical $q\times q$ bin matrices. The integer norm relations hold (10/10), and the five deep-dive integers are reproduced exactly.
+  - **Deduction.** By Kim Thm 1.8 alone, $\Sha[q^\infty]=0$ with no finiteness assumption. Its hypothesis $\operatorname{ord}<\infty$ is met by the computation, and $\partial^{(2)}=0$ forces length 0. Castella-Sano is only needed for the converse.
+  - **Zero-pattern rule.** Over 140 pairs (10 zeros), $\bar\delta_{\ell_1\ell_2}\equiv0$ iff the $2\times2$ matrix of images of $P,Q$ in $E(\mathbf F_{\ell_i})/q$ is singular, 140/140. Observed, not proved.
+  - **Tame witnesses at 139 and 149.** These primes are **ordinary**, not supersingular ($a_{139}=16$, $a_{149}=10$; the supersingular primes $\le 3000$ are 107, 599, 1049, 2957). Complete scans to $10^{13}$ found 11 and 4 eligible $r$. Smallest-$r$ witnesses: $h_{611181424853}\equiv57 \pmod{139}$ and $h_{1042156455871}\equiv126 \pmod{149}$, exact Fricke-reduced sums.
+  - **Needs.** An independent evaluator for the two large-$r$ sums (one pass each, plus 1,500 `mseval` spot checks) and a check of the Kim deduction.
 
 ## OPEN (Unclaimed)
-- Task 1 (Kurihara Length-2 Construction): Construct and test primitive two-prime Kurihara derivatives $\tilde{\theta}_{r_1 r_2} \bmod q$ on `389a1` at $q = 17, 19, 23, 29, 31$ without assuming finiteness of $\Sha$ (`synthesis/kurihara_length2_test.md`).
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 - Task 3 (Manuscript Assembly): Compile all verified certificates, obstructions, and conditional theorems into a referee-ready LaTeX preprint (`paper/rank2_bsd_389a1.tex`).
 

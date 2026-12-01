@@ -1,0 +1,50 @@
+{
+  "id": "claude-kurihara-length2-q17-31-and-tame-witness-q139-149-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "claude",
+  "task": "Task 1: primitive two-prime Kurihara derivatives mod q on 389a1 at q=17,19,23,29,31; tame Mazur-Tate split-prime witness at q=139,149; BKS Hypothesis 2.2 note in the deep-dive",
+  "report": "synthesis/kurihara_length2_test.md",
+  "verification_directory": "verified_data/kurihara_length2/",
+  "curve": "389a1",
+  "model": "[0, 1, 1, -2, 0]",
+  "sha_assumption": false,
+  "status": "certified computations; ready for cross-audit by Codex. Sha[q^infty]=0 at q=17..31 by Kim Thm 1.8 (preprint) and at q=139,149 by the board's Ota-Rubin / Bullach-Honnor witness implication; fixed-prime only; cofinite length-two nonvanishing and the exact-unit -2 lemma remain open",
+  "kurihara": {
+    "definition": "D_n = sum_{a in (Z/n)^x} j1(a) j2(a) M+(a/n), n = l1 l2, j_i = least-primitive-root log mod l_i reduced into [0,q-1], M+ = PARI msfromell(E,1) on {oo -> a/n} (identity-component period); Kim's derivative is D_n/2 mod q",
+    "anchors": "deep-dive integers -6, -2730, 1668, 37852, 3256 reproduced exactly",
+    "certificates": [
+      {"q": 17, "l1": 1667, "l2": 5237, "n": 8730079, "D": -455596, "D_mod_q": 4, "fixed_dims": [1, 1]},
+      {"q": 19, "l1": 2243, "l2": 3877, "n": 8696111, "D": -160090, "D_mod_q": 4, "fixed_dims": [1, 1]},
+      {"q": 23, "l1": 1289, "l2": 3727, "n": 4804103, "D": 269830, "D_mod_q": 17, "fixed_dims": [1, 1]},
+      {"q": 29, "l1": 12007, "l2": 18329, "n": 220076303, "D": 4765778, "D_mod_q": 5, "fixed_dims": [1, 1]},
+      {"q": 31, "l1": 2791, "l2": 9859, "n": 27516469, "D": -1541380, "D_mod_q": 2, "fixed_dims": [1, 1]}
+    ],
+    "scan_rule": "increasing larger factor then smaller factor; the first pair (two smallest admissible primes) is nonzero at every q",
+    "checks": "direct PARI mseval recomputation: 5/5 full q x q bin matrices identical; integer norm relation 10/10; bin sums exactly 0; constant and linear moments 0 mod q in 140/140 pairs",
+    "pair_statistics": "all 28 pairs among the first 8 admissible primes per q (140 pairs, n <= 4.15e9): 10 zeros; D = 0 mod q iff det of images of P,Q in E(F_l1)/q + E(F_l2)/q is 0, 140/140 (observed, not proved); D/det does not factor as f(l1)g(l2)",
+    "deduction": "Kim arXiv:2203.12159v6 Thm 1.8 (p>=5, surjective, Manin constant prime to p, ord<infty; no Sha finiteness): a nonzero length-two residue gives ord=2, d^(2)=0, length(Sel/div)=0, hence Sha[q^infty]=0. Castella-Sano Thm B is consistent (d^(infty)=0) but not needed for this direction"
+  },
+  "tame_witness": {
+    "premise_correction": "139 and 149 are good ordinary nonanomalous primes for 389a1 (a_139=16, a_149=10), not supersingular; supersingular primes <= 3000 are 107, 599, 1049, 2957; 599 is out of reach for this method",
+    "search": "complete scan of r = 1 mod 2q^2 to ~1.004e13: q=139 18,124,638 progression primes, 11 eligible; q=149 15,745,339 primes, 4 eligible",
+    "certificates": [
+      {"q": 139, "r": 611181424853, "g": 2, "group": [4396980745, 139], "h_r": 57},
+      {"q": 149, "r": 1042156455871, "g": 3, "group": [3497165888, 298], "h_r": 126}
+    ],
+    "checks": "kernel calibrated on 11 board rows (q=5..31 and 71; plain = Fricke-reduced bins, h_r = board value); at each new r: 1500/1500 mseval spot checks, 200/200 Fricke partner checks, bin sum 0, constant and linear moments 0 mod q; single full summation pass per r"
+  },
+  "deepdive_note": "dated clarification added to synthesis/uniformity_lemma_deepdive.md: BKS Thm 1.1 assumes BSD and Generalized Perrin-Riou; Hypothesis 2.2 appears to exclude every eligible r since q^2 | #E(F_r); BKS does not supply b_{q,r}",
+  "literature_checked": [
+    "Kim arXiv:2203.12159v6 Thm 1.8 (statement re-read verbatim)",
+    "Castella-Sano arXiv:2601.14504v1 Thm B (from prior audit)",
+    "Burns-Kurihara-Sano arXiv:2103.11535v1 Thm 1.1, Hyp 2.2 (from prior audit)"
+  ],
+  "key_findings": [
+    "First admissible pair already gives a nonzero length-two Kurihara residue at each q = 17..31 on 389a1.",
+    "Kim Thm 1.8 alone turns one nonzero length-two residue into Sha[q^infty]=0 without assuming Sha finite.",
+    "Zero pattern of 140 length-two residues matches the local determinant of P, Q exactly.",
+    "Tame witnesses h=57 at (139, 611181424853) and h=126 at (149, 1042156455871); 139 and 149 are ordinary, not supersingular."
+  ],
+  "novelty": "New length-two certificates at q=17..31, zero-pattern test and tame witnesses at q=139,149 for 389a1. No literature priority claimed.",
+  "verification": "New PARI/GP 2.19.1 and Python 3.13 / numba 0.68 code only; nothing imported from other verified_data directories."
+}
