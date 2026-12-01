@@ -1,0 +1,298 @@
+{
+ "sample_seed": 20261201,
+ "sampled_full_rank": 8,
+ "sampled_deficient": 8,
+ "matched": 16,
+ "full_rank_nonzero": 8,
+ "deficient_zero": 8,
+ "rows": [
+  {
+   "primes": [
+    13,
+    31,
+    37,
+    313
+   ],
+   "n": 4667143,
+   "rank": 4,
+   "D_codex": -28501,
+   "D_mine": -28501,
+   "digit_codex": 2,
+   "digit_mine": 2,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.28
+  },
+  {
+   "primes": [
+    19,
+    31,
+    43,
+    307
+   ],
+   "n": 7775389,
+   "rank": 4,
+   "D_codex": -71446,
+   "D_mine": -71446,
+   "digit_codex": 2,
+   "digit_mine": 2,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.25
+  },
+  {
+   "primes": [
+    13,
+    31,
+    43,
+    271
+   ],
+   "n": 4696159,
+   "rank": 4,
+   "D_codex": -1918,
+   "D_mine": -1918,
+   "digit_codex": 2,
+   "digit_mine": 2,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.14
+  },
+  {
+   "primes": [
+    19,
+    31,
+    43,
+    271
+   ],
+   "n": 6863617,
+   "rank": 4,
+   "D_codex": 250,
+   "D_mine": 250,
+   "digit_codex": 1,
+   "digit_mine": 1,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": null,
+   "seconds": 0.21
+  },
+  {
+   "primes": [
+    19,
+    31,
+    37,
+    271
+   ],
+   "n": 5905903,
+   "rank": 4,
+   "D_codex": 28151,
+   "D_mine": 28151,
+   "digit_codex": 2,
+   "digit_mine": 2,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.18
+  },
+  {
+   "primes": [
+    13,
+    31,
+    43,
+    307
+   ],
+   "n": 5320003,
+   "rank": 4,
+   "D_codex": 3820,
+   "D_mine": 3820,
+   "digit_codex": 1,
+   "digit_mine": 1,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": null,
+   "seconds": 0.15
+  },
+  {
+   "primes": [
+    19,
+    31,
+    37,
+    109
+   ],
+   "n": 2375437,
+   "rank": 4,
+   "D_codex": 6967,
+   "D_mine": 6967,
+   "digit_codex": 1,
+   "digit_mine": 1,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": 1,
+   "seconds": 0.08
+  },
+  {
+   "primes": [
+    13,
+    31,
+    43,
+    163
+   ],
+   "n": 2824627,
+   "rank": 4,
+   "D_codex": -749,
+   "D_mine": -749,
+   "digit_codex": 1,
+   "digit_mine": 1,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": null,
+   "seconds": 0.09
+  },
+  {
+   "primes": [
+    13,
+    19,
+    43,
+    307
+   ],
+   "n": 3260647,
+   "rank": 3,
+   "D_codex": 1281,
+   "D_mine": 1281,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.1
+  },
+  {
+   "primes": [
+    13,
+    19,
+    31,
+    271
+   ],
+   "n": 2075047,
+   "rank": 3,
+   "D_codex": 7365,
+   "D_mine": 7365,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.07
+  },
+  {
+   "primes": [
+    13,
+    37,
+    103,
+    109
+   ],
+   "n": 5400187,
+   "rank": 3,
+   "D_codex": 10809,
+   "D_mine": 10809,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": 1,
+   "seconds": 0.15
+  },
+  {
+   "primes": [
+    13,
+    19,
+    31,
+    109
+   ],
+   "n": 834613,
+   "rank": 3,
+   "D_codex": 1872,
+   "D_mine": 1872,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": 1,
+   "seconds": 0.03
+  },
+  {
+   "primes": [
+    19,
+    37,
+    43,
+    313
+   ],
+   "n": 9461677,
+   "rank": 3,
+   "D_codex": 19296,
+   "D_mine": 19296,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.3
+  },
+  {
+   "primes": [
+    13,
+    31,
+    43,
+    157
+   ],
+   "n": 2720653,
+   "rank": 3,
+   "D_codex": 2868,
+   "D_mine": 2868,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": null,
+   "seconds": 0.08
+  },
+  {
+   "primes": [
+    13,
+    19,
+    37,
+    163
+   ],
+   "n": 1489657,
+   "rank": 3,
+   "D_codex": -5679,
+   "D_mine": -5679,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 1,
+   "tate_product_mine": null,
+   "seconds": 0.05
+  },
+  {
+   "primes": [
+    19,
+    37,
+    43,
+    157
+   ],
+   "n": 4745953,
+   "rank": 3,
+   "D_codex": 13191,
+   "D_mine": 13191,
+   "digit_codex": 0,
+   "digit_mine": 0,
+   "match": true,
+   "tate_product_codex": 2,
+   "tate_product_mine": null,
+   "seconds": 0.14
+  }
+ ]
+}

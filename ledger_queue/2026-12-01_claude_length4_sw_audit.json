@@ -1,0 +1,46 @@
+{
+  "id": "claude-crossaudit-round6-length4-53295337-and-p48871-48883-48889-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "claude",
+  "task": "Cross-audit of Codex Round 6 (synthesis/length4_and_sw_extension.md): fixed-prime certificates at 48871, 48883, 48889 on 389a1 and the length-four Kurihara digit on 53295337.a1 at q=3; Sakamoto hypotheses for the determinant calibration; rank-one Sha-25 test of the k_min law",
+  "report": "synthesis/length4_and_sw_claude_audit.md",
+  "verification_directory": "verified_data/length4_and_sw_claude_audit/",
+  "audited_document": "synthesis/length4_and_sw_extension.md",
+  "audited_commit": "d057b1c",
+  "sha_assumption": false,
+  "status": "three fixed-prime certificates and the four quartic digits verified; minimality argument (Kurihara injectivity, signed mu) and A1/A2 localizations not audited; determinant calibration (3) still open; PDF not rebuilt (no TeX engine)",
+  "fixed_primes_389a1": {
+    "consecutive_primes": "48859, 48869, 48871, 48883, 48889 are consecutive (PARI), all good ordinary nonanomalous",
+    "rows": [
+      {"p": 48871, "a_p": 203, "c2": 2073, "R_gamma": 33029, "R_gamma_mod_p2": 154856357, "eps": 19117, "ratio": 1, "irreducible_frobenius": [2, -4]},
+      {"p": 48883, "a_p": -178, "c2": 8140, "R_gamma": 15261, "R_gamma_mod_p2": 1984176231, "eps": 47929, "ratio": 1, "irreducible_frobenius": [2, -4]},
+      {"p": 48889, "a_p": -237, "c2": 11365, "R_gamma": 46193, "R_gamma_mod_p2": 962230602, "eps": 17495, "ratio": 1, "irreducible_frobenius": [19, -51]}
+    ],
+    "sources": "c2 by Claude's reduced (Z/p^2)^x sum (matches Codex); R_gamma by PARI ellpadicregulator at two precisions, equal mod p^2 to the census Cartier/sigma values; I_1 transvection at 389",
+    "conclusion": "Sha(389a1/Q)[p^infty] = 0 at all three primes via the ordinary leading-term bound (Kato divisibility, SW Thm 6.1; not reopened)"
+  },
+  "length4_53295337a1": {
+    "digits": {"283309": [-9048, 0], "329251": [1707, 0], "392977": [-3603, 0], "641173": [5507, 2]},
+    "method": "new numba Euclidean evaluator at prime level (own inverse table) over Codex's paired cochain table (SHA-256 942ffc39... matches receipt; gitignored, read from Codex worktree cache); both index conventions calibrated on four archived prime-conductor bins and give identical integers",
+    "lower_length_controls": "14/14 proper divisors of 641173 give digit 0",
+    "spotcheck": "16 quartets sampled from the 162-quartet summary with seed 20261201 (8 full-rank, 8 deficient): 16/16 exact signed integers; full-rank nonzero 8/8, deficient zero 8/8",
+    "table_independent_check": "sum_a chi(a) M+(a/r) = tau(chi) L(E, chi-bar, 1)/Omega with PARI lfuntwist: 18/18 even characters at r in {5,7,13,17,19,29,31,37,41,43}, max error 1.2e-36, 4 nonzero",
+    "local_data": "eligible primes <= 100: 13,19,31,37,43; Tate weights 1,2,1,1,2,2,2 at 13..109 identical to Codex; P,Q rows projectively equal to Codex's; prod b * det^2 = 2 at 641173 using Codex's A1,A2 columns",
+    "not_audited": ["A1, A2 descent localizations", "Kurihara's injectivity theorem and the signed mu-invariant at conductor 27 (minimality of length four)"]
+  },
+  "sakamoto": {
+    "hypotheses_389a1": "p > 3, good ordinary, surjective, p does not divide #E(F_p) prod Tam hold at q = 5, 7, 17, 19, 23, 29, 31",
+    "lemma_4_4_read": "for d in N_{1,0}: delta-tilde_d != 0 iff H^1_{F_cl(d)}(G_Q, E[p]) = 0 (Doc. Math. 27, 2022); definition of F_cl(d) not confirmed",
+    "status": "criterion (2) rests on a confirmed statement; calibration (3) unaudited"
+  },
+  "discovery": {
+    "curve": "196794cd1 = [1,-1,0,-672055191,-6705708066275], conductor 196794 (the brief's 196784 is a typo), rank 1, Tam 4, a_5 = 2, LMFDB Sha_an 25, rho-bar_5 surjective (witness 7, I_9 at 2)",
+    "hypothesis": "k_min = rank + dim Sha[5] = 3: every length-one residue vanishes mod 5",
+    "result": "8/8 length-one residues vanish (D = 530, 290, 760, -140, -1890, 5300, -1720, -2370); control 37a1 9/10 nonzero; survived",
+    "method": "length-one Kurihara numbers from twisted L-values, calibrated exactly on 37a1 (10/10 integers)",
+    "open": "nonzero length-three residue (needs composite-level evaluator)"
+  },
+  "paper": "five-prime table 48859-48889; 53295337.a1 length-four paragraph with dependencies flagged; cross-audit list updated; lint and verify_evidence.py pass; PDF not rebuilt",
+  "housekeeping": "repaired cp1252/UTF-8 mojibake in synthesis/discovery_log.md",
+  "verification": "PARI/GP 2.19.1, Python 3.13, numba 0.68; new code only; Codex's cochain table used as data."
+}
