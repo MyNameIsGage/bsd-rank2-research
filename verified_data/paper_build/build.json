@@ -1,8 +1,8 @@
 {
   "source": "paper/rank2_bsd_389a1.tex",
-  "source_sha256_lf": "ba27a3cc68ccea5c8b469ad5abcd3024cd03b5bdc047d40e2ea686c73bc91b88",
+  "source_sha256_lf": "33813eead27c25bbb5a3fa5e93921f4052f63563cc004618c8828a964f99b4e3",
   "pdf": "paper/rank2_bsd_389a1.pdf",
-  "pdf_sha256": "541dab536f99cc73b3808b4d44a21f12df03541e9582b2d6706ab9a907a3970d",
+  "pdf_sha256": "594d6abee2f12a853bc6082d2bb390e1e52c0524360af064d714fb99fa51ac06",
   "engine": "Tectonic 0.17.0+20260731",
   "pdflatex_on_path": false,
   "commands": [
@@ -17,7 +17,7 @@
     ]
   ],
   "exit_code": 0,
-  "pages_by_pdfinfo": 15,
+  "pages_by_pdfinfo": 22,
   "unresolved_citations_or_references": false,
   "overfull_boxes": false,
   "evidence": "Archived evidence checks passed; all 16 baseline entries covered.",

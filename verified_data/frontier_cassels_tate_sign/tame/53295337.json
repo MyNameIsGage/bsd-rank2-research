@@ -1,0 +1,172 @@
+{
+  "full_grid_sha256": "b75f1d7c0204469daa57e3a9189921ad4935f006e1848d389f9478bb2a31b55d",
+  "unit_supports": 281,
+  "digit_counts": [
+    214,
+    139,
+    142
+  ],
+  "grid_source": "selmer_determinant_and_sw49k/quartets/full_grids.i64le.zlib",
+  "localization_source": "kurihara_length2_codex_audit/selmer4/result.json",
+  "examples": [
+    {
+      "support": [
+        13,
+        19,
+        31,
+        37
+      ],
+      "roots": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "modulus": 3,
+      "mixed_integer": -9048,
+      "digit": 0,
+      "localization_rows": [
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "local_weights": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "determinant": 0,
+      "transport": 1,
+      "D": 0,
+      "kappa": null
+    },
+    {
+      "support": [
+        13,
+        31,
+        37,
+        43
+      ],
+      "roots": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "modulus": 3,
+      "mixed_integer": 5507,
+      "digit": 2,
+      "localization_rows": [
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "local_weights": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "determinant": 2,
+      "transport": 1,
+      "D": 2,
+      "kappa": 1
+    },
+    {
+      "support": [
+        19,
+        31,
+        37,
+        43
+      ],
+      "roots": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "modulus": 3,
+      "mixed_integer": -1100,
+      "digit": 1,
+      "localization_rows": [
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "local_weights": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "determinant": 2,
+      "transport": 1,
+      "D": 1,
+      "kappa": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+S-class group orders K,L: [1, 1]
+S-unit candidates 19, global norm-square kernel 11
+p, e, f, factors, expected dimension, reached, trials [2, 5, 1, 2, 6, 6, 391]
+witness x polys [-49, -247/23*z^4 + 602/23*z^3 - 5592/23*z^2 + 592/23*z + 3925/23, -100/23*z^4 + 286/23*z^3 - 2733/23*z^2 + 1250/23*z - 1032/23, -896/23*z^4 + 18646/23*z^3 + 5140/23*z^2 - 9224/23*z - 16500/23, -73068*z^4 - 1476316*z^3 - 405044*z^2 + 1072440*z + 1365404, 7622804/23*z^4 + 18027496/23*z^3 - 362828/23*z^2 - 17960476/23*z - 14688084/23]
+remaining dimension 5
+p, e, f, factors, expected dimension, reached, trials [13, 1, 1, 2, 1, 1, 20]
+witness x polys [-30]
+remaining dimension 4
+p, e, f, factors, expected dimension, reached, trials [13, 4, 1, 3, 2, 2, 213]
+witness x polys [-42, -334964781994790338342333/23*z^4 + 1283660074089623902529170/23*z^3 + 532766198880357656254430/23*z^2 - 833617390267604076077295/23*z - 1419596970238541908070986/23]
+remaining dimension 2
+p, e, f, factors, expected dimension, reached, trials [109, 1, 1, 2, 1, 1, 2]
+witness x polys [-48]
+remaining dimension 1
+p, e, f, factors, expected dimension, reached, trials [109, 1, 4, 2, 1, 1, 100]
+witness x polys [-102/23*z^4 + 139/23*z^3 - 1697/23*z^2 - 2221/23*z + 4598/23]
+remaining dimension 1
+upper using finite conditions 1
+after real smallest-root sign 1
+PASS

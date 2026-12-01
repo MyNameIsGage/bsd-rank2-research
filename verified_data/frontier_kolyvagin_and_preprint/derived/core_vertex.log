@@ -1,0 +1,21 @@
+E^D (D=-7): [0, -7, 7, -98, -98]  N=19061  ellrank -> [1, 1]  gens [[16, 22]]
+  saturated gens: [[16, 22]]  heights [2.9676691912560087591892641726566895302]
+  ell=5 p=3:  E(F_l)=[9] t+=1   E^D(F_l)=[3] t-=1   predicted kappa_ell NONZERO
+  ell=17 p=3:  E(F_l)=[12, 2] t+=1   E^D(F_l)=[6, 2] t-=0   predicted kappa_ell ZERO
+  ell=41 p=3:  E(F_l)=[45] t+=1   E^D(F_l)=[39] t-=1   predicted kappa_ell NONZERO
+  ell=59 p=3:  E(F_l)=[57] t+=1   E^D(F_l)=[63] t-=1   predicted kappa_ell NONZERO
+  ell=83 p=3:  E(F_l)=[96] t+=1   E^D(F_l)=[72] t-=1   predicted kappa_ell NONZERO
+E^D (D=-7): [0, -7, 7, -98, -98]  N=19061  ellrank -> [1, 1]  gens [[16, 22]]
+  saturated gens: [[16, 22]]  heights [2.9676691912560087591892641726566895302]
+  ell=19 p=5:  E(F_l)=[15] t+=1   E^D(F_l)=[25] t-=1   predicted kappa_ell NONZERO
+  ell=349 p=5:  E(F_l)=[360] t+=1   E^D(F_l)=[340] t-=0   predicted kappa_ell ZERO
+E^D (D=-11): [0, -11, 11, -242, -363]  N=47069  ellrank -> [1, 1]  gens [[-11/4, 77/8]]
+  saturated gens: [[-11/4, 77/8]]  heights [1.6688125750155590882842303122794609562]
+  ell=17 p=3:  E(F_l)=[12, 2] t+=1   E^D(F_l)=[6, 2] t-=1   predicted kappa_ell NONZERO
+  ell=29 p=3:  E(F_l)=[36] t+=1   E^D(F_l)=[24] t-=0   predicted kappa_ell ZERO
+  ell=41 p=3:  E(F_l)=[45] t+=1   E^D(F_l)=[39] t-=1   predicted kappa_ell NONZERO
+E^D (D=-67): [0, -67, 67, -8978, -76313]  N=1746221  ellrank -> [1, 1]  gens [[76390253083115843606055636771300307160300414301032341/462023374794142040188409838141636048943265883438436, 10217927454651841444618460344555618456766011949895153291284466743566173801570317/9931067232980521920792965414347788426785253344057211310954182797921860355816]]
+  saturated gens: [[76390253083115843606055636771300307160300414301032341/462023374794142040188409838141636048943265883438436, 10217927454651841444618460344555618456766011949895153291284466743566173801570317/9931067232980521920792965414347788426785253344057211310954182797921860355816]]  heights [121.94989107948244523034795398728661379]
+  ell=5 p=3:  E(F_l)=[9] t+=1   E^D(F_l)=[3] t-=1   predicted kappa_ell NONZERO
+  ell=41 p=3:  E(F_l)=[45] t+=1   E^D(F_l)=[39] t-=0   predicted kappa_ell ZERO
+  ell=53 p=3:  E(F_l)=[60] t+=1   E^D(F_l)=[48] t-=1   predicted kappa_ell NONZERO

@@ -1,0 +1,15 @@
+target 2834 2-torsion cubic Mat([4*x^3 - 3*x^2 - 32434*x - 1116067, 1]) ; reduced x^3 - x^2 - 14*x + 34 disc -11336
+quintic x^5 - 4*x^3 - 8*x^2 + 4*x - 4 2-descent cubic absolute degree 15 signature [1, 2]
+degree-15 discriminant -3448199222703206480524540315625848832
+reduced absolute polynomial x^15 - 5*x^14 - 72*x^13 + 468*x^12 + 1433*x^11 - 16089*x^10 + 14850*x^9 + 199866*x^8 - 704768*x^7 + 11288*x^6 + 5353192*x^5 - 13574464*x^4 + 6469920*x^3 + 26360032*x^2 - 42244784*x + 18304624
+quintic x^5 - 2*x^4 + 22*x^3 + 8*x^2 - 14*x - 22 2-descent cubic absolute degree 15 signature [1, 2]
+degree-15 discriminant -98484017999626280290261395954589868490752
+reduced absolute polynomial x^15 - x^14 - 10*x^13 - 38*x^12 + 713*x^11 + 8641*x^10 + 154*x^9 - 313050*x^8 - 1415388*x^7 - 208768*x^6 + 21757528*x^5 + 79485684*x^4 + 9085996*x^3 - 559843284*x^2 - 1281459260*x - 1026837668
+target 196794 2-torsion cubic Mat([4*x^3 - 3*x^2 - 2688220764*x - 26822832265100, 1]) ; reduced x^3 - x^2 - 19*x + 15 disc 6728
+quintic x^5 - x^4 - 40*x^3 + 87*x^2 + 777*x - 2808 2-descent cubic absolute degree 15 signature [1, 2]
+degree-15 discriminant 1435665597204967928982437040831756282387659307122688
+reduced absolute polynomial x^15 - 3*x^14 - 262*x^13 + 587*x^12 + 25687*x^11 - 45436*x^10 - 925735*x^9 + 2048139*x^8 - 2821120*x^7 - 73208741*x^6 + 336498073*x^5 - 1194578130*x^4 + 2597006756*x^3 - 4023268060*x^2 + 4101316372*x - 1431332488
+quintic x^5 - x^4 + 46*x^3 - 132*x^2 - 1632*x + 6912 2-descent cubic absolute degree 15 signature [1, 2]
+degree-15 discriminant 1502349561475155507459338642781947521970065879386587136
+reduced absolute polynomial x^15 - 2*x^14 + 42*x^13 + 286*x^12 - 3511*x^11 + 5440*x^10 - 694118*x^9 - 2926828*x^8 - 8246269*x^7 - 277972050*x^6 + 1623787782*x^5 + 10693760966*x^4 + 7173102323*x^3 - 21868170540*x^2 + 84531399798*x - 85653523512
+PASS

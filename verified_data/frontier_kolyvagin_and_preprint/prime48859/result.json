@@ -1,0 +1,22 @@
+{
+  "curve": "389a1",
+  "prime": 48859,
+  "c0_through_c2_mod_q": [
+    0,
+    0,
+    48157
+  ],
+  "trace": 96,
+  "unit_disks": 2387153022,
+  "paired_parents": 24429,
+  "direct_cusp_controls": 30,
+  "maximum_seconds_per_chunk": 1.542,
+  "elapsed_seconds": 17.378,
+  "compiler": "clang version 23.1.1",
+  "source_sha256": {
+    "moments.c": "7cad8bc22b5a7df3d03f2789bddc3826f6a839128e7b2daed014c683d88292f0",
+    "run.py": "8b739bddbcb3784efe8ceb4be2f3f3589beaaa1da72c1a4d630677dd9fb82cb6",
+    "symbols.gp": "3b14de76c554031f04f7a589aad766ab6ee35fcd819ab3d3df836f59356bdeee",
+    "gp_run.py": "fa98b2f9715ea15338421f5cb57c766dd9564342c70880751e3e93b5f94499a7"
+  }
+}

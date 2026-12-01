@@ -1,0 +1,7 @@
+PARI/GP wall time 0.305s (limit 75s)
+2834: full symbol, c0/25, c2, marked det H, t^2 [25, 4, 4, 1, 1]
+196794 moments mod 5 [0, 0, 0, 1, 3]
+196794 moments mod 25 [0, 0, 0, 16, 23]
+196794 moments mod 125 [0, 25, 100, 91, 23]
+196794: c1/25, c3, marked det H, MW height, t^2 mod 5 [1, 1, 4, 1, 4]
+PASS

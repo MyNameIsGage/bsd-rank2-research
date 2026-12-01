@@ -1,0 +1,8 @@
+# Predeclared height and label checks
+
+Each GP process has an external 75-second wall-clock limit.
+
+1. Does Cremona 1050c1 have rank zero, additive reduction at 5 and full-period empty-support value equal to its signed BSD scalar? Compute the symbol at zero and the local and global invariants from the explicit model. Test the same scalar in an ordinary, nonanomalous good characteristic distinct from 5, starting at 11.
+2. For printed 1058C1, can the three entries modulo 125 in Mazur–Rubin Example 9.1.3 result from the stated basis in the odd cyclotomic variable, or from the scalar and an automatic integral basis used by Stein's publicly archived Magma program? Check the necessary determinant condition for every integral unimodular basis, then test the exhibited shear and a scalar directly, at two GP precisions.
+3. As an independent normalization control, does the program's published 37a1 example agree with the point-height or bilinear convention? The historical source gives both example outputs and an implementation of the pairing. Compare both modulo 125 and distinguish their roles. Test a second prime using the reported 389a1 regulator at 7 and the invariance of the determinant under integral unimodular changes.
+4. The sample regulators recovered at the two primes use the polarized MST point height. Does converting this height to the odd coordinate by evaluating the generator at the cyclotomic character, instead of taking its derivative at augmentation, reproduce all three published residues on the sheared basis? Compare that first-principles candidate with the factor six at higher precision, and compute its change at the second prime 7. The historical example supplies no fourth digit.

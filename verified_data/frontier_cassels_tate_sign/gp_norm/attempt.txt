@@ -1,0 +1,6 @@
+starting degree-240 presentation
+
+degree-48 equation constructed
+
+starting rnfisnorminit for degrees 1200 over 240
+TIMEOUT at 70 seconds

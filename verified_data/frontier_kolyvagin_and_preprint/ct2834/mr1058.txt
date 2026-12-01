@@ -1,0 +1,7 @@
+basis [[-1, 1], [0, 1], [1, -3]] multiplier 18
+sigma/t through t^3, coefficients mod 625 [1, 313, 495, 274]
+Gram in gamma-1 coordinates mod 125 [68, 12; 12, 26]
+Gram in gamma-gamma^-1 coordinates mod 125 [34, 6; 6, 13]
+printed matrix [33, 105; 105, 83]
+6 times Gram in P,P+Q basis [33, 105; 105, 83]
+determinants mod 125 in theta and in print [31, 89]

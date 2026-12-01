@@ -1,0 +1,54 @@
+{
+  "q": 139,
+  "ap": 16,
+  "n": 19321,
+  "block_seconds_limit": 65,
+  "workers": 4,
+  "elapsed": 0.145,
+  "sample_checks": 30,
+  "samples_beyond_int32": 0,
+  "parents_checked_up_to_sign": 69,
+  "sum_columns": [
+    "fine mass",
+    "fine j",
+    "fine binom",
+    "parent mass",
+    "parent j",
+    "parent binom",
+    "unit discs",
+    "failed parent Hecke or log checks"
+  ],
+  "moments": [
+    0,
+    13066,
+    1095344,
+    0,
+    0,
+    0,
+    19182,
+    0
+  ],
+  "coefficients_mod_q": [
+    0,
+    0,
+    50
+  ],
+  "raw_binomial_weights": "unreduced",
+  "chunks": [
+    {
+      "first": 1,
+      "stop": 70,
+      "elapsed": 0.144,
+      "moments": [
+        0,
+        13066,
+        1095344,
+        0,
+        0,
+        0,
+        19182,
+        0
+      ]
+    }
+  ]
+}

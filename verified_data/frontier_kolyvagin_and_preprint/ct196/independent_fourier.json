@@ -1,0 +1,28 @@
+{
+  "conductor": 196794,
+  "coefficients": 2000000,
+  "positive_real_period": 0.014825806376904817,
+  "gp_timeout_seconds": 65,
+  "checks": [
+    {
+      "denominator": 5,
+      "count": 2,
+      "max_difference_from_certified_value": 0.0
+    },
+    {
+      "denominator": 25,
+      "count": 10,
+      "max_difference_from_certified_value": 2.5579538487363607e-13
+    },
+    {
+      "denominator": 125,
+      "count": 50,
+      "max_difference_from_certified_value": 3.375077994860476e-13
+    },
+    {
+      "denominator": 625,
+      "count": 250,
+      "max_difference_from_certified_value": 6.252776074688882e-13
+    }
+  ]
+}

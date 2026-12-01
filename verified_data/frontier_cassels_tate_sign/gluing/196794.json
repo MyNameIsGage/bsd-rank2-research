@@ -1,0 +1,185 @@
+{
+  "target": 196794,
+  "F": [
+    1,
+    -1,
+    0,
+    234,
+    256
+  ],
+  "E": [
+    1,
+    -1,
+    0,
+    -672055191,
+    -6705708066275
+  ],
+  "base_polynomial": null,
+  "ordered_points": [
+    [
+      2,
+      26
+    ],
+    [
+      -1,
+      5
+    ],
+    [
+      29,
+      161
+    ]
+  ],
+  "isogeny_degree": 3,
+  "new_partner": [
+    [
+      1,
+      [
+        1
+      ]
+    ],
+    [
+      1,
+      [
+        -1
+      ]
+    ],
+    [
+      1,
+      [
+        0
+      ]
+    ],
+    [
+      1,
+      [
+        -3681
+      ]
+    ],
+    [
+      1,
+      [
+        90301
+      ]
+    ]
+  ],
+  "transported_points": [
+    [
+      [
+        1,
+        [
+          2
+        ]
+      ],
+      [
+        1,
+        [
+          287
+        ]
+      ]
+    ],
+    [
+      [
+        4,
+        [
+          -265
+        ]
+      ],
+      [
+        8,
+        [
+          1867
+        ]
+      ]
+    ],
+    [
+      [
+        16,
+        [
+          725
+        ]
+      ],
+      [
+        64,
+        [
+          6389
+        ]
+      ]
+    ]
+  ],
+  "specialization_traces": [
+    61,
+    [
+      0,
+      -5
+    ]
+  ],
+  "rational_isogeny_degrees": [
+    [
+      1
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "coordinate_encoding": "[denominator,numerators ascending in u]; empty polynomial is zero",
+  "finite_columns": [
+    "prime",
+    "cubic root or zero over Q",
+    "independent Weil values on Fprime and E",
+    "full additions checked",
+    "nonzero torsion-pair multiplier tests",
+    "signed Kummer tests",
+    "nonidentity counts per marked point"
+  ],
+  "finite": [
+    [
+      6451,
+      0,
+      [
+        1968,
+        5366
+      ],
+      625,
+      576,
+      72,
+      [
+        20,
+        20,
+        20
+      ]
+    ],
+    [
+      10301,
+      0,
+      [
+        3001,
+        7198
+      ],
+      625,
+      576,
+      72,
+      [
+        20,
+        20,
+        20
+      ]
+    ],
+    [
+      12491,
+      0,
+      [
+        299,
+        10068
+      ],
+      625,
+      576,
+      72,
+      [
+        20,
+        20,
+        20
+      ]
+    ]
+  ]
+}

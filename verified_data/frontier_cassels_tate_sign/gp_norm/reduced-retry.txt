@@ -1,0 +1,4 @@
+degree-120 absolute field and fixed scalar loaded
+
+starting rnfisnorminit for degrees 600 over 120, Galois flag 0
+TIMEOUT at 70 seconds

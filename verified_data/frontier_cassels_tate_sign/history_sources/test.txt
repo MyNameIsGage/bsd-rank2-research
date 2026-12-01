@@ -1,0 +1,6 @@
+PARI [2, 19, 1]
+Oct 2004 transcript at p=23: recorded, point-polarized determinant, alternate determinant, mod 23^15 [177855253295199613361, 177855253295199613361, 178150542252015962230]
+det(A) candidates modulo 125 for either overall sign [12, 113]
+sign, matrix, integral determinant [-1, [-46, 30; -28, 18], 12]
+sign, matrix, integral determinant [1, [-3, 0; 1, 4], -12]
+PASS

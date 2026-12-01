@@ -1,0 +1,271 @@
+{
+  "id": "codex-marked-cassels-tate-sign-and-historical-height-audit-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Determine signed BSD calibration values and investigate the individual CT signs and the published height normalization.",
+  "curve": "389a1, 2834d1, 196794cd1, 53295337.a1, 1050c1 and 1141a1; historical control 1058c1",
+  "report": "synthesis/frontier_cassels_tate_sign.md",
+  "verification_directory": "verified_data/frontier_cassels_tate_sign/",
+  "status": "READY FOR CROSS-AUDIT on codex-track-2; both signed CT numerators and historical provenance open",
+  "sha_assumption": true,
+  "calibrations": [
+    {
+      "curve": "389a1",
+      "q": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41
+      ],
+      "full_kappa": 1
+    },
+    {
+      "curve": "2834d1",
+      "q": 5,
+      "full_kappa": 1,
+      "ct_square": 1,
+      "ct_numerator_candidates": [
+        1,
+        4
+      ],
+      "kappa_times_V": 1
+    },
+    {
+      "curve": "196794cd1",
+      "q": 5,
+      "full_kappa": 4,
+      "ct_square": 4,
+      "ct_numerator_candidates": [
+        2,
+        3
+      ],
+      "kappa_times_V": 1
+    },
+    {
+      "curve": "53295337.a1",
+      "q": 3,
+      "full_kappa": 1,
+      "quartet_counts": [
+        214,
+        139,
+        142
+      ],
+      "V_if_primary_sha_finite": 1
+    },
+    {
+      "curve": "1050c1",
+      "q": 11,
+      "full_kappa": 2,
+      "sha": 1,
+      "at_5": "additive, conductor exponent 2"
+    },
+    {
+      "curve": "1141a1",
+      "q": 5,
+      "full_kappa": 0,
+      "mod25_tested_kappa": [
+        5,
+        5
+      ]
+    }
+  ],
+  "arithmetic_formula": {
+    "result": "Absolute unit formula derived conditional on signed common determinant-section and exact leading-unit comparisons. Graded CT determinants and signed tame digits do not determine the marked CT Pfaffians.",
+    "sha_scope": "General arithmetic right side assumes finite total Sha. Rank-two empirical comparisons use the benchmark unit; 196794cd1 uses the supplied full order and independently verified 5-primary group."
+  },
+  "bridge": {
+    "curve": "1058c1",
+    "formal_theta_gram_mod125": [
+      [
+        34,
+        6
+      ],
+      [
+        6,
+        13
+      ]
+    ],
+    "printed_mod125": [
+      [
+        33,
+        105
+      ],
+      [
+        105,
+        83
+      ]
+    ],
+    "reconstruction": "Basis (P,P+Q); finite-character conversion of the polarized MST point height fits all digits. Historical provenance unconfirmed.",
+    "historical_evidence": "The contemporary program used polarized heights and automatic generators. A historical table gives the two published points. Neither overall sign on a unimodular basis yields the display; either sign admits an index-12 fit.",
+    "mod625_diagonals_candidate": [
+      283,
+      333
+    ],
+    "mod625_diagonals_constant_six": [
+      408,
+      458
+    ],
+    "support": [
+      131,
+      151
+    ],
+    "full_integer": 307,
+    "q": 5,
+    "weighted_determinant": 1,
+    "kappa": 2,
+    "ordinary_ratio": 2
+  },
+  "rank_one": {
+    "curve": "196794cd1",
+    "support": [
+      11,
+      31,
+      131
+    ],
+    "least_roots": [
+      2,
+      3,
+      2
+    ],
+    "full_integer": 44452,
+    "digit": 2,
+    "weighted_determinant": 3,
+    "alternate_roots": [
+      7,
+      3,
+      2
+    ],
+    "alternate_full_integer": -91164,
+    "alternate_digit": 1,
+    "alternate_weighted_determinant": 4
+  },
+  "counterexamples": [
+    "The same characteristic determinant and symmetric first-order heights admit opposite alternating constant blocks under transposition.",
+    "Good Frobenius traces differ modulo 25 on both visibility pairs. Transporting order-25 rational lifts through a Galois-module isomorphism fails.",
+    "On the rank-one target V2-delta(R) has zero localization at all primes dividing 5N; the nonzero signed sum needs at least one other place for this lift."
+  ],
+  "verification": "PARI/GP 2.19.1. Exact tame moments, independent large-grid contractions, torsion maps, signed covering models, historical height checks, norm targets, Weil reciprocity and split-prime products. All GP probes have wall-time limits below 90 seconds.",
+  "scope": "The input orientations, determinant calibrations and moved-correspondence cochain sign are specified. The two marked pairings still need global norm preimages or equivalent divisors and actual local invariant sums. The original computation on 1058c1 and the general exact arithmetic leading-unit comparison remain open.",
+  "signed_covering_models": {
+    "differential": "Fisher–Sadek (3), with the printed Pfaffian matrix and the target minimal Weierstrass differential",
+    "curve_2834": {
+      "row8": [
+        4,
+        0
+      ],
+      "row2": [
+        0,
+        4
+      ],
+      "example_6_7": [
+        2,
+        0
+      ],
+      "checked_split_primes": [
+        4931,
+        5531,
+        6971
+      ]
+    },
+    "curve_196794": {
+      "row8": [
+        1,
+        0,
+        0
+      ],
+      "row2": [
+        0,
+        4,
+        0
+      ],
+      "checked_split_primes": [
+        6451,
+        10301,
+        12491
+      ]
+    },
+    "evidence": "All twelve rows on each curve identified; characteristic-zero isomorphisms, reduced Tate comparisons, exact ordered-pair cocycles and ordered-triple identities."
+  },
+  "cyclic_divisor_descent": {
+    "curve_2834": {
+      "ordered_rows": [
+        11,
+        5
+      ],
+      "pairing_multiplier_mod5": 1,
+      "common_base_degree": 48,
+      "relative_norm_degrees": [
+        1200,
+        240
+      ],
+      "target": "1/F(T), explicit 240 coefficients",
+      "diagonal_fixed_norm_degrees": [600, 120],
+      "forward_order_four": {
+        "norm_degrees": [300, 60],
+        "class_multiplier": 4,
+        "rational_recovery_multiplier_mod5": 3,
+        "global_witness": false
+      },
+      "reversed_order": {
+        "rows": [5, 11],
+        "norm_degrees": [200, 40],
+        "phase_equation_degrees": [100, 20],
+        "rational_recovery_multiplier_mod5": 3,
+        "explicit_preimage_after_quadratic_norm_down": true,
+        "chord_evaluations": 480,
+        "excluded_one_parameter_families": 90,
+        "global_witness": false
+      },
+      "norm_reciprocity": {
+        "exact_2834_common_field_degree": 48,
+        "secondary_curve": "196794cd1",
+        "secondary_controls": 48,
+        "geometric_coboundary": "Explicit moved addition divisor and scalar correction; sign is negative under B -> [B]-[O].",
+        "moved_divisor_evaluations": 120,
+        "ramified_decomposition_lines_at_2": [[1, 2], [1, 3]],
+        "total_norm_sieve_ranks_after_subfield_factors": [77, 78],
+        "equivalent_total_norm_degrees": [300, 12],
+        "total_norm_phase_degrees": [150, 6],
+        "miller_transfer_checks": 2304
+      },
+      "common_quintic": "Requires rank gain of at least two. Exclusion of the 2834 row-5 point field assumes oddness of the specified degree-15 S-class number.",
+      "generic_solver": "PARI rnfisnorminit reached the 70-second bound for degrees 1200 over 240. On the degree-120 fixed field the 256 MB run exhausted the stack and the 1 GB retry reached 70 seconds before initialization finished.",
+      "split_prime_chord_controls": [
+        [
+          10529,
+          737
+        ],
+        [
+          39439,
+          23897
+        ],
+        [
+          47869,
+          33630
+        ]
+      ],
+      "norm_sieve": "Two independent 240-embedding tests at 240631 and 331031 give column rank 73 and augmented rank 74 for the tested 145 elements modulo fifth powers.",
+      "alternative": "Explicit central simple algebra of dimension 25 over a degree-20 field. The all-ones element has irreducible reduced characteristic polynomial at 2297."
+    },
+    "curve_196794": {
+      "ordered_rows": [
+        8,
+        2
+      ],
+      "pairing_multiplier_mod5": 4,
+      "sections_searched": 430092,
+      "common_base_degree": 576,
+      "norm_target_field_degree": 480,
+      "genus_two_gluing": "An explicit rational degree-three isogeny of the partner gives an anti-isometric presentation preserving the marked classes. The dual-fiber lift and the local pairing remain open.",
+      "diagonal_fixed_norm_degrees": [1200, 240],
+      "split_prime_chord_controls": [[34033, 14040], [229799, 165670], [373453, 235491]]
+    }
+  }
+}

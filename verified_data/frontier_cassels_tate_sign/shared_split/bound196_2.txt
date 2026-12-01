@@ -1,0 +1,32 @@
+S-class group orders K,L: [1, 1]
+S-unit candidates 25, global norm-square kernel 13
+p, e, f, factors, expected dimension, reached, trials [2, 1, 1, 2, 2, 2, 15]
+witness x polys [-45, 1255/550564*z^4 + 5/742*z^3 + 15360/137641*z^2 + 16610/137641*z - 575195/137641]
+remaining dimension 11
+p, e, f, factors, expected dimension, reached, trials [2, 1, 2, 2, 3, 3, 102]
+witness x polys [-48, 67475119/4383233847783*z^4 - 21374641/626176263969*z^3 + 3402509158/4383233847783*z^2 + 10615324208/1461077949261*z - 40676951648/487025983087, 14108263445/23377247188176*z^4 + 4498267703/1113202247056*z^3 + 77066950297/1948103932348*z^2 + 1283083910497/11688623594088*z - 355582842312/487025983087]
+remaining dimension 8
+p, e, f, factors, expected dimension, reached, trials [2, 1, 2, 2, 3, 3, 211]
+witness x polys [-48, 17571929/1000926900981*z^4 + 14517007/142989557283*z^3 - 375838132/1000926900981*z^2 + 3886776056/333642300327*z - 35452570808/333642300327, 157/672*z^4 + 5/96*z^3 + 1259/336*z^2 - 1383/56*z - 3303/7]
+remaining dimension 6
+p, e, f, factors, expected dimension, reached, trials [3, 2, 1, 2, 1, 1, 311]
+witness x polys [300889/672*z^4 + 277217/96*z^3 + 5065727/336*z^2 + 7511869/56*z - 6500811/7]
+remaining dimension 5
+p, e, f, factors, expected dimension, reached, trials [3, 1, 1, 2, 1, 1, 13]
+witness x polys [-37]
+remaining dimension 5
+p, e, f, factors, expected dimension, reached, trials [3, 2, 1, 2, 1, 1, 116]
+witness x polys [-5/24*z^4 - 55/24*z^3 - 139/12*z^2 - 92*z + 408]
+remaining dimension 4
+p, e, f, factors, expected dimension, reached, trials [13, 1, 5, 2, 1, 1, 8]
+witness x polys [-42]
+remaining dimension 3
+p, e, f, factors, expected dimension, reached, trials [29, 1, 2, 1, 0, 0, 0]
+witness x polys []
+remaining dimension 3
+p, e, f, factors, expected dimension, reached, trials [29, 1, 3, 1, 0, 0, 0]
+witness x polys []
+remaining dimension 3
+upper using finite conditions 3
+after real smallest-root sign 3
+PASS

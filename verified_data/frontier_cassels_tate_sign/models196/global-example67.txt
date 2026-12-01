@@ -1,0 +1,2 @@
+model 1 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 32/11*z^4 - 109/44*z^3 + 1663/44*z^2 + 1013/11*z + 4225/44 c4/c6 and residual point checked
+PASS

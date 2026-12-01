@@ -1,0 +1,13 @@
+model 1 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 4232/1161*z^4 - 164/3483*z^3 + 18944/10449*z^2 - 479/387*z + 46/129 c4/c6 and residual point checked
+model 2 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 287610/12541*z^4 + 1138954/12541*z^3 + 8933352/12541*z^2 + 31757109/12541*z + 121982159/12541 c4/c6 and residual point checked
+model 3 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 8313/943*z^4 + 1469635/82984*z^3 + 1667177/82984*z^2 - 3027999/82984*z + 617285/3608 c4/c6 and residual point checked
+model 4 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 414233/26690*z^4 + 2989839/26690*z^3 - 162539/13345*z^2 + 3423233/26690*z - 195012/13345 c4/c6 and residual point checked
+model 5 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 6357879/253778*z^4 + 66315339/253778*z^3 - 182583627/126889*z^2 + 1062841781/253778*z - 541518863/126889 c4/c6 and residual point checked
+model 6 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 1448551/99017*z^4 + 7475123/99017*z^3 - 2406084/99017*z^2 - 33607885/99017*z + 37259183/99017 c4/c6 and residual point checked
+model 7 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 6438/1099*z^4 + 121459/1099*z^3 + 14532/157*z^2 + 163480/1099*z - 357664/1099 c4/c6 and residual point checked
+model 8 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 13219/1722*z^4 + 618022/2583*z^3 - 14791093/15498*z^2 + 3447331/7749*z - 39042301/15498 c4/c6 and residual point checked
+model 9 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 399917/14698*z^4 + 11139505/58792*z^3 - 84292969/117584*z^2 + 52660613/29396*z - 245160613/117584 c4/c6 and residual point checked
+model 10 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 674487/16021*z^4 + 13215600/16021*z^3 - 93215216/16021*z^2 + 192908160/16021*z - 129924672/16021 c4/c6 and residual point checked
+model 11 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 4715/873*z^4 + 1004417/1164*z^3 + 1026955/388*z^2 - 3212523/388*z - 9617859/388 c4/c6 and residual point checked
+model 12 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 1241/100*z^4 + 148337/1600*z^3 - 1974693/3200*z^2 + 16521503/6400*z - 5150083/1280 c4/c6 and residual point checked
+PASS

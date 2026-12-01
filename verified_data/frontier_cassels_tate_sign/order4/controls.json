@@ -1,0 +1,38 @@
+{
+  "columns": [
+    "prime",
+    "embeddings",
+    "distinct",
+    "independent chord products",
+    "nonfifths counted over 240 embeddings",
+    "first [h,a,cstar,cstar^((p-1)/5)]"
+  ],
+  "rows": [
+    [
+      240631,
+      240,
+      60,
+      80,
+      196,
+      [
+        67889,
+        93992,
+        182694,
+        5317
+      ]
+    ],
+    [
+      331031,
+      240,
+      60,
+      80,
+      188,
+      [
+        134502,
+        147000,
+        81968,
+        151622
+      ]
+    ]
+  ]
+}

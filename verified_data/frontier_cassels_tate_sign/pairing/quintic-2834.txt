@@ -1,0 +1,4 @@
+PARI [2, 19, 1]
+[p, chart point, Jacobian columns, minor, chart point mod p^4, five residuals] [5, [0, 4, 3, 0], [2, 3, 4], 3, [0, 404, 308, 605], [0, 0, 0, 0, 0]]
+[p, chart point, Jacobian columns, minor, chart point mod p^4, five residuals] [109, [0, 25, 26, 53], [2, 3, 4], 58, [0, 40724823, 22435278, 24137122], [0, 0, 0, 0, 0]]
+PASS

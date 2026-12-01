@@ -1,0 +1,13 @@
+model 1 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 113/30*z^4 - 33/4*z^3 + 947/20*z^2 + 163/6*z - 11519/60 c4/c6 and residual point checked
+model 2 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 4*z^4 - 4*z^3 - 57/2*z^2 + 1191/4*z - 88 c4/c6 and residual point checked
+model 3 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 13/2*z^4 + 117/4*z^3 - 999/8*z^2 + 831/2*z - 6359/8 c4/c6 and residual point checked
+model 4 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 227/19*z^4 + 350/19*z^3 - 3489/19*z^2 + 311/19*z - 23539/19 c4/c6 and residual point checked
+model 5 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 410/239*z^4 + 1445/239*z^3 - 16482/239*z^2 + 40376/239*z - 29861/239 c4/c6 and residual point checked
+model 6 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 78/11*z^4 - 244/11*z^3 + 246/11*z^2 + 152/11*z + 32/11 c4/c6 and residual point checked
+model 7 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 6/5*z^4 - 133/5*z^3 + 549/10*z^2 + 926/5*z - 10849/20 c4/c6 and residual point checked
+model 8 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 167/23*z^4 + 279/23*z^3 - 540/23*z^2 + 4638/23*z - 8461/23 c4/c6 and residual point checked
+model 9 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 - 62/3*z^4 + 216*z^3 - 35497/27*z^2 + 28658/9*z + 6857/3 c4/c6 and residual point checked
+model 10 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 16*z^4 + 50*z^3 + 466*z^2 + 571*z + 7705/2 c4/c6 and residual point checked
+model 11 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 3/2*z^4 + 407/4*z^3 - 1552*z^2 + 7929/2*z + 17959/8 c4/c6 and residual point checked
+model 12 hyperplane [0, 0, 0, 0, 1] monic field polynomial z^5 + 1255/103*z^4 + 4425/103*z^3 + 3398/103*z^2 - 6237/103*z + 4753/103 c4/c6 and residual point checked
+PASS

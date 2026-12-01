@@ -1,0 +1,134 @@
+{
+  "direct": {
+    "support": [
+      71,
+      311
+    ],
+    "roots": [
+      7,
+      17
+    ],
+    "modulus": 5,
+    "mixed_integer": 1955,
+    "digit": 0,
+    "localization_rows": [
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "local_weights": [
+      3,
+      3
+    ],
+    "determinant": 4,
+    "transport": 1,
+    "D": 4,
+    "kappa": 0,
+    "source": "fresh GP full unit sum",
+    "units": 21700,
+    "c_infinity": 1
+  },
+  "rows": [
+    {
+      "support": [
+        71,
+        311
+      ],
+      "roots": [
+        7,
+        17
+      ],
+      "modulus": 5,
+      "mixed_integer": 1955,
+      "digit": 0,
+      "localization_rows": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "local_weights": [
+        3,
+        3
+      ],
+      "determinant": 4,
+      "transport": 1,
+      "D": 4,
+      "kappa": 0,
+      "source": "frontier_calibration_and_iwasawa/bridge/tam-control.json"
+    },
+    {
+      "support": [
+        3701,
+        5501
+      ],
+      "roots": [
+        2,
+        2
+      ],
+      "modulus": 25,
+      "mixed_integer": 162205,
+      "digit": 5,
+      "localization_rows": [
+        [
+          21,
+          23
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "local_weights": [
+        14,
+        24
+      ],
+      "determinant": 24,
+      "transport": 1,
+      "D": 11,
+      "kappa": 5,
+      "source": "frontier_calibration_and_iwasawa/bridge/tam-first.json"
+    },
+    {
+      "support": [
+        7151,
+        7451
+      ],
+      "roots": [
+        7,
+        2
+      ],
+      "modulus": 25,
+      "mixed_integer": 374920,
+      "digit": 20,
+      "localization_rows": [
+        [
+          13,
+          3
+        ],
+        [
+          8,
+          21
+        ]
+      ],
+      "local_weights": [
+        21,
+        24
+      ],
+      "determinant": 24,
+      "transport": 1,
+      "D": 4,
+      "kappa": 5,
+      "source": "frontier_calibration_and_iwasawa/bridge/tam-holdout.json"
+    }
+  ]
+}

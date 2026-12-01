@@ -1,0 +1,104 @@
+[
+  {
+    "support": [
+      71,
+      211
+    ],
+    "roots": [
+      7,
+      2
+    ],
+    "modulus": 5,
+    "mixed_integer": -2048,
+    "digit": 2,
+    "localization_rows": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "local_weights": [
+      3,
+      4
+    ],
+    "determinant": 3,
+    "transport": 2,
+    "D": 2,
+    "kappa": 1,
+    "source": "fresh GP full unit sum",
+    "units": 14700,
+    "c_infinity": 1
+  },
+  {
+    "support": [
+      71,
+      631
+    ],
+    "roots": [
+      7,
+      3
+    ],
+    "modulus": 5,
+    "mixed_integer": -20559,
+    "digit": 1,
+    "localization_rows": [
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "local_weights": [
+      3,
+      2
+    ],
+    "determinant": 3,
+    "transport": 2,
+    "D": 1,
+    "kappa": 1,
+    "source": "fresh GP full unit sum",
+    "units": 44100,
+    "c_infinity": 1
+  },
+  {
+    "support": [
+      71,
+      211
+    ],
+    "roots": [
+      62,
+      2
+    ],
+    "modulus": 5,
+    "mixed_integer": -8159,
+    "digit": 1,
+    "localization_rows": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "local_weights": [
+      4,
+      4
+    ],
+    "determinant": 3,
+    "transport": 2,
+    "D": 1,
+    "kappa": 1,
+    "source": "fresh GP full unit sum",
+    "units": 14700,
+    "c_infinity": 1
+  }
+]

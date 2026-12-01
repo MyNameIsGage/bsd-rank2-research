@@ -1,0 +1,36 @@
+read("../models196/geometry.gp");
+residueSieve(row,h,N)={
+  my(Q=forms(row),K=nfinit(Polrev(h,'z)),bas=K.zk,out=List());
+  forprime(p=3,127,
+    if(N%p==0||poldisc(Polrev(h))%p==0||sum(j=1,5,denominator(content(bas[j]))%p==0),next);
+    my(rs=polrootsmod(Polrev(h),p));if(!#rs,next);
+    my(allowed=List());
+    for(i=0,p-1,my(t=Mod(i,p),s,g=1);
+      iferr(s=section(Q,[-t,1,0,0,0]),e,listput(allowed,i);next);
+      for(j=1,4,if(!#polrootsmod(charpoly(s[3][j]),p),g=0;break));
+      if(g,listput(allowed,i))
+    );
+    if(#allowed<p,listput(out,[p,apply(r->vector(5,j,lift(subst(bas[j],'z,r))),Vec(rs)),Vec(allowed)]))
+  );Vec(out)
+};
+pointsInSection(Q,K,h)={
+  my(S=section(Q,h),c=S[3],R=vector(4,i,nfroots(K,charpoly(c[i]))),out=List());
+  for(i=1,4,if(!#R[i],return([])));
+  forvec(v=vector(4,j,[1,#R[j]]),
+    my(A=S[1]*vector(4,j,R[j][v[j]])~);if(isOn(Q,A)&&h*A==0,listput(out,A))
+  );Vec(out)
+};
+checkParams(row,h,params,known,den)={
+  my(Q=forms(row),K=nfinit(Polrev(h,'z)),z=Mod('z,K.pol),ret=List(),point=if(#known,apply(v->subst(Polrev(v,'z),'z,z)/den,known)~));
+  if(#known,
+    my(t=point[2]/point[1],found=pointsInSection(Q,K,[-t,1,0,0,0]),check=0);
+    foreach(found,P,if(P*point[1]==point*P[1],check++));if(!check,error("known positive control missed"));
+    return([1,#found])
+  );
+  for(i=1,#params,
+    my(c=params[i],t=nfbasistoalg(K,Vec(c[1..5])~)/c[6],hit=pointsInSection(Q,K,[-t,1,0,0,0]));
+    foreach(hit,P,listput(ret,[c,vector(5,j,Vec(nfalgtobasis(K,P[j])))]))
+  );
+  my(inf=pointsInSection(Q,K,[1,0,0,0,0]));foreach(inf,P,listput(ret,[[],vector(5,j,Vec(nfalgtobasis(K,P[j])))]));
+  [#params,Vec(ret)]
+};

@@ -1,0 +1,8 @@
+PARI/GP wall time 0.166s (limit 75s)
+PARI [2, 19, 1] model [1, 0, 1, 0, 2] basis [[-1, 1], [0, 1]]
+N, discriminant, real components, Tamagawa, torsion, a5, rank interval [1058, -2116, 1, 2, 1, -3, [2, 2]]
+multiplicative prime 2: v2(c4), v2(Delta); irreducible Frobenius prime, trace, discriminant mod 5 [0, 2, 3, -2, 2]
+locals [prime, root, weight, ordered row] [[131, 2, 4, [4, 1]], [151, 6, 4, [0, 1]]] det(U), D [4, 1]
+full-period integer, residual digit, kappa, Tamagawa/torsion^2 [307, 2, 2, 2]
+full-period disk masses, c2, Rgamma, Euler, c2/(Euler*Rgamma) mod 5 [[4, 1, 0, 1, 4], 2, 4, 4, 2]
+PASS

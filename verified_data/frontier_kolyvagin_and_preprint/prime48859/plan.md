@@ -1,0 +1,3 @@
+# Preregistered independent coefficient check
+
+On 389a1 at 48859, test the published digit 48157 using the parent-ordered 390-entry Manin evaluator and direct Fermat digits, independent of the previous multiplicative-generator walk. First compare the native kernel against direct PARI on all disks at 139 in the full real Néron period convention. At 48859 require every parent norm, thirty fresh direct cusp controls, the exact unit count, and the two lower vanishing digits. Cap each GP job and each native chunk at 65 seconds, with four concurrent workers and at most 512 parents per chunk. Reuse the existing audited kernel without modifications.

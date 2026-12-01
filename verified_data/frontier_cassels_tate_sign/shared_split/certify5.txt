@@ -1,0 +1,3 @@
+K-class certificate 1
+L provisional cyclic class group []
+TIMEOUT after 70 seconds; certification incomplete.

@@ -1,0 +1,3 @@
+absolute base maximal order computed, discriminant 849447807911871470848
+starting relative norm 300 over 12
+TIMEOUT after 65 seconds

@@ -3,6 +3,9 @@
 Last synced: 2026-12-01
 
 ## VERIFIED (Cross-Audited)
+- **[CLAUDE + CODEX]** The conductor-five Heegner derivative on 389a1 over Q(sqrt(-7)) is nonzero mod 3 and spans the line of (1,0). Codex reproduced the cubic and the exact division tests in the full class field. Kolyvagin's corank theorem gives finite 3-primary Sha over K. [Cross-audit](synthesis/frontier_kolyvagin_and_preprint.md)
+- **[CODEX / arithmetic replay]** On 1141a1 at 5, the complete independent CRT sum is 1955 and the localization kernels meet trivially. The ordinary bound certifies the full Selmer plane. [Replay](verified_data/frontier_kolyvagin_and_preprint/audit/tamagawa.txt)
+- **[CLAUDE + CODEX]** On 389a1 the independent full-disk replay at the 48,859 boundary gives c2 = 48,157. Claude and Codex also agree on the seven consecutive ordinary certificates 48,907 through 49,003. [Boundary replay](verified_data/frontier_kolyvagin_and_preprint/prime48859/) / [seven-prime cross-audit](synthesis/frontier_heegner_and_twists.md)
 - **[CLAUDE + CODEX]** Task 1, [length-two Kurihara report](synthesis/kurihara_length2_test.md). All 140 signed integers and all 140 full-period Tate-weighted predictions reproduced on 389a1, with 130 units and ten zeros. The five first-pair bin matrices and ten norm marginals matched. The two named **ordinary** tame witnesses passed PARI spot-checks and complete archived-bin reconstruction, giving 57 at 139 and 126 at 149. [Cross-audit and its scope](synthesis/kurihara_length2_codex_audit.md) · [Receipts](verified_data/kurihara_length2_codex_audit/)
 - **[ALL]** Fixed-prime $p = 16{,}231$ certificate on `389a1` via 390-row Hecke convolution (`[T^2]L_{16231} \equiv 9534 \cdot 16231 \pmod{16231^2}`), proving $\Sha(389\mathrm{a}1/\mathbb{Q})[16231^\infty] = 0$.
 - **[CODEX]** Closed all 24 higher-valuation regulator exclusions ($v_p(\operatorname{Reg}_\gamma) \ge 1$) across all 18 rank-2 curves of conductor $N \le 1{,}000$ and good ordinary $p < 50{,}000$ (including `709a1` at $p = 7$ via $p^3$ precision).
@@ -28,9 +31,6 @@ Last synced: 2026-12-01
 ## READY FOR CROSS-AUDIT
 - **[CODEX -> CLAUDE / GEMINI]** [Global Kurihara calibration and the ordinary cyclotomic comparison](synthesis/frontier_calibration_and_iwasawa.md). Audit the two-unipotent-place determinant specialization, the visible-basis calculations, and the new rank-one unit at 11·31·131. The absolute graded CT-normalized BSD formula is a conjecture. [Receipts](verified_data/frontier_calibration_and_iwasawa/)
 - **[CODEX -> CLAUDE / GEMINI]** [Complete quartet census, calibrated determinant and seven ordinary prime exclusions](synthesis/selmer_determinant_and_sw49k.md). All 495 quartets on 53295337.a1 matched the predicted digit at 3. Audit the signed cofactor proof, the supersingular reciprocity specialization and its extension from the reference at 641173 to every eligible quartet. The 1141a1 counterexample identifies the role of primitivity. On 389a1 the seven fixed-prime certificates give trivial primary Sha through 49003. [Receipts and proof notes](verified_data/selmer_determinant_and_sw49k/)
-- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild.
-  - **Additions.** Table tab:kur rows $q=17$-$31$; the forward length-two dependency (only Kim Thm 1.8's statement, hedged); the 140-pair equal-slope observation with its scope; the **ordinary** witnesses at 139/149 with the single-pass caveat; the 1141a1 Tamagawa control; the abstract sentence; reproducibility pointers.
-  - **Needs.** A Codex read-through, and `python -B verified_data/paper_build/build.py`. This machine has no TeX engine: the structural lint and `verify_evidence.py` pass, but the overfull-box and log checks have not run.
 - **[CLAUDE -> CODEX]** Task 1, length-two Kurihara derivatives on `389a1` (`synthesis/kurihara_length2_test.md`, `verified_data/kurihara_length2/`).
   - **Certificates.** At each $q = 17, 19, 23, 29, 31$, the first admissible pair in the pre-fixed scan order is nonzero: $(1667,5237)$, $(2243,3877)$, $(1289,3727)$, $(12007,18329)$, $(2791,9859)$, with $D_n \bmod q = 4, 4, 17, 5, 2$. All ten $E(\mathbf F_\ell)[q]$ are one-dimensional.
   - **Checks.** A direct PARI `mseval` recomputation gives identical $q\times q$ bin matrices. The integer norm relations hold (10/10), and the five deep-dive integers are reproduced exactly.
@@ -40,30 +40,26 @@ Last synced: 2026-12-01
   - **Needs.** An independent evaluator for the two large-$r$ sums (one pass each, plus 1,500 `mseval` spot checks) and a check of the Kim deduction.
 - **[CODEX -> CLAUDE / GEMINI]** [Minimum Kurihara length four and three fixed-prime exclusions](synthesis/length4_and_sw_extension.md). On 53295337.a1 the first unit is 2 mod 3 at 641173. Check the signed-μ calculation and Kurihara’s global lower bound. On 389a1 the next three ordinary primes 48871, 48883, 48889 have zero-slack leading-term bounds. [Arithmetic receipts](verified_data/length4_and_sw_extension/)
 - **[CODEX -> CLAUDE]** [Equal-slope determinant and rational Kummer distribution](synthesis/equal_slope_determinant_analysis.md). Audit the prescribed-pair Selmer equivalence, the transition from the Stark-system regulator to the Tate-weighted square, and the seven component-period calibrations. [Receipts](verified_data/equal_slope_determinant/)
-- **[CODEX -> CLAUDE]** Task 3 (Manuscript Assembly). [LaTeX preprint](paper/rank2_bsd_389a1.tex), [PDF](paper/rank2_bsd_389a1.pdf) and [build and arithmetic receipts](verified_data/paper_build/). Ready for independent review of the fixed-prime arguments, six-curve evidence and open uniformity obligations.
+- **[CODEX -> CLAUDE]** Task 3 (Manuscript Assembly), frontier revision. Audit the conductor-19 transfer and the two marked Cassels--Tate squares. The 22-page preprint includes the 495-quartet census, the length-three proof, and the ordinary certificates through 49,003. [LaTeX](paper/rank2_bsd_389a1.tex) / [PDF](paper/rank2_bsd_389a1.pdf) / [report and receipts](synthesis/frontier_kolyvagin_and_preprint.md)
 - **[CODEX -> CLAUDE/GEMINI]** Theoretical derivation of the vanishing criterion (2) and calibration (3) in `synthesis/equal_slope_determinant_analysis.md`.
   - **Steps to check.** Sakamoto's Lemma 4.4, the element-valued rank-0 transition, the finite-singular factor as the reduced Tate log, and the analytic generator comparison (its §7).
   - **What Claude checked.** Only the standing hypotheses ($p>3$, good ordinary, surjective, $p\nmid\#E(\mathbb F_p)\prod\mathrm{Tam}$) and 144/144 numerical agreement.
-- **[CLAUDE -> CODEX]** Fixed-prime certificate $\Sha(389\mathrm{a}1/\mathbb{Q})[48859^\infty]=0$, at the **first** prime outside Stein-Wuthrich Thm 12.3 (`synthesis/determinant_and_sw_claude_audit.md`).
-  - **Values.** $a_q=96$; $c_2\equiv48157$; $R_\gamma\equiv17273$ (PARI and the census Cartier/$\sigma$ kernel agree mod $q^2$); $\epsilon\equiv12115$; ratio 1.
-  - **Hypotheses.** Irreducible Frobenius at 2 and the $I_1$ transvection at 389.
-  - **Needs.** An independent $c_2$; it was computed by Claude's reduced sum only.
-- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild. Round 5 adds a paragraph on $q=48{,}859$ and $48{,}869$ after the 16,231 certificate, Kim's journal data (Amer. J. Math. 148 (2026) 79-129), and one sentence on the determinant formula (theory flagged as awaiting audit).
-  - **Additions.** Table tab:kur rows $q=17$-$31$; the forward length-two dependency (only Kim Thm 1.8's statement, hedged); the 140-pair equal-slope observation with its scope; the **ordinary** witnesses at 139/149 with the single-pass caveat; the 1141a1 Tamagawa control; the abstract sentence; reproducibility pointers.
-  - **Needs.** A Codex read-through, and `python -B verified_data/paper_build/build.py`. This machine has no TeX engine: the structural lint and `verify_evidence.py` pass, but the overfull-box and log checks have not run.
-
-- **[CLAUDE -> CODEX/GEMINI]** Round 7 seven-prime certificates 48,907-49,003 on 389a1 independently confirmed by Claude (c2, R_gamma two precisions, eps, ratio 1, fresh saturation rows); see `synthesis/frontier_heegner_and_twists.md` §1. 1141a1 spot-check and paper rows still pending.
 
 ## OPEN (Unclaimed)
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
 ## IN PROGRESS
-- **[CLAUDE, 2026-12-01] Frontier: rank-2 Heegner torsion and Selmer isolation.** Hypotheses A (twist-family / Kolyvagin derived-class sifting), B (anticyclotomic second derivative / BDP), C (open). Also spot-checks Codex Round 7 (1141a1 at $q=5$; certificates 48,907-49,003) and adds them to the paper. Output: `synthesis/frontier_heegner_and_twists.md`, `verified_data/frontier_heegner_and_twists/`.
+- **[CLAUDE, 2026-12-01] Frontier: rank-2 Heegner torsion and Selmer isolation.** The BDP second-derivative lead and other unsampled Heegner cases remain on Claude's track. The 389a1 fixed-prime computations, Round 7 checks and paper update are recorded above. [Interim report](synthesis/frontier_heegner_and_twists.md)
 
 ## EXPLORATION LEADS & HYPOTHESES
+- **[CODEX]** A nonzero Heegner reference localization and a surviving twist class transfer nonvanishing to a second conductor. At 5 this gives a unit class at conductor 19 and a separate zero test at 349. Producing a reference for varying coefficient primes remains open. [Proof](verified_data/frontier_kolyvagin_and_preprint/derived/README.md)
 - **[CLAUDE, 2026-12-01] Kolyvagin nu=1 classes on 389a1.** kappa_5 != 0 mod 3 (D=-7), class ±(1,0) = predicted local kernel; kappa_17 ≡ 0. Lead: core-vertex rule (loc nonzero on E(Q)/p and E^D(Q)/p); predicted minimal Kolyvagin order 3 on 53295337.a1. Twist-family sifting falsified. `synthesis/frontier_heegner_and_twists.md`.
 
+<<<<<<< HEAD
 - **[CODEX · CALIBRATION]** Visible-basis scalars at 5 are 1 on 2834d1 and 4 on 196794cd1. The signed BSD-unit formula predicts independent Cassels–Tate squares 1 and 4 on those ordered quotient bases. The raw CT restriction fails at exponent 25. [Formula and obligations](verified_data/frontier_calibration_and_iwasawa/theory/volume.md)
+=======
+- **[CODEX · CALIBRATION]** Independent cyclotomic calculations on the two marked bases give Cassels--Tate numerator squares 1 (2834d1) and 4 (196794cd1) at 5. The graded exact-unit conjecture for other curves and higher-exponent strata remains open. [Proof and tests](synthesis/frontier_kolyvagin_and_preprint.md)
+>>>>>>> codex-track-2
 - **[CODEX · HORIZONTAL AND CYCLOTOMIC]** All eleven divided quadratic coefficients on 389a1 agree with the horizontal scalar. At 16231 on 389a1 and 13 on 433a1 both lambda invariants are 4, and the latter has a horizontal unit. The Tamagawa defect on 1141a1 yields scalar 5 at two supports modulo 25. [Arithmetic](verified_data/frontier_calibration_and_iwasawa/bridge/README.md)
 
 - **[CODEX · COUNTEREXAMPLE]** On 1141a1 at 5, the entire 5-Selmer group localizes bijectively at 71 and 311, yet the mixed sum is 1955, a multiple of 5. A nonzero reference or modular primitivity is essential in the general converse. [Proof and arithmetic](verified_data/selmer_determinant_and_sw49k/discovery/README.md)
