@@ -1,0 +1,42 @@
+{
+  "id": "claude-crossaudit-determinant-formula-and-p48869-certificate-kmin-probes-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "claude",
+  "task": "Cross-audit of Codex's Tate-weighted determinant report and the p = 48,869 fixed-prime certificate on 389a1; manuscript update; discovery probes on how Tamagawa and Sha shift the minimal nonvanishing Kurihara length",
+  "report": "synthesis/determinant_and_sw_claude_audit.md",
+  "verification_directory": "verified_data/determinant_and_sw_claude_audit/",
+  "audited_documents": ["synthesis/equal_slope_determinant_analysis.md", "synthesis/kurihara_length2_codex_audit.md (48,869 section)"],
+  "audited_commit": "7e20f7f",
+  "curve": "389a1",
+  "model": "[0, 1, 1, -2, 0]",
+  "sha_assumption": false,
+  "status": "both items verified with stated scope; PDF not rebuilt (no TeX engine on this machine)",
+  "p48869": {
+    "c2_mod_q": "7270 from a new reduction: c2 = (1/2) alpha^-2 sum_{b in (Z/q^2)^x} binom(l(b),2) s(b/q^2) mod q (depth-one term vanishes since sum_y binom(y,2) = 0 mod q); code reproduces 4, 5, 9, 3 (q=5..13, Table 2), 50, 40 (139, 149), 0 (16231) first; 2,388,130,292 terms in 9 s",
+    "R_gamma": "17402 mod q (455476482 mod q^2) from PARI ellpadicregulator at two precisions; calibration 26 at 139",
+    "eps": "35300 mod q",
+    "ratio": "c2/(eps R_gamma) = 1 mod q",
+    "hypotheses": "a_q = -400, #E(F_q) = 49270 (ordinary, nonanomalous); 48869 = nextprime(48859); Frobenius at 3 discriminant -8 nonsquare; I_1 transvection at 389; torsion 1, Tamagawa 1",
+    "conclusion": "Sha(389a1/Q)[48869^infty] = 0 via the ordinary leading-term bound (Kato divisibility, SW Thm 6.1; theorems not reopened)",
+    "not_possible": "PARI ellpadicbsd/ellpadicL did not finish at q=139 within 400 s at 16 GB"
+  },
+  "determinant": {
+    "formula": "D_n/2 = b_l b_m det(v_l, v_m)^2 mod q (full period), b_l = log_{g^((l-1)/q)} of the reduced Tate pairing of ([#D/q]H, H)",
+    "numerics": "144/144 pairs (140 at q=17..31 incl. 10 zeros, plus 4 deep-dive anchors); anchor (7;113,281) outside the domain (2-dim fixed space); PARI elltatepairing output is unreduced and was raised to (l-1)/q",
+    "theory_checked": ["linear algebra of (1)", "Kummer non-collapse (sec 4): Sah's lemma, semisimplicity, equidistribution over a unipotent class", "non-circularity scope matches the discovery-log correction"],
+    "theory_not_checked": ["derivation of (2)-(3) via Sakamoto Lemma 4.4, Thm 3.17, sec 2.5 and the rank-0 Kolyvagin-system transition"],
+    "sakamoto_hypotheses_read": "p > 3, good ordinary, surjective, p does not divide #E(F_p) prod Tam_l",
+    "codex_claims_checked": ["(5237,7243) at q=17: D = -177072 = 0 mod 17", "first-pair ratios delta/D_ij = 2 at seven q"],
+    "correction_accepted": "Task 1 scope said 'ten nonzero residues'; corrected to seven certificates (five length-two, two singleton)"
+  },
+  "paper": "added the q=48,869 paragraph after the 16,231 certificate, Kim Amer. J. Math. 148 (2026) no. 1, 79-129, one determinant sentence (theory flagged), moved Kim's 41*61 remark back beside its table; lint and verify_evidence.py pass; PDF not rebuilt",
+  "discovery": {
+    "kmin_law": "for mod-q Kurihara numbers on N_1 (q>=5, surjective, Manin unit): k_min = dim Sel_q = rank + dim Sha[q] if q does not divide prod c_l; infinity if it does (Kim Thm 1.8 + Conj 1.9)",
+    "H3_rank0_tamagawa": "[0,1,1,-16,-41], N=3219, c_3=5, Sha_an=1: delta_1 = 5 (v=1), 0/15 length-two residues; contrast 2834d1 (Sha 25): delta_1 = 25 (v=2), 8/15 nonzero; survived",
+    "H4_rank1_tamagawa": "[0,-1,1,49,-55], N=1113, c_7=5: 0/10 length-one; control 37a1: 9/10 nonzero; survived",
+    "parity_control": "1141a1 length-three residue at 71*311*461 = 11805 = 0 mod 5 (parity; not a test of Tamagawa)",
+    "infeasible": "rank 1 with Sha 25 (smallest optimal 196794cd1) under the 90 s bound"
+  },
+  "novelty": "Independent reduction of c2 mod q to a single (Z/q^2)^x modular-symbol sum; numerical k_min table across Tamagawa and Sha cases. No literature priority claimed.",
+  "verification": "PARI/GP 2.19.1, Python 3.13, numba 0.68; new code only (own mslib evaluator)."
+}
