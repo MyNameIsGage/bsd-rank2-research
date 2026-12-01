@@ -1,0 +1,1 @@
+For the seven identified one-dimensional local quotients, compute the reduced Tate pairing of [#E(F_l)/3]H and H for a generator H of the quotient. Repeat with its negative. A nonzero value should be independent of this choice. Compare the products with the analytic derivatives using the same primitive root on both sides. Run GP under a 75-second timeout.

@@ -1,0 +1,156 @@
+{
+  "gp_deadline_seconds": 60,
+  "scan_limit": 100,
+  "group_invariants_and_dimension": [
+    [
+      7,
+      [
+        4
+      ],
+      0
+    ],
+    [
+      13,
+      [
+        15
+      ],
+      1
+    ],
+    [
+      19,
+      [
+        6,
+        2
+      ],
+      1
+    ],
+    [
+      31,
+      [
+        39
+      ],
+      1
+    ],
+    [
+      37,
+      [
+        30
+      ],
+      1
+    ],
+    [
+      43,
+      [
+        24,
+        2
+      ],
+      1
+    ],
+    [
+      61,
+      [
+        59
+      ],
+      0
+    ],
+    [
+      67,
+      [
+        83
+      ],
+      0
+    ],
+    [
+      73,
+      [
+        83
+      ],
+      0
+    ],
+    [
+      79,
+      [
+        97
+      ],
+      0
+    ],
+    [
+      97,
+      [
+        86
+      ],
+      0
+    ]
+  ],
+  "all_eligible_primes_through_100": [
+    13,
+    19,
+    31,
+    37,
+    43
+  ],
+  "fourth_prime_above_scan_floor": 773357,
+  "five_prime_floor": 12182287,
+  "quartets_up_to_target": [
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        37
+      ],
+      "n": 283309,
+      "sign_pairs": 116640,
+      "mixed_integer": -9048,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        43
+      ],
+      "n": 329251,
+      "sign_pairs": 136080,
+      "mixed_integer": 1707,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        43
+      ],
+      "n": 392977,
+      "sign_pairs": 163296,
+      "mixed_integer": -3603,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        43
+      ],
+      "n": 641173,
+      "sign_pairs": 272160,
+      "mixed_integer": 5507,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    }
+  ]
+}

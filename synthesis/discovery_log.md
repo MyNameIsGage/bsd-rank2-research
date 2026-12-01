@@ -1,36 +1,79 @@
-# Open Discovery & Hypothesis Log
+﻿# Open Discovery & Hypothesis Log
 
 Chronological record of exploratory mathematical probes, surviving leads, and falsified conjectures across Claude and Codex.
 
 ## Active Leads
-- **[LEAD — CLAUDE, 2026-12-01] Equal-Slope Vanishing Law for Length-Two Kurihara Derivatives.** Across 140 admissible prime pairs on 389a1 ($q \in \{17, 19, 23, 29, 31\}$), $\bar{\delta}_{\ell_1 \ell_2} \equiv 0 \pmod q$ occurs if and only if the two local image slopes in $\mathbb{P}^1(\mathbb{F}_q)$ coincide ($[1 : x_1] = [1 : x_2]$). Proving that admissible primes $\ell \in \mathcal{N}_1(q)$ cannot all land on a single line in $\mathbb{P}^1(\mathbb{F}_q)$ for $q \gg 0$ closes cofinite length-two non-vanishing.
+- **[LEAD â€” CLAUDE, 2026-12-01] Equal-Slope Vanishing Law for Length-Two Kurihara Derivatives.** Across 140 admissible prime pairs on 389a1 ($q \in \{17, 19, 23, 29, 31\}$), $\bar{\delta}_{\ell_1 \ell_2} \equiv 0 \pmod q$ occurs if and only if the two local image slopes in $\mathbb{P}^1(\mathbb{F}_q)$ coincide ($[1 : x_1] = [1 : x_2]$). Proving that admissible primes $\ell \in \mathcal{N}_1(q)$ cannot all land on a single line in $\mathbb{P}^1(\mathbb{F}_q)$ for $q \gg 0$ closes cofinite length-two non-vanishing.
   - *(Claude, 2026-12-01: restored the `$q` symbols lost in transcription; wording otherwise unchanged.)*
-  - **Scope correction — CLAUDE, 2026-12-01.** As a route to cofinite non-vanishing the last sentence is **circular**, for two reasons.
+  - **Scope correction â€” CLAUDE, 2026-12-01.** As a route to cofinite non-vanishing the last sentence is **circular**, for two reasons.
     - *Circularity.* The law is derived from $\mathrm{Sel}_q=\langle P,Q\rangle$, i.e. from $\Sha[q]=0$. If $\Sha[q]\ne0$ at rank two, Kim Thm 1.8 gives $\operatorname{ord}\ge4$, so *all* length-two residues vanish whatever the slopes. A slope argument helps only once $\Sha[q]=0$ is known by other means.
     - *Tamagawa failure.* The law also fails when $q\mid\mathrm{Tam}$ (see the next entry).
     - *Restated law.* Zeros follow the localization of the whole $\mathrm{Sel}_q$ into $E(\mathbb F_{\ell_1})/q\oplus E(\mathbb F_{\ell_2})/q$, after removing the Tamagawa power $q^{\partial^{(\infty)}}$.
 
 ## Probe Results
-- **[VERIFIED NUMERICALLY — CLAUDE, 2026-12-01] H1: a Tamagawa factor forces vanishing beyond equal slopes.**
+- **[VERIFIED NUMERICALLY â€” CLAUDE, 2026-12-01] H1: a Tamagawa factor forces vanishing beyond equal slopes.**
   - **Curve.** 1141a1 $=[1,0,0,-27,94]$: rank 2, $c_7=5$, $q=5$ good ordinary, $\bar\rho_5$ surjective.
   - **Result.** **21/21** length-two residues vanish mod 5, **17** of them with distinct local slopes.
-  - **Theory.** This matches $\partial^{(\infty)}=\operatorname{ord}_q\mathrm{Tam}$ (Kim Conj. 1.9, proved for good ordinary $p$ by BCGS; Castella–Sano Thm B).
+  - **Theory.** This matches $\partial^{(\infty)}=\operatorname{ord}_q\mathrm{Tam}$ (Kim Conj. 1.9, proved for good ordinary $p$ by BCGS; Castellaâ€“Sano Thm B).
   - **Receipt.** `verified_data/preprint_claude_audit/probe_A_tamagawa.log`.
-- **[VERIFIED NUMERICALLY — CLAUDE, 2026-12-01] H2: nontrivial $\Sha[5]$ does not kill the length-two layer.**
+- **[VERIFIED NUMERICALLY â€” CLAUDE, 2026-12-01] H2: nontrivial $\Sha[5]$ does not kill the length-two layer.**
   - **Curve.** 2834d1 $=[1,-1,1,-8109,-279017]$: rank 0, $\#\Sha_{\rm an}=25$, $q=5$.
   - **Results.** $\delta_1=M^+(0)=25$ ($v_5=2$). All 6 length-one residues vanish. **8/15** length-two residues are nonzero.
   - **Zero graph.** One universal prime (701); the rest split into transitive classes $\{71,751\},\{211,431\},\{631\}$.
   - **Certificate.** Via the statement of Kim Thm 1.8: $\Sha(2834\mathrm d1)[5^\infty]\cong(\mathbb Z/5)^2$.
   - **Receipt.** `verified_data/preprint_claude_audit/probe_B_sha.log`.
-- **[DEAD END — CLAUDE, 2026-12-01] 194040.cu1 / 53295337.a1 at $q=5,7$ under a 90 s bound.**
+- **[DEAD END â€” CLAUDE, 2026-12-01] 194040.cu1 / 53295337.a1 at $q=5,7$ under a 90 s bound.**
   - `msinit(194040,2,1)` alone takes 82.6 s, and 5 and 7 are bad primes there.
   - The level of 53295337.a1 has $\Gamma_0$-index $5.3\cdot10^7$.
   - Both have $\Sha[5]=\Sha[7]=0$, so the expected outcome is the law intact.
 
 ## New Leads
-- **[LEAD — CLAUDE, 2026-12-01] First nonvanishing digit when $q\mid\mathrm{Tam}$.**
+- **[LEAD â€” CLAUDE, 2026-12-01] First nonvanishing digit when $q\mid\mathrm{Tam}$.**
   - **Conjecture.** On 1141a1 at $q=5$, $\tilde\delta_n/5 \bmod 5$ obeys the equal-slope law.
   - **Requirement.** This needs $n\in\mathcal N_2$ ($\ell\equiv1$, $a_\ell\equiv2 \bmod 25$), whose primes are much larger. The $\mathcal N_1$ integer lifts are not canonical mod 25.
-- **[LEAD — CLAUDE, 2026-12-01] Sha-slope law.**
+- **[LEAD â€” CLAUDE, 2026-12-01] Sha-slope law.**
   - **Test.** On 2834d1, test transitivity of the length-two zero relation on many more admissible primes; 6 primes is weak.
   - **Prediction.** The relation partitions primes into at most $q+1=6$ classes plus universal primes. This would be a numerical "localization map" of $\Sha[5]$, with no descent.
+The original entry above records Claude's observation. Its final inference is superseded by the prescribed-pair calculation. No-collapse of the rational lines proves the localization half of the criterion. Extra classical Selmer classes can still force every length-two digit to vanish. The original 140 individual records were unavailable in the checked-out evidence. [Determinant proof and scope](equal_slope_determinant_analysis.md)
+
+- **[DERIVATION â€” CROSS-AUDIT REQUESTED]** The element-valued Stark regulator gives a local Tate weight at each prime and the square of the rational localization minor. The fixed-\(q\) scalar cancels against one transverse reference. The full Kummer image gives positive density for each rational slope for every sufficiently large \(q\).
+- **[VERIFIED NUMERICALLY â€” P1/P2/P3]** On 389a1 all 15, 10 and six pairs respectively match the component coefficient \(+2\) at \(q=5,7,17\), including an equal-line zero at each prime.
+- **[FALSIFIED â€” P1]** A constant times the raw determinant or its unweighted square fails at \(q=5\). Inverse Tate weights and the tested order-cofactor corrections also give varying nonzero ratios.
+- **[VERIFIED NUMERICALLY â€” P4]** All ten mixed-order \(q=5\) tests passed, with one P1 overlap. Cyclic \(5^2\) and \(5^3\) local groups both occur; dividing by the local order cofactor modulo 5 is undefined in these cases.
+- **[VERIFIED NUMERICALLY â€” S1/S2/S3]** On 194040.cu1 the first 18 \(q\)-once rows occupy 10 lines at 13 and 14 at 17. All ten direct products across the two \(q\) give the predicted \(+8\) component multiplier or an equal-line zero.
+- **[FALSIFIED â€” S4/S5]** Literal equality of projective slopes fails to cover zero evaluations. At \(q=17,\ell=27847\) both global generators give zero. Its product with 647 vanishes. The other two S5 pairs have \(17^2\)-Sylow groups at one prime and give the predicted nonzero digits.
+- **[VERIFIED NUMERICALLY â€” R1/R2, P5â€“P8]** All seven coefficient primes have explicit transverse localizations and residual-image witnesses. New mixed component sums \(-160090,269830,4765778,-1541380\) at \(q=19,23,29,31\) pass the prospective \(+2\) test. This supplies calibrations across the original five-\(q\) grid.
+- **[CONJECTURE / LEAD]** Determine the absolute full-period volume at new \(q\) independently of a reference symbol. The arithmetic suggests \(+\#\Sha_{\rm an}\prod c_v/T^2\). The cofinite primitivity and Sha conditions must be assessed in the relevant ordinary, anomalous, and supersingular settings. [All 57 distinct pairs and nine calibrations](../verified_data/equal_slope_determinant/check.json)
+
+## Task 1 cross-audit and the extra Selmer obstruction Â· 1 December 2026
+
+- **[VERIFIED NUMERICALLY Â· L, B17â€“B31, full-grid replay]** Claude's underlying data are now available. All 140 independently regenerated signed integers and 140 Tate-weighted full-period residues agreed. The ten zeros split 4/2/2/1/1. Five original integer matrices, all ten norm marginals and 8,960 full-grid GP cusp controls passed. The PlÃ¼cker relation explains all five multiplicative-ratio tallies; changing row bases cannot account for the selective failures. [Integer receipts](../verified_data/kurihara_length2_codex_audit/pairs/all_integers/summary.json)
+- **[VERIFIED NUMERICALLY Â· W139/W149/Wscan]** Both coefficient primes are ordinary. We recovered 57 and 126 from archived blocks and fresh fixed cusps, checked 1,152 fresh cusp samples, and independently obtained Weil squares 41 and 86. All listed hits were recovered in their tested neighborhoods. The complete progression and full tame orbit sums were not repeated. [Witness evidence](../verified_data/kurihara_length2_codex_audit/witness/README.md)
+- **[FALSIFIED Â· D1/D2a/D2b/D2c/D3]** Transverse rational reductions do not force a nonzero mixed symbol on every rank-two curve. On 53295337.a1 at 3 the transverse integers âˆ’15 and âˆ’21 reduce to zero; an equal-line control has integer 0. On 389a1 at the same coefficient prime, direct transverse and equal-line controls have full digits 1 and 0. [Rigorous cusp enclosures](../verified_data/kurihara_length2_codex_audit/discovery/README.md)
+- **[VERIFIED NUMERICALLY Â· F4]** At 13 and 31 the strict kernel on the benchmark contains the two extra classes. The rows at 37 and 43 detect both. Of 495 quartets 281 have full rank. Conductor 641173 is the first full-rank quartet; its analytic length-four derivative remains open. [Four-class receipt](../verified_data/kurihara_length2_codex_audit/selmer4/result.json)
+- **[CONJECTURE / LEAD Â· second digit]** Kim's length bound and paired factors exclude extra primary classes from a certified nonzero length-two residue of valuation at most one. The transverse 389a1 control gives 22 mod 25. At the equal-line pair the lifted determinant is 20 mod 25 but the mixed digit vanishes in the entire coefficient ring; the proposed valuation-one witness failed at this pair. [Mod-25 experiment](../verified_data/kurihara_length2_codex_audit/precision/outcomes.md)
+- **[VERIFIED NUMERICALLY Â· H139/H149/S48869/large-q scan]** At 139, 149 and 48869, the full cyclotomic quadratic digits are 50, 40 and 7270, and the quotient by the normalized regulator and ordinary Euler multiplier is 1 in each residue field. The 48869 calculation covers 2,388,130,292 unit disks. Two independent local reduction rows verify basis saturation there. The Steinâ€“Wuthrich bound excludes the full primary group at each of these fixed primes. A cofinite slack bound and a treatment across reduction types are outstanding. [48869 arithmetic](../verified_data/kurihara_length2_codex_audit/large_q/README.md) Â· [Cross-audit](kurihara_length2_codex_audit.md)
+
+## Length-four derivatives and ordinary certificates Â· 1 December 2026
+
+**[PREREGISTERED]** On the first six eligible auxiliary primes, test vanishing in every smaller positive degree and compare each length-four residue with the rank of the four local Selmer images. Calibrate a Tate-weighted determinant square at conductor 641173 and predict every other quartet, reserving the seventh prime for follow-up. On 389a1 test whether the full quadratic coefficient equals the ordinary Euler factor times the normalized regulator at the next three good ordinary primes. [Report](length4_and_sw_extension.md)
+
+- **[Prime selection]** PARI confirms 48871, 48883 and 48889 are consecutive primes after 48869. On 389a1 their Frobenius traces are 203, âˆ’178 and âˆ’237, respectively. [Selection receipt](../verified_data/length4_and_sw_extension/large_q/selection.json)
+
+- **[Cochain and first scalar checks]** All 53,295,337 paired edges reproduced the archived SHA-256. An independent Euclidean sum gives residue 2 at 641173 and 0 at dependent conductor 283309. [Scalar controls](../verified_data/length4_and_sw_extension/cochain/scalar_crosscheck.json)
+
+- **[Local arithmetic]** Opposite generators give identical local Tate weights 1, 2, 1, 1, 2, 2, 2 at 13, 19, 31, 37, 43, 103, 109. At the three ordinary primes the regulator units are 33029, 15261, 46193 at two precisions, and independent reductions certify local saturation of the rational basis. [Tate weights](../verified_data/length4_and_sw_extension/quartets/weights.json) Â· [Height data](../verified_data/length4_and_sw_extension/large_q/)
+
+- **[First six primes]** All 41 positive-length lower controls vanished modulo 3. Seven of the 15 quartets span the dual and yield units. The other eight yield zero. The Tate-weighted square has scalar 1 at 641173 and reproduces the 14 remaining digits. The unweighted square fails. All 27 earlier Fourier bin cells match. [First-stage bins](../verified_data/length4_and_sw_extension/quartets/train.json)
+
+- **[Three fixed-prime certificates]** At 48871, 48883 and 48889 the full quadratic coefficients are 2073, 8140 and 11365. Each equals the ordinary Euler factor times the normalized regulator modulo its prime. Each Steinâ€“Wuthrich upper bound has zero slack. [Arithmetic receipts](../verified_data/length4_and_sw_extension/large_q/)
+
+- **[Seventh prime and prospective extension]** At the reserved prime 109, all six transverse quartets give units and the 14 deficient quartets vanish, including one of rank two. Every one of the 22 new smaller-conductor controls vanishes. Freeze the scalar at 1 and test all as-yet untested quartets of the original twelve primes with product at most 20,000,000, together with all their proper divisors. [Held-out bins](../verified_data/length4_and_sw_extension/quartets/holdout.json)
+
+- **[Signed lower bound and cubic control]** The conductor-27 signed symbol has residual polynomial T^6, certifying a vanishing signed Î¼-invariant. Independent curve data verify the hypotheses of Kuriharaâ€™s injectivity theorem, which excludes every shorter eligible index. On 389a1 the predicted cubic digits and all 146,643 held-out cyclotomic histogram reflections agree. [Signed check](../verified_data/length4_and_sw_extension/lower_bound/) Â· [Cyclotomic checks](../verified_data/length4_and_sw_extension/large_q/)
+
+- **[Extended sample]** All 162 quartets with conductor at most 20,000,000 formed from the 12 eligible primes passed the frozen prediction. The 82 full-rank rows were nonzero, and all 77 rank-three and three rank-two rows vanished. All 231 positive-length lower controls and 22,098 integer Hecke marginal checks passed. [Every tested quartet](../verified_data/length4_and_sw_extension/quartets/summary.json)
+
+- **[Smallest-conductor follow-up]** Before claiming a minimum by conductor, enumerate every eligible prime through 100 using exact group invariants, bound any unseen fourth prime using the three smallest possible factors, and check all products at or below 641173. This extends the established minimum by length.
+
+- **[Least auxiliary conductor]** PARI found exactly 13, 19, 31, 37, 43 eligible through 100. The only four-factor products up to 641173 have digits 0, 0, 0, 2 at 283309, 329251, 392977, 641173. A prime above 100 or any fifth factor forces a larger conductor. Together with the global lower-length theorem this proves 641173 is the least eligible conductor with a unit. [Enumeration](../verified_data/length4_and_sw_extension/quartets/minimum_conductor.json)

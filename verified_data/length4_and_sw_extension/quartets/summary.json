@@ -1,0 +1,2543 @@
+{
+  "stages": {
+    "train": {
+      "conductors": 56,
+      "lower_by_length": [
+        6,
+        15,
+        20
+      ],
+      "sign_pairs": 10968708,
+      "quartets": 15,
+      "ranks": {
+        "2": 0,
+        "3": 8,
+        "4": 7
+      },
+      "quartic_units": 7,
+      "quartic_digits": {
+        "0": 8,
+        "1": 4,
+        "2": 3
+      }
+    },
+    "holdout": {
+      "conductors": 42,
+      "lower_by_length": [
+        1,
+        6,
+        15
+      ],
+      "sign_pairs": 51369606,
+      "quartets": 20,
+      "ranks": {
+        "2": 1,
+        "3": 13,
+        "4": 6
+      },
+      "quartic_units": 6,
+      "quartic_digits": {
+        "0": 14,
+        "1": 3,
+        "2": 3
+      }
+    },
+    "extension": {
+      "conductors": 295,
+      "lower_by_length": [
+        5,
+        42,
+        121
+      ],
+      "sign_pairs": 572646663,
+      "quartets": 127,
+      "ranks": {
+        "2": 2,
+        "3": 56,
+        "4": 69
+      },
+      "quartic_units": 69,
+      "quartic_digits": {
+        "0": 58,
+        "1": 38,
+        "2": 31
+      }
+    }
+  },
+  "total": {
+    "conductors": 393,
+    "lower_by_length": [
+      12,
+      63,
+      156
+    ],
+    "sign_pairs": 634984977,
+    "quartets": 162,
+    "ranks": {
+      "2": 3,
+      "3": 77,
+      "4": 82
+    },
+    "quartic_units": 82,
+    "quartic_digits": {
+      "0": 80,
+      "1": 45,
+      "2": 37
+    }
+  },
+  "reference": {
+    "primes": [
+      13,
+      31,
+      37,
+      43
+    ],
+    "n": 641173,
+    "sign_pairs": 272160,
+    "mixed_integer": 5507,
+    "digit": 2,
+    "rank": 4,
+    "determinant_mod3": 2,
+    "tate_product": 2
+  },
+  "hecke_marginal_cells": 22098,
+  "fourier_control_cells": 27,
+  "independent_scalar_controls": 2,
+  "original_twelve_quartet_ranks": {
+    "2": 5,
+    "3": 209,
+    "4": 281
+  },
+  "quartets": [
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        37
+      ],
+      "n": 283309,
+      "sign_pairs": 116640,
+      "mixed_integer": -9048,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        43
+      ],
+      "n": 329251,
+      "sign_pairs": 136080,
+      "mixed_integer": 1707,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        43
+      ],
+      "n": 392977,
+      "sign_pairs": 163296,
+      "mixed_integer": -3603,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        43
+      ],
+      "n": 641173,
+      "sign_pairs": 272160,
+      "mixed_integer": 5507,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        103
+      ],
+      "n": 788671,
+      "sign_pairs": 330480,
+      "mixed_integer": 1728,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        109
+      ],
+      "n": 834613,
+      "sign_pairs": 349920,
+      "mixed_integer": 1872,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        43
+      ],
+      "n": 937099,
+      "sign_pairs": 408240,
+      "mixed_integer": -1100,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        103
+      ],
+      "n": 941317,
+      "sign_pairs": 396576,
+      "mixed_integer": -2328,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        109
+      ],
+      "n": 996151,
+      "sign_pairs": 419904,
+      "mixed_integer": -13485,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        103
+      ],
+      "n": 1093963,
+      "sign_pairs": 462672,
+      "mixed_integer": 3936,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        109
+      ],
+      "n": 1157689,
+      "sign_pairs": 489888,
+      "mixed_integer": -4632,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        157
+      ],
+      "n": 1202149,
+      "sign_pairs": 505440,
+      "mixed_integer": -1785,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        163
+      ],
+      "n": 1248091,
+      "sign_pairs": 524880,
+      "mixed_integer": 1539,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        157
+      ],
+      "n": 1434823,
+      "sign_pairs": 606528,
+      "mixed_integer": 3300,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        163
+      ],
+      "n": 1489657,
+      "sign_pairs": 629856,
+      "mixed_integer": -5679,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        103
+      ],
+      "n": 1535833,
+      "sign_pairs": 660960,
+      "mixed_integer": 3716,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        109
+      ],
+      "n": 1625299,
+      "sign_pairs": 699840,
+      "mixed_integer": 25853,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        157
+      ],
+      "n": 1667497,
+      "sign_pairs": 707616,
+      "mixed_integer": -8154,
+      "digit": 0,
+      "rank": 2,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        163
+      ],
+      "n": 1731223,
+      "sign_pairs": 734832,
+      "mixed_integer": 981,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        103
+      ],
+      "n": 1784887,
+      "sign_pairs": 771120,
+      "mixed_integer": -414,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        109
+      ],
+      "n": 1888861,
+      "sign_pairs": 816480,
+      "mixed_integer": 4338,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        271
+      ],
+      "n": 2075047,
+      "sign_pairs": 874800,
+      "mixed_integer": 7365,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        103
+      ],
+      "n": 2130349,
+      "sign_pairs": 925344,
+      "mixed_integer": 8809,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        103
+      ],
+      "n": 2244679,
+      "sign_pairs": 991440,
+      "mixed_integer": -1724,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        109
+      ],
+      "n": 2254447,
+      "sign_pairs": 979776,
+      "mixed_integer": 8848,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        157
+      ],
+      "n": 2341027,
+      "sign_pairs": 1010880,
+      "mixed_integer": -8911,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        307
+      ],
+      "n": 2350699,
+      "sign_pairs": 991440,
+      "mixed_integer": 2511,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        109
+      ],
+      "n": 2375437,
+      "sign_pairs": 1049760,
+      "mixed_integer": 6967,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        31,
+        313
+      ],
+      "n": 2396641,
+      "sign_pairs": 1010880,
+      "mixed_integer": -8670,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        163
+      ],
+      "n": 2430493,
+      "sign_pairs": 1049760,
+      "mixed_integer": 8129,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        271
+      ],
+      "n": 2476669,
+      "sign_pairs": 1049760,
+      "mixed_integer": 4296,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        103
+      ],
+      "n": 2608681,
+      "sign_pairs": 1156680,
+      "mixed_integer": 2520,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        157
+      ],
+      "n": 2720653,
+      "sign_pairs": 1179360,
+      "mixed_integer": 2868,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        109
+      ],
+      "n": 2760643,
+      "sign_pairs": 1224720,
+      "mixed_integer": -2277,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        103,
+        109
+      ],
+      "n": 2773069,
+      "sign_pairs": 1189728,
+      "mixed_integer": 783,
+      "digit": 0,
+      "rank": 2,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        307
+      ],
+      "n": 2805673,
+      "sign_pairs": 1189728,
+      "mixed_integer": -10707,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        163
+      ],
+      "n": 2824627,
+      "sign_pairs": 1224720,
+      "mixed_integer": -749,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        37,
+        313
+      ],
+      "n": 2860507,
+      "sign_pairs": 1213056,
+      "mixed_integer": 12600,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        271
+      ],
+      "n": 2878291,
+      "sign_pairs": 1224720,
+      "mixed_integer": 4962,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        103
+      ],
+      "n": 3113587,
+      "sign_pairs": 1388016,
+      "mixed_integer": -2374,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        157
+      ],
+      "n": 3247231,
+      "sign_pairs": 1415232,
+      "mixed_integer": -8808,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        307
+      ],
+      "n": 3260647,
+      "sign_pairs": 1388016,
+      "mixed_integer": 1281,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        109
+      ],
+      "n": 3294961,
+      "sign_pairs": 1469664,
+      "mixed_integer": 3101,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        43,
+        313
+      ],
+      "n": 3324373,
+      "sign_pairs": 1415232,
+      "mixed_integer": 963,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        163
+      ],
+      "n": 3371329,
+      "sign_pairs": 1469664,
+      "mixed_integer": 921,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        157
+      ],
+      "n": 3421501,
+      "sign_pairs": 1516320,
+      "mixed_integer": 1822,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        163
+      ],
+      "n": 3552259,
+      "sign_pairs": 1574640,
+      "mixed_integer": 1246,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        157
+      ],
+      "n": 3976339,
+      "sign_pairs": 1769040,
+      "mixed_integer": -9846,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        103,
+        157
+      ],
+      "n": 3994237,
+      "sign_pairs": 1718496,
+      "mixed_integer": 9756,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        271
+      ],
+      "n": 4040881,
+      "sign_pairs": 1749600,
+      "mixed_integer": -13484,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        163
+      ],
+      "n": 4128301,
+      "sign_pairs": 1837080,
+      "mixed_integer": -889,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        103,
+        163
+      ],
+      "n": 4146883,
+      "sign_pairs": 1784592,
+      "mixed_integer": 6360,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        109,
+        157
+      ],
+      "n": 4226911,
+      "sign_pairs": 1819584,
+      "mixed_integer": 2574,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        109,
+        163
+      ],
+      "n": 4388449,
+      "sign_pairs": 1889568,
+      "mixed_integer": -3198,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        103,
+        109
+      ],
+      "n": 4524481,
+      "sign_pairs": 1982880,
+      "mixed_integer": -6144,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        307
+      ],
+      "n": 4577677,
+      "sign_pairs": 1982880,
+      "mixed_integer": 10802,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        37,
+        313
+      ],
+      "n": 4667143,
+      "sign_pairs": 2021760,
+      "mixed_integer": -28501,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        271
+      ],
+      "n": 4696159,
+      "sign_pairs": 2041200,
+      "mixed_integer": -1918,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        157
+      ],
+      "n": 4745953,
+      "sign_pairs": 2122848,
+      "mixed_integer": 13191,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        163
+      ],
+      "n": 4927327,
+      "sign_pairs": 2204496,
+      "mixed_integer": 1974,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        103
+      ],
+      "n": 5080063,
+      "sign_pairs": 2313360,
+      "mixed_integer": 4810,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        307
+      ],
+      "n": 5320003,
+      "sign_pairs": 2313360,
+      "mixed_integer": 3820,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        109
+      ],
+      "n": 5375989,
+      "sign_pairs": 2449440,
+      "mixed_integer": -10119,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        103,
+        109
+      ],
+      "n": 5400187,
+      "sign_pairs": 2379456,
+      "mixed_integer": 10809,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        43,
+        313
+      ],
+      "n": 5423977,
+      "sign_pairs": 2358720,
+      "mixed_integer": 1450,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        271
+      ],
+      "n": 5605093,
+      "sign_pairs": 2449440,
+      "mixed_integer": -10918,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        271
+      ],
+      "n": 5905903,
+      "sign_pairs": 2624400,
+      "mixed_integer": 28151,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        103,
+        109
+      ],
+      "n": 6275893,
+      "sign_pairs": 2776032,
+      "mixed_integer": -4116,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        157,
+        163
+      ],
+      "n": 6320977,
+      "sign_pairs": 2729376,
+      "mixed_integer": 3225,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        307
+      ],
+      "n": 6349681,
+      "sign_pairs": 2776032,
+      "mixed_integer": 2404,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        43,
+        313
+      ],
+      "n": 6473779,
+      "sign_pairs": 2830464,
+      "mixed_integer": -4197,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        103,
+        157
+      ],
+      "n": 6516913,
+      "sign_pairs": 2864160,
+      "mixed_integer": -12498,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        103,
+        109
+      ],
+      "n": 6612703,
+      "sign_pairs": 2974320,
+      "mixed_integer": -5163,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        307
+      ],
+      "n": 6690451,
+      "sign_pairs": 2974320,
+      "mixed_integer": 3754,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        103,
+        163
+      ],
+      "n": 6765967,
+      "sign_pairs": 2974320,
+      "mixed_integer": -13631,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        37,
+        313
+      ],
+      "n": 6821209,
+      "sign_pairs": 3032640,
+      "mixed_integer": -8741,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        271
+      ],
+      "n": 6863617,
+      "sign_pairs": 3061800,
+      "mixed_integer": 250,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        103,
+        271
+      ],
+      "n": 6894511,
+      "sign_pairs": 2974320,
+      "mixed_integer": 3963,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        109,
+        157
+      ],
+      "n": 6896539,
+      "sign_pairs": 3032640,
+      "mixed_integer": 2484,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        109,
+        163
+      ],
+      "n": 7160101,
+      "sign_pairs": 3149280,
+      "mixed_integer": 10813,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        109,
+        271
+      ],
+      "n": 7296133,
+      "sign_pairs": 3149280,
+      "mixed_integer": 24759,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        157
+      ],
+      "n": 7743397,
+      "sign_pairs": 3538080,
+      "mixed_integer": -16305,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        307
+      ],
+      "n": 7775389,
+      "sign_pairs": 3470040,
+      "mixed_integer": -71446,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        103,
+        157
+      ],
+      "n": 7778251,
+      "sign_pairs": 3436992,
+      "mixed_integer": 9154,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        103,
+        307
+      ],
+      "n": 7810387,
+      "sign_pairs": 3370896,
+      "mixed_integer": -2937,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        103,
+        109
+      ],
+      "n": 7892581,
+      "sign_pairs": 3569184,
+      "mixed_integer": 19986,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        43,
+        313
+      ],
+      "n": 7927351,
+      "sign_pairs": 3538080,
+      "mixed_integer": -12451,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        103,
+        313
+      ],
+      "n": 7963033,
+      "sign_pairs": 3436992,
+      "mixed_integer": -10890,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        163
+      ],
+      "n": 8039323,
+      "sign_pairs": 3674160,
+      "mixed_integer": -356,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        103,
+        163
+      ],
+      "n": 8075509,
+      "sign_pairs": 3569184,
+      "mixed_integer": 7822,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        271
+      ],
+      "n": 8192059,
+      "sign_pairs": 3674160,
+      "mixed_integer": -4205,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        109,
+        157
+      ],
+      "n": 8231353,
+      "sign_pairs": 3639168,
+      "mixed_integer": -9506,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        109,
+        307
+      ],
+      "n": 8265361,
+      "sign_pairs": 3569184,
+      "mixed_integer": 5220,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        109,
+        313
+      ],
+      "n": 8426899,
+      "sign_pairs": 3639168,
+      "mixed_integer": -6390,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        109,
+        163
+      ],
+      "n": 8545927,
+      "sign_pairs": 3779136,
+      "mixed_integer": 9883,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        43,
+        103,
+        157
+      ],
+      "n": 9039589,
+      "sign_pairs": 4009824,
+      "mixed_integer": -8409,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        43,
+        103,
+        109
+      ],
+      "n": 9172459,
+      "sign_pairs": 4164048,
+      "mixed_integer": 18996,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        307
+      ],
+      "n": 9280303,
+      "sign_pairs": 4164048,
+      "mixed_integer": 59648,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        103,
+        163
+      ],
+      "n": 9385051,
+      "sign_pairs": 4164048,
+      "mixed_integer": -4264,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        43,
+        313
+      ],
+      "n": 9461677,
+      "sign_pairs": 4245696,
+      "mixed_integer": 19296,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        103,
+        157
+      ],
+      "n": 9524719,
+      "sign_pairs": 4296240,
+      "mixed_integer": 4836,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        109,
+        157
+      ],
+      "n": 9566167,
+      "sign_pairs": 4245696,
+      "mixed_integer": 17949,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        103,
+        163
+      ],
+      "n": 9888721,
+      "sign_pairs": 4461480,
+      "mixed_integer": 23258,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        109,
+        163
+      ],
+      "n": 9931753,
+      "sign_pairs": 4408992,
+      "mixed_integer": 8549,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        109,
+        157
+      ],
+      "n": 10079557,
+      "sign_pairs": 4548960,
+      "mixed_integer": 18504,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        157,
+        163
+      ],
+      "n": 10313173,
+      "sign_pairs": 4548960,
+      "mixed_integer": -9764,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        109,
+        163
+      ],
+      "n": 10464763,
+      "sign_pairs": 4723920,
+      "mixed_integer": -6775,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        157,
+        271
+      ],
+      "n": 10509109,
+      "sign_pairs": 4548960,
+      "mixed_integer": 1026,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        163,
+        271
+      ],
+      "n": 10910731,
+      "sign_pairs": 4723920,
+      "mixed_integer": 1455,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        103,
+        271
+      ],
+      "n": 11248939,
+      "sign_pairs": 4957200,
+      "mixed_integer": 6776,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        103,
+        157
+      ],
+      "n": 11368213,
+      "sign_pairs": 5155488,
+      "mixed_integer": -12139,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        103,
+        163
+      ],
+      "n": 11802667,
+      "sign_pairs": 5353776,
+      "mixed_integer": -8281,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        109,
+        271
+      ],
+      "n": 11904217,
+      "sign_pairs": 5248800,
+      "mixed_integer": -1414,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        157,
+        307
+      ],
+      "n": 11905153,
+      "sign_pairs": 5155488,
+      "mixed_integer": -13236,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        109,
+        157
+      ],
+      "n": 12030439,
+      "sign_pairs": 5458752,
+      "mixed_integer": 6683,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        157,
+        313
+      ],
+      "n": 12137827,
+      "sign_pairs": 5256576,
+      "mixed_integer": -51,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        157,
+        163
+      ],
+      "n": 12309271,
+      "sign_pairs": 5458752,
+      "mixed_integer": 6450,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        19,
+        163,
+        307
+      ],
+      "n": 12360127,
+      "sign_pairs": 5353776,
+      "mixed_integer": 591,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        109,
+        163
+      ],
+      "n": 12490201,
+      "sign_pairs": 5668704,
+      "mixed_integer": 7298,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        19,
+        163,
+        313
+      ],
+      "n": 12601693,
+      "sign_pairs": 5458752,
+      "mixed_integer": -36621,
+      "digit": 0,
+      "rank": 2,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        103,
+        307
+      ],
+      "n": 12743263,
+      "sign_pairs": 5618160,
+      "mixed_integer": 8062,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        37,
+        103,
+        109
+      ],
+      "n": 12877369,
+      "sign_pairs": 5948640,
+      "mixed_integer": -2615,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        103,
+        313
+      ],
+      "n": 12992317,
+      "sign_pairs": 5728320,
+      "mixed_integer": 15961,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        43,
+        103,
+        157
+      ],
+      "n": 13211707,
+      "sign_pairs": 6014736,
+      "mixed_integer": 6306,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        271
+      ],
+      "n": 13365991,
+      "sign_pairs": 6123600,
+      "mixed_integer": -2251,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        37,
+        103,
+        271
+      ],
+      "n": 13426153,
+      "sign_pairs": 5948640,
+      "mixed_integer": -11598,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        109,
+        307
+      ],
+      "n": 13485589,
+      "sign_pairs": 5948640,
+      "mixed_integer": 3025,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        43,
+        103,
+        163
+      ],
+      "n": 13716613,
+      "sign_pairs": 6246072,
+      "mixed_integer": 6100,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        109,
+        313
+      ],
+      "n": 13749151,
+      "sign_pairs": 6065280,
+      "mixed_integer": 32563,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        43,
+        109,
+        157
+      ],
+      "n": 13981321,
+      "sign_pairs": 6368544,
+      "mixed_integer": -31716,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        109,
+        271
+      ],
+      "n": 14208259,
+      "sign_pairs": 6298560,
+      "mixed_integer": -20451,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        157,
+        163
+      ],
+      "n": 14305369,
+      "sign_pairs": 6368544,
+      "mixed_integer": 5961,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        43,
+        109,
+        163
+      ],
+      "n": 14515639,
+      "sign_pairs": 6613488,
+      "mixed_integer": -15602,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        43,
+        103,
+        109
+      ],
+      "n": 14965591,
+      "sign_pairs": 6940080,
+      "mixed_integer": -7173,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        157,
+        163
+      ],
+      "n": 15073099,
+      "sign_pairs": 6823440,
+      "mixed_integer": 2801,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        307
+      ],
+      "n": 15141547,
+      "sign_pairs": 6940080,
+      "mixed_integer": -54014,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        103,
+        307
+      ],
+      "n": 15209701,
+      "sign_pairs": 6741792,
+      "mixed_integer": -3092,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        37,
+        43,
+        313
+      ],
+      "n": 15437473,
+      "sign_pairs": 7076160,
+      "mixed_integer": -2033,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        103,
+        313
+      ],
+      "n": 15506959,
+      "sign_pairs": 6873984,
+      "mixed_integer": -24065,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        43,
+        103,
+        271
+      ],
+      "n": 15603367,
+      "sign_pairs": 6940080,
+      "mixed_integer": 17302,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        109,
+        307
+      ],
+      "n": 16095703,
+      "sign_pairs": 7138368,
+      "mixed_integer": 27487,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        37,
+        109,
+        313
+      ],
+      "n": 16410277,
+      "sign_pairs": 7278336,
+      "mixed_integer": -54764,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        103,
+        271
+      ],
+      "n": 16440757,
+      "sign_pairs": 7435800,
+      "mixed_integer": 16264,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        43,
+        109,
+        271
+      ],
+      "n": 16512301,
+      "sign_pairs": 7348320,
+      "mixed_integer": -18524,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        157,
+        271
+      ],
+      "n": 17146441,
+      "sign_pairs": 7581600,
+      "mixed_integer": -3172,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        109,
+        271
+      ],
+      "n": 17398471,
+      "sign_pairs": 7873200,
+      "mixed_integer": -37610,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        43,
+        103,
+        307
+      ],
+      "n": 17676139,
+      "sign_pairs": 7865424,
+      "mixed_integer": 6179,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        163,
+        271
+      ],
+      "n": 17801719,
+      "sign_pairs": 7873200,
+      "mixed_integer": 1467,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        37,
+        43,
+        103,
+        109
+      ],
+      "n": 17862157,
+      "sign_pairs": 8328096,
+      "mixed_integer": 15365,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        37,
+        157,
+        163
+      ],
+      "n": 17990473,
+      "sign_pairs": 8188128,
+      "mixed_integer": -411,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        103,
+        313
+      ],
+      "n": 18021601,
+      "sign_pairs": 8019648,
+      "mixed_integer": 11288,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        31,
+        37,
+        103,
+        157
+      ],
+      "n": 18548137,
+      "sign_pairs": 8592480,
+      "mixed_integer": 6823,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        103,
+        307
+      ],
+      "n": 18624769,
+      "sign_pairs": 8427240,
+      "mixed_integer": -13171,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        109,
+        307
+      ],
+      "n": 18705817,
+      "sign_pairs": 8328096,
+      "mixed_integer": 12311,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        19,
+        31,
+        103,
+        313
+      ],
+      "n": 18988771,
+      "sign_pairs": 8592480,
+      "mixed_integer": -31387,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        43,
+        109,
+        313
+      ],
+      "n": 19071403,
+      "sign_pairs": 8491392,
+      "mixed_integer": -14689,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        31,
+        37,
+        103,
+        163
+      ],
+      "n": 19256983,
+      "sign_pairs": 8922960,
+      "mixed_integer": 20007,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        13,
+        31,
+        157,
+        307
+      ],
+      "n": 19424197,
+      "sign_pairs": 8592480,
+      "mixed_integer": 15676,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        37,
+        103,
+        271
+      ],
+      "n": 19622839,
+      "sign_pairs": 8922960,
+      "mixed_integer": -3426,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        31,
+        37,
+        109,
+        157
+      ],
+      "n": 19628611,
+      "sign_pairs": 9097920,
+      "mixed_integer": -5415,
+      "digit": 0,
+      "rank": 3,
+      "determinant_mod3": 0,
+      "tate_product": 1
+    },
+    {
+      "primes": [
+        19,
+        31,
+        109,
+        307
+      ],
+      "n": 19709707,
+      "sign_pairs": 8922960,
+      "mixed_integer": 7013,
+      "digit": 2,
+      "rank": 4,
+      "determinant_mod3": 2,
+      "tate_product": 2
+    },
+    {
+      "primes": [
+        13,
+        31,
+        157,
+        313
+      ],
+      "n": 19803823,
+      "sign_pairs": 8760960,
+      "mixed_integer": 1243,
+      "digit": 1,
+      "rank": 4,
+      "determinant_mod3": 1,
+      "tate_product": 1
+    }
+  ]
+}

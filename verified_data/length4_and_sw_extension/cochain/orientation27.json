@@ -1,0 +1,52 @@
+{
+  "conductor": 27,
+  "numerators": [
+    1,
+    4,
+    16,
+    10,
+    13,
+    25,
+    19,
+    22,
+    7
+  ],
+  "direct_fourier_source": "../lower_bound/signed.json",
+  "direct_fourier_symbols": [
+    1,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "path_with_inverse_numerators": [
+    1,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "path_with_numerators": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    -2,
+    0,
+    0
+  ],
+  "distinguishing_indices": [
+    3,
+    6
+  ]
+}

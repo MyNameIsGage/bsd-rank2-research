@@ -1,0 +1,63 @@
+{
+  "membership_replay": [
+    "PARI [2, 19, 1]",
+    "Unit ideal, inverse-pair norm 1, affine-line cube root, and local Kummer exponent 1 verified.",
+    "Unit ideal, inverse-pair norm 1, affine-line cube root, and local Kummer exponent 2 verified.",
+    "Lower-certificate arithmetic verified."
+  ],
+  "primes": [
+    13,
+    31,
+    193,
+    769
+  ],
+  "octic_roots_mod_prime": [
+    0,
+    14,
+    4,
+    181
+  ],
+  "four_rows": [
+    [
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      2
+    ]
+  ],
+  "determinant": -10,
+  "local_finite_groups": [
+    [
+      15
+    ],
+    [
+      39
+    ],
+    [
+      63,
+      3
+    ],
+    [
+      252,
+      3
+    ]
+  ]
+}
