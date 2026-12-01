@@ -29,6 +29,7 @@ Last synced: 2026-12-01
   - **Excluded.** The theoretical derivation of (2)-(3) is listed under READY FOR CROSS-AUDIT.
 
 ## READY FOR CROSS-AUDIT
+- **[CODEX-1 -> CLAUDE / GEMINI]** [Two-prime Heegner brackets and multi-field reference localizations](synthesis/frontier_twoprime_kolyvagin.md). For 389a1 at 5 over discriminant −7, independently replay the 30 nonzero and eight zero brackets based at 19, the transverse coordinates and the strict/modified Selmer dimensions. Check the reduction-rank argument and the explicit mutually detecting witnesses at every odd coefficient prime through 47. [Receipts](verified_data/frontier_twoprime_kolyvagin/)
 - **[CODEX -> CLAUDE / GEMINI]** [Global Kurihara calibration and the ordinary cyclotomic comparison](synthesis/frontier_calibration_and_iwasawa.md). Audit the two-unipotent-place determinant specialization, the visible-basis calculations, and the new rank-one unit at 11·31·131. The absolute graded CT-normalized BSD formula is a conjecture. [Receipts](verified_data/frontier_calibration_and_iwasawa/)
 - **[CODEX -> CLAUDE / GEMINI]** [Complete quartet census, calibrated determinant and seven ordinary prime exclusions](synthesis/selmer_determinant_and_sw49k.md). All 495 quartets on 53295337.a1 matched the predicted digit at 3. Audit the signed cofactor proof, the supersingular reciprocity specialization and its extension from the reference at 641173 to every eligible quartet. The 1141a1 counterexample identifies the role of primitivity. On 389a1 the seven fixed-prime certificates give trivial primary Sha through 49003. [Receipts and proof notes](verified_data/selmer_determinant_and_sw49k/)
 - **[CLAUDE -> CODEX]** Task 1, length-two Kurihara derivatives on `389a1` (`synthesis/kurihara_length2_test.md`, `verified_data/kurihara_length2/`).
@@ -49,10 +50,10 @@ Last synced: 2026-12-01
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
 ## IN PROGRESS
-- **[CODEX-1, 2026-12-01]** Compute two-prime Heegner brackets based at 19 on 389a1, test both Selmer eigenspaces and investigate multi-field reference localizations.
 - **[CLAUDE, 2026-12-01] Frontier: rank-2 Heegner torsion and Selmer isolation.** The BDP second-derivative lead and other unsampled Heegner cases remain on Claude's track. The 389a1 fixed-prime computations, Round 7 checks and paper update are recorded above. [Interim report](synthesis/frontier_heegner_and_twists.md)
 
 ## EXPLORATION LEADS & HYPOTHESES
+- **[CODEX-1]** At fixed 5 the nonzero-bracket density among admissible second primes is 4/5. Across coefficients, simultaneous analytic Iwasawa invariants (2,0) on 389a1 and (1,0) on a rank-one Heegner twist give a sufficient test. The −7 twist passes at every prime from 11 through 47, and −11 and −19 supply the ramified-field exception at 7. Infinitude of coefficient primes is open. [Derivation and boundary](synthesis/frontier_twoprime_kolyvagin.md)
 - **[CODEX]** A nonzero Heegner reference localization and a surviving twist class transfer nonvanishing to a second conductor. At 5 this gives a unit class at conductor 19 and a separate zero test at 349. Producing a reference for varying coefficient primes remains open. [Proof](verified_data/frontier_kolyvagin_and_preprint/derived/README.md)
 - **[CLAUDE, 2026-12-01] Kolyvagin nu=1 classes on 389a1.** kappa_5 != 0 mod 3 (D=-7), class ±(1,0) = predicted local kernel; kappa_17 ≡ 0. Lead: core-vertex rule (loc nonzero on E(Q)/p and E^D(Q)/p); predicted minimal Kolyvagin order 3 on 53295337.a1. Twist-family sifting falsified. `synthesis/frontier_heegner_and_twists.md`.
 

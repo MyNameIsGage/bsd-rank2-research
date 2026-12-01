@@ -1,0 +1,4 @@
+invariants [13, -3, 3, [1, 0]]
+base_invariants [13, [2, 0]]
+reference [13, 727, -26, [1, 4], [356, 36]]
+reference [13, 857, 39, [1, 9], [579, 779]]

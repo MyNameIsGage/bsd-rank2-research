@@ -1,0 +1,129 @@
+{
+  "id": "codex-389a1-two-prime-kolyvagin-brackets-and-reference-localizations-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "task": "Compute conductor-19 two-prime Heegner brackets at 5 and test a multi-field reference criterion as the coefficient prime varies.",
+  "curve": "389a1",
+  "report": "synthesis/frontier_twoprime_kolyvagin.md",
+  "verification_directory": "verified_data/frontier_twoprime_kolyvagin/",
+  "status": "READY FOR CROSS-AUDIT on codex-track",
+  "sha_assumption": false,
+  "brackets": {
+    "D": -7,
+    "q": 5,
+    "anchor": 19,
+    "reference": "<(0,0)-(1,0)>",
+    "bound": 10000,
+    "pairs": 38,
+    "both_localizations": 26,
+    "only_second": [
+      349,
+      769,
+      4889,
+      5939
+    ],
+    "global_zero": [
+      509,
+      2539,
+      2789,
+      4969,
+      5519,
+      7759,
+      7789,
+      9929
+    ],
+    "ordinary_selmer_dimensions": [
+      2,
+      1
+    ],
+    "strict_and_transverse_by_plus_rank": {
+      "1": {
+        "count": 8,
+        "strict": [
+          1,
+          0
+        ],
+        "transverse": [
+          2,
+          1
+        ]
+      },
+      "2": {
+        "count": 30,
+        "strict": [
+          0,
+          0
+        ],
+        "transverse": [
+          0,
+          1
+        ]
+      }
+    },
+    "receipt": "classes.csv",
+    "normalization": "At the second prime evaluate in Howard's convention with the reference scaled to P-Q. The two-place coordinates are projective in finite-minus-dual bases."
+  },
+  "density": {
+    "family": "conditional on inert Kolyvagin auxiliary primes at q=5",
+    "both": "16/25",
+    "second_only": "4/25",
+    "zero": "1/5",
+    "singleton_nonzero": "96/125"
+  },
+  "fields": {
+    "discriminants": [
+      -7,
+      -11,
+      -19,
+      -23
+    ],
+    "excluded_split_level": [
+      -23
+    ],
+    "finite_field_triples_through_5000": 372,
+    "stein_readouts": 64,
+    "stein_matches": 64,
+    "geometrically_calibrated_singleton_rows": 320,
+    "nonzero": 205,
+    "zero": 115,
+    "field_switches": [
+      "q=5,c=349: zero at D=-7 and nonzero at D=-11",
+      "q=13,c=857: nonzero at D=-7 and zero at D=-19"
+    ]
+  },
+  "references": {
+    "odd_coefficient_primes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "provenance": "Stein geometric calibrations at 3,5. At 7 and 11 through 47, computed local rows, cyclotomic bounds, published residual primitivity, and reciprocity.",
+    "twist_minus7_kurihara": [
+      {
+        "q": 11,
+        "ell": 199,
+        "integer": 30,
+        "residue": 8
+      },
+      {
+        "q": 13,
+        "ell": 911,
+        "integer": 58,
+        "residue": 6
+      }
+    ]
+  },
+  "verification": "Bounded GP computations; independent Python finite-field census and anchor replay; determinant and twist-survival comparisons with published geometric data. Proofs and attributions in report.",
+  "scope": "Fixed-q Chebotarev gives infinitely many auxiliary primes. Infinitude across coefficient primes remains open. No new CM point reconstruction or direct supersingular-module evaluation for the eleven ordinary pairs."
+}

@@ -1,0 +1,5 @@
+# Follow-up registered after the two twist singleton units
+
+The two independent cyclotomic digits were units at 11 and 13. Can the published ordinary Iwasawa bound on the same twist and the residual dimension criterion select two concrete, mutually detecting Heegner conductors at every prime from 11 through 47? Recompute the twist's analytic lambda and mu and sieve for the first pair of admissible primes with surviving twist, nonzero and nonparallel rational evaluations, in increasing order through 300,000. Each coefficient has its own 75-second GP timeout. On the previously registered modulus-five sweep evaluate the explicit Howard map on the reference point, including the four higher-exponent second primes.
+
+Follow-up after selecting the pairs. Does the independently computable sufficient condition (lambda, mu) = (2,0) on E and (1,0) on the twist hold for all eleven? Also test the rational invariants at 5 and 7, and the -7 twist at 5 as a control with a known geometric reference. Cap each GP process at 75 seconds.
