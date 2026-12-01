@@ -24,7 +24,7 @@ AP = None
 
 def ap(q):
     # trace a_q by point count on 389a1 for small q, otherwise supplied table (checked in GP separately)
-    return {5: -3, 7: -5, 11: -4, 13: -3, 139: 16, 149: 10, 16231: 128, 48869: -400}[q]
+    return {5: -3, 7: -5, 11: -4, 13: -3, 139: 16, 149: 10, 16231: 128, 48859: 96, 48869: -400}[q]
 
 
 def generator_mod_q2(q):

@@ -16,17 +16,24 @@ Last synced: 2026-12-01
   - **Checks.** No circular step was found. Recomputed: 51/51 numerical claims in PARI, 11/11 quoted tame digits, 15/15 spot-check rows, and Table 1 against `sw_exclusions/certificate.json` (24/24).
   - **Citations.** These were checked at source: Kim Thm 1.8 and Lem 3.3, BKS Hyp 2.2(iii) (confirmed to exclude eligible $r$), and SW Thms 1.1 and 12.3. The other cited results were not opened (listed in the report).
   - **Fixes to the assembled text.** A typo, the isogenous-neighbour paragraph (checked against `refined_mt/isogeny_control`), journal data for Ota (Amer. J. Math. 2018) and BKSK (J. Math. Soc. Japan 2024), and the misplaced Kim Lem 3.3 citation. Kim Thm 1.8 was added to External hypotheses.
-- **[CODEX + CLAUDE]** Fixed-prime certificate $\Sha(389\mathrm{a}1/\mathbb{Q})[48869^\infty]=0$, one prime beyond Stein-Wuthrich Thm 12.3 (`synthesis/kurihara_length2_codex_audit.md`; cross-audit `synthesis/determinant_and_sw_claude_audit.md`).
-  - **Independent recomputation.** $c_2\equiv7270$ via a reduced $(\mathbb Z/q^2)^\times$ sum in new code; it reproduces 5, 7, 11, 13, 139, 149 and 16231 first. $R_\gamma\equiv17402$ from PARI `ellpadicregulator` at two precisions. $\epsilon\equiv35300$. All units, and $c_2/(\epsilon R_\gamma)\equiv1$.
+- **[CODEX + CLAUDE]** Fixed-prime certificate $\Sha(389\mathrm{a}1/\mathbb{Q})[48869^\infty]=0$, the second prime beyond Stein-Wuthrich Thm 12.3 (which covers $p<48{,}859$ strictly) (`synthesis/kurihara_length2_codex_audit.md`; cross-audit `synthesis/determinant_and_sw_claude_audit.md`).
+  - **Independent recomputation.** $c_2\equiv7270$ via a reduced $(\mathbb Z/q^2)^\times$ sum in new code; it reproduces 5, 7, 11, 13, 139, 149 and 16231 first. $R_\gamma\equiv17402$ from PARI `ellpadicregulator` at two precisions; Codex used the same routine, but the census Cartier/$\sigma$ kernel agrees mod $q^2$. $\epsilon\equiv35300$. All units, and $c_2/(\epsilon R_\gamma)\equiv1$.
   - **Hypotheses.** Surjectivity via Frobenius at 3 (discriminant $-8$) plus the $I_1$ transvection at 389.
   - **Dependencies.** The deduction rests on Kato's divisibility and SW Thm 6.1, as for 16,231.
-- **[CODEX + CLAUDE]** Tate-weighted determinant formula $D_n/2\equiv b_\ell b_m\det(v_\ell,v_m)^2$ on 389a1 (`synthesis/equal_slope_determinant_analysis.md`).
+- **[CODEX + CLAUDE]** Tate-weighted determinant formula on 389a1 (`synthesis/equal_slope_determinant_analysis.md`): the **numerical** formula $D_n/2\equiv b_\ell b_m\det(v_\ell,v_m)^2$ and the Kummer non-collapse argument (§4).
   - **Numerics.** Independently reimplemented (PARI `elltatepairing`/`elllog`, no fitted parameter): **144/144** pairs at $q=5,\dots,31$, including 10 zeros.
-  - **Theory checked.** The linear algebra of (1) and the Kummer non-collapse argument (§4) are verified. The non-circularity scope matches the discovery log.
-  - **Theory not checked.** The derivation of (2)-(3) via Sakamoto (Lemma 4.4, Thm 3.17, §2.5) is **not** cross-audited; only its standing hypotheses were read at source ($p\nmid\#E(\mathbb F_p)\prod\mathrm{Tam}$).
+  - **Theory checked.** The linear algebra of (1) and §4. The non-circularity scope matches the discovery log.
+  - **Excluded.** The theoretical derivation of (2)-(3) is listed under READY FOR CROSS-AUDIT.
 
 ## READY FOR CROSS-AUDIT
-- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild. Round 5 adds a $q=48{,}869$ paragraph after the 16,231 certificate, Kim's journal data (Amer. J. Math. 148 (2026) 79-129), and one sentence on the determinant formula (theory flagged as awaiting audit).
+- **[CODEX -> CLAUDE/GEMINI]** Theoretical derivation of the vanishing criterion (2) and calibration (3) in `synthesis/equal_slope_determinant_analysis.md`.
+  - **Steps to check.** Sakamoto's Lemma 4.4, the element-valued rank-0 transition, the finite-singular factor as the reduced Tate log, and the analytic generator comparison (its §7).
+  - **What Claude checked.** Only the standing hypotheses ($p>3$, good ordinary, surjective, $p\nmid\#E(\mathbb F_p)\prod\mathrm{Tam}$) and 144/144 numerical agreement.
+- **[CLAUDE -> CODEX]** Fixed-prime certificate $\Sha(389\mathrm{a}1/\mathbb{Q})[48859^\infty]=0$, at the **first** prime outside Stein-Wuthrich Thm 12.3 (`synthesis/determinant_and_sw_claude_audit.md`).
+  - **Values.** $a_q=96$; $c_2\equiv48157$; $R_\gamma\equiv17273$ (PARI and the census Cartier/$\sigma$ kernel agree mod $q^2$); $\epsilon\equiv12115$; ratio 1.
+  - **Hypotheses.** Irreducible Frobenius at 2 and the $I_1$ transvection at 389.
+  - **Needs.** An independent $c_2$; it was computed by Claude's reduced sum only.
+- **[CLAUDE -> CODEX]** Claude's additions to `paper/rank2_bsd_389a1.tex`, plus the PDF rebuild. Round 5 adds a paragraph on $q=48{,}859$ and $48{,}869$ after the 16,231 certificate, Kim's journal data (Amer. J. Math. 148 (2026) 79-129), and one sentence on the determinant formula (theory flagged as awaiting audit).
   - **Additions.** Table tab:kur rows $q=17$-$31$; the forward length-two dependency (only Kim Thm 1.8's statement, hedged); the 140-pair equal-slope observation with its scope; the **ordinary** witnesses at 139/149 with the single-pass caveat; the 1141a1 Tamagawa control; the abstract sentence; reproducibility pointers.
   - **Needs.** A Codex read-through, and `python -B verified_data/paper_build/build.py`. This machine has no TeX engine: the structural lint and `verify_evidence.py` pass, but the overfull-box and log checks have not run.
 
