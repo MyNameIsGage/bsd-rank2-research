@@ -1,0 +1,12 @@
+# Multi-field tests registered before the PARI run
+
+1. For each of the fundamental discriminants -7, -11, -19 and -23, does 389 split, what are the class number and unconditional PARI twist rank bounds, and which field/coefficient pairs satisfy coprimality with the class number and discriminant? Screen q = 3, 5, 7, 13. No claim from the classical split-level family is made on an ineligible pair.
+2. For every reported conductor c in the eight applicable 389a1 rows of Stein's Table 8.2, is the published nonzero readout at the detector r equivalent to the twist generator surviving modulo q at c and independence of the two rational reduction functionals at c and r? Test both published zeros and nonzeros. A failed test would exhibit a missing condition. These are published outcomes used for comparison, not blind predictions.
+3. On all level-eligible fields and admissible auxiliary primes up to 5,000, does the conjunction of nonzero rational and nonzero twist localization persist for further coefficient primes? Does changing the field change the twist condition at a common auxiliary prime? Such rows are local candidates until the Heegner system has an independently detected reference.
+4. Retain examples of vanishing of a detector on a globally detected class. Compare the local field tests with the fixed-modulus reference transfer only when the marked classes and all local conditions justify the transfer.
+
+Each PARI subprocess has a wall-clock timeout of 45 seconds. Each Python processing invocation has an external 80-second cap. Exclude auxiliary primes dividing 2qND and require min(v_q(c+1),v_q(a_c)) >= 1. Record the actual common exponent, including values above one.
+
+Follow-up before the q=11 run and expanded search. At q=11 and 13, does the -7 field give a first pair of distinct admissible primes with independent rational reduction functionals, a surviving twist generator at the conductor, and optionally survival at the detector? Search both primes through 5,000 first. Extend that pair through 30,000 if this bound contains no such pair. Local independence, including independent Selmer dimension certificates, does not determine an uncalibrated Heegner scalar.
+
+At 11 the first detector through 5,000 has zero twist localization. Extend this one pair to 30,000 for the first detector of conductor 593 with both a distinct kernel and surviving twist point. Keep the original 5,000 census intact.

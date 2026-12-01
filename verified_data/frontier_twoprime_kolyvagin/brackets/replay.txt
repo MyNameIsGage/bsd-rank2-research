@@ -1,0 +1,1 @@
+All columns agree on 39 admissible rows. All 25 plus combinations and the twist fifth-preimage test agree at [19, 349, 419, 509, 1049, 2789].

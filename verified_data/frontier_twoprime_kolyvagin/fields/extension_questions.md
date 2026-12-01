@@ -1,0 +1,3 @@
+# Registered field-switch test
+
+Do the ordinary analytic invariants of the -11 and -19 twists at 7 both equal [1,0], and are there two nonparallel admissible primes with nonzero twist reductions for each successful pair? Does the same test at 5 and 13 on the -19 twist furnish further calibrations? Use PARI's ellpadiclambdamu(E,q,D) and record Frobenius at q, bad-place Tamagawa factors and exact rank bounds. Search conductors through 200,000; stop upon finding the first pair with both twist reductions surviving and independent rational rows. Use a 55-second cap per GP process and an 80-second wrapper. A larger lambda or positive mu makes this bound inconclusive.
