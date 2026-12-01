@@ -1,0 +1,13 @@
+checks: onP 1 onQ 1 onU 1 R [-1, -2] minimal(-7 twist) [0, -1, 1, -114, -302] rankEt [1, 1]
+admissible count (incl 19): 39 first: [19, 349, 419, 509, 769, 929, 1049, 1399]
+b=19 v=[3, 3] u=4 #E(F19)=15 #Et(F19)=25 ord U mod 19=25
+pairs 38  delta_b!=0 (=> kappa!=0 only via Codex reciprocity) 30  both(delta,u!=0) 26  only-b(u=0) 4  zero(delta=0) 8
+only-b list [349, 769, 4889, 5939]
+zero list [509, 2539, 2789, 4969, 5519, 7759, 7789, 9929]
+zero with v_b=(0,0): [2789, 4969]
+rank2 count 30
+[349, -10, [4, 3], 0, 1, 2, [67, 236]]
+[419, -35, [2, 3], 2, 4, 2, [34, 123]]
+[509, 30, [4, 4], 2, 0, 1, "O"]
+[1049, 0, [3, 2], 3, 1, 2, [169, 762]]
+? 

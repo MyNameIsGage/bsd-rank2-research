@@ -1,0 +1,12 @@
+kronecker(-7,389) = 1  class number h(-7) = 1
+kronecker(-11,389) = 1  class number h(-11) = 1
+kronecker(-19,389) = 1  class number h(-19) = 1
+q=5 D=-19  E:[2, 0]  twist via D:[1, 0]
+q=7 D=-11  E:[2, 0]  twist via D:[1, 0]
+q=7 D=-19  E:[2, 0]  twist via D:[1, 0]
+q=13 D=-19  E:[2, 0]  twist via D:[1, 0]
+q=13 D=-7  E:[2, 0]  twist via D:[1, 0]
+q=5 D=-7  E:[2, 0]  twist via D:[3, 0]
+857@13 D=-7: inert 1  13|858 1  13|a_857 1  u_857=2
+857@13 D=-19: inert 1  13|858 1  13|a_857 1  u_857=0
+? 

@@ -1,0 +1,123 @@
+{
+ "cauchy_binet": "300/300",
+ "complementary_minor_constant_c": "195/195",
+ "vertical_coefficient": "60/60",
+ "cassels_tate_table": [
+  {
+   "curve": "389a1",
+   "q": 5,
+   "integer_mod_q": 2,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 1,
+   "rhs": 1,
+   "boxed_ok": true
+  },
+  {
+   "curve": "2834d1",
+   "q": 5,
+   "integer_mod_q": 1,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 1,
+   "rhs": 1,
+   "boxed_ok": true
+  },
+  {
+   "curve": "2834d1",
+   "q": 5,
+   "integer_mod_q": 2,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 1,
+   "rhs": 1,
+   "boxed_ok": true
+  },
+  {
+   "curve": "196794cd1",
+   "q": 5,
+   "integer_mod_q": 2,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 1,
+   "rhs": 1,
+   "boxed_ok": true
+  },
+  {
+   "curve": "196794cd1(root7)",
+   "q": 5,
+   "integer_mod_q": 1,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 1,
+   "rhs": 1,
+   "boxed_ok": true
+  },
+  {
+   "curve": "53295337.a1",
+   "q": 3,
+   "integer_mod_q": 2,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 1,
+   "rhs": 1,
+   "boxed_ok": true
+  },
+  {
+   "curve": "1050c1",
+   "q": 11,
+   "integer_mod_q": 2,
+   "delta_ok": true,
+   "kappa_ok": true,
+   "kappaV": 2,
+   "rhs": 2,
+   "boxed_ok": true
+  },
+  {
+   "curve": "1141a1",
+   "q": 5,
+   "integer_mod_q": 0,
+   "rhs_tam_divisible": true,
+   "boxed_ok": true
+  }
+ ],
+ "vertical_t2": {
+  "2834d1": 1,
+  "196794cd1": 4,
+  "note": "t^2 = (c_r/25) det H / (c_{r+2} det H_MW); t in {1,4} <=> t^2=1, t in {2,3} <=> t^2=4"
+ },
+ "1058c1": {
+  "det_G_over_2": 31,
+  "det_published": 89,
+  "ratio": 19,
+  "sqrt_ratio_mod125": [
+   12,
+   113
+  ],
+  "det_A_pm12": true,
+  "squares_mod5": [
+   true,
+   true
+  ]
+ },
+ "sel3_rows_det": {
+  "det": -10,
+  "mod3": 2,
+  "note": "nonzero mod 3 => the 4 classes are independent IF the rows are correct"
+ },
+ "kolyvagin_density": {
+  "expected": [
+   "16/25",
+   "4/25",
+   "1/5"
+  ],
+  "singleton": "96/125",
+  "observed": [
+   26,
+   4,
+   8
+  ],
+  "chi2": 0.849,
+  "chi2_p_value_2df": 0.654
+ }
+}

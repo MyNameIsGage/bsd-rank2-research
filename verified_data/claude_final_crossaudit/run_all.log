@@ -1,0 +1,11 @@
+PASS    A_brackets.gp
+PASS    B_extra.gp
+PASS    B_fields.gp
+PASS    B_lambdamu.gp
+PASS    B_lambdamu_direct.gp x12
+PASS    C2_imprimitive.gp
+PASS    C_mu.gp
+PASS    D_algebra.py
+PASS    E_heights.gp
+PASS    H_sw_range.gp
+ALL PASS

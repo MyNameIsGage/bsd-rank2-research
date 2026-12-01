@@ -1,0 +1,48 @@
+{
+ "endpoint": "https://www.lmfdb.org/api/ec_curvedata/?conductor=i<N>&_format=json&_fields=lmfdb_label,ainvs,conductor",
+ "queried_utc_approx": "2026-12-01T23:31-23:32 (LMFDB timestamps)",
+ "method": "query by conductor: returns every LMFDB curve of that conductor, hence every isogeny class",
+ "positive_controls": {
+  "53295337": [
+   "53295337.a1",
+   [
+    1,
+    -1,
+    0,
+    94,
+    9
+   ]
+  ],
+  "389": [
+   "389.a1",
+   [
+    0,
+    1,
+    1,
+    -2,
+    0
+   ]
+  ]
+ },
+ "results": {
+  "24493528": [],
+  "63183133": [],
+  "65452760": [],
+  "91427874": [],
+  "95213593": [],
+  "101888408": [],
+  "113105952": [],
+  "120884913": [],
+  "124784762": [],
+  "205867398": [],
+  "219430288": [],
+  "250106076": [],
+  "259203408": [],
+  "289471943": [],
+  "293053432": [],
+  "295462675": [],
+  "296278350": []
+ },
+ "conclusion": "0 of 17 conductors present in LMFDB ec_curvedata; overlap = 0",
+ "scope": "LMFDB only; Stein-Watkins tables and other private databases not checked"
+}

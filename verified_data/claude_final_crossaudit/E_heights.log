@@ -1,0 +1,14 @@
+1050c1: N=1050 rank 0 Tam 8 tors 2 L(1)/Omega_full 2.0000000000000000000000000000000000000
+1058c1: N=1058 onP 1 onQ 1 rank [2, 2] Tam 2 tors 1 Tam/T^2 mod 5 = Mod(2, 5)
+  regulator of <P,Q> = 0.20624092080439794216650442287082105253 (Cremona allbsd 1058c1: 0.206240920804398; equal => P,Q is a Z-basis mod torsion)
+  Gram/log_5(6) mod 125: [68, 12; 12, 26]   /2: [34, 6; 6, 13]   (Codex G=(68,12;12,26), G/2=(34,6;6,13))
+  det check: det(G) vs ellpadicregulator([P,Q])/log^2 : 124 124
+  basis (P,P+Q): 6*Gram mod 125: [33, 105; 105, 83]  3*Gram: [79, 115; 115, 104]   (published (33,105;105,83))
+  a_5=-3 eps=(1-1/alpha)^2 mod 5 = Mod(4, 5)   R_gamma (ellpadicregulator/log5(6)^2) mod 5 = Mod(4, 5)
+  c2 = ellpadicL(r=2)/(2! log5(6)^2) = 2 + 4*5 + 3*5^2 + 2*5^3 + 2*5^4 + O(5^5) mod 5: Mod(2, 5)   predicted c2 = eps*R_gamma*Tam/T^2 = Mod(2, 5)
+  l=131 #E=150 5-part cyclic:1 row=[4, 1] weight b=4
+  l=151 #E=150 5-part cyclic:1 row=[0, 1] weight b=4
+  D_I = det(U)^2 * b1*b2 mod 5 = Mod(1, 5)
+2834d1: a_5=2 eps=Mod(4, 5) c0=4*5^2 + 5^3 + 2*5^4 + O(5^6) v5(c0)=2 c0/25 mod 5 = Mod(4, 5)  (Codex 4)
+  c2 = 4 + 3*5 + 5^2 + 3*5^3 + 5^4 + O(5^5) mod5 Mod(4, 5)  (Codex c_{r+2}=4)
+? 
