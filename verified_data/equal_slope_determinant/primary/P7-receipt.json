@@ -1,0 +1,70 @@
+{
+  "q": 29,
+  "l": 12007,
+  "t": 18329,
+  "plan": "P7-plan.md",
+  "timeout_seconds": 76,
+  "sha256": {
+    "P7-plan.md": "116f79485df9385b8768dd982fea30807a09bac635f0432caa87444ed9971a1c",
+    "extended.gp": "6a14998c742d2e8c75635ca5ae24930c236a38ce481af5a6127479af9024e144",
+    "fixed_pair.gp": "aa7993f983c349c3b79772e39f05983d215d4f3cf57f2f5ab955948e40a26e45",
+    "manin.ps1": "6db207974c576f53c4320f87d2cfe804bd171442765e5f399da281acee101216",
+    "fixed_pair.py": "0d6d9c24d3e16629ff462425eeecff1d40b87668e583f636f9b90358792f41b2"
+  },
+  "local": [
+    [
+      12007,
+      11861,
+      13,
+      1,
+      25,
+      26,
+      8781
+    ],
+    [
+      18329,
+      18357,
+      3,
+      1,
+      1,
+      28,
+      11423
+    ]
+  ],
+  "det": 5,
+  "predicted": 5,
+  "gp_version": [
+    2,
+    19,
+    1
+  ],
+  "local_columns": [
+    "prime",
+    "order",
+    "primitive_root",
+    "p",
+    "q",
+    "tate_log",
+    "reduced_pairing"
+  ],
+  "status": "complete",
+  "direct_controls": [
+    [
+      41,
+      61,
+      -6,
+      4
+    ],
+    [
+      113,
+      673,
+      1668,
+      2
+    ]
+  ],
+  "mixed_integer": 4765778,
+  "delta": 5,
+  "ratio": 2,
+  "match": true,
+  "elapsed_seconds": 22.778
+}

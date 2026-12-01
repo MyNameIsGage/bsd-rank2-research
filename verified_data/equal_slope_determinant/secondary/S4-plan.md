@@ -1,0 +1,1 @@
+For each q=13,17 a scan through l<=1500000 will find both a cyclic q-Sylow with v_q(#E)>=2 and nonzero global evaluation, and a cyclic q-Sylow whose two global evaluations vanish. Take the first 2 nonzero higher-valuation rows and first zero row if present; record the search extent and exact group invariants, even if one condition fails, with a 75-second total process limit.

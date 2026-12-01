@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-12-01T17:43:24.921524+00:00",
+  "wall_seconds": 1.077,
+  "timeout_seconds": 75,
+  "exit_code": 0,
+  "outcome": "completed",
+  "arguments": [
+    "python.exe",
+    "-B",
+    "mixed.py",
+    "17",
+    "647,4999",
+    "647,5407",
+    "647,6563"
+  ]
+}

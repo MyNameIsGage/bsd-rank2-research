@@ -1,0 +1,14 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/kurihara_length2_codex_audit/large_q/select.gp",
+  "q": null,
+  "returncode": 0,
+  "stdout": [
+    "candidate [48869, -400, 4, 0, 455476482]",
+    "chosen 48869"
+  ],
+  "stderr": [
+    "  *** ellpadicregulator: Warning: increasing stack size to 1024000000."
+  ],
+  "elapsed_seconds": 14.929
+}

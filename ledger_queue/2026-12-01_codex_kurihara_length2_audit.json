@@ -1,0 +1,117 @@
+{
+  "id": "codex-kurihara-length2-crossaudit-140-and-extra-selmer-classes-2026-12-01",
+  "date": "2026-12-01",
+  "agent": "codex",
+  "audited_commit": "7084db8",
+  "audited_document": "synthesis/kurihara_length2_test.md",
+  "report": "synthesis/kurihara_length2_codex_audit.md",
+  "verification_directory": "verified_data/kurihara_length2_codex_audit/",
+  "curve": "389a1 (cross-audit and ordinary height bounds); 53295337.a1 (3-Selmer benchmark)",
+  "status": "Task 1 cross-verified. The separate 48869-primary exclusion and discovery deductions are ready for independent cross-audit.",
+  "sha_assumption": false,
+  "audit": {
+    "coefficient_primes": [
+      17,
+      19,
+      23,
+      29,
+      31
+    ],
+    "exact_integer_pairs": 140,
+    "full_period_predictions_matched": 140,
+    "zeros": [
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "nonzero": 130,
+    "full_unit_contributions": 64340217536,
+    "independent_bin_cells": 83468,
+    "source_full_matrices_compared": 5,
+    "first_pair_full_digits": [
+      2,
+      2,
+      20,
+      17,
+      1
+    ],
+    "direct_gp_cusp_checks_full_grid": 8960,
+    "tame_spot_checks": [
+      {
+        "q": 139,
+        "r": 611181424853,
+        "a_q": 16,
+        "h": 57,
+        "w_squared": 41,
+        "sampled_cusps": 556
+      },
+      {
+        "q": 149,
+        "r": 1042156455871,
+        "a_q": 10,
+        "h": 126,
+        "w_squared": 86,
+        "sampled_cusps": 596
+      }
+    ],
+    "tame_scope": "Both coefficient primes are ordinary and nonanomalous. Checked all archived bins and blocks, fixed points and selected cusps; no independent full trillion-scale sum or global minimality rescan."
+  },
+  "discovery": {
+    "actual_sha3_dimension_53295337": 2,
+    "actual_selmer3_dimension_53295337": 4,
+    "benchmark_transverse_mixed_integers": [
+      -15,
+      -21
+    ],
+    "benchmark_equal_mixed_integer": 0,
+    "quartets_full_rank": 281,
+    "quartets_examined": 495,
+    "first_full_rank_unipotent_quartet": [
+      13,
+      31,
+      37,
+      43
+    ],
+    "quartet_conductor": 641173,
+    "quartet_analytic_digit": "unevaluated",
+    "mod25_component_digits": [
+      22,
+      0
+    ],
+    "ordinary_height_bounds": [
+      {
+        "q": 139,
+        "c2": 50,
+        "reg_gamma": 26,
+        "epsilon": 34,
+        "slack": 0
+      },
+      {
+        "q": 149,
+        "c2": 40,
+        "reg_gamma": 134,
+        "epsilon": 47,
+        "slack": 0
+      },
+      {
+        "q": 48869,
+        "c2": 7270,
+        "reg_gamma": 17402,
+        "epsilon": 35300,
+        "slack": 0
+      }
+    ],
+    "large_q_unit_discs": 2388130292
+  },
+  "key_findings": [
+    "All 140 full-period Tate determinants and all 140 independent signed integer sums agree; ten rows vanish. The Plucker relation explains every raw-ratio tetrad outcome.",
+    "Under Kim Theorem 1.8, a rank-two length-two residue of known finite valuation zero or one suffices to kill the entire primary Sha. Actual search at q=5 produced a mod-25 unit and a canonical zero, not a valuation-one example.",
+    "On 53295337.a1 the certified extra 3-Selmer plane coexists with transverse rational reductions and zero mixed digits. Four explicit places jointly detect all Selmer classes.",
+    "The ordinary cyclotomic leading coefficient and regulator prove Sha(389a1)[48869^infty]=0 using Stein-Wuthrich 6.1 and 7.3 with no prior finiteness assumption."
+  ],
+  "scope": "The large-prime result is a fixed-q deduction pending cross-audit. A uniform valuation bound, cofinite two-prime witnesses and the singleton exact-unit lemma remain open. The proof of a higher-length comparison at supersingular q=3 was not an input.",
+  "verification": "Independent PARI/GP, finite-field Tate/Weil pairings, gap-free native all-unit path sums, rigorous interval Fourier computations, flex localization and p-adic heights. Replay verified from the checked-out records with verified_data/kurihara_length2_codex_audit/verify.py.",
+  "novelty": "Fixed-prime verification and new benchmark computations. No literature priority claim."
+}

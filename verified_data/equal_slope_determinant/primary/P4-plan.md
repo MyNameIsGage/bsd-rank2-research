@@ -1,0 +1,2 @@
+## P4 — Boundary of local order valuation one
+At q=5 does the component-period +2 formula persist when the cyclic 5-primary group may have order 25 or higher? Select the first two eligible good primes l=1 mod 5 (l <=50000) with v5(#E(F_l))=1, and the first three with v5(#E(F_l))>=2 and cyclic 5-primary group; require nonzero localization in both sets. Use exactly U=[#E(F_l)/5]R and the same 5-pairing t_5(U,R). Predict all equal-slope derivatives vanish, and all other ratios equal 2. Same numerical caps and two integer controls as P3, 76s combined deadline.

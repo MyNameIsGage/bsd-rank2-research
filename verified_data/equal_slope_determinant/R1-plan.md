@@ -1,0 +1,1 @@
+For 389a1 at q=5,7,17,19,23,29,31, test whether the first admissible nonzero row has a transverse partner below 2,000,000; also measure a_q, discriminant and q-divisibility of the local order. Strict 45-second process limit. These are local evaluations only.

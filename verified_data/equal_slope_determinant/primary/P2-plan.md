@@ -1,0 +1,2 @@
+## P2 — Prospective replication on 389a1 at q = 7
+Before execution: Does the q=5 constant +2 (component period) predict every exact two-log Kurihara residue for the first five primes l <= 5000 with l=1 mod 7, v_7(#E(F_l))=1 and nonzero localization? Predict delta = 2 a_l a_t det(X_l,X_t)^2 mod 7 with zero whenever the slopes coincide. The auxiliary prime selection, local base point, discrete logs and signs are unchanged. Direct PARI plus-symbol sums, 76 s process limit.

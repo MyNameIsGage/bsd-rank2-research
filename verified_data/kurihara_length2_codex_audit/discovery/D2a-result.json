@@ -1,0 +1,39 @@
+{
+  "curve": "53295337.a1",
+  "q": 3,
+  "primes": [
+    13,
+    31
+  ],
+  "generators": [
+    2,
+    3
+  ],
+  "conductor": 403,
+  "sign_pairs": 180,
+  "terms": 9373780,
+  "max_normalized_interval_width_upper": 0.01295,
+  "integer_bins": [
+    [
+      1,
+      -5,
+      4
+    ],
+    [
+      -5,
+      1,
+      4
+    ],
+    [
+      4,
+      4,
+      -8
+    ]
+  ],
+  "mixed_integer": -15,
+  "delta_mod3": 0,
+  "bin_total": 0,
+  "gp_stderr": "",
+  "elapsed_seconds": 10.8,
+  "process_deadline_seconds": 80
+}

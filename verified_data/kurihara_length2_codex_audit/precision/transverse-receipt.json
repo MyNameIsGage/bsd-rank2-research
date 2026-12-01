@@ -1,0 +1,78 @@
+{
+  "pair": [
+    5351,
+    10651
+  ],
+  "curve": "389a1",
+  "q": 5,
+  "log_modulus": 25,
+  "deadline_seconds": 80,
+  "case": "transverse",
+  "source_sha256": {
+    "verified_data/kurihara_length2_codex_audit/precision/plan.md": "9d6fc5df0377ffc290b8d4550381e87650b3a5ebcd4f30ea4f6418bd0dc4f19c",
+    "verified_data/kurihara_length2_codex_audit/precision/run.py": "eef685762fee39823a796ecb65621c1a5ca2fdce70cb51bf8af13d129afa2e06",
+    "verified_data/kurihara_length2_codex_audit/precision/eligibility.gp": "a80a4fc8176ed1a0161ffaae0a2a188224d22f4edfc464f77937030e4a5a240d",
+    "verified_data/equal_slope_determinant/primary/manin.ps1": "6db207974c576f53c4320f87d2cfe804bd171442765e5f399da281acee101216"
+  },
+  "gp_version": [
+    2,
+    19,
+    1
+  ],
+  "local": [
+    [
+      5351,
+      5375,
+      -23,
+      2,
+      3,
+      11,
+      1,
+      2,
+      1,
+      17
+    ],
+    [
+      10651,
+      10650,
+      2,
+      2,
+      2,
+      7,
+      1,
+      3,
+      1,
+      13
+    ]
+  ],
+  "local_columns": [
+    "ell",
+    "card",
+    "a_ell",
+    "v5(ell-1)",
+    "v5(card)",
+    "primitive_root",
+    "P5",
+    "Q5",
+    "P25",
+    "Q25"
+  ],
+  "det_mod5": 1,
+  "det_mod25": 21,
+  "direct_control": [
+    101,
+    151,
+    2,
+    6,
+    22280,
+    5
+  ],
+  "status": "complete",
+  "mixed_integer": 1960072,
+  "D_mod25": 22,
+  "D_mod5": 2,
+  "pair_modulus_5_exponent": 2,
+  "valuation_class": "exactly 0",
+  "satisfies_mod5_prediction": true,
+  "elapsed_seconds": 2.829
+}

@@ -1,0 +1,11 @@
+{
+  "deadline_seconds": 65,
+  "source": "verified_data/kurihara_length2_codex_audit/discovery/H139.gp",
+  "q": null,
+  "returncode": 0,
+  "stdout": [
+    "[139, 16, 19182, 1095344, 0, 50, 26, 34, 1, 6]"
+  ],
+  "stderr": [],
+  "elapsed_seconds": 0.08
+}

@@ -1,0 +1,166 @@
+{
+  "status": "pass",
+  "scope": "offline consistency of saved raw arithmetic and mixed sums",
+  "primary_389a1": {
+    "distinct_pairs": 44,
+    "kinds": {
+      "transverse": 40,
+      "equal_nonzero_lines": 4
+    },
+    "reference_calibrations": [
+      {
+        "q": 5,
+        "left": 41,
+        "right": 61,
+        "weight": 2,
+        "full_digit": 2,
+        "component_digit": 4,
+        "distinct_pairs": 24
+      },
+      {
+        "q": 7,
+        "left": 113,
+        "right": 673,
+        "weight": 1,
+        "full_digit": 1,
+        "component_digit": 2,
+        "distinct_pairs": 10
+      },
+      {
+        "q": 17,
+        "left": 1667,
+        "right": 5237,
+        "weight": 2,
+        "full_digit": 2,
+        "component_digit": 4,
+        "distinct_pairs": 6
+      },
+      {
+        "q": 19,
+        "left": 2243,
+        "right": 3877,
+        "weight": 2,
+        "full_digit": 2,
+        "component_digit": 4,
+        "distinct_pairs": 1
+      },
+      {
+        "q": 23,
+        "left": 1289,
+        "right": 3727,
+        "weight": 20,
+        "full_digit": 20,
+        "component_digit": 17,
+        "distinct_pairs": 1
+      },
+      {
+        "q": 29,
+        "left": 12007,
+        "right": 18329,
+        "weight": 17,
+        "full_digit": 17,
+        "component_digit": 5,
+        "distinct_pairs": 1
+      },
+      {
+        "q": 31,
+        "left": 2791,
+        "right": 9859,
+        "weight": 1,
+        "full_digit": 1,
+        "component_digit": 2,
+        "distinct_pairs": 1
+      }
+    ]
+  },
+  "secondary_194040cu1": {
+    "distinct_pairs": 13,
+    "kinds": {
+      "transverse": 10,
+      "equal_nonzero_lines": 2,
+      "zero_row": 1
+    },
+    "reference_calibrations": [
+      {
+        "q": 13,
+        "left": 3407,
+        "right": 5903,
+        "weight": 5,
+        "full_digit": 7,
+        "component_digit": 1,
+        "distinct_pairs": 7
+      },
+      {
+        "q": 17,
+        "left": 647,
+        "right": 4999,
+        "weight": 7,
+        "full_digit": 11,
+        "component_digit": 5,
+        "distinct_pairs": 6
+      }
+    ]
+  },
+  "recorded_processes": {
+    "R1": {
+      "seconds": 0.074,
+      "limit_seconds": 45
+    },
+    "R2": {
+      "seconds": 0.069,
+      "limit_seconds": 30
+    },
+    "P1": {
+      "seconds": 0.394,
+      "limit_seconds": 76
+    },
+    "P2": {
+      "seconds": 68.617,
+      "limit_seconds": 76
+    },
+    "P3": {
+      "seconds": 41.572,
+      "limit_seconds": 76
+    },
+    "P4": {
+      "seconds": 4.297,
+      "limit_seconds": 76
+    },
+    "P5": {
+      "seconds": 1.587,
+      "limit_seconds": 76
+    },
+    "P6": {
+      "seconds": 1.394,
+      "limit_seconds": 76
+    },
+    "P7": {
+      "seconds": 22.778,
+      "limit_seconds": 76
+    },
+    "P8": {
+      "seconds": 2.599,
+      "limit_seconds": 76
+    },
+    "S1": {
+      "seconds": 0.117,
+      "limit_seconds": 75
+    },
+    "S2": {
+      "seconds": 1.077,
+      "limit_seconds": 75
+    },
+    "S3": {
+      "seconds": 12.159,
+      "limit_seconds": 75
+    },
+    "S4": {
+      "seconds": 0.122,
+      "limit_seconds": 75
+    },
+    "S5": {
+      "seconds": 6.731,
+      "limit_seconds": 75
+    }
+  }
+}

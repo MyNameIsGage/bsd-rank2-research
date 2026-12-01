@@ -1,0 +1,1 @@
+Check that all 15 recorded hit primes pass an independent PARI group test and that ±256 progression indices about each contain exactly the archived hits. Recheck coverage and count across all archived blocks, and list supersingular coefficients below 3000 on 389a1. GP hard timeout 75 s. The neighborhoods and hit list do not re-enumerate all progression primes.

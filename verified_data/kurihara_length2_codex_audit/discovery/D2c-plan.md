@@ -1,0 +1,1 @@
+Predict a zero residual mixed digit on the independently certified rank-two, 3-Selmer-dimension-four curve 53295337.a1 for (13,19), whose rational rows have identical nonzero projective lines evaluations. Compute the full nine signed integer bins from rigorous direct cusp Fourier enclosures; 68 seconds for PARI and 80 seconds for the whole probe.
