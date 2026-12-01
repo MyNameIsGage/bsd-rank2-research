@@ -1,0 +1,21 @@
+{
+ "n_train": 9068,
+ "pos_train": 8,
+ "n_test": 7638,
+ "pos_test": 9,
+ "seed0": {
+  "formula": "(logN / log((logD - logN)))",
+  "train": 0.07483443708609272,
+  "test": 0.5338401712762704
+ },
+ "seed1": {
+  "formula": "((ap3 + ap2) + (logN / szpiro))",
+  "train": 0.9362858719646799,
+  "test": 0.6877703499803381
+ },
+ "seed2": {
+  "formula": "(sqrt(nadd) + ((logN - 0.5) * (sqrt(tors) / szpiro)))",
+  "train": 0.9199089403973509,
+  "test": 0.6531801168057558
+ }
+}

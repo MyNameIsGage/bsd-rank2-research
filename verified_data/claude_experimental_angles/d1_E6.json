@@ -1,0 +1,20 @@
+{
+ "classes_with_varying_sha": 781,
+ "pairs": 2870,
+ "E2_formula_pair_agreement": 0.9773519163763066,
+ "isogeny_invariant_features": [
+  "logN",
+  "nbad",
+  "nadd",
+  "nmult",
+  "w",
+  "nneg",
+  "isod",
+  "ap2",
+  "ap3",
+  "ap5",
+  "ap7",
+  "ap11",
+  "ap13"
+ ]
+}

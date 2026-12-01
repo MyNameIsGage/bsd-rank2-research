@@ -1,0 +1,26 @@
+{
+ "n_train": 9068,
+ "pos_train": 8,
+ "n_test": 7638,
+ "pos_test": 9,
+ "null0": {
+  "formula": "sq((sqrt(log(ap13)) * ((ap7 + tors) * ap2)))",
+  "train": 0.9135554635761589,
+  "test": 0.5207322934416918
+ },
+ "null1": {
+  "formula": "log(sq((((ap2 - ((ns5 * ns13) - ap3)) - logN) - nneg)))",
+  "train": 0.11658388520971302,
+  "test": 0.5222178529296106
+ },
+ "null2": {
+  "formula": "sqrt(log(log(log(nbad))))",
+  "train": 0.20173841059602649,
+  "test": 0.4130583591849813
+ },
+ "null3": {
+  "formula": "(((ap11 - logj) + ap11) + (ap5 - logN))",
+  "train": 0.08845198675496689,
+  "test": 0.5964375700907356
+ }
+}

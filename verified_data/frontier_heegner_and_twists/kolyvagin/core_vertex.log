@@ -1,0 +1,11 @@
+E^D (D=-7): [0, -7, 7, -98, -98]  N=19061  ellrank -> [1, 1]  gens 0
+  ***   at top-level: corev(-7,3,[5,17,41,59,83])
+  ***                 ^---------------------------
+  ***   in function corev: ...r[1..2]," gens ",gD);gD=ellsaturation(ED,gD,1
+  ***                                                 ^---------------------
+  *** ellsaturation: incorrect type in ellchangepoint (t_INT).
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+
+? 
+... skipping file 'core_vertex.gp'

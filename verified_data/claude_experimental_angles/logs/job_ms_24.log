@@ -1,0 +1,14 @@
+  ***   Warning: new stack size = 1000000000 (953.674 Mbytes).
+  ***   at top-level: ..."ms_24.txt",Str(T[i],";",cong(L[i]))))
+  ***                                             ^-------------
+  ***   in function cong: ...sinit(N,2,1),S=mssplit(M,msnew(M)),pr=List(),o
+  ***                                                 ^---------------------
+  *** msnew: the PARI stack overflows !
+  current stack size: 1000000000 (953.674 Mbytes)
+  [hint] set 'parisizemax' to a nonzero value in your GPRC
+
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+
+? 
+... skipping file 'job_ms_24.gp'

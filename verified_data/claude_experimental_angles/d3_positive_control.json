@@ -1,0 +1,93 @@
+{
+ "table": {
+  "p=3 v(Sha)=2 v(Lp)=2": 17,
+  "p=3 v(Sha)=0 v(Lp)=0": 18,
+  "p=5 v(Sha)=2 v(Lp)=2": 12,
+  "p=5 v(Sha)=0 v(Lp)=0": 15
+ },
+ "errors": {
+  "memory/stack": 51
+ },
+ "mismatch_mod_p4": [
+  {
+   "curve": "2768c2",
+   "p": 3,
+   "sha": 9,
+   "tam": "1",
+   "Lp_mod_p4": 18,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "624c3",
+   "p": 5,
+   "sha": 1,
+   "tam": "2",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "2704h2",
+   "p": 3,
+   "sha": 1,
+   "tam": "1",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "384e2",
+   "p": 5,
+   "sha": 1,
+   "tam": "6",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "1856e2",
+   "p": 5,
+   "sha": 1,
+   "tam": "4",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "3952c1",
+   "p": 5,
+   "sha": 25,
+   "tam": "1",
+   "Lp_mod_p4": 50,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "2768c1",
+   "p": 3,
+   "sha": 9,
+   "tam": "2",
+   "Lp_mod_p4": 18,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "3328g2",
+   "p": 3,
+   "sha": 1,
+   "tam": "2",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "4048k1",
+   "p": 5,
+   "sha": 1,
+   "tam": "28",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  },
+  {
+   "curve": "384g2",
+   "p": 5,
+   "sha": 1,
+   "tam": "4",
+   "Lp_mod_p4": 2,
+   "ratio_hint": 2.0
+  }
+ ]
+}

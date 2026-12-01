@@ -1,0 +1,5 @@
+rank0 train 3228 (Sha>1: 1059) test 1483 (Sha>1: 614)
+{"experiment": "E5_oracle_minus_logbsdper", "train": 0.7727975399382312, "test": 0.7866605302268923}
+E2 winner vs log(bsdper) on test: 0.8323572239695605
+{"experiment": "E5_search_with_bsdper_seed0", "formula": "(logbsdper - sqrt(sq(logbsdper)))", "size": null, "train": -0.8376222832692616, "test": -0.7945095577094674}
+{"experiment": "E5_search_with_bsdper_seed1", "formula": "(sqrt(sq(logbsdper)) - logbsdper)", "size": null, "train": 0.8376222832692616, "test": 0.7945095577094674}

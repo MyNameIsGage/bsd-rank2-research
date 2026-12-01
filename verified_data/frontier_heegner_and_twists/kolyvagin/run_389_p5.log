@@ -1,0 +1,15 @@
+== E=[0, 1, 1, -2, 0] N=389 D=-7 ell=19 p=5  a_ell=5
+Tr y_ell lattice coords (torsion check): Mat([0, 2])  dev -5118  terms 330056
+two-precision agreement of min poly ([1500, 2500] digits): 1   fit error 2^-8401
+factor degrees/mult: [[5, 2]]   log10 max coeff 277
+E(F_ell) = [15]   predicted kernel of E(Q)/p -> E(F_ell)/p: List([[1, 4], [2, 3], [3, 2], [4, 1]])
+  r=809  E(F_r)=[800]  roots 5  not in pE: 5
+  r=991  E(F_r)=[1045]  roots 5  not in pE: 0
+  r=1093  E(F_r)=[1115]  roots 5  not in pE: 5
+  r=1619  E(F_r)=[1655]  roots 5  not in pE: 5
+  r=1723  E(F_r)=[1760]  roots 5  not in pE: 0
+  r=2153  E(F_r)=[2125]  roots 5  not in pE: 5
+  r=2377  E(F_r)=[2400]  roots 5  not in pE: 5
+  r=2473  E(F_r)=[2540]  roots 5  not in pE: 5
+primes 8, certifying kappa != 0: 6;  (a,b) with P' = +-(a G1 + b G2) mod pE at every prime: [[1, 4], [4, 1]]   (163.32800000000000000000000000000000000 s)
+? 

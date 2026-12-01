@@ -1,0 +1,102 @@
+{
+ "id": "claude-experimental-angles-evolution-visibility-padic-descent-2026-12-01",
+ "date": "2026-12-01",
+ "agent": "claude",
+ "model": "claude-opus-5-5",
+ "task": "Invent and adversarially test unconventional detectors of nontrivial Sha / rank-2 constraints without assuming Sha finite: evolutionary formula synthesis, modular-symbol Hecke congruence fingerprints, p-adic formal-group/regulator dynamics, and a wildcard 2-descent consistency audit.",
+ "report": "synthesis/claude_experimental_angles.md",
+ "verification_directory": "verified_data/claude_experimental_angles/",
+ "status": "READY FOR CROSS-AUDIT on claude-track",
+ "sha_assumption": false,
+ "base_commit": "90f04ab",
+ "verification": "PARI/GP 2.19.1 (gp.exe, cyclotomic-tools) and Python 3.13/numpy; every number in the report regenerated from saved outputs by the analysis scripts; Sha_an pipeline calibrated on 389a1=1, 53295337.a1=9, 2834d1=25, 196794cd1=25, 66b3=4.",
+ "direction1_evolutionary": {
+  "data": "5,763 Cremona curves (N<10^4, frozen split train N<7000 / test 7000<=N<10000) + 16,706 rank-2 search curves",
+  "positive_control_heldout_spearman": 0.985,
+  "main_best_heldout_abs_spearman": 0.651,
+  "permutation_null_max_train_abs_spearman": 0.067,
+  "verdict": "REDISCOVERY: winner is a naive-height proxy for Omega*Tam/T^2 (spearman 0.83 with it); within-isogeny pair agreement 0.977 (Cassels invariance). a_p carry signal only as an L-value proxy: partial Euler product p<=13 has held-out spearman 0.69 with log L and lifts the period oracle 0.787 -> 0.854 (search missed it)",
+  "rank2_transfer_auc": 0.591,
+  "rank2_logN_auc": 0.746,
+  "rank2_search": {
+   "train_auc_best": 0.936,
+   "null_train_auc_range_oriented": [
+    0.798,
+    0.914
+   ],
+   "heldout_auc_oriented": [
+    0.466,
+    0.688,
+    0.653
+   ],
+   "null_heldout_auc_oriented": [
+    0.404,
+    0.587
+   ]
+  },
+  "rank2_verdict": "FALSIFIED",
+  "permutation_null_note": "rerun at the main search budget (25 s); identical to the 18 s run (both hit the 40-generation cap)",
+  "named_benchmark": "bench_results.json: E2 percentile 389a1 0.027, 433a1 0.017, 571b1 0.091, 1141a1 0.008, 2834d1 0.970, 196794cd1 0.993, 194040.cu1 1.000, 53295337.a1 0.727; R_vis(2834d1, q=5) = true"
+ },
+ "direction2_hecke": {
+  "census": "38,042 isogeny classes N<10^4, a_p p<400, rho_bar_q certified irreducible",
+  "R_vis_heldout": {
+   "q3": {
+    "recall": 0.661,
+    "fpr": 0.077,
+    "lift": 8.3
+   },
+   "q5": {
+    "recall": "6/7 (0.857)",
+    "fpr": 0.015,
+    "lift": 56
+   }
+  },
+  "modular_symbols": "88 curves N<=2932 via msinit/mssplit/mshecke; 11/13 q=3 and 5/5 q=5 positives visible; non-rational newforms rescued 0 misses; per-curve times not logged (batches up to 400 s)",
+  "invisible_at_level_N": [
+   "2849a (Sha 9, q=3)",
+   "2932a (Sha 9, q=3)"
+  ],
+  "rank2_reach": "none: msinit infeasible at N>=2.4e7; 0 rank-2 curves N<10^4 have a rank>=3 congruent partner"
+ },
+ "direction3_padic": {
+  "prereg_null": "v_p(Reg_p), formal-group depth independent of Sha[p]",
+  "rank1_p3": {
+   "positives": 13,
+   "controls": 88,
+   "perm_p_vReg": 0.6555,
+   "perm_p_depth": 1.0,
+   "power_note": "13 positives: power only against large shifts"
+  },
+  "positive_control_ellpadicbsd": "v_p(L_p)=v_p(Sha) in 62/62 (p=3,5, rank 0)",
+  "caveat": "ellpadicbsd off by exactly 2 in 10/62 cases (all even conductor); p-independent (2704a1: p=3,5,7)",
+  "rank2_p2": "no 2-adic heights in PARI; depth-only, 4 usable positives, inconclusive"
+ },
+ "wildcard_descent_audit": {
+  "curves": 16706,
+  "ellrank": {
+   "[2,2,0] Sha_an=1": 16688,
+   "[2,2,2] Sha_an=4": 17,
+   "[0,2,0] Sha_an=1 (effort-0 point miss)": 1
+  },
+  "inconsistencies": 0,
+  "ell2cover": "4 for all 17 positives, 2 for 17 sampled negatives; torsion trivial",
+  "new_rank2_sha2_curves": "17 (new to this project's benchmark; not checked against LMFDB)",
+  "odd_squarefree_examples": [
+   "[1,-1,1,95,110] N=63183133=13*4860241",
+   "[1,-1,0,103,218] N=95213593=449*212057",
+   "[1,1,0,125,-568] N=289471943=4783*60521"
+  ],
+  "dependency": "Sha[2]~(Z/2)^2 rests on ellrank r1=r2=2 (documented rank bounds) and #ell2cover = dim Sel_2 (documented basis of locally soluble 2-covers; calibrated 389a1->2, 194040.cu1->5); ellrank s (documented only as 'information on Sha') used as observation only; |Sha|=4 is BSD-predicted"
+ },
+ "discovery": [
+  "[REDISCOVERY] evolutionary Sha formula = BSD period proxy; a_p act as L-value proxy (Euler product)",
+  "[FALSIFIED] non-L invariant separation of Sha>1 at rank 2",
+  "[VERIFIED NUMERICALLY] visibility detector rates; invisible Sha[3] at level N for 2849a, 2932a",
+  "[NULL RETAINED] p-adic local invariants blind to Sha[3]",
+  "[VERIFIED NUMERICALLY] 17 rank-2 curves (new to project benchmark) with Sha[2]~(Z/2)^2, trivial torsion",
+  "[CONJECTURE / LEAD] 63183133 as q=2 k_min=4 benchmark; Agashe-Stein visibility at level N*ell"
+ ],
+ "novelty": "No new invariant or theorem. New: quantified held-out visibility-detector rates, a rank-2 nontrivial-Sha dataset beyond Cremona's range with trivial torsion, and an ellpadicbsd normalization caveat.",
+ "housekeeping": "BOARD.md, ledger.jsonl and paper/ untouched per run isolation rule; leads in discovery_log.md only."
+}

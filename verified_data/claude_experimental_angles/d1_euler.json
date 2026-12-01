@@ -1,0 +1,18 @@
+{
+ "train": {
+  "n": 3228,
+  "spearman_euler_vs_logL": 0.5846021908242237,
+  "spearman_euler_vs_logSha": 0.16729613267649981,
+  "spearman_euler_vs_logSha_plus_logPeriod": 0.5846020456629151,
+  "spearman_minus_logPeriod_vs_logSha": 0.7727975399382312,
+  "spearman_euler_minus_logPeriod_vs_logSha": 0.7951054326947132
+ },
+ "test": {
+  "n": 1483,
+  "spearman_euler_vs_logL": 0.6904072700795493,
+  "spearman_euler_vs_logSha": 0.17301230264738135,
+  "spearman_euler_vs_logSha_plus_logPeriod": 0.6904066236026973,
+  "spearman_minus_logPeriod_vs_logSha": 0.7866605302268923,
+  "spearman_euler_minus_logPeriod_vs_logSha": 0.8541415083451294
+ }
+}

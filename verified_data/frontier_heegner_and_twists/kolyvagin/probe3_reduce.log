@@ -1,0 +1,17 @@
+F integral primitive, degree 12, irreducible: 0, lc = [2, 24; 5, 8; 947, 8; 8233, 8]
+max |coeff| digits: 69
+check |f - fr| = -2058
+factorisation degrees: [[3, 4]]
+using factor of degree 3: 97260426905281600*x^3 - 166148568145218000*x^2 + 27955500125903640*x - 22661011203303609
+ellsaturation at 3: 1
+E(F_5) = [9]  P1 mod 5 in 3E: 0  P2: 1  P1-P2: 0  P1+P2: 0
+r=659  E(F_r)=[687]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 0], [1, 2], [2, 0], [2, 1]]
+r=709  E(F_r)=[729]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 0], [1, 2], [2, 0], [2, 1]]
+r=1061  E(F_r)=[504, 2]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 1], [1, 2], [2, 1], [2, 2]]
+r=1471  E(F_r)=[1503]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 0], [1, 1], [2, 0], [2, 2]]
+r=1789  E(F_r)=[1758]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 0], [1, 1], [2, 0], [2, 2]]
+r=2221  E(F_r)=[2277]  roots 3  not in 3E: 0  candidates (a,b) passing all roots: [[0, 0], [0, 1], [0, 2]]
+r=2251  E(F_r)=[2304]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 1], [1, 2], [2, 1], [2, 2]]
+r=2549  E(F_r)=[2640]  roots 3  not in 3E: 3  candidates (a,b) passing all roots: [[0, 1], [0, 2], [1, 1], [1, 2], [2, 1], [2, 2]]
+primes used 8; primes certifying P' not in 3E(K[5]): 7
+? 

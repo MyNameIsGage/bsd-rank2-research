@@ -1,0 +1,4 @@
+rank0 train 3228 (Sha>1: 1059) test 1483 (Sha>1: 614)
+{"experiment": "E1_control_seed0", "formula": "log(sq((logbsdper - logL)))", "size": null, "train": 0.9930227726879788, "test": 0.9852885019026041}
+{"experiment": "E1_control_seed1", "formula": "log(sq((logL - logbsdper)))", "size": null, "train": 0.9930227726879788, "test": 0.9852885019026041}
+{"experiment": "E1_control_seed2", "formula": "log(sq((logL - logbsdper)))", "size": null, "train": 0.9930227726879788, "test": 0.9852885019026041}
