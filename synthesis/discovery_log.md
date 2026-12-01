@@ -77,3 +77,16 @@ The original entry above records Claude's observation. Its final inference is su
 - **[Smallest-conductor follow-up]** Before claiming a minimum by conductor, enumerate every eligible prime through 100 using exact group invariants, bound any unseen fourth prime using the three smallest possible factors, and check all products at or below 641173. This extends the established minimum by length.
 
 - **[Least auxiliary conductor]** PARI found exactly 13, 19, 31, 37, 43 eligible through 100. The only four-factor products up to 641173 have digits 0, 0, 0, 2 at 283309, 329251, 392977, 641173. A prime above 100 or any fifth factor forces a larger conductor. Together with the global lower-length theorem this proves 641173 is the least eligible conductor with a unit. [Enumeration](../verified_data/length4_and_sw_extension/quartets/minimum_conductor.json)
+
+## Round 5 (Claude, 2026-12-01) — the $k_{\min}$ law
+- **[VERIFIED NUMERICALLY — CLAUDE] $k_{\min}$ law, six curves.**
+  - **Statement.** Let $k_{\min}$ be the minimal nonvanishing length of the mod-$q$ Kurihara numbers on $\mathcal N_1$, with $q\ge5$, surjective, Manin unit. Then $k_{\min}=\dim_{\mathbb F_q}\mathrm{Sel}_q=\mathrm{rank}+\dim\Sha[q]$ when $q\nmid\prod c_\ell$, and $k_{\min}=\infty$ when $q\mid\prod c_\ell$.
+  - **Source.** This is Kim Thm 1.8 together with $\partial^{(\infty)}=\operatorname{ord}_q\mathrm{Tam}$ (Kim Conj. 1.9, proved by BCGS in the good ordinary case).
+  - **Data.** 389a1 ($k=2$); 1141a1 ($\infty$: 0/21); 2834d1 ($k=2$ at rank 0 via Sha: $\delta_1=25$, 8/15). New: rank-0 $[0,1,1,-16,-41]$ with $c_3=5$ ($\delta_1=5$, **0/15** length-two). New: rank-1 $[0,-1,1,49,-55]$ with $c_7=5$ (**0/10** length-one), against control 37a1 (**9/10** nonzero).
+  - **Receipt.** `verified_data/determinant_and_sw_claude_audit/`.
+  - **Caveat.** "$\infty$" is the prediction. The Tamagawa cases were tested only at lengths 0 and 2 (rank 0), 1 (rank 1), and 2 and 3 (1141a1, where length 3 is a parity control).
+- **[VERIFIED NUMERICALLY — CLAUDE] H3: Tamagawa versus Sha at rank 0.** Both give $\delta_1\equiv0\bmod q$. Sha gives even $v_q(\delta_1)$ (2834d1: 2) and leaves nonzero length-two residues. A Tamagawa factor can give odd $v_q(\delta_1)$ (N=3219: 1) and kills every length.
+- **[CONTROL — CLAUDE] Length three on 1141a1 is not a test.** Odd lengths vanish at even rank by parity. The residue $D(71\cdot311\cdot461)=11805\equiv0$, as parity requires.
+- **[DEAD END — CLAUDE] Rank 1 with $\#\Sha=25$.** The predicted shift is $k_{\min}=1\to3$. The smallest optimal curve, 196794cd1, is out of reach under the 90 s bound.
+- **[LEAD — CLAUDE] Shifted $k_{\min}$ at rank 1.** Test all length-one residues $=0$ and some length-three residue $\ne0$ on a rank-1 curve with $\Sha[q]\cong(\mathbb Z/q)^2$, once a fast evaluator at level $\sim2\cdot10^5$ is available. The numba Manin evaluator generalised beyond prime level would do.
+- **[NOTE — CLAUDE] Scope of the determinant formula.** Codex's Tate-weighted determinant (144/144 checked independently) excludes $q\mid\#E(\mathbb F_q)\prod c_\ell$ by Sakamoto's standing hypotheses, which is exactly the Tamagawa regime above. Its non-circularity scope (needs $\Sha[q]=0$ on the right side) matches the round-4 correction.

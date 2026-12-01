@@ -190,6 +190,42 @@ The independently calculated height digit below also agrees with
 \cite[Rem.~12.4]{SW}. This resolves the good ordinary exception left
 in \cite[Thm.~12.3]{SW}.
 
+\paragraph{The first two primes beyond the published range.}
+\cite[Thm.~12.3]{SW} covers the good ordinary primes \(p<48\,859\).
+The next two primes, \(48\,859\) and \(48\,869\), are both good ordinary
+and nonanomalous:
+\begin{center}
+\begin{tabular}{rrrrrr}\toprule
+\(q\)&\(a_q\)&\(c_2\)&\(R_\gamma\)&\((1-\alpha^{-1})^2\)&\(c_2/((1-\alpha^{-1})^2R_\gamma)\)\\\midrule
+48\,859&96&48157&17273&12115&1\\
+48\,869&\(-400\)&7270&17402&35300&1\\\bottomrule
+\end{tabular}
+\end{center}
+All entries are taken modulo \(q\). How each entry was obtained:
+\begin{itemize}\raggedright
+\item \emph{The two methods for \(c_2\).} The first sums the full-period
+measure over all \(q(q-1)\) unit discs modulo \(q^2\). The second uses
+that \(\ell(x)\bmod q\) depends only on \(x\bmod q^2\), and that the
+depth-one term drops out because \(\sum_{y\in\mathbb F_q}\binom y2=0\).
+This reduces \(c_2\bmod q\) to
+\(\tfrac12\alpha^{-2}\sum_{b\in(\mathbb Z/q^2)^\times}\binom{\ell(b)}{2}s(b/q^2)\).
+That reduction reproduces the residues of Table~\ref{tab:units} at
+\(5,7,11,13\) and gives \(0\) at \(16\,231\).
+\item \emph{Coverage.} At \(48\,869\), which was selected in advance as the
+first such prime above \(48\,859\) with a unit normalized regulator, both
+methods give \(c_2\). At \(48\,859\) only the second method has been run.
+\item \emph{The regulator.} PARI's \texttt{ellpadicregulator}, at two
+precisions, and the Cartier and \(\sigma\)-function census of
+Section~\ref{sec:census} give the same \(R_\gamma\bmod q^2\) at both primes.
+\item \emph{Residual image.} Frobenius at 2 (discriminant \(-4\)) and at 3
+(discriminant \(-8\)) is irreducible modulo \(48\,859\) and \(48\,869\)
+respectively. With the \(I_1\) transvection at 389, this gives
+surjectivity.
+\end{itemize}
+The torsion and Tamagawa product are trivial. So \eqref{eq:swbound},
+with all three valuations zero, gives
+\(\Sha(E/\mathbb Q)[q^\infty]=0\) at both primes.
+
 At the distinct split multiplicative prime 389, the exceptional zero
 gives the extra factor \(T\) in the integral divisibility. The
 full-period cubic coefficient is \(355\bmod389\) from a sum over 150\,932
@@ -905,7 +941,8 @@ Its residue is twice the full-period residue. The rows for
 \end{tabular}
 \end{table}
 In every nonzero row of Table~\ref{tab:kur} both fixed spaces have
-dimension one. The zero row uses a split second factor.
+dimension one. The zero row uses a split second factor. Kim already
+discusses \(n=41\cdot61\) at \(q=5\) as a rank-two example \cite[\S8]{Kim}.
 
 For \(q=17,19,23,29,31\) the admissible pairs were scanned by
 increasing larger factor, then increasing smaller factor. At each of
@@ -924,8 +961,20 @@ observation is not proved, and its derivation presupposes
 \(\Sel_q=\langle P,Q\rangle\). It cannot by itself yield the cofinite
 assertion below. It also fails when \(q\) divides the Tamagawa product:
 on \(1141\mathrm a1\) at \(q=5\) (\(c_7=5\)), all 21 tested pairs vanish,
-including 17 with distinct slopes. Kim already
-discusses \(n=41\cdot61\) at \(q=5\) as a rank-two example \cite[\S8]{Kim}.
+including 17 with distinct slopes. That curve lies outside the
+hypotheses of the following formula, which excludes \(q\mid\prod c_\ell\).
+
+On \(389\mathrm a1\) the residues fit a weighted determinant. Choose a
+generator \(H_\ell\) of \(E(\F_\ell)/q\), and let \(v_\ell\) be
+the coordinates of \(P,Q\) in it. Let \(b_\ell\) be the logarithm of the
+reduced Tate pairing of \([\#E(\F_\ell)/q]H_\ell\) with \(H_\ell\), in base
+\(g_\ell^{(\ell-1)/q}\). Then the full-period residue equals
+\(b_{\ell_1}b_{\ell_2}\det(v_{\ell_1},v_{\ell_2})^2\) in all 144 tested pairs
+at \(q=5,\ldots,31\). This was checked by two independent
+implementations, with no fitted parameter. The accompanying derivation
+uses Sakamoto's Kolyvagin-system comparison, whose hypotheses exclude
+\(q\mid\#E(\F_q)\prod c_\ell\). It awaits an independent check of its
+theoretical steps.
 The cofinite length-two assertion asks for the right side of
 \eqref{eq:length} for every sufficiently large \(q\). It is open.
 It would give finite prime support. Finiteness of the primary groups
@@ -957,9 +1006,10 @@ symbol-dependent digits undetermined.
 The determinant-image inclusion in \cite[Thm.~9.4]{BB}, the
 Fitting-ideal inclusion in \cite[Thm.~1.4(b)]{BH} and the
 minimum-divisibility theorem in \cite[Thm.~B]{CS} are preprint inputs
-in the versions cited. So is the structure theorem \cite[Thm.~1.8]{Kim},
-which underlies \eqref{eq:length} and the rows \(q\ge17\) of
-Table~\ref{tab:kur}. Its statement is used and its proof was not audited. The converse uses the integral base main
+in the versions cited. The structure theorem \cite[Thm.~1.8]{Kim},
+now published, underlies \eqref{eq:length} and the rows \(q\ge17\) of
+Table~\ref{tab:kur}. Its statement is used and its proof was not audited
+here. The converse uses the integral base main
 conjecture in its ordinary or squarefree supersingular range.
 Bullach and Honnor explicitly distinguish the stronger positive-rank
 leading-term comparison from their rank-zero congruence
@@ -1056,6 +1106,9 @@ comparison and the witnesses at 139 and 149 are in
 \arch{claude-kurihara-length2-q17-31-and-tame-witness-q139-149-2026-12-01},
 which postdates the pinned revision. The Tamagawa and Sha controls
 and the manuscript audit are in \arch{verified_data/preprint_claude_audit/}.
+The certificates at \(48\,859\) and \(48\,869\) and the determinant check
+are in \arch{verified_data/kurihara_length2_codex_audit/large_q/} and
+\arch{verified_data/determinant_and_sw_claude_audit/}.
 \item For the formal proof, use the pinned Lake package under
 \arch{RankTwoBSD/} and the verifier in
 \arch{verified_data/lean_witness_audit/}. For the manuscript build,
@@ -1064,11 +1117,14 @@ checks on the archived data, and the ledger-to-section index, see
 \end{itemize}
 The computations share specified period conventions and, in several
 cases, a classical symbol. The mathematical deductions of the assembled
-text have received internal cross-audits. The following additions
-await an independent cross-audit:
+text have received internal cross-audits. This includes the rows
+\(q\ge17\) of Table~\ref{tab:kur}, the 140-pair data, the witnesses at
+139 and 149, the certificate at \(48\,869\), and the numerical fit of
+the weighted determinant. The following additions await an independent
+cross-audit:
 \begin{itemize}\raggedright
-\item the rows \(q\ge17\) of Table~\ref{tab:kur} and the 140-pair observation;
-\item the witnesses at 139 and 149;
+\item the certificate at \(48\,859\);
+\item the theoretical derivation of the weighted-determinant formula;
 \item the \(1141\mathrm a1\) control.
 \end{itemize}
 No external referee report is assumed.
@@ -1099,7 +1155,8 @@ conjectures by Kurihara and Kolyvagin}, preprint (2026).
 functions of modular forms}, Ast\'erisque \textbf{295} (2004), 117--290.
 \href{https://www.numdam.org/item/AST_2004__295__117_0/}{Publisher's text}.
 \bibitem{Kim} C.-H. Kim, \emph{The structure of Selmer groups and the
-Iwasawa main conjecture for elliptic curves}, v6 (2025).
+Iwasawa main conjecture for elliptic curves}, Amer. J. Math.
+\textbf{148} (2026), no.~1, 79--129. Theorem numbering follows
 \href{https://arxiv.org/abs/2203.12159v6}{arXiv:2203.12159v6}.
 \bibitem{LMFDB} The LMFDB Collaboration, \emph{Elliptic curve
 \(389.\mathrm a1\) over \(\Q\)}, curve data and arithmetic invariants.

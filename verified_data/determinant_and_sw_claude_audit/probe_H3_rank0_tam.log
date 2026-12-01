@@ -1,0 +1,22 @@
+N=3219  Tamagawa=5  local c=[[3, 5], [29, 1], [37, 1]]  multiplicative [l, v_l(Delta)]: [[3, 5], [29, 1], [37, 1]]
+rank 0  torsion 1  Sha_an = 1.0000000000000000000000000000000000000  a_5=-1  irr witness [7, 2]
+calibration [max error, nonzero] [2.5679163573909882110 E-27, 11]
+(a) delta_1 = 5  (L/Omega_0 = 5.0000000000000000000000000000000000000)  v_5 = 1  SURVIVES
+admissible [l, a_l, dim]: [[31, -3, 1], [61, 2, 1], [211, 22, 1], [331, 7, 1], [541, -13, 1], [571, 27, 1]]
+  pair 31 61  D=30  D mod 5=0
+  pair 31 211  D=-1650  D mod 5=0
+  pair 61 211  D=-1040  D mod 5=0
+  pair 31 331  D=-750  D mod 5=0
+  pair 61 331  D=-260  D mod 5=0
+  pair 211 331  D=2645  D mod 5=0
+  pair 31 541  D=2545  D mod 5=0
+  pair 61 541  D=145  D mod 5=0
+  pair 211 541  D=-2030  D mod 5=0
+  pair 331 541  D=-1490  D mod 5=0
+  pair 31 571  D=-1125  D mod 5=0
+  pair 61 571  D=-650  D mod 5=0
+  pair 211 571  D=2230  D mod 5=0
+  pair 331 571  D=-1295  D mod 5=0
+  pair 541 571  D=-4140  D mod 5=0
+(b) nonzero length-two residues: 0 of 15  SURVIVES
+seconds 19.969000000000000000000000000000000000
