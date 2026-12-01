@@ -109,5 +109,40 @@ def jobs_wildcard(M, ch=24):         # gp -q jobs/job_w_XX.gp -> w_*.txt (ellran
             + f'for(i=1,#J, my(E=ellinit(J[i][1]),o=iferr(ellrank(E)[1..3],e,"err")); write("w_{i:02d}.txt",Str(J[i][3],";",J[i][2],";",o)));\n')
 
 
+def jobs_modsym(ch=28):              # gp -q d2_ms.gp jobs/job_ms_XX.gp -> ms_*.txt ; job list d2_ms_jobs.json
+    exec(open('d2_visibility.py').read().split("res = {}")[0], globals())
+    rows = allbsd(); ainv = {r[0] + r[1]: r[3] for r in rows if r[2] == '1'}
+    random.seed(3); jobs = []
+    for q in (3, 5, 7):
+        pos = [k for k, d in opt.items() if d['sha'] % q == 0 and d['N'] <= 4000 and irred(k, q)]
+        neg = random.sample([k for k, d in opt.items() if d['sha'] % q and d['N'] <= 4000 and irred(k, q)], 40)
+        for k, ispos in [(k, True) for k in pos] + [(k, False) for k in neg]:
+            N = opt[k]['N']; partners = [m for m in bylevel[N] if m != k and irred(m, q) and cong(k, m, N, q)]
+            jobs.append(dict(cls=k, q=q, pos=ispos, vis=any(opt[m]['rank'] > opt[k]['rank'] for m in partners), rank=opt[k]['rank'], sha=opt[k]['sha']))
+    json.dump(jobs, open('d2_ms_jobs.json', 'w'), indent=0)
+    uniq = sorted({j['cls'] for j in jobs}, key=lambda k: opt[k]['N'])
+    for i in range(ch):
+        part = uniq[i::ch]
+        open(f'jobs/job_ms_{i:02d}.gp', 'w').write('L=[' + ','.join(ainv[k] for k in part) + '];\nT=[' + ','.join('"%s"' % k for k in part) + '];\n'
+            + f'for(i=1,#L, write("ms_{i:02d}.txt", Str(T[i],";",cong(L[i]))));\n')
+
+
+def jobs_rank2_algebraic():          # gp -q jobs/job_r2_alg.gp -> r2_alg.txt ; gp -q d3.gp jobs/job_d3r2.gp -> d3r2.txt ; gp -q jobs/job_sel2.gp -> sel2.txt
+    M = json.load(open('rank2_meta.json')); g = gens_table()
+    random.seed(5)
+    S = [r for r in M if r['sha'] > 1] + random.sample([r for r in M if r['sha'] == 1], 400)
+    open('jobs/job_r2_alg.gp', 'w').write('L=[' + ','.join(r['ainvs'] for r in S) + '];\nG=[' + ','.join(g[r['ainvs']] for r in S) + '];\nT=[' + ','.join('"%s"' % r['label'] for r in S) + '];\n'
+        + 'for(i=1,#L, my(E=ellinit(L[i]),rk=ellrank(E),R=matdet(ellheightmatrix(E,G[i]))); write("r2_alg.txt", Str(T[i],";",rk[1..3],";",R,";",ellbsd(E))));\n')
+    random.seed(13)
+    S = [r for r in M if r['sha'] > 1 and r['N'] % 2] + random.sample([r for r in M if r['sha'] == 1 and r['N'] % 2], 500)
+    open('jobs/job_d3r2.gp', 'w').write('/* p=2 heights unsupported in PARI: depth-only run; first field -1 = no regulator */\nJ=[' + ','.join('[%s,%s,%d,"%s"]' % (r['ainvs'], g[r['ainvs']], r['sha'], r['label']) for r in S) + '];\n'
+        + 'for(i=1,#J, my(E=ellinit(J[i][1]),o); if(ellap(E,2)%2==0, write("d3r2.txt",Str(J[i][4],";",J[i][3],";skip")); next); '
+        + 'o=iferr(my(g=ellsaturation(E,J[i][2],100),R=-1); [R,vector(2,k,depth(E,g[k],2))],e,Str("err ",e)); write("d3r2.txt",Str(J[i][4],";",J[i][3],";",o)));\n')
+    random.seed(4)
+    S = [r for r in M if r['sha'] > 1] + random.sample([r for r in M if r['sha'] == 1], 17)
+    open('jobs/job_sel2.gp', 'w').write('default(parisize,3*10^8); default(parisizemax,2*10^9);\nJ=[' + ','.join('[%s,%d,"%s",%d]' % (r['ainvs'], r['sha'], r['label'], r['N']) for r in S) + '];\n'
+        + 'for(i=1,#J, my(E=ellinit(J[i][1]),c=iferr(#ell2cover(E),e,-1)); write("sel2.txt",Str(J[i][3],";",J[i][4],";",J[i][2],";",c,";",elltors(E)[2])));\n')
+
+
 if __name__ == '__main__':
     print('generators recorded; see README.md. Not re-run automatically (would overwrite jobs/).')

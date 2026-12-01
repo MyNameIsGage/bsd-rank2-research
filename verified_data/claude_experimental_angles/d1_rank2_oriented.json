@@ -1,0 +1,44 @@
+{
+ "S:seed0": {
+  "formula": "(logN / log((logD - logN)))",
+  "train_oriented": 0.9251655629139073,
+  "test_oriented": 0.46615982872372963,
+  "flipped": true
+ },
+ "S:seed1": {
+  "formula": "((ap3 + ap2) + (logN / szpiro))",
+  "train_oriented": 0.9362858719646799,
+  "test_oriented": 0.6877703499803381,
+  "flipped": false
+ },
+ "S:seed2": {
+  "formula": "(sqrt(nadd) + ((logN - 0.5) * (sqrt(tors) / szpiro)))",
+  "train_oriented": 0.9199089403973509,
+  "test_oriented": 0.6531801168057558,
+  "flipped": false
+ },
+ "N:null0": {
+  "formula": "sq((sqrt(log(ap13)) * ((ap7 + tors) * ap2)))",
+  "train_oriented": 0.9135554635761589,
+  "test_oriented": 0.5207322934416918,
+  "flipped": false
+ },
+ "N:null1": {
+  "formula": "log(sq((((ap2 - ((ns5 * ns13) - ap3)) - logN) - nneg)))",
+  "train_oriented": 0.883416114790287,
+  "test_oriented": 0.47778214707038935,
+  "flipped": true
+ },
+ "N:null2": {
+  "formula": "sqrt(log(log(log(nbad))))",
+  "train_oriented": 0.7982615894039735,
+  "test_oriented": 0.5869416408150188,
+  "flipped": true
+ },
+ "N:null3": {
+  "formula": "(((ap11 - logj) + ap11) + (ap5 - logN))",
+  "train_oriented": 0.9115480132450331,
+  "test_oriented": 0.4035624299092644,
+  "flipped": true
+ }
+}

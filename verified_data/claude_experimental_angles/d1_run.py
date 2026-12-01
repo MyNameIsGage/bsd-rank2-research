@@ -75,9 +75,9 @@ if __name__ == '__main__':
         names = BASE
         Xtr, Xte = matrices(tr), matrices(te)
         rng = np.random.default_rng(7)
-        for s in range(4):
+        for s in range(3):  # equal budget to E2 (3 seeds x 25 s); first run used 4 x 18 s
             yp = rng.permutation(ytr)
-            t, f = evolve(Xtr, yp, names, 'spearman', 200 + s, tlimit=18)
+            t, f = evolve(Xtr, yp, names, 'spearman', 200 + s, tlimit=25)
             res[s] = report('E3_null_seed%d' % s, t, names, Xtr, yp, Xte, yte, 'spearman')
     if exp == 'E4':  # hand baselines (no search)
         Xtr, Xte = matrices(tr), matrices(te); I = {n: i for i, n in enumerate(BASE)}
