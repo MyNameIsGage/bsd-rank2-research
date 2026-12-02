@@ -1,0 +1,12 @@
+conductor N = 389   minimal disc = 389   disc>0 (two real components): 1
+root number w(E) = 1
+analytic rank (ellanalyticrank) = 2
+Tamagawa product = 1   local data at 389 (Kodaira, c_389): 5, 1
+torsion = 1   regulator of <(0,0),(1,0)> = 0.15246017794314375162432475704945582324
+v_389(j) = -1   v_389(Delta) = 1
+isogeny class size (ellisomat) = 1
+388 = [2, 2; 97, 1]   a_2 = -2   a_97 = -9
+a_p at the 17 primes: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+all odd supersingular p < 49009: 17 primes; equal to the list: 1
+Atkin-Lehner test lambda(a/m)/lambda(-(Na)^-1/m) over all units a mod 107^2: [1]
+? 

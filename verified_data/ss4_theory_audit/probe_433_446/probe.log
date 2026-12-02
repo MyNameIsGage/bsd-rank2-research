@@ -1,0 +1,9 @@
+  ***   Warning: new maximum stack size = 2000000000 (1907.349 Mbytes).
+389a1: N=389 c_inf=2 Tam=1 tors=1 | twist D=5 kappa=2 (float 2.0000000000000000000000000000000000000)
+  p=107 c0=0 c1=0 c2_conn^+=21 c2_full^+=64 | v(R_g,om)=0 v(R_g,phi)=0 R_g,om mod p=43 pred=-Tam*R_g,om=64 H:HOLDS ms=24
+433a1: N=433 c_inf=1 Tam=1 tors=1 | twist D=8 kappa=1 (float 1.0000000000000000000000000000000000000)
+  p=89 c0=0 c1=0 c2_conn^+=36 c2_full^+=36 | v(R_g,om)=0 v(R_g,phi)=0 R_g,om mod p=53 pred=-Tam*R_g,om=36 H:HOLDS ms=23
+  p=191 c0=0 c1=0 c2_conn^+=13 c2_full^+=13 | v(R_g,om)=0 v(R_g,phi)=0 R_g,om mod p=178 pred=-Tam*R_g,om=13 H:HOLDS ms=129
+446d1: N=446 c_inf=2 Tam=2 tors=1 | twist D=5 kappa=2 (float 2.0000000000000000000000000000000000000)
+  p=19 c0=0 c1=0 c2_conn^+=13 c2_full^+=16 | v(R_g,om)=0 v(R_g,phi)=0 R_g,om mod p=11 pred=-Tam*R_g,om=16 H:HOLDS ms=1
+  p=61 c0=0 c1=0 c2_conn^+=41 c2_full^+=51 | v(R_g,om)=0 v(R_g,phi)=0 R_g,om mod p=5 pred=-Tam*R_g,om=51 H:HOLDS ms=12

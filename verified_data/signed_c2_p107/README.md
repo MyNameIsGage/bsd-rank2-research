@@ -12,8 +12,8 @@ Prototype. Every number here was produced by the scripts in this directory with 
 
 Let θ_n = Σ_{a∈(Z/p^{n+1})^×} λ(a/p^{n+1})·(1+T)^{j(a)}, where ⟨a⟩ = γ^{j(a)}. Evaluating μ_α at the characters of Γ_n and taking the α ↔ −α average or difference gives:
 
-- **n = 2k+1:** θ_n ≡ (−1)^{k+1} ω_n⁺ L⁺ (mod ω_n), with ω_n⁺ = ∏_{even m≤n} Φ_{p^m}(1+T).
-- **n = 2k:** θ_n ≡ (−1)^{k+1} ω_n⁻ L⁻ (mod ω_n), with ω_n⁻ = ∏_{odd m≤n} Φ_{p^m}(1+T).
+- **n = 2k+1:** θ_n ≡ (−1)^{k+1} ω_n⁺ L⁺ (mod ω_n), with ω_n⁺ = ∏_{even 1≤m≤n} Φ_{p^m}(1+T) (Pollack's convention, no factor T; Kobayashi's ω_n⁺ is T times this, his ω̃_n⁺ equals it).
+- **n = 2k:** θ_n ≡ (−1)^{k+1} ω_n⁻ L⁻ (mod ω_n), with ω_n⁻ = ∏_{odd 1≤m≤n} Φ_{p^m}(1+T) (= Kobayashi's ω̃_n⁻).
 
 These use log^±(ζ−1) = p^{−1−#}·ω_n^±(ζ−1) at characters of Γ_n. Working modulo T⁴ fixes c₀ exactly. It fixes c₁, c₂ and c₃ modulo p^⌈n/2⌉ for L⁺ and modulo p^{n/2} for L⁻, because the indeterminacy is T·ω_n^∓·Λ. Consequently layer 1 gives L⁺ mod p, layer 2 gives L⁻ mod p, layer 3 gives L⁺ mod p², and layer 4 gives L⁻ mod p².
 
@@ -42,6 +42,7 @@ At every layer c₀ = 0 exactly and c₁ ≡ 0 to the stated precision. The valu
 
 - **Dictionary control:** `control_11a1_p19.log`. PARI's ω-series is L⁺log⁺ and its φω-series is −L⁻log⁻, with κ = 1.
 - **p-adic BSD:** `padic_bsd_107.log`. With the full period, (1−F/p)^{−2}·L''(0)/2 equals Reg₁₀₇ to O(107⁴) and O(107³).
+- **log_p(1+p)² cancellation:** `padic_bsd_107_logcancel.gp` / `.log`. L''(s=0)/2! = h²·c₂ with h = log_p(1+p), v_p(h) = 1. Dividing by h² gives (1−F/p)^{−2}·(c₂⁺/p, −c₂⁻/p) = 2·Reg_p/h² = 2·Reg_γ, both sides equal (86, 11) mod 107 (ω, φ(ω) components).
 - **PARI's built-in function at 107:** `pari_oms_107*.{log,err,resources}`. It overflowed a 20 GB stack at n = 6 and an 11 GB stack at n = 3. `probe_scaling.log` has the scaling probe.
 
 Replay, from this directory, with `$GP` set to the gp.exe path in REPRODUCE.md:

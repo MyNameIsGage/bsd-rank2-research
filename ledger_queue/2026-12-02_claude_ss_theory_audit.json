@@ -1,0 +1,132 @@
+{
+  "id": "claude-389a1-ss-theory-audit-ss4-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "claude",
+  "task": "SS-4: adversarial line-by-line audit of synthesis/ss_389a_gemini_audit.md (citations checked against primary texts where readable), audit of exact c1+=0 and the Plus IMC squeeze, and patches to synthesis/signed_c2_p107.md",
+  "audited_document": "synthesis/ss_389a_gemini_audit.md",
+  "report": "synthesis/ss_389a_theory_claude_audit.md",
+  "verification_directory": "verified_data/ss4_theory_audit/",
+  "receipt": "verified_data/ss4_theory_audit/facts.log",
+  "curve": "389a1",
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "sha_assumption": false,
+  "preprint_dependencies": [],
+  "verdict": "ACCEPTED WITH CORRECTIONS; not certified unconditional. Tier A (c0=c1=0 exactly for L_p^+ and L_p^-) verified from primary text. Tier C (mu=0, full Plus IMC, Sha[p^infty]=0) correct if Kobayashi 2003's integral +/- divisibility in Lambda holds as cited; that statement's number and hypotheses were not read (paywalled).",
+  "tiers": {
+    "A_exact_c1_zero": "Pollack 2003 Thm 5.6 (L_p^pm in Z_p[[T]]) + Thm 5.13 sec 5.2.3 (L_p^pm(T) = eps_N (1+T)^c L_p^pm(1/(1+T)-1), w_N f = -eps_N f) + L(E,1)=0 + w(E)=+1 give 2 c1 = c*c0 = 0; no Iwasawa main conjecture input",
+    "B_T2_divides_char": "injective restriction Sel(E/Q)[p^infty] -> Sel^+(E/Q_infty)^Gamma (elementary from surjectivity) + rank E(Q)=2 give rank_Zp(X+/TX+) >= 2, hence T^2 | char(X+); no Kim, no integrality",
+    "C_IMC_and_Sha": "needs integral divisibility char(X+) | L_p^+ in Lambda (Kato 2004 Thm 12.5(4) verified, hypothesis (12.5.2) holds; Kobayashi translation to +/- NOT read) and B. D. Kim 2013 Thm 1.1 = Thm 3.14 (verified) for Sha"
+  },
+  "citation_checks": {
+    "serre_1972": "Prop 12 sec 1.11 p275 correct; Dickson is Prop 15 sec 2.4 p280 (not sec 2.5); Prop 13 sec 1.12 is inertia at the residue characteristic, NOT the l != p transvection (that is MG p. IV-37); Prop 21 sec 5.4 p306 gives surjectivity at every l for 389a1 (semistable, v_389(j) = -1, isogeny class size 1); Prop 19 sec 2.8 p283 correct",
+    "pollack_2003": "Thm 5.1 rational decomposition (general f); Thm 5.6 integrality for E; functional equation is Thm 5.13 sec 5.2.3 (not sec 5.3); Prop 6.18 in sec 6.5 printed without (-1)^{(n+1)/2}, sign follows from Lemma 5.9 (machine-parsed author copy); Pollack omega_n^pm have no T factor; Omega^pm doubled for disconnected E(R) = our full period",
+    "kato_2004": "Thm 12.5(4) is the integral statement (p != 2, image of Gal(Qbar/Q(zeta_p^infty)) contains SL2(Z_p)); Thm 17.4 assumes good ordinary reduction, not applicable",
+    "kobayashi_2003": "NOT READ. Prop 8.7 and Thm 9.3 (control: injective, finite cokernel, not isomorphism) and Def 1.1 confirmed via citations in Kim 2013 and Iovita-Pollack 2006; Thm 4.1, Thms 7.3-7.4 unverified",
+    "kim_2013": "Thm 1.1 = Thm 3.14 correct; hypotheses (a_p=0, F=Q, cotorsion; + needs p split in F) hold verbatim for X+ and X-",
+    "wuthrich_2014": "not needed (its new content is the reducible case, which excludes supersingular); for zeta-element integrality cite Thm 2 of the author preprint (numbering not checked against the journal version)",
+    "serre_1968_IV23_lemma3": "not read"
+  },
+  "corrections_before_paper": 10,
+  "exact_checks": {
+    "root_number": 1,
+    "analytic_rank_numerical": 2,
+    "tamagawa_389": 1,
+    "kodaira_389": "I1",
+    "v389_j": -1,
+    "isogeny_class_size": 1,
+    "torsion": 1,
+    "a_2": -2,
+    "a_97": -9,
+    "supersingular_odd_below_49009_equal_17_list": true,
+    "modular_symbol_fe_sign_m_107sq": 1
+  },
+  "status": "READY FOR CROSS-AUDIT",
+  "tools": [
+    "PARI/GP 2.19.1"
+  ],
+  "log_cancellation_check": {
+    "receipt": "verified_data/signed_c2_p107/padic_bsd_107_logcancel.log",
+    "statement": "L''(s=0)/2! = h^2 c2, h = log_p(1+p), v_p(h) = 1; (1-F/p)^-2 (c2+/p, -c2-/p) = 2 Reg_gamma",
+    "value_mod_107": [
+      86,
+      11
+    ],
+    "holds": true
+  },
+  "exploratory_probe": {
+    "hypothesis": "c2_full^+ == -(Tam*Sha/tors^2) * R_{gamma,omega} (mod p) at good supersingular p >= 5, rank 2",
+    "script": "verified_data/ss4_theory_audit/probe_433_446/probe.gp",
+    "receipt": "verified_data/ss4_theory_audit/probe_433_446/probe.log",
+    "generators_receipt": "verified_data/ss4_theory_audit/probe_433_446/gens.log",
+    "kappa_measured": {
+      "389a1": 2,
+      "433a1": 1,
+      "446d1": 2
+    },
+    "cases": [
+      {
+        "curve": "389a1",
+        "p": 107,
+        "c_inf": 2,
+        "tam": 1,
+        "c2_conn": 21,
+        "c2_full": 64,
+        "R_gamma_omega": 43,
+        "pred": 64,
+        "holds": true
+      },
+      {
+        "curve": "433a1",
+        "p": 89,
+        "c_inf": 1,
+        "tam": 1,
+        "c2_conn": 36,
+        "c2_full": 36,
+        "R_gamma_omega": 53,
+        "pred": 36,
+        "holds": true
+      },
+      {
+        "curve": "433a1",
+        "p": 191,
+        "c_inf": 1,
+        "tam": 1,
+        "c2_conn": 13,
+        "c2_full": 13,
+        "R_gamma_omega": 178,
+        "pred": 13,
+        "holds": true
+      },
+      {
+        "curve": "446d1",
+        "p": 19,
+        "c_inf": 2,
+        "tam": 2,
+        "c2_conn": 13,
+        "c2_full": 16,
+        "R_gamma_omega": 11,
+        "pred": 16,
+        "holds": true
+      },
+      {
+        "curve": "446d1",
+        "p": 61,
+        "c_inf": 2,
+        "tam": 2,
+        "c2_conn": 41,
+        "c2_full": 51,
+        "R_gamma_omega": 5,
+        "pred": 51,
+        "holds": true
+      }
+    ],
+    "tamagawa_free_form": "FALSIFIED on 446d1 at 19 and 61",
+    "status": "VERIFIED NUMERICALLY 5/5"
+  }
+}
