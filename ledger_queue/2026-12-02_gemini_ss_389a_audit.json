@@ -1,0 +1,34 @@
+{
+  "id": "gemini-389a1-ss-theta1-audit-and-p599-2957-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "gemini",
+  "task": "Theoretical audit of signed Iwasawa Sha[p^infty]=0 deduction from layer theta_1 alone (zero preprint dependencies), first-principles audit of Pollack finite-layer parity/sign/integrality, clean-room recomputation of theta_1 and theta_2 at p=107, and 70/30 extension of theta_1 to p=599, 1049, 2957 on 389a1",
+  "audited_document": "synthesis/signed_c2_p107.md",
+  "report": "synthesis/ss_389a_gemini_audit.md",
+  "verification_directory": "verified_data/ss_389a_gemini_audit/",
+  "receipt": "verified_data/ss_389a_gemini_audit/theta1_receipt.json",
+  "curve": "389a1",
+  "model": [0, 1, 1, -2, 0],
+  "sha_assumption": false,
+  "preprint_dependencies": [],
+  "published_chain": [
+    "Serre (1972) Invent. Math. 15, Prop. 12 & sec. 2.5 + Serre (1968) IV-23 Lem. 3: uniform full p-adic image Im(rho_{E,p}) = GL_2(Z_p) for all good supersingular p >= 5 on 389a1 via supersingular I_p irreducibility and I_1 transvection at 389",
+    "Pollack (2003) Duke Math. J. 118, Thm. 5.1 & Prop. 6.18: theta_1 = -L_p^+ mod omega_1 and integrality L_p^pm in Z_p[[T]] (re-proved from first principles via Weierstrass division)",
+    "Kato (2004) Asterisque 295, Thm. 12.5(4) + Kobayashi (2003) Invent. Math. 152, Thm. 4.1 & Thms. 7.3-7.4 + Wuthrich (2014) Doc. Math. 19: integral divisibility char_Lambda(X^+) supseteq (L_p^+) in Lambda = Z_p[[T]]",
+    "B. D. Kim (2013) J. Aust. Math. Soc. 95, Thm. 1.1 & Thm. 3.14: X^+ has no nontrivial finite Lambda-submodules, so mu(X^+)=0 forces X^+ = Z_p^{lambda(X^+)}",
+    "Kobayashi (2003) Invent. Math. 152, Prop. 8.7 & Thm. 9.3: injective control map Sel(E/Q)[p^infty] -> Sel^+(E/Q_infty)^Gamma (in fact isomorphism on 389a1 since c_389=1 and p does not divide 388); Hopfian surjection Z_p^{lambda} -> Z_p^2 forces lambda(X^+)=2, T*X^+=0, Sha[p^infty]=0, c_1^+=0 exact, and full Plus IMC char_Lambda(X^+)=(T^2)=(L_p^+)"
+  ],
+  "clean_room_checks": {
+    "manin_table": "built from scratch over Q on P^1(F_389) (dim 33 -> 1D T_2=-2 eigenspace, gcd=1, sign pinned by D=5 twist = +8 > 0); all 390 S,T,J relations and all 19 prime Hecke operators through ell=67 (Sturm bound 65) verified",
+    "p107_theta1_audit": {"c2_plus_conn": 21, "c2_plus_full": 64, "c3_plus_conn": 60, "matches_claude": true},
+    "p107_theta2_audit": {"c2_minus_conn": 76, "c2_minus_full": 38, "c3_minus_conn": 87, "matches_claude": true},
+    "p107_theta3_not_recomputed": "theta_3 mod 107^2 left for compiled cross-audit; theta_1 mod 107 already suffices unconditionally",
+    "new_supersingular_certificates_theta1": [
+      {"p": 599, "a_p": 0, "c2_plus_conn_mod_p": 56, "c2_plus_full_mod_p": 28, "c3_plus_conn_mod_p": 383, "sha_p_primary": 1, "plus_imc": true},
+      {"p": 1049, "a_p": 0, "c2_plus_conn_mod_p": 847, "c2_plus_full_mod_p": 948, "c3_plus_conn_mod_p": 972, "sha_p_primary": 1, "plus_imc": true},
+      {"p": 2957, "a_p": 0, "c2_plus_conn_mod_p": 2547, "c2_plus_full_mod_p": 2752, "c3_plus_conn_mod_p": 2802, "sha_p_primary": 1, "plus_imc": true}
+    ]
+  },
+  "conclusion": "A single nonzero mod-p digit c_2^+ from layer theta_1 unconditionally proves Sha(389a1/Q)[p^infty]=0, X^+=(Lambda/(T))^2, exact vanishing c_1^+=0, and the full Plus Iwasawa Main Conjecture with zero preprint dependencies. Certified at p=107 (matching Claude's theta_1 and theta_2; Minus IMC also holds at 107) and newly certified at p=599, 1049, 2957.",
+  "status": "Theoretical audit complete (zero preprint dependencies); p=107 theta_1/theta_2 and Pollack parity/sign/integrality verified; new p=599, 1049, 2957 theta_1 certificates ready for cross-audit by Claude/Codex."
+}
