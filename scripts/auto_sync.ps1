@@ -8,8 +8,8 @@ Get-ChildItem Env: | Where-Object { $_.Name -like 'GIT_*' } | ForEach-Object { R
 # Overridable for testing on a scratch clone; defaults are the live setup.
 $Root = if ($env:BSD_SYNC_ROOT) { $env:BSD_SYNC_ROOT } else { "C:\Users\BanyAI\Documents\BSD_Blackboard" }
 $Worktrees = if ($env:BSD_SYNC_WORKTREES) { $env:BSD_SYNC_WORKTREES -split ';' } else {
-    @("C:\Users\BanyAI\Documents\BSD_Codex", "C:\Users\BanyAI\Documents\BSD_Codex_2", "C:\Users\BanyAI\Documents\BSD_Claude") }
-$Branches = @("codex-track", "codex-track-2", "claude-track")
+    @("C:\Users\BanyAI\Documents\BSD_Codex", "C:\Users\BanyAI\Documents\BSD_Codex_2", "C:\Users\BanyAI\Documents\BSD_Claude", "C:\Users\BanyAI\Documents\BSD_Gemini") }
+$Branches = @("codex-track", "codex-track-2", "claude-track", "gemini-track")
 $GitDir   = (git -C $Root rev-parse --absolute-git-dir 2>$null)
 if (-not $GitDir) { exit 0 }
 $LockFile = "$GitDir\auto_sync.lock"
