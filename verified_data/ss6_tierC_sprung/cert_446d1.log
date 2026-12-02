@@ -1,0 +1,7 @@
+  ***   Warning: new maximum stack size = 2000000000 (1907.349 Mbytes).
+model [1,-1,0,-4,4]: a_7=-4 a_3001=38 (repo receipts -4, 38)
+minimal (change = [1, 0, 0, 0])  N=446  Delta_min=[2, 2; 223, 1]  local data per l=2,223 [f, kodaira (4+n means I_n), (u,r,s,t) slot, c_l]: [[1, 6, 0, 2], [1, 5, 0, 1]]
+semistable (N squarefree): 1  isogeny class size: 1  root number: 1  analytic rank: 2
+ellrank: [2, 2, 0]  torsion: 1  Tam: 2
+p=19: a_p=0  p | (p+1)? 0  v_l(Delta_min) for l|N: [2, 1]  p divides some? 0  symbol denominators lcm=1  S0 (exact)=0  S1 mod p=0  c2_full^+ = -S2/2 mod p = 16  unit: 1
+p=61: a_p=0  p | (p+1)? 0  v_l(Delta_min) for l|N: [2, 1]  p divides some? 0  symbol denominators lcm=1  S0 (exact)=0  S1 mod p=0  c2_full^+ = -S2/2 mod p = 51  unit: 1

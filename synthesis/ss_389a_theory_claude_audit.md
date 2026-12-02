@@ -10,6 +10,16 @@
 - The headline "unconditional" rests on one published statement whose text this audit could not open: Kobayashi's **integral** ± divisibility char(X^±) ⊇ (L_p^±) in Λ.
 - Ten citation numbers or labels must be fixed before anything goes into the paper. See the list at the end.
 
+> **SS-6 update (same day): Tier C is now VERIFIED, via Sprung rather than Kobayashi. One cited lemma remains unread. See §7.**
+>
+> The attachment sent for SS-6 is **Sprung, arXiv:0903.3419v2** (J. Number Theory 132 (2012)), **not Kobayashi 2003**. Kobayashi's own theorem numbers therefore remain unverified.
+>
+> Sprung Thm 1.4 (= Thm 7.16 with η = 1, n = 0) supplies the integral divisibility Char(X♯) ⊇ (L♯_p) in Λ. Sprung Remark 6.16 shows L♯ = Pollack's L⁺, which is **Kobayashi's L⁻**. Pollack's + is Kobayashi's −, so every "X⁺" in this report and in Gemini's means the group paired with Pollack's L⁺. That group is Sprung's X♯, which is Kobayashi's X⁻.
+>
+> The Sha conclusion does not depend on the labels: Kim Thm 1.1 and the control theorem hold for both signs over Q.
+>
+> The one input still unread is Serre MG IV-23 Lemma 3, which lifts mod-p surjectivity to p-adic surjectivity for p ≥ 5.
+
 Read the conclusions in three tiers. Each tier lists only what it depends on.
 
 | Tier | Conclusion | Depends on | Status |
@@ -174,7 +184,7 @@ Sha[p^∞] = 0 then follows as in Gemini's Steps 3–5:
 
 Steps 3–5 are logically sound. One remark in Step 3, "X^+[p^∞] … has trivial characteristic ideal", is right only because char(X^+[p^∞]) divides char(X^+) and μ = 0. Spell that out.
 
-**Minus side at 107 (Gemini's remark):** the same argument goes through. Kim Thm 1.1 for − needs no extra condition, and c₂^- ≡ 76 mod 107 (connected; 38 full) comes from θ₂ ([signed_c2_p107.md](signed_c2_p107.md); Gemini reproduced it). It carries the same Tier C caveat.
+**Minus side at 107 (Gemini's remark):** the same argument goes through. *(SS-6 relabel: Pollack's L⁻ is Sprung's L♭ = Kobayashi's L⁺. So the relevant Kim case is Kobayashi's **+**, whose extra condition, p split completely in F and F_∞/F totally ramified at p, holds trivially for F = Q.)* and c₂^- ≡ 76 mod 107 (connected; 38 full) comes from θ₂ ([signed_c2_p107.md](signed_c2_p107.md); Gemini reproduced it). It carries the same Tier C caveat.
 
 ## 5. Corrections required before the paper
 
@@ -229,3 +239,108 @@ Gemini's §5 table says Kobayashi and Kim were checked through "published citati
 - [FALSIFIED] The literal form without Tam fails at both 446d1 primes, where Tam = 2.
 - The c∞ bookkeeping is confirmed: κ = c∞ on all three curves. So the `msfromell(E,1)` symbol is normalized to the least real period, and on 446d1 both the c∞ = 2 and Tam = 2 corrections are needed to get the match.
 - A first run that passed 389a1's generators to the other two curves "failed" at all four new primes. That run was a bug, not a falsification, and is recorded in the discovery log.
+
+## 7. SS-6: closing Tier C against the attached PDF
+
+**What the attachment is.** `0903.3419v2.pdf` is F. Sprung, *Iwasawa theory for elliptic curves at supersingular primes: a pair of main conjectures*, arXiv v2 (8 Jun 2011), published in J. Number Theory 132 (2012). It is **not** Kobayashi, Invent. Math. 152 (2003).
+- It was read twice: by local text extraction, and by the PDF parser, with symbols intact. The pivotal passages were checked in the second reading.
+- The numbering below is arXiv v2 and has not been checked against the journal.
+
+### 7.1 Integral divisibility: VERIFIED (Sprung Thm 1.4 = Thm 7.16, η = 1)
+
+- **Thm 1.4** says: suppose E/Q has no CM and L^*_p(E,X) ≠ 0, for * ∈ {♯, ♭}. If Gal(Q̄/Q) → GL_{Z_p}(T) is surjective, then Char(X^*(E/Q_∞)) ⊇ (L^*_p(E,X)).
+  - This is in Λ = Z_p[[X]], with **no** Λ⊗Q caveat and **no** power of p.
+  - It is stated directly over Q_∞. Sprung: "the statements here correspond to the η = 1 case" of §7, which works over K_∞ = Q(μ_{p^∞}) with Z_p[Δ][[X]]. The η = 1 component is the Δ-invariants, and #Δ = p − 1 is prime to p.
+- **Thm 7.16** gives the general form, Char(X^*(E/K_∞)^η) ⊇ (p^n L^*_p(E,η,X)), with n = 0 under surjectivity.
+  - It has a 1/X exception **only** for * = ♯, η ≠ 1, a_p = 0. Prop 7.6 explains why: ε_η Col♯ is surjective when η is trivial, and its image is J^η when η is not.
+  - The Remark 6.13 table is consistent with this: L♯(E,η,0) is proportional to a_p for η ≠ 1.
+  - Our case is η = 1, so there is no exception.
+- **Hypotheses**, all checked for 389a1 at p ≥ 5 supersingular:
+  - p odd. §7 assumes p odd.
+  - Good supersingular. a_p = 0 is not required by Sprung, but it holds.
+  - L♯ ≠ 0. Our c₂⁺ is a unit.
+  - No CM. This is implied by surjectivity.
+  - ρ_{E,p} surjective onto GL₂(Z_p).
+- **Hypotheses that do not appear:** semistability, the Manin constant, p ∤ N beyond good reduction, and Kato's (12.5.2) as such. Surjectivity onto GL₂(Z_p) implies (12.5.2), because the image of G_{Q(μ_{p^∞})} is the kernel of det, which is SL₂(Z_p).
+- **Proof route**, as stated in the text: Kurihara (Kobayashi Prop 7.1(ii)) plus Kato Thm 12.5 (Sprung Thm 7.18), plus the exact sequences of Prop 7.19, which use Prop 7.3 and Prop 7.6.
+- **Normalization.** Sprung's L_p is the MTT function normalized by Ω_E^{η(−1)} (Thm 6.2). Remark 6.13 gives L♯(0) = (p−1)L(E,1)/Ω_E^+.
+  - This matches our L⁺ up to the unit c∞ ∈ {1, 2}. SS-4 measured κ = c∞ against Ω_E, so the `msfromell` symbol is p-optimal at odd p.
+  - Kato's zeta elements are attached to f, so a referee may ask that p ∤ c_E (Manin constant) be stated. c_E(389a1) = 1 in Cremona's tables, which were not re-verified here. Sprung states n = 0 with no such hypothesis.
+
+### 7.2 Sign pairing: Pollack's + is Kobayashi's − (Sprung Remark 6.16)
+
+For odd p, Sprung writes (L♯_p, L♭_p) = (L⁺_p, L⁻_p) in Pollack's notation, and = (L⁻_p, L⁺_p) in Kobayashi's notation.
+- He also writes that Kobayashi built his L^± from (c⁻_n, c⁺_n) = (δ_n^{−N+1}, δ_n^{−N}), "this is why c⁺_0 = −c_0".
+- The displayed identity pairs Kobayashi's L⁻ with ω̃_n⁺. This matches Pollack's θ_n ≡ ω̃_n⁺L⁺ for odd n (Pollack §6.5).
+- The interpolation row L♯(0) = (p−1)L/Ω is our numerically confirmed L⁺(0) = (p−1)λ(0) (11a1 control).
+
+**Consequence.** The θ₁ certificate bounds X♯ := Sprung's Sel♯ dual. Since Col♯ = ±Col⁻_Kob (Remark 6.16, matrix Ỹ), the exact annihilators of their kernels coincide. Sprung (§7.2) states that Kobayashi's E^± ⊗ Q_p/Z_p is the exact annihilator of Ker Col^±, without giving a number. Hence **X♯ = Kobayashi's X⁻**.
+- **This identification is via Sprung**, not from Kobayashi's text.
+- In Gemini's report and in the staged paper, "X⁺(E/Q_∞) := Sel⁺(E/Q_∞)^∨" defined with Kobayashi's Ê⁺, and called the "plus IMC", is therefore **mislabeled**. It should read X♯, or Kobayashi's X⁻.
+
+### 7.3 The remaining links, re-read for the correct sign
+
+- **Control: VERIFIED (primary text, Iovita–Pollack 2006 Thm 6.8).** "The natural map Sel^±(E[p^∞]/K_n)^{ω_n^±=0} → Sel^±(E[p^∞]/K_∞)^{ω_n^±=0} is injective and has a finite cokernel bounded independent of n."
+  - It holds for **both** signs.
+  - Hypothesis (S): p splits completely in K. This is trivial for K = Q.
+  - Proof: "[9, Theorem 9.3] translates verbatim", with [9] = Kobayashi. This, together with Kim's citation "[8, Theorem 9.3]", confirms Kobayashi **Thm 9.3** as the control theorem, but only second-hand.
+  - At n = 0 we have ω_0^± = X and K_0 = Q, and Sel^±(E/Q) = Sel(E/Q)[p^∞], because p ∤ #Ẽ(F_p) = p + 1.
+  - Not an isomorphism.
+- **No finite submodule: VERIFIED (Kim 2013 Thm 1.1 = Thm 3.14, re-read).** "If Sel^+_p(E/F_∞) (respectively Sel^−_p) is Λ-cotorsion, then it has no proper Λ-submodule of finite index."
+  - The extra condition (p splits completely over F/Q and is totally ramified in F_∞/F) applies to **Sel⁺** only.
+  - Our group is Kobayashi's **−**, which needs nothing extra. Kobayashi's + is also fine over Q.
+  - Cotorsion: Sprung Thm 7.14, with L♯ ≠ 0.
+- **The cokernel argument has no gap.**
+  - Dualizing the injective control map gives 0 → C^∨ → X♯/TX♯ → Sel(E/Q)[p^∞]^∨ → 0 with C finite.
+  - By Tier A, L♯ = T²U with U a unit, so 7.1 gives char(X♯) | T². Tier B gives T² | char(X♯). Hence char(X♯) = (T²) and μ = 0.
+  - Kim then gives X♯ ≅ Z_p² as a Z_p-module, with T² = 0 by Cayley–Hamilton. If T ≠ 0, rank X♯/TX♯ = 1, which contradicts rank Sel^∨ ≥ 2. So T = 0 and X♯/TX♯ = Z_p².
+  - Then C^∨ ⊂ Z_p² is finite, hence zero, and Sel^∨ ≅ Z_p², so Sha[p^∞] = 0.
+  - The staged paper's variant (the composite surjection Z_p^λ ↠ Z_p² with λ ≤ 2) is equivalent. It needs only injectivity of control.
+- **Surjectivity:** semistable, isogeny class size 1, irreducibility (Serre Prop 12) and a Tate-curve transvection (Dickson, Serre Prop 15) give mod-p surjectivity. Going from mod p to **p-adic** surjectivity for p ≥ 5 needs **Serre MG IV-23 Lemma 3, still unread**.
+
+### 7.4 Verdicts
+
+| Item | Verdict |
+|---|---|
+| Kobayashi 2003 theorem numbers (4.1, 4.2, 7.3, 7.4, 8.16, 9.3) | **STILL OPEN.** The attachment is Sprung. Second-hand only: Thm 9.3 = control (Kim, Iovita–Pollack); Thm 7.3(i), Prop 7.1, Cor 7.2, (7.16)–(7.18) used in Sprung's §7.2–7.3; Props 8.7, 8.12(ii), 8.23, 8.24 (Kim). Nothing seen supports 4.1, 4.2 or 7.4 as the divisibility statement. |
+| Tier C (μ = 0, the ♯ main conjecture, Sha[p^∞] = 0) | **VERIFIED**, with the divisibility from **Sprung Thm 1.4 / 7.16** instead of Kobayashi. The one unread cited input is Serre IV-23 Lemma 3. The Manin-constant point in 7.1 is a presentation remark. |
+| "Plus IMC" label | **Mislabeled.** It is the ♯ main conjecture, which is Kobayashi's **minus** main conjecture, for Pollack's L⁺. |
+
+### 7.5 Probe: does the sign pairing matter, and does θ₁ certify 446d1?
+
+- **The pairing does not change the Sha conclusion at any of the 17 primes.** Control (IP Thm 6.8) and Kim Thm 1.1 hold for both Kobayashi signs over Q. Only the labels in items (2) and (3) change.
+- **Both signed main conjectures hold at 107, 599 and 1049.** Layer-2 receipts give the c₂ of Pollack's L⁻ = L♭ = Kobayashi's L⁺ as units: 76, 121 and 877 (connected period) ([layer2_probe.log](../verified_data/theta1_c2plus_sweep/layer2_probe.log)). Tier A gives c₀⁻ = c₁⁻ = 0 exactly. Sprung 7.16 for ♭, η = 1 gives char(X♭) | L♭ with n = 0. So **char(X^±_Kob) = (T²) for both signs** at these three primes. At the other 14 primes, only the ♯ side is Manin-verified. The ♭ units there are only height-predicted.
+- **446d1 at p = 19 and 61: the certificate's hypotheses all hold** ([cert_446d1.gp](../verified_data/ss6_tierC_sprung/cert_446d1.gp), [log](../verified_data/ss6_tierC_sprung/cert_446d1.log)):
+  - The model matches the repo receipts (a₇ = −4, a₃₀₀₁ = 38) and is minimal.
+  - Δ_min = 2²·223. Semistable, with I₂ at 2 (c₂ = 2) and I₁ at 223 (c₂₂₃ = 1).
+  - Isogeny class size 1, w = +1, analytic rank 2, `ellrank` [2, 2, 0], torsion 1.
+  - p ∤ v_ℓ(Δ_min) ∈ {2, 1}, so there is a Tate transvection at 223.
+  - p ∤ p + 1.
+  - All θ₁ symbol values are integral (lcm of denominators = 1).
+  - S₀ = 0 exactly and S₁ ≡ 0 mod p.
+  - c₂,full⁺ ≡ **16 mod 19** and **51 mod 61**, both units.
+- **Conclusion for 446d1.** Under the same inputs as 389a1 (Tier A, Sprung 7.16, IP 6.8, Kim 1.1, and Serre IV-23 Lemma 3, unread), the proof of `prop:theta1-cert` gives Sha(446d1/Q)[19^∞] = Sha(446d1/Q)[61^∞] = 0 and char(X♯) = (T²).
+  - The proof carries over word for word. Tam = 2 and c∞ = 2 are units at 19 and 61, and the proof never uses Tam or c₃₈₉.
+  - The 389-specific remark in the staged proof ("isomorphism since c₃₈₉ = 1, p ∤ 388") is not used.
+  - This is consistent with analytic #Sha = 1 ([gens.log](../verified_data/ss4_theory_audit/probe_433_446/gens.log)).
+
+### 7.6 Staged paper (`gemini-track` 45f1f4d, `paper/sha389_p16231.tex`): NOT SIGNED OFF
+
+The precondition is not met. At 13:55 on 2 Dec, auto-sync could not merge `gemini-track` into main because of a BOARD.md conflict, and aborted. I read the file read-only from the `gemini-track` ref. I merged nothing and edited nothing. Line numbers refer to that file.
+
+| # | Correction | Status in 45f1f4d |
+|---|---|---|
+| 1 | Dickson = Serre Prop 15, §2.4, p. 280 | **Not applied** (l. 493: `\S2.5`) |
+| 2 | Not Prop 13 for the ℓ ≠ p transvection | Moot. The proof (ll. 489–492) now uses Tate's uniformization with no Prop 13 cite. |
+| 3 | Functional equation = Pollack Thm 5.13 | Moot. The paper gets c₁ = 0 only from the squeeze. Item (3) of `prop:theta1-cert` could instead cite Tier A. |
+| 4 | Integrality = Pollack Thm 5.6 | Partly. Lemma `lem:theta1-c2` proves integrality itself by a Weierstrass argument (ll. 538–550). It is acceptable, but citing Thm 5.6 is shorter. |
+| 5 | The (−1)^{k+1} sign comes from Pollack Lemma 5.9 | **Not applied** (l. 538 credits Prop 6.18) |
+| 6 | Kato 12.5(4), not 17.4 | Applied in §6 (l. 575). The l. 158 `Thm 17.4` is in the ordinary Stein–Wuthrich recap and is fine there. |
+| 7 | Control is injective, not an isomorphism | **Not applied** (l. 594, "in fact an isomorphism here"). This is unsupported and unused, so delete it. |
+| 8 | Kobayashi Thm 4.1, 7.3–7.4 | **Not applied** (ll. 575–576). Replace with **Sprung, J. Number Theory 132 (2012), Thm 1.4 (= Thm 7.16, η = 1)**. Also fix abstract ll. 52–53, "Kato–Kobayashi integral divisibility". |
+| 9 | Drop Wuthrich from the divisibility step | **Not applied** (l. 574 `\cite{Kato,Wuthrich}`) |
+| 10 | Serre68 IV-23 Lemma 3 unverified | Still cited (l. 497). Still unread here. |
+| new | Sign labels | **Not applied.** X⁺ := Sel⁺^∨ with Kobayashi's Sel⁺ (l. 559, l. 577) must become X♯ (Sprung) or Kobayashi's X⁻. Rename "plus Iwasawa main conjecture" (ll. 52, 561, 623) accordingly. Add a sentence citing Sprung Remark 6.16. |
+| new | Kobayashi control cite | l. 592 `[Prop. 8.7, Thm. 9.3]`: Thm 9.3 is confirmed second-hand. Add Iovita–Pollack Thm 6.8, which was read. |
+| new | Manin constant | ll. 571–572 assert c_E = 1 without a source. Cite Cremona's tables, or drop the claim, since Sprung's n = 0 does not use it. |
+| table | `tab:ss-49k`, 17 rows | **17/17 verified** against the raw `theta1_c2plus_sweep/sweep.log`. The c₂,full⁺ column equals connected/2 mod p. Paired cusps equal p(p−1)/2. The −R_{γ,ω} column equals the `padic_bsd_predict.log` predictions. The 17 primes are exactly the odd supersingular p < 49,009 (`facts.log`). |
