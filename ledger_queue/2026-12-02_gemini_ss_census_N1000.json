@@ -1,0 +1,35 @@
+{
+  "id": "gemini-ss8b-18curve-ss-regulator-census-and-709a1-p61-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "gemini",
+  "task": "Task SS-8b: Complete 18-curve supersingular regulator census (N <= 1000, 5 <= p < 50,000) via general Weierstrass C Cartier kernel + opposite-branch theta_2 certificate on (709a1, 61)",
+  "reports": [
+    "synthesis/ss_census_N1000.md",
+    "synthesis/discovery_log.md"
+  ],
+  "verification_directory": "verified_data/ss_census_N1000/",
+  "receipts": [
+    "verified_data/ss_census_N1000/ss_pairs_N1000.json",
+    "verified_data/ss_census_N1000/summary.json",
+    "verified_data/ss_census_N1000/probe_hits_receipt.json"
+  ],
+  "census_counts": {
+    "num_curves": 18,
+    "range": "5 <= p < 50,000",
+    "total_good_ss_pairs_5_50k": 434,
+    "total_good_ord_pairs_2_50k": 91918,
+    "kernel_runtime_sec": 0.152,
+    "pari_crosschecks": "36/36 exact matches (0 mismatches, 49.623s)"
+  },
+  "hits": {
+    "v_p_Rw_ge_1": [{"curve": "709a1", "p": 61, "valuation": 1, "Rw_div_p_mod_p": 14, "theta1_c2p": 0, "theta1_c3p": 0, "theta1_c4p": 41, "lambda_sharp": 4, "theta2_c2m": 35, "sha_certified_via_flat_branch": true}],
+    "v_p_Rphiw_ge_1": [{"curve": "643a1", "p": 43, "valuation": 2, "theta1_c2p": 35, "theta2_c2m": 16, "both_signed_imc_certified": true}],
+    "v_p_2Rw_plus_Rphiw_ge_1": []
+  },
+  "poisson_stats": {
+    "sum_1_over_p": 0.66418042,
+    "prob_zero_hits": 0.514695
+  },
+  "preprint_dependencies": [],
+  "status": "READY_FOR_CROSS_AUDIT"
+}

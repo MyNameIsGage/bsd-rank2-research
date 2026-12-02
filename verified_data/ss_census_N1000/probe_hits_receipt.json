@@ -1,0 +1,104 @@
+{
+  "task": "SS-8b Exploratory Probe: theta_1 & theta_2 analysis of supersingular regulator hits (709a1/61 and 643a1/43)",
+  "elapsed_sec": 1.097,
+  "hits": {
+    "709a1_p61": {
+      "curve": "709a1",
+      "p": 61,
+      "meta": {
+        "N": 709,
+        "Tam": 1,
+        "disc": 709,
+        "c_inf": 2,
+        "tors": 1,
+        "w": 1,
+        "n_iso": 1,
+        "ap": 0,
+        "md": 44,
+        "deg_alg": 44,
+        "cE_sq": 1,
+        "kappa_int": 2,
+        "kappa_sign": 1
+      },
+      "reg": {
+        "vw": 1,
+        "vpw": 0,
+        "vc": 0,
+        "Rw_modp": 0,
+        "Rw_divp_modp": 14,
+        "Rpw_modp": 35,
+        "Rpw_divp_modp": -1,
+        "comb_modp": 35
+      },
+      "theta1": {
+        "den1": 1,
+        "S0": 0,
+        "c1p": 0,
+        "c2p": 0,
+        "c3p": 0,
+        "c4p": 41,
+        "pred_c2p": 0,
+        "match_c2p": 1
+      },
+      "theta2": {
+        "den2": 1,
+        "S0": 0,
+        "c0m": 0,
+        "c1m": 0,
+        "c2m": 35,
+        "c3m": 25,
+        "pred_c2m": 35,
+        "match_c2m": 1
+      }
+    },
+    "643a1_p43": {
+      "curve": "643a1",
+      "p": 43,
+      "meta": {
+        "N": 643,
+        "Tam": 1,
+        "disc": -643,
+        "c_inf": 1,
+        "tors": 1,
+        "w": 1,
+        "n_iso": 1,
+        "ap": 0,
+        "md": 32,
+        "deg_alg": 32,
+        "cE_sq": 1,
+        "kappa_int": 1,
+        "kappa_sign": 1
+      },
+      "reg": {
+        "vw": 0,
+        "vpw": 2,
+        "vc": 0,
+        "Rw_modp": 8,
+        "Rw_divp_modp": -1,
+        "Rpw_modp": 0,
+        "Rpw_divp_modp": 0,
+        "comb_modp": 16
+      },
+      "theta1": {
+        "den1": 2,
+        "S0": 0,
+        "c1p": 0,
+        "c2p": 35,
+        "c3p": 7,
+        "c4p": 6,
+        "pred_c2p": 35,
+        "match_c2p": 1
+      },
+      "theta2": {
+        "den2": 1,
+        "S0": 0,
+        "c0m": 0,
+        "c1m": 0,
+        "c2m": 16,
+        "c3m": 37,
+        "pred_c2m": 16,
+        "match_c2m": 1
+      }
+    }
+  }
+}
