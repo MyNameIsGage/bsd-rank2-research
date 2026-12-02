@@ -1,0 +1,2 @@
+p=5 ellpadicbsd=[2, 5^2 + 2*5^3 + 2*5^4 + O(5^5)] Reg=5^2 + 2*5^3 + 2*5^4 + 4*5^5 + 3*5^6 + 4*5^7 + O(5^8) ratio=1 + O(5^3) Tam(ellglobalred)=1
+p=7 ellpadicbsd=[2, 6*7^2 + 3*7^4 + 2*7^5 + O(7^6)] Reg=6*7^2 + 3*7^4 + 2*7^5 + 6*7^6 + 7^7 + O(7^8) ratio=1 + O(7^4) Tam(ellglobalred)=1
