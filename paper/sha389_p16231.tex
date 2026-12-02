@@ -9,6 +9,7 @@
 \newcommand{\Z}{\mathbf{Z}}
 \newcommand{\F}{\mathbf{F}}
 \newcommand{\Reg}{\operatorname{Reg}}
+\newcommand{\Sel}{\operatorname{Sel}}
 \newcommand{\ord}{\operatorname{ord}}
 \newcommand{\arch}[1]{\nolinkurl{#1}}
 
@@ -44,9 +45,16 @@ of the \(p\)-adic \(L\)-function. We compute that coefficient modulo
 \(p^2\) by reducing the depth-three Riemann sums to precomputed Hecke rows
 of Manin symbols, and find that it is \(9\,534p\bmod p^2\). This gives
 \(\Sha(E/\Q)[16\,231]=0\). We also treat the twelve good ordinary primes
-from \(48\,859\) to \(49\,003\) and the split multiplicative prime 389, so
-that \(\Sha(E/\Q)[p]=0\) for every prime \(p<49\,009\) other than the 17
-odd supersingular primes in that range. A census of normalized \(p\)-adic
+from \(48\,859\) to \(49\,003\), the split multiplicative prime 389, and all
+17 odd supersingular primes below \(49\,009\). At each supersingular prime
+\(p\), a single nonzero quadratic digit \(c_2^+\not\equiv0\pmod p\) from the
+first-layer Mazur--Tate element \(\theta_1\) unconditionally proves
+\(\Sha(E/\Q)[p^\infty]=0\) and the plus Iwasawa main conjecture via
+Kato--Kobayashi integral divisibility, Kobayashi's signed control theorem,
+and B.~D.~Kim's theorem on the absence of finite \(\Lambda\)-submodules,
+with no preprint dependencies. Combined with the result of Stein and
+Wuthrich, this establishes \(\Sha(E/\Q)[p^\infty]=0\) for every prime
+\(p<49\,009\), with no exceptions. A census of normalized \(p\)-adic
 regulators shows that \(16\,231\) is the only good ordinary prime
 \(5\le p\le10^6\) at which the regulator of \(E\) has positive valuation.
 For the 18 rank-two isogeny classes of conductor at most 1000 we list the
@@ -87,18 +95,19 @@ each of the twelve primes \(48\,859\le p\le49\,003\), and for \(p=389\).
 \end{theorem}
 
 \begin{corollary}\label{cor:range}
-\(\Sha(E/\Q)[p]=0\) for every prime \(p<49\,009\) except possibly the 17
-supersingular primes
-\begin{gather*}
-107,\ 599,\ 1049,\ 2957,\ 6661,\ 8263,\ 9397,\ 9551,\ 14633,\\
-15101,\ 28591,\ 30671,\ 30869,\ 31799,\ 34781,\ 36263,\ 45161 .
-\end{gather*}
+\(\Sha(E/\Q)[p^\infty]=0\) for every prime \(p<49\,009\), with no exceptions.
 \end{corollary}
 
 \begin{proof}
-Combine Theorem~\ref{thm:main} with \cite[Thm.~12.3]{SW}. The primes below
-\(49\,009\) consist of 2, the prime 389, the 17 primes listed, and 5\,017
-good ordinary primes, of which 5\,005 lie below \(48\,859\).
+Combine Theorem~\ref{thm:main}, Theorem~\ref{thm:ss-49k}, and
+\cite[Thm.~12.3]{SW}. The \(5\,036\) primes below \(49\,009\) consist of
+\(p=2\), the split multiplicative prime \(389\), the \(17\) odd supersingular
+primes of Table~\ref{tab:ss-49k} (verified complete by an exhaustive
+\texttt{ellap} census over all \(5\,035\) odd primes \(3\le p<49\,009\)), and
+\(5\,017\) good ordinary primes, of which \(5\,005\) lie below \(48\,859\)
+(including \(p=3\) and \(p=16\,231\)) and twelve lie in
+\([48\,859,\,49\,003]\). Since \(\Sha(E/\Q)[p]=0\) is equivalent to
+\(\Sha(E/\Q)[p^\infty]=0\), every prime \(p<49\,009\) is excluded.
 \end{proof}
 
 The central computation is the coefficient
@@ -452,6 +461,233 @@ nonsquare modulo 389. The multiplicative case of the bound
 \cite[\S6 and Thm.~7.3]{SW} then gives \(\Sha(E/\Q)[389^\infty]=0\), which
 completes the proof of Theorem~\ref{thm:main}. \qed
 
+\section{Supersingular primes below \texorpdfstring{\(49\,009\)}{49009} via \texorpdfstring{\(\theta_1\)}{theta1}-certificates}\label{sec:ss49k}
+
+An exhaustive PARI \texttt{ellap} census over all \(5\,035\) odd primes
+\(3\le p<49\,009\) (independently confirmed by direct point counting) shows
+that \(E=389\mathrm{a}1\) has good supersingular reduction at exactly \(17\)
+primes in this range, with \(a_p=0\) at every one of them:
+\[
+ 107,\ 599,\ 1049,\ 2957,\ 6661,\ 8263,\ 9397,\ 9551,\ 14633,\ 15101,\ 28591,\ 30671,\ 30869,\ 31799,\ 34781,\ 36263,\ 45161.
+\]
+We exclude every one of these \(17\) primes from the support of
+\(\Sha(E/\Q)\) using only published Iwasawa-theoretic results (zero preprint
+dependencies) and the first-layer Mazur--Tate element \(\theta_1\).
+
+\begin{lemma}\label{lem:ss-surj}
+Let \(E=389\mathrm{a}1\) and let \(p\ge5\) be any prime of good supersingular
+reduction for \(E\). Then the \(p\)-adic Galois representation
+\(\rho_{E,p}\colon\operatorname{Gal}(\overline{\Q}/\Q)\to\mathrm{GL}_2(\Z_p)\)
+is surjective.
+\end{lemma}
+
+\begin{proof}
+Because \(E\) has good supersingular reduction at \(p\ge5\), the restriction
+\(\bar\rho_{E,p}|_{I_p}\) to inertia at \(p\) acts through the two conjugate
+fundamental characters of level \(2\), which are not defined over \(\F_p\);
+hence \(\bar\rho_{E,p}\) is irreducible \cite[\S1.11, Prop.~12]{Serre}.
+At \(\ell=389\), split multiplicative reduction of type \(I_1\) satisfies
+\(v_{389}(\Delta_E)=1\), which is prime to \(p\), so Tate's uniformization
+supplies a nontrivial transvection (an element of order \(p\)) in
+\(\bar\rho_{E,p}(I_{389})\). By Dickson's classification
+\cite[\S2.5]{Serre}, an irreducible subgroup of \(\mathrm{GL}_2(\F_p)\)
+containing an element of order \(p\) contains \(\mathrm{SL}_2(\F_p)\). Since
+\(\det\bar\rho_{E,p}\) is the surjective mod-\(p\) cyclotomic character,
+\(\bar\rho_{E,p}\) is surjective onto \(\mathrm{GL}_2(\F_p)\). Because
+\(p\ge5\), Serre's lemma \cite[IV-23, Lem.~3]{Serre68} (cf.\
+\cite[Prop.~7.2]{SW}) lifts this to surjectivity of \(\rho_{E,p}\) onto
+\(\mathrm{GL}_2(\Z_p)\).
+\end{proof}
+
+Fix a good supersingular prime \(p\ge5\) of \(E\) (so \(a_p=0\)), put
+\(\gamma=1+p\), \(T=[\gamma]-1\), \(\Lambda=\Z_p[[T]]\), and
+\(\omega_n(T)=(1+T)^{p^n}-1\). Write \(\lambda(x)=s(x)/2\in\Z_p\) for the
+full-period plus modular symbol of Section~\ref{sec:certificate} (the
+connected-period symbol \(s(x)\) differs by the unit \(2\in\Z_p^\times\)).
+Define the \(n\)-th trivial-branch Mazur--Tate element
+\[
+ \theta_n(T)=\sum_{a\in(\Z/p^{n+1}\Z)^\times}\lambda\!\left(\frac{a}{p^{n+1}}\right)(1+T)^{j(a)},
+ \qquad \langle a\rangle\equiv\gamma^{j(a)}\pmod{p^{n+1}},\quad 0\le j(a)<p^n,
+\]
+and write \(L_p^\pm(E,T)\) for Pollack's signed \(p\)-adic \(L\)-functions
+in the decomposition
+\(L_\alpha(E,T)=L_p^+(E,T)\log_p^+(T)+\alpha L_p^-(E,T)\log_p^-(T)\)
+with \(\alpha^2=-p\) \cite[Thm.~5.1]{Pollack}.
+
+\begin{lemma}\label{lem:theta1-c2}
+Under the hypotheses above, \(L_p^+(E,T)\in\Lambda=\Z_p[[T]]\) integrally,
+and at layer \(n=1\) we have \(\theta_1(T)\equiv-L_p^+(E,T)\pmod{\omega_1(T)}\).
+In particular, writing \(L_p^+(E,T)=\sum_{m\ge0}c_{m,\mathrm{full}}^+T^m\) and
+\(S_m=\sum_{j=0}^{p-1}\binom{j}{m}H_j\) for the connected-period binomial
+moments of \(2\theta_1(T)=\sum_{j=0}^{p-1}H_j(1+T)^j\), we have
+\(c_{0,\mathrm{full}}^+=-S_0/2\) exactly in \(\Z_p\) and
+\[
+ c_{m,\mathrm{full}}^+\equiv-\tfrac12 S_m\pmod p\qquad(1\le m\le p-1).
+\]
+\end{lemma}
+
+\begin{proof}
+Evaluating the \(\alpha\)-distribution
+\(\mu_\alpha(a+p^m\Z_p)=\alpha^{-m}\lambda(a/p^m)-\alpha^{-m-1}\lambda(a/p^{m-1})\)
+at all \(p^n\)-th roots of unity yields
+\(L_\alpha(T)\equiv\alpha^{-(n+1)}\theta_n(T)-\alpha^{-(n+2)}\Phi_{p^n}(1+T)\theta_{n-1}(T)\pmod{\omega_n(T)}\)
+for \(n\ge1\). For odd \(n=2k+1\), taking the \(\alpha\leftrightarrow-\alpha\)
+even part and using \(\log_p^+(T)\equiv p^{-(k+1)}\omega_n^+(T)\pmod{\omega_n(T)}\)
+with \(\omega_n^+(T)=\prod_{j=1}^k\Phi_{p^{2j}}(1+T)\) (empty product \(1\) at
+\(n=1\)) gives \(\theta_{2k+1}(T)\equiv(-1)^{k+1}\omega_{2k+1}^+(T)L_p^+(E,T)\pmod{\omega_{2k+1}(T)}\)
+\cite[Prop.~6.18]{Pollack}. By \cite[Thm.~5.1]{Pollack}, \(L_p^+(E,T)\) is
+bounded, so there is a minimal \(m\in\Z\) with \(G(T)=p^mL_p^+(E,T)\in\Lambda\).
+If \(m\ge1\), then \(G\notin p\Lambda\) has finite \(\lambda\)-invariant
+\(d=\lambda(G)\). Since all 390 Manin symbols of \(E\) are integral,
+\(\theta_{2k+1}\in\Z_p[T]\), and Weierstrass division in \(\Lambda\) by the
+monic distinguished polynomial \(\omega_{2k+1}(T)\) gives
+\(\omega_{2k+1}^+(T)G(T)-(-1)^{k+1}p^m\theta_{2k+1}(T)\in\omega_{2k+1}(T)\Lambda\).
+Reducing modulo \(p\) yields \(T^{\deg\omega_{2k+1}^+}\overline{G}(T)\equiv0\pmod{T^{p^{2k+1}}}\),
+contradicting \(p^{2k+1}-\deg\omega_{2k+1}^+>p^{2k+1}-p^{2k}>d\) for large \(k\).
+Hence \(m\le0\), so \(L_p^+(E,T)\in\Lambda\). Applying Weierstrass division at
+\(n=1\) gives \(L_p^+(E,T)+\theta_1(T)=\omega_1(T)Q_1(T)\) with \(Q_1\in\Lambda\).
+Since \(\omega_1(0)=0\) and \(\omega_1(T)\equiv T^p\pmod p\), the stated exact
+and mod-\(p\) formulas follow upon dividing by \(2\in\Z_p^\times\).
+\end{proof}
+
+\begin{proposition}\label{prop:theta1-cert}
+Let \(E=389\mathrm{a}1\) and let \(p\ge5\) be a good supersingular prime of
+\(E\). If \(c_{2,\mathrm{full}}^+\equiv-\tfrac12 S_2\not\equiv0\pmod p\), then
+unconditionally:
+\begin{enumerate}
+\item \(\Sha(E/\Q)[p^\infty]=0\) and \(\Sel(E/\Q)[p^\infty]\cong(\Q_p/\Z_p)^2\);
+\item \(X^+(E/\Q_\infty):=\Sel^+(E/\Q_\infty)^\vee\cong(\Lambda/(T))^2\);
+\item \(c_{0,\mathrm{full}}^+=c_{1,\mathrm{full}}^+=0\) identically in
+\(\Z_p\), and the plus Iwasawa main conjecture holds integrally:
+\(\operatorname{char}_\Lambda(X^+(E/\Q_\infty))=(T^2)=(L_p^+(E,T))\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:theta1-c2}, \(L_p^+(E,T)\in\Lambda\) has a unit coefficient
+at \(T^2\), so \(\mu(L_p^+)=0\) and \(\lambda(L_p^+)\le2\) (without any
+prior assumption on \(c_{1,\mathrm{full}}^+\) in \(\Z_p\)). By
+Lemma~\ref{lem:ss-surj}, \(\operatorname{Im}(\rho_{E,p})=\mathrm{GL}_2(\Z_p)\supseteq\mathrm{SL}_2(\Z_p)\).
+Moreover \(E\) is semistable and \(\Gamma_0(389)\)-optimal with Manin
+constant \(c_E=1\), so Kato's integral zeta element normalized by the real
+N\'eron period lies integrally in \(H^1_{\mathrm{Iw}}(\Q,T_pE)\)
+\cite{Kato,Wuthrich}. Combining Kato's integral Euler-system divisibility
+\cite[Thm.~12.5(4)]{Kato} with Kobayashi's plus-Coleman translation
+\cite[Thm.~4.1, Thms.~7.3--7.4]{Kobayashi} shows that
+\(X^+:=X^+(E/\Q_\infty)\) is finitely generated \(\Lambda\)-torsion and
+satisfies the integral divisibility \((L_p^+(E,T))\subseteq\operatorname{char}_\Lambda(X^+)\)
+in \(\Lambda\). Hence \(\mu(X^+)=0\) and \(\lambda(X^+)\le\lambda(L_p^+)\le2\).
+
+Because \(p\) is odd, good supersingular for \(E\), splits trivially in
+\(F=\Q\), is totally ramified in \(\Q_\infty/\Q\), and \(X^+\) is
+\(\Lambda\)-torsion, B.~D.~Kim's theorem \cite[Thm.~1.1, Thm.~3.14]{Kim2013}
+implies that \(X^+\) has no nontrivial finite \(\Lambda\)-submodules. Since
+\(\mu(X^+)=0\), the \(p\)-primary torsion submodule \(X^+[p^\infty]\) is
+finite, hence zero. Thus \(X^+\) is finitely generated and torsion-free over
+\(\Z_p\) of rank \(\lambda(X^+)\), i.e.\ \(X^+\cong\Z_p^{\lambda(X^+)}\) as a
+\(\Z_p\)-module.
+
+At layer \(n=0\), \(\Sel^+(E/\Q)=\Sel(E/\Q)[p^\infty]\) since
+\(p\nmid\#\widetilde{E}(\F_p)=p+1\). By Kobayashi's control theorem
+\cite[Prop.~8.7, Thm.~9.3]{Kobayashi}, the restriction map
+\(\alpha\colon\Sel(E/\Q)[p^\infty]\to\Sel^+(E/\Q_\infty)^\Gamma\) is
+injective (in fact an isomorphism here, since \(c_{389}=1\) and
+\(p\nmid388=4\cdot97\), as \(97\) is ordinary). Taking Pontryagin duals of
+\(\alpha\) and of the Kummer injection
+\(E(\Q)\otimes\Q_p/\Z_p\hookrightarrow\Sel(E/\Q)[p^\infty]\) (using
+\(\operatorname{rank}E(\Q)=2\) and \(E(\Q)_{\mathrm{tors}}=0\)) yields a
+composite surjection
+\[
+ \Z_p^{\lambda(X^+)}\cong X^+\twoheadrightarrow X^+/TX^+
+ \xrightarrow{\;\alpha^\vee\;}\Sel(E/\Q)[p^\infty]^\vee
+ \xrightarrow{\;\kappa^\vee\;}\bigl(E(\Q)\otimes\Q_p/\Z_p\bigr)^\vee\cong\Z_p^2,
+\]
+with \(\ker(\kappa^\vee)\cong\Sha(E/\Q)[p^\infty]^\vee\). Since
+\(\lambda(X^+)\le2\), this forces \(\lambda(X^+)=2\); since \(\Z_p^2\) is
+Noetherian (Hopfian), the composite surjection \(\Z_p^2\twoheadrightarrow\Z_p^2\)
+is an isomorphism. Therefore every intermediate map is an isomorphism:
+\(TX^+=0\) (so \(X^+\cong(\Lambda/(T))^2\) and \(\operatorname{char}_\Lambda(X^+)=(T^2)\)),
+\(\ker(\alpha^\vee)=0\), and \(\Sha(E/\Q)[p^\infty]^\vee=\ker(\kappa^\vee)=0\),
+giving~(1) and~(2). Finally, substituting \(\operatorname{char}_\Lambda(X^+)=(T^2)\)
+into \((L_p^+(E,T))\subseteq\operatorname{char}_\Lambda(X^+)\) forces
+\(L_p^+(E,T)=T^2u(T)\) with \(u\in\Lambda\). Since
+\(u(0)=c_{2,\mathrm{full}}^+\in\Z_p^\times\), \(u\in\Lambda^\times\) is a
+unit, proving~(3).
+\end{proof}
+
+\begin{theorem}\label{thm:ss-49k}
+For every one of the \(17\) odd supersingular primes \(p<49\,009\) of
+\(E=389\mathrm{a}1\) listed in Table~\ref{tab:ss-49k}, the first-layer
+quadratic coefficient satisfies \(c_{2,\mathrm{full}}^+\not\equiv0\pmod p\).
+Consequently, \(\Sha(E/\Q)[p^\infty]=0\), \(X^+(E/\Q_\infty)\cong(\Lambda/(T))^2\),
+and the plus Iwasawa main conjecture holds integrally at all \(17\) primes.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{First-layer supersingular certificates for \(E=389\mathrm{a}1\) at all
+\(17\) odd supersingular primes \(p<49\,009\). Here paired cusps equal
+\(p(p-1)/2\); \(c_{2,\mathrm{full}}^+\bmod p\) and \(-R_{\gamma,\omega}\bmod p\)
+are independent Manin-symbol and PARI \texttt{ellpadicregulator} residues,
+matching in all \(17/17\) cases; \(S_0=0\) is exact and \(S_1\equiv0\pmod p\).}
+\label{tab:ss-49k}
+\small
+\begin{tabular}{rrrrrrc}
+\toprule
+\(p\) & Paired cusps & \(c_{2,\mathrm{full}}^+\bmod p\) & \(-R_{\gamma,\omega}\bmod p\) & \(S_0\) & \(S_1\bmod p\) & Cross-audit\\
+\midrule
+107 & 5\,671 & 64 & 64 & 0 & 0 & PASS\\
+599 & 179\,101 & 28 & 28 & 0 & 0 & PASS\\
+1\,049 & 549\,676 & 948 & 948 & 0 & 0 & PASS\\
+2\,957 & 4\,370\,446 & 2\,752 & 2\,752 & 0 & 0 & PASS\\
+6\,661 & 22\,181\,130 & 1\,833 & 1\,833 & 0 & 0 & PASS\\
+8\,263 & 34\,134\,453 & 5\,896 & 5\,896 & 0 & 0 & PASS\\
+9\,397 & 44\,147\,106 & 3\,302 & 3\,302 & 0 & 0 & PASS\\
+9\,551 & 45\,606\,025 & 1\,129 & 1\,129 & 0 & 0 & PASS\\
+14\,633 & 107\,055\,028 & 11\,553 & 11\,553 & 0 & 0 & PASS\\
+15\,101 & 114\,012\,550 & 2\,221 & 2\,221 & 0 & 0 & PASS\\
+28\,591 & 408\,708\,345 & 8\,386 & 8\,386 & 0 & 0 & PASS\\
+30\,671 & 470\,339\,785 & 1\,535 & 1\,535 & 0 & 0 & PASS\\
+30\,869 & 476\,432\,146 & 4\,552 & 4\,552 & 0 & 0 & PASS\\
+31\,799 & 505\,572\,301 & 14\,437 & 14\,437 & 0 & 0 & PASS\\
+34\,781 & 604\,841\,590 & 13\,470 & 13\,470 & 0 & 0 & PASS\\
+36\,263 & 657\,484\,453 & 25\,798 & 25\,798 & 0 & 0 & PASS\\
+45\,161 & 1\,019\,735\,380 & 1\,457 & 1\,457 & 0 & 0 & PASS\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Using the evenness of \(s(x)\) and \(j(-a)=j(a)\), evaluating \(\theta_1(T)\)
+requires summing \(p(p-1)/2\) paired continued-fraction paths \(b/p^2\) into
+\(p\) histogram bins \(H_j\), where \(j(r+kp)\equiv-q_p(r)+kr^{-1}\pmod p\).
+Every row in Table~\ref{tab:ss-49k} was computed by two independent compiled
+C continued-fraction evaluators (built on separate Manin-table pipelines)
+and reconciled across all \(17\) primes: they agree bit-for-bit on the
+SHA-256 digest of the complete \(p\)-entry connected bin vector \(H_0,\ldots,H_{p-1}\)
+for all \(17/17\) primes, as well as on \(S_0=0\), \(S_1\equiv0\pmod p\),
+\(c_{2,\mathrm{full}}^+\bmod p\), \(c_3^+\bmod p\), and the Fricke
+reflection identity \(2S_3\equiv(q_p(389)-2)S_2\pmod p\). In addition:
+\begin{itemize}
+\item A third, pure-Python clean-room implementation (building the 390 Manin
+symbols from scratch via \(S,T,J\) relations and verifying all \(19\) prime
+Hecke operators through the Sturm bound \(65\)) independently reproduced
+\(107, 599, 1\,049\), and \(2\,957\).
+\item Direct PARI \texttt{mseval} full-bin computations (using no Manin
+table) matched the complete \(p\)-entry bin vectors at all \(10\) primes
+\(p\le15\,101\), and a direct PARI orbit check at \(p=45\,161\) verified all
+\(90\,322\) cusps of the orbit \(r=22\,580\) across all \(45\,161\) bins.
+\item As an independent consistency check not used in the proof, PARI's
+\texttt{ellpadicregulator} divided by \(\log_p(1+p)^2\) gave
+\(v_p(R_{\gamma,\omega})=v_p(R_{\gamma,\varphi(\omega)})=0\) and exact
+agreement \(c_{2,\mathrm{full}}^+\equiv-R_{\gamma,\omega}\pmod p\) at all
+\(17/17\) primes (the supersingular \(p\)-adic BSD prediction for
+\(\#\Sha=1\)).
+\end{itemize}
+All \(17\) values \(c_{2,\mathrm{full}}^+\bmod p\) are nonzero, so
+Proposition~\ref{prop:theta1-cert} yields the theorem.
+\end{proof}
+
 \section{Regulator censuses}\label{sec:census}
 
 \subsection{The curve 389a1 up to \texorpdfstring{\(10^6\)}{10\^6}}
@@ -590,12 +826,17 @@ at the revision with commit hash
 the regulator census in \arch{verified_data/uniformity_lemma/census/}, and
 the certificates from \(48\,859\) to \(49\,003\) in
 \arch{verified_data/selmer_determinant_and_sw49k/} and
-\arch{verified_data/kurihara_length2_codex_audit/large_q/}.
+\arch{verified_data/kurihara_length2_codex_audit/large_q/}, and the
+\(17\)-prime supersingular \(\theta_1\)-certificates, three-track
+reconciliation, and PARI regulator checks in
+\arch{verified_data/theta1_c2plus_sweep/},
+\arch{verified_data/ss_389a_gemini_audit/}, and
+\arch{verified_data/ss_theta1_reconciliation/}.
 
 The computer code, the computations and drafts of this paper were produced
-with the assistance of AI systems (OpenAI Codex and Anthropic Claude).
-The author has checked the results and takes full responsibility for the
-content.
+with the assistance of AI systems (OpenAI Codex, Anthropic Claude and Google
+Gemini). The author has checked the results and takes full responsibility for
+the content.
 
 \begin{thebibliography}{99}
 
@@ -607,6 +848,14 @@ tables, \url{https://github.com/JohnCremona/ecdata}.
 \bibitem{Kato}
 K.~Kato, \emph{\(p\)-adic Hodge theory and values of zeta functions of
 modular forms}, Ast\'erisque \textbf{295} (2004), 117--290.
+
+\bibitem{Kim2013}
+B.~D.~Kim, \emph{The plus/minus Selmer groups for supersingular primes},
+J.~Aust. Math. Soc. \textbf{95} (2013), no.~2, 189--200.
+
+\bibitem{Kobayashi}
+S.~Kobayashi, \emph{Iwasawa theory for elliptic curves at supersingular
+primes}, Invent. Math. \textbf{152} (2003), no.~1, 1--36.
 
 \bibitem{LMFDB}
 The LMFDB Collaboration, \emph{The L-functions and modular forms database},
@@ -627,6 +876,14 @@ conjectures of Birch and Swinnerton-Dyer}, Invent. Math. \textbf{84}
 The PARI Group, \emph{PARI/GP version 2.19.1}, Univ. Bordeaux,
 \url{https://pari.math.u-bordeaux.fr/}.
 
+\bibitem{Pollack}
+R.~Pollack, \emph{On the \(p\)-adic \(L\)-function of a modular form at a
+supersingular prime}, Duke Math. J. \textbf{118} (2003), no.~3, 523--558.
+
+\bibitem{Serre68}
+J.-P.~Serre, \emph{Abelian \(\ell\)-adic representations and elliptic curves},
+W.~A.~Benjamin, New York, 1968.
+
 \bibitem{Serre}
 J.-P.~Serre, \emph{Propri\'et\'es galoisiennes des points d'ordre fini des
 courbes elliptiques}, Invent. Math. \textbf{15} (1972), 259--331.
@@ -634,6 +891,10 @@ courbes elliptiques}, Invent. Math. \textbf{15} (1972), 259--331.
 \bibitem{SW}
 W.~Stein and C.~Wuthrich, \emph{Algorithms for the arithmetic of elliptic
 curves using Iwasawa theory}, Math. Comp. \textbf{82} (2013), 1757--1792.
+
+\bibitem{Wuthrich}
+C.~Wuthrich, \emph{On the integrality of modular symbols and Kato's Euler
+system for elliptic curves}, Doc. Math. \textbf{19} (2014), 381--402.
 
 \end{thebibliography}
 

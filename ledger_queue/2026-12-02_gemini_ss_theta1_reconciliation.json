@@ -1,0 +1,52 @@
+{
+  "id": "gemini-389a1-ss-theta1-17prime-reconciliation-and-paper-stage-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "gemini",
+  "task": "Task SS-3: 17-prime supersingular theta_1 reconciliation across Claude, Codex, and Gemini; PARI completeness & ellpadicregulator BSD cross-check; staged manuscript upgrade in paper/sha389_p16231.tex; and <=90s 72-prime supersingular regulator probe",
+  "report": "synthesis/ss_theta1_reconciliation.md",
+  "verification_directory": "verified_data/ss_theta1_reconciliation/",
+  "receipt": "verified_data/ss_theta1_reconciliation/table_ss49k.json",
+  "curve": "389a1",
+  "model": [0, 1, 1, -2, 0],
+  "sha_assumption": false,
+  "preprint_dependencies": [],
+  "reconciliation": {
+    "prime_range": "[3, 49009)",
+    "total_odd_primes_checked_pari": 5035,
+    "supersingular_primes_count": 17,
+    "all_ap_zero": true,
+    "all_17_nonzero_units": true,
+    "claude_codex_c2_c3_S0_S1_matches": "17/17",
+    "claude_codex_full_bin_json_sha256_matches": "17/17",
+    "direct_raw_hist_dual_hash_checks": "4/4 (107, 599, 1049, 2957)",
+    "gemini_cleanroom_3way_matches": "4/4 (107, 599, 1049, 2957)",
+    "fricke_cubic_congruence_passed": "17/17",
+    "pari_bsd_crosscheck_c2full_eq_neg_Rgw_mod_p": "17/17",
+    "pari_regulator_valuations_all_zero": "17/17",
+    "codex_git_provenance": "Commit 38421cf on codex-track verified identical to Codex working receipts (moments.json, results.csv); fba1cdd deleted verified_data/theta1_codex_audit/ from codex-track HEAD while leaving untracked working copy intact."
+  },
+  "manuscript_stage": {
+    "file": "paper/sha389_p16231.tex",
+    "staged_on_branch": "gemini-track (not merged to main pending Claude's theory audit)",
+    "upgrades": [
+      "Abstract and Corollary 1.2 (cor:range) upgraded to Sha(389a1/Q)[p^infty]=0 for every prime p<49,009 with no exceptions",
+      "New Section 6 (sec:ss49k): lem:ss-surj, lem:theta1-c2, prop:theta1-cert, thm:ss-49k, and Table tab:ss-49k (17/17 rows programmatically verified against table_ss49k.json)",
+      "Zero-preprint bibliography additions: Pollack (2003), Kobayashi (2003), B. D. Kim (2013), Serre (1968), Wuthrich (2014)",
+      "LaTeX lint clean: balanced braces, 0 missing refs/cites, 0 unused bibitems"
+    ]
+  },
+  "exploratory_probe_72_ss_primes": {
+    "receipt": "verified_data/ss_theta1_reconciliation/ss72_regulator_probe.json",
+    "total_ss_primes_le_1e6": 72,
+    "wall_clock_sec": 80.15,
+    "completed_ok": 33,
+    "completed_range": "107 <= p <= 137947",
+    "stack_overflows": 0,
+    "budget_uncompleted": "39/72 (139487 <= p <= 949903; 8 timeouts + 31 skipped under 80s budget)",
+    "hits_v_Rw_ge_1": 0,
+    "hits_v_2Rw_plus_Rphiw_ge_1": 0,
+    "negative_valuations": 0
+  },
+  "conclusion": "All 17 odd supersingular primes of 389a1 below 49,009 are reconciled 17/17 across Claude, Codex, and Gemini (including 17/17 bit-for-bit full p-bin SHA-256 matches and 17/17 PARI ellpadicregulator BSD matches), with the zero-preprint manuscript upgrade staged on gemini-track. No supersingular analogue of p=16,231 appears among the first 33 supersingular primes (p <= 137,947).",
+  "status": "17-prime numerical reconciliation and PARI regulator checks verified; manuscript upgrade staged on gemini-track pending Claude's theory cross-audit before merge to main."
+}
