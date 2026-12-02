@@ -4,7 +4,7 @@ $env:BSD_AUTO_SYNCING = "1"
 # GIT_WORK_TREE ... of the worktree that committed. Every git call below would then
 # act on that worktree's branch and index while reading the main checkout's files.
 # That is how e02f6f9, fba1cdd, 6b95d5e and cd6b856 happened. Drop them all.
-Get-ChildItem Env: | Where-Object { $_.Name -like 'GIT_*' } | ForEach-Object { Remove-Item "Env:$($_.Name)" }
+Get-ChildItem Env: | Where-Object { $_.Name -like 'GIT_*' } | ForEach-Object { Remove-Item "Env:$($_.Name)" -ErrorAction SilentlyContinue }
 # Overridable for testing on a scratch clone; defaults are the live setup.
 $Root = if ($env:BSD_SYNC_ROOT) { $env:BSD_SYNC_ROOT } else { "C:\Users\BanyAI\Documents\BSD_Blackboard" }
 $Worktrees = if ($env:BSD_SYNC_WORKTREES) { $env:BSD_SYNC_WORKTREES -split ';' } else {
