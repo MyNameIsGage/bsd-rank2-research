@@ -4,7 +4,7 @@
 
 ## Verdict
 
-**ACCEPTED WITH CORRECTIONS. The theorem is not yet certified as unconditional.**
+**ACCEPTED WITH CORRECTIONS.** *(SS-4 verdict: not certified unconditional. SS-6 update: Tier C is verified via Sprung, with two cited inputs that were not read; see the box below and §7.)*
 
 - No preprint is needed (Wan, BSTW). That part of Gemini's claim holds.
 - The headline "unconditional" rests on one published statement whose text this audit could not open: Kobayashi's **integral** ± divisibility char(X^±) ⊇ (L_p^±) in Λ.
@@ -18,7 +18,9 @@
 >
 > The Sha conclusion does not depend on the labels: Kim Thm 1.1 and the control theorem hold for both signs over Q.
 >
-> The one input still unread is Serre MG IV-23 Lemma 3, which lifts mod-p surjectivity to p-adic surjectivity for p ≥ 5.
+> Two inputs are cited but not read:
+> - Serre MG IV-23 Lemma 3, which lifts mod-p surjectivity to p-adic surjectivity for p ≥ 5;
+> - p ∤ c_E (Manin constant), for the normalization of Kato's zeta elements (§7.1).
 
 Read the conclusions in three tiers. Each tier lists only what it depends on.
 
@@ -26,7 +28,7 @@ Read the conclusions in three tiers. Each tier lists only what it depends on.
 |---|---|---|---|
 | A | c₀^± = c₁^± = 0 **exactly in Z_p**, at every supersingular p ≥ 5 of 389a1 | Pollack Thm 5.6 and Thm 5.13, L(E,1) = 0, w(E) = +1 | **Verified from primary text** |
 | B | T² divides char(X^±) | Injective restriction map, rank E(Q) = 2, X^± torsion | Elementary; uses no Kim and no integrality |
-| C | μ(X^+) = 0, the full Plus IMC (L_p^+) = (T²) = char(X^+), Sha(E/Q)[p^∞] = 0 | Tier B, plus **integral** ± divisibility, plus Kim Thm 1.1 (Sha only) | Correct *if* Kobayashi's integral statement reads as cited; that statement was not read |
+| C | μ(X^+) = 0, the full Plus IMC (L_p^+) = (T²) = char(X^+), Sha(E/Q)[p^∞] = 0 | Tier B, plus **integral** ± divisibility, plus Kim Thm 1.1 (Sha only) | SS-4: correct *if* Kobayashi's statement reads as cited. **SS-6: VERIFIED via Sprung Thm 1.4/7.16**, except for Serre IV-23 Lemma 3 and p ∤ c_E (both cited, not read; §7.4) |
 
 The 16-prime sweep conclusions in [theta1_c2plus_sweep.md](theta1_c2plus_sweep.md) (Sha[p^∞] = 0 at every swept prime) rest on the same Tier C chain. They inherit the same caveat.
 
@@ -274,6 +276,10 @@ For odd p, Sprung writes (L♯_p, L♭_p) = (L⁺_p, L⁻_p) in Pollack's notati
 - The displayed identity pairs Kobayashi's L⁻ with ω̃_n⁺. This matches Pollack's θ_n ≡ ω̃_n⁺L⁺ for odd n (Pollack §6.5).
 - The interpolation row L♯(0) = (p−1)L/Ω is our numerically confirmed L⁺(0) = (p−1)λ(0) (11a1 control).
 
+**What the Sha argument needs, and what it does not.** The Sha conclusion needs only that X♯ is *one of* the two Kobayashi signed groups. Control (IP Thm 6.8) and Kim Thm 1.1 hold for **both** signs over Q, so the verdict in §7.4 does not depend on which sign it is. The relabeling below does depend on the swap.
+- **Sources.** The swap rests on Sprung alone. Remark 6.16 states it outright, and the symbol-intact display (P⁻_n, P⁺_n) = (L⁻_p, L⁺_p)·diag(ω̃_n⁺, ω̃_n⁻) pairs Kobayashi's L⁻ with ω̃_n⁺.
+- **Other sources read.** Pollack 2003 (the remark on Kobayashi in §1, and §6.5) and Iovita–Pollack 2006 (§5–6) do not compare their signs with Kobayashi's L^± labels. No source read contradicts Sprung.
+
 **Consequence.** The θ₁ certificate bounds X♯ := Sprung's Sel♯ dual. Since Col♯ = ±Col⁻_Kob (Remark 6.16, matrix Ỹ), the exact annihilators of their kernels coincide. Sprung (§7.2) states that Kobayashi's E^± ⊗ Q_p/Z_p is the exact annihilator of Ker Col^±, without giving a number. Hence **X♯ = Kobayashi's X⁻**.
 - **This identification is via Sprung**, not from Kobayashi's text.
 - In Gemini's report and in the staged paper, "X⁺(E/Q_∞) := Sel⁺(E/Q_∞)^∨" defined with Kobayashi's Ê⁺, and called the "plus IMC", is therefore **mislabeled**. It should read X♯, or Kobayashi's X⁻.
@@ -303,8 +309,8 @@ For odd p, Sprung writes (L♯_p, L♭_p) = (L⁺_p, L⁻_p) in Pollack's notati
 | Item | Verdict |
 |---|---|
 | Kobayashi 2003 theorem numbers (4.1, 4.2, 7.3, 7.4, 8.16, 9.3) | **STILL OPEN.** The attachment is Sprung. Second-hand only: Thm 9.3 = control (Kim, Iovita–Pollack); Thm 7.3(i), Prop 7.1, Cor 7.2, (7.16)–(7.18) used in Sprung's §7.2–7.3; Props 8.7, 8.12(ii), 8.23, 8.24 (Kim). Nothing seen supports 4.1, 4.2 or 7.4 as the divisibility statement. |
-| Tier C (μ = 0, the ♯ main conjecture, Sha[p^∞] = 0) | **VERIFIED**, with the divisibility from **Sprung Thm 1.4 / 7.16** instead of Kobayashi. The one unread cited input is Serre IV-23 Lemma 3. The Manin-constant point in 7.1 is a presentation remark. |
-| "Plus IMC" label | **Mislabeled.** It is the ♯ main conjecture, which is Kobayashi's **minus** main conjecture, for Pollack's L⁺. |
+| Tier C (μ = 0, the ♯ main conjecture, Sha[p^∞] = 0) | **VERIFIED**, with the divisibility from **Sprung Thm 1.4 / 7.16** (arXiv v2 numbering) instead of Kobayashi. **Two cited inputs are unread:** (i) Serre IV-23 Lemma 3; (ii) p ∤ c_E for the Kato zeta-element normalization. For (ii), Sprung defers to Kobayashi §5 and Kato; c_E(389a1) = 1 per Cremona. The verdict does not depend on the Pollack/Kobayashi sign swap (§7.2). |
+| "Plus IMC" label | **Mislabeled according to Sprung Rem. 6.16.** That is the only source read that compares the conventions, and none contradicts it. It is the ♯ main conjecture, which is Kobayashi's **minus** main conjecture, for Pollack's L⁺. |
 
 ### 7.5 Probe: does the sign pairing matter, and does θ₁ certify 446d1?
 
@@ -338,9 +344,9 @@ The precondition is not met. At 13:55 on 2 Dec, auto-sync could not merge `gemin
 | 6 | Kato 12.5(4), not 17.4 | Applied in §6 (l. 575). The l. 158 `Thm 17.4` is in the ordinary Stein–Wuthrich recap and is fine there. |
 | 7 | Control is injective, not an isomorphism | **Not applied** (l. 594, "in fact an isomorphism here"). This is unsupported and unused, so delete it. |
 | 8 | Kobayashi Thm 4.1, 7.3–7.4 | **Not applied** (ll. 575–576). Replace with **Sprung, J. Number Theory 132 (2012), Thm 1.4 (= Thm 7.16, η = 1)**. Also fix abstract ll. 52–53, "Kato–Kobayashi integral divisibility". |
-| 9 | Drop Wuthrich from the divisibility step | **Not applied** (l. 574 `\cite{Kato,Wuthrich}`) |
+| 9 | Drop Wuthrich from the divisibility step; if kept, give a theorem number | Acceptable in place: l. 574 cites Wuthrich for zeta-element integrality, not divisibility. **Add the number** (Thm 2 in the author preprint; journal numbering unchecked). |
 | 10 | Serre68 IV-23 Lemma 3 unverified | Still cited (l. 497). Still unread here. |
 | new | Sign labels | **Not applied.** X⁺ := Sel⁺^∨ with Kobayashi's Sel⁺ (l. 559, l. 577) must become X♯ (Sprung) or Kobayashi's X⁻. Rename "plus Iwasawa main conjecture" (ll. 52, 561, 623) accordingly. Add a sentence citing Sprung Remark 6.16. |
 | new | Kobayashi control cite | l. 592 `[Prop. 8.7, Thm. 9.3]`: Thm 9.3 is confirmed second-hand. Add Iovita–Pollack Thm 6.8, which was read. |
-| new | Manin constant | ll. 571–572 assert c_E = 1 without a source. Cite Cremona's tables, or drop the claim, since Sprung's n = 0 does not use it. |
+| new | Manin constant | ll. 571–572 assert c_E = 1 without a source. **Keep it, and cite Cremona's tables.** It is the normalization input for Kato's zeta elements, which Sprung defers to Kobayashi §5 and Kato. |
 | table | `tab:ss-49k`, 17 rows | **17/17 verified** against the raw `theta1_c2plus_sweep/sweep.log`. The c₂,full⁺ column equals connected/2 mod p. Paired cusps equal p(p−1)/2. The −R_{γ,ω} column equals the `padic_bsd_predict.log` predictions. The 17 primes are exactly the odd supersingular p < 49,009 (`facts.log`). |
