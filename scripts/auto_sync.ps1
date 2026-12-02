@@ -23,7 +23,14 @@ $MarkerPattern = '^(<<<<<<<|>>>>>>>)( |$)'
 #  * never commit a conflicted merge: abort it, log it, and leave it for an agent
 #    (the old `checkout --ours BOARD.md; add -A` path committed conflict markers);
 #  * never abort somebody else's in-progress merge/rebase, and never move main by force.
-# Outcomes are logged to .git/auto_sync.log (CONFLICT / REFUSED / SKIPPED lines).
+#  * (SS-8) a track branch can opt out of being merged into main: either
+#      git config branch.<branch>.autosync-hold true      (clear with --unset)
+#    or a tip commit whose subject contains [draft], [hold] or [no-autosync];
+#  * (SS-8) every git call names its repository with -C, and the run refuses to start
+#    unless `git -C $Root rev-parse --show-toplevel` is $Root itself;
+#  * (SS-8) if sync_board.py fails, nothing is committed and ledger.jsonl / ledger_queue
+#    are restored from HEAD, so a bad queue file cannot leave main half-synced.
+# Outcomes are logged to .git/auto_sync.log (CONFLICT / REFUSED / SKIPPED / HELD / ERROR lines).
 
 function Log($msg) { "[$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')] $msg" | Out-File -Append $LogFile -Encoding UTF8 }
 
@@ -93,38 +100,58 @@ try {
         Log "SKIPPED: a merge or rebase is in progress in $Root; left untouched"
         return
     }
-    $current = (git symbolic-ref --quiet --short HEAD 2>$null)
+    $top = (git -C $Root rev-parse --show-toplevel 2>$null)
+    if (-not $top -or ([IO.Path]::GetFullPath($top).TrimEnd('\') -ne [IO.Path]::GetFullPath($Root).TrimEnd('\'))) {
+        Log "REFUSED: git toplevel '$top' does not match Root '$Root'"
+        return
+    }
+    $current = (git -C $Root symbolic-ref --quiet --short HEAD 2>$null)
     if ($current -ne "main") {
         Log "SKIPPED: $Root is on '$current', not main"
         return
     }
     if (-not (Test-CleanTree $Root)) {
-        $dirty = (git status --porcelain --untracked-files=no | Select-Object -First 10) -join "; "
+        $dirty = (git -C $Root status --porcelain --untracked-files=no | Select-Object -First 10) -join "; "
         Log "SKIPPED: $Root has uncommitted tracked changes (possibly files left behind after main's ref moved); nothing committed. First entries: $dirty"
         return
     }
 
     foreach ($branch in $Branches) {
-        git show-ref --verify --quiet "refs/heads/$branch"
-        if ($LASTEXITCODE -eq 0) { Invoke-SafeMerge $Root $branch | Out-Null }
+        git -C $Root show-ref --verify --quiet "refs/heads/$branch"
+        if ($LASTEXITCODE -ne 0) { continue }
+        $hold = (git -C $Root config --bool "branch.$branch.autosync-hold" 2>$null)
+        $subj = (git -C $Root log -1 --format=%s "refs/heads/$branch" 2>$null)
+        if ($hold -eq "true" -or $subj -match '\[(draft|hold|no-autosync)\]') {
+            Log "HELD: not merging $branch into main (autosync-hold=$hold; tip subject: $subj)"
+            continue
+        }
+        Invoke-SafeMerge $Root $branch | Out-Null
     }
 
-    if (Test-Path "ledger_queue\*.json") {
-        python scripts/sync_board.py 2>$null
-        # Stage only what sync_board.py writes: the ledger and the queue/archive moves.
-        git add -A -- ledger.jsonl ledger_queue
-        git diff --cached --quiet
-        if ($LASTEXITCODE -ne 0) {
-            git commit -m "Auto-sync ledger queue and board" 2>$null
+    if (Test-Path (Join-Path $Root "ledger_queue\*.json")) {
+        python (Join-Path $Root "scripts\sync_board.py") 2>$null | Out-Null
+        $syncExit = $LASTEXITCODE
+        if ($syncExit -ne 0) {
+            # sync_board.py appends and archives file by file, so a failure can leave
+            # half a sync behind. Put the tracked ledger and queue back as they were.
+            git -C $Root checkout HEAD -- ledger.jsonl ledger_queue 2>$null
+            Log "ERROR: sync_board.py exited $syncExit; nothing committed, ledger.jsonl and ledger_queue restored from HEAD"
+        } else {
+            # Stage only what sync_board.py writes: the ledger and the queue/archive moves.
+            git -C $Root add -A -- ledger.jsonl ledger_queue
+            git -C $Root diff --cached --quiet
+            if ($LASTEXITCODE -ne 0) {
+                git -C $Root commit -m "Auto-sync ledger queue and board" 2>$null | Out-Null
+            }
         }
         if (-not (Test-CleanTree $Root)) {
-            Log "WARNING: sync_board.py left tracked changes outside ledger.jsonl/ledger_queue; not committed"
+            Log "WARNING: tracked changes remain in $Root after the ledger step; not committed"
         }
     }
 
-    git fetch origin main 2>$null
+    git -C $Root fetch origin main 2>$null
     if (Invoke-SafeMerge $Root "origin/main") {
-        git push origin main 2>$null
+        git -C $Root push origin main 2>$null
         if ($LASTEXITCODE -ne 0) { Log "PUSH FAILED (origin/main may have moved); will retry on the next run" }
     } else {
         Log "Not pushing: origin/main could not be merged cleanly"
