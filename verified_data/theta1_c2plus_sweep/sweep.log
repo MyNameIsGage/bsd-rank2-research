@@ -1,0 +1,17 @@
+p=   107  c2+ =     21 (connected)      64 (full)  unit=True  c0..c3=[0, 0, 21, 60]  S1modp=0  0.007s
+p=   599  c2+ =     56 (connected)      28 (full)  unit=True  c0..c3=[0, 0, 56, 383]  S1modp=0  0.007s
+p=  1049  c2+ =    847 (connected)     948 (full)  unit=True  c0..c3=[0, 0, 847, 972]  S1modp=0  0.006s
+p=  2957  c2+ =   2547 (connected)    2752 (full)  unit=True  c0..c3=[0, 0, 2547, 2802]  S1modp=0  0.03s
+p=  6661  c2+ =   3666 (connected)    1833 (full)  unit=True  c0..c3=[0, 0, 3666, 3665]  S1modp=0  0.222s
+p=  8263  c2+ =   3529 (connected)    5896 (full)  unit=True  c0..c3=[0, 0, 3529, 6834]  S1modp=0  0.268s
+p=  9397  c2+ =   6604 (connected)    3302 (full)  unit=True  c0..c3=[0, 0, 6604, 2356]  S1modp=0  0.299s
+p=  9551  c2+ =   2258 (connected)    1129 (full)  unit=True  c0..c3=[0, 0, 2258, 968]  S1modp=0  0.292s
+p= 14633  c2+ =   8473 (connected)   11553 (full)  unit=True  c0..c3=[0, 0, 8473, 7090]  S1modp=0  0.514s
+p= 15101  c2+ =   4442 (connected)    2221 (full)  unit=True  c0..c3=[0, 0, 4442, 2696]  S1modp=0  0.896s
+p= 28591  c2+ =  16772 (connected)    8386 (full)  unit=True  c0..c3=[0, 0, 16772, 27374]  S1modp=0  2.879s
+p= 30671  c2+ =   3070 (connected)    1535 (full)  unit=True  c0..c3=[0, 0, 3070, 26133]  S1modp=0  3.421s
+p= 30869  c2+ =   9104 (connected)    4552 (full)  unit=True  c0..c3=[0, 0, 9104, 11529]  S1modp=0  3.254s
+p= 31799  c2+ =  28874 (connected)   14437 (full)  unit=True  c0..c3=[0, 0, 28874, 18385]  S1modp=0  3.689s
+p= 34781  c2+ =  26940 (connected)   13470 (full)  unit=True  c0..c3=[0, 0, 26940, 18097]  S1modp=0  4.015s
+p= 36263  c2+ =  15333 (connected)   25798 (full)  unit=True  c0..c3=[0, 0, 15333, 32818]  S1modp=0  5.122s
+p= 45161  c2+ =   2914 (connected)    1457 (full)  unit=True  c0..c3=[0, 0, 2914, 17755]  S1modp=0  7.323s

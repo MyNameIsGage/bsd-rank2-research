@@ -1,0 +1,18 @@
+l=107 a_l=0 Serre witnesses [5, 3, 3] OK
+l=599 a_l=0 Serre witnesses [3, 5, 3] OK
+l=1049 a_l=0 Serre witnesses [7, 3, 3] OK
+l=2957 a_l=0 Serre witnesses [3, 5, 3] OK
+l=6661 a_l=0 Serre witnesses [3, 7, 3] OK
+l=8263 a_l=0 Serre witnesses [3, 7, 3] OK
+l=9397 a_l=0 Serre witnesses [3, 5, 3] OK
+l=9551 a_l=0 Serre witnesses [3, 5, 3] OK
+l=14633 a_l=0 Serre witnesses [7, 3, 3] OK
+l=15101 a_l=0 Serre witnesses [3, 5, 3] OK
+l=28591 a_l=0 Serre witnesses [3, 7, 3] OK
+l=30671 a_l=0 Serre witnesses [3, 5, 3] OK
+l=30869 a_l=0 Serre witnesses [3, 5, 3] OK
+l=31799 a_l=0 Serre witnesses [3, 5, 3] OK
+l=34781 a_l=0 Serre witnesses [3, 23, 3] OK
+l=36263 a_l=0 Serre witnesses [3, 13, 3] OK
+l=45161 a_l=0 Serre witnesses [5, 3, 3] OK
+isogeny class size: 1  Tamagawa product: 1  torsion: 1  conductor: 389

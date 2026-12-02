@@ -1,0 +1,26 @@
+  ***   Warning: new maximum stack size = 4000000000 (3814.697 Mbytes).
+p=107 pred_c2plus_conn=21 v(cp)=0 pred_c2minus_conn=76 v(cm)=0 tam=1 tors=1 wall_ms=16
+  *** ellpadicregulator: Warning: increasing stack size to 16000000.
+p=599 pred_c2plus_conn=56 v(cp)=0 pred_c2minus_conn=121 v(cm)=0 tam=1 tors=1 wall_ms=124
+p=1049 pred_c2plus_conn=847 v(cp)=0 pred_c2minus_conn=877 v(cm)=0 tam=1 tors=1 wall_ms=283
+  *** ellpadicregulator: Warning: increasing stack size to 32000000.
+  *** ellpadicregulator: Warning: increasing stack size to 64000000.
+p=2957 pred_c2plus_conn=2547 v(cp)=0 pred_c2minus_conn=2216 v(cm)=0 tam=1 tors=1 wall_ms=899
+  *** ellpadicregulator: Warning: increasing stack size to 128000000.
+  *** ellpadicregulator: Warning: increasing stack size to 256000000.
+p=6661 pred_c2plus_conn=3666 v(cp)=0 pred_c2minus_conn=739 v(cm)=0 tam=1 tors=1 wall_ms=2879
+p=8263 pred_c2plus_conn=3529 v(cp)=0 pred_c2minus_conn=2485 v(cm)=0 tam=1 tors=1 wall_ms=4249
+p=9397 pred_c2plus_conn=6604 v(cp)=0 pred_c2minus_conn=5994 v(cm)=0 tam=1 tors=1 wall_ms=5175
+p=9551 pred_c2plus_conn=2258 v(cp)=0 pred_c2minus_conn=2130 v(cm)=0 tam=1 tors=1 wall_ms=5656
+  *** ellpadicregulator: Warning: increasing stack size to 512000000.
+p=14633 pred_c2plus_conn=8473 v(cp)=0 pred_c2minus_conn=5220 v(cm)=0 tam=1 tors=1 wall_ms=8537
+p=15101 pred_c2plus_conn=4442 v(cp)=0 pred_c2minus_conn=10292 v(cm)=0 tam=1 tors=1 wall_ms=8376
+  *** ellpadicregulator: Warning: increasing stack size to 1024000000.
+p=28591 pred_c2plus_conn=16772 v(cp)=0 pred_c2minus_conn=3509 v(cm)=0 tam=1 tors=1 wall_ms=19710
+p=30671 pred_c2plus_conn=3070 v(cp)=0 pred_c2minus_conn=19538 v(cm)=0 tam=1 tors=1 wall_ms=19658
+p=30869 pred_c2plus_conn=9104 v(cp)=0 pred_c2minus_conn=10127 v(cm)=0 tam=1 tors=1 wall_ms=19880
+p=31799 pred_c2plus_conn=28874 v(cp)=0 pred_c2minus_conn=1414 v(cm)=0 tam=1 tors=1 wall_ms=21062
+p=34781 pred_c2plus_conn=26940 v(cp)=0 pred_c2minus_conn=11135 v(cm)=0 tam=1 tors=1 wall_ms=23174
+p=36263 pred_c2plus_conn=15333 v(cp)=0 pred_c2minus_conn=10858 v(cm)=0 tam=1 tors=1 wall_ms=26707
+  *** ellpadicregulator: Warning: increasing stack size to 2048000000.
+p=45161 pred_c2plus_conn=2914 v(cp)=0 pred_c2minus_conn=15761 v(cm)=0 tam=1 tors=1 wall_ms=34070

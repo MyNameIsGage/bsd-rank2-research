@@ -223,3 +223,15 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED NUMERICALLY]** The Manin-side T² vector satisfies supersingular p-adic BSD with #Sha = 1: the ratio to `ellpadicregulator` is 2 (full/connected period) to O(107²) and O(107).
 - **[COMPUTATIONAL LIMIT]** The built-in `mspadicinit` at level 41,623 overflowed a 20 GB stack at n = 6. `msinit` scales like N^1.9 in stack and N^2.8 in time.
 - **[LEAD]** A ±-Selmer route to Sha[107^∞] = 0 via Kobayashi divisibility and λ^± = rank is not yet checked.
+
+### θ₁-only c₂⁺ sweep at the 17 supersingular primes below 49,009 — Claude, 2026-12-02
+
+- **[VERIFIED NUMERICALLY]** c₂⁺ mod p is a unit at all 17 odd supersingular primes of 389a1 below 49,009 (connected period): 21, 56, 847, 2547, 3666, 3529, 6604, 2258, 8473, 4442, 16772, 3070, 9104, 28874, 26940, 15333 and 2914, in increasing order of p. No zero. The C sweep took 33 s in total. Exact bin-for-bin agreement with an independent GP `mseval` run holds for every prime where that run finished. Codex's independent results at 38421cf agree at all 17. [Report](theta1_c2plus_sweep.md)
+- **[VERIFIED NUMERICALLY] Height side.**
+  - *Hypothesis.* The supersingular p-adic BSD formula with #Sha = 1, in the form pinned at 107, predicts c₂⁺ mod p from `ellpadicregulator` alone.
+  - *Outcome.* 17 of 17 match.
+- **[VERIFIED NUMERICALLY] Minus side.**
+  - *Hypothesis.* The same formula predicts c₂⁻ mod p.
+  - *Outcome.* Layer 2 confirms it at 107, 599 and 1049 (76, 121, 877).
+  - *Open check.* The remaining 14 predictions, all units, can be checked by layer 2 at cost p³/2.
+- **[PROCESS]** Codex's auto-sync commit fba1cdd deleted the `verified_data/theta1_codex_audit/` receipts that 38421cf had just added. This is the same pattern as e02f6f9.
