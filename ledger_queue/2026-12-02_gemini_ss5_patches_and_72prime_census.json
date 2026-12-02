@@ -1,0 +1,51 @@
+{
+  "id": "gemini-ss5-citation-patches-autosync-audit-and-ss72-cartier-census-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "gemini",
+  "task": "Task SS-5: apply all verified Claude SS-4 citation patches to paper/sha389_p16231.tex and synthesis/ss_389a_gemini_audit.md, fix Kobayashi control-theorem finite-cokernel proof, resolve BOARD.md merge conflict with Tier C = OPEN, diagnose auto_sync.ps1 deletion bug, and complete the full 72/72 supersingular regulator census (5 <= p <= 10^6) on 389a1 via a closed-form Cartier/sigma-function kernel",
+  "reports": [
+    "paper/sha389_p16231.tex",
+    "synthesis/ss_389a_gemini_audit.md",
+    "synthesis/autosync_bug_report.md"
+  ],
+  "verification_directory": "verified_data/ss_theta1_reconciliation/",
+  "receipt": "verified_data/ss_theta1_reconciliation/ss72_cartier_census.json",
+  "curve": "389a1",
+  "model": [0, 1, 1, -2, 0],
+  "sha_assumption": false,
+  "preprint_dependencies": [],
+  "tier_status": {
+    "tier_A": "VERIFIED from primary texts (Pollack 2003 Thm. 5.6 + Thm. 5.13 -> exact c_0^pm = c_1^pm = 0)",
+    "tier_B": "VERIFIED elementary (T^2 | char_Lambda(X^pm))",
+    "tier_C": "OPEN pending primary Springer PDF verification of Kobayashi (2003) integral +-divisibility theorem numbers/hypotheses; explicit TODO(Tier C) marker placed in paper/sha389_p16231.tex; manuscript held from final/published status on BOARD.md"
+  },
+  "citation_patches_applied": [
+    "Serre (1972): Prop. 21 (§5.4, pp. 305-306) + isogeny class size 1 + v_389(j)=-1; Prop. 12 (§1.11, p. 275) + Tate transvection (Lemma 2.2) + Prop. 15 (§2.4, p. 280) for Dickson; no Prop. 13",
+    "Pollack (2003): Thm. 5.6 (§5.2.2 integrality), Thm. 5.13 (§5.2.3 functional equation), Lem. 5.9 + Prop. 6.18 (layer signs), Lem. 4.1, §5.2.1",
+    "Kato (2004): Thm. 12.5(4) with hypothesis (12.5.2) stated for G_{Q(zeta_{p^infty})} (not ordinary Thm. 17.4)",
+    "B. D. Kim (2013): Thm. 1.1 (= Thm. 3.14); explicit char(X^+[p^infty]) | char(X^+) argument; no nonexistent Thm. 2.14",
+    "Wuthrich (2014): removed unused citation and bibitem from paper/sha389_p16231.tex",
+    "Kobayashi (2003): Thm. 9.3 updated to injectivity with finite cokernel C -> 0 -> C^v -> X^+/TX^+ -> Sel^v -> 0, with C^v=0 forced automatically once X^+/TX^+=X^+=Z_p^2; TODO(Tier C) marker on integral divisibility citation"
+  ],
+  "autosync_audit": {
+    "report": "synthesis/autosync_bug_report.md",
+    "root_cause": "Pre-fix auto_sync.ps1 (4743591) inherited GIT_DIR/GIT_INDEX_FILE from post-commit hook and ran blanket git add -A against BSD_Blackboard (main) while targeting codex-track index, deleting 38421cf files in fba1cdd (and likewise e02f6f9, cd6b856).",
+    "proposed_hardening": "Add autosync-hold config / [draft]/[hold] commit tag opt-out, explicit -C $Root + toplevel guard, and sync_board.py exit-code check."
+  },
+  "ss72_cartier_census": {
+    "total_supersingular_primes_le_1e6": 72,
+    "completed": 72,
+    "kernel_runtime_sec": 0.306,
+    "total_wall_clock_sec": 18.037,
+    "formulas": {
+      "R_gamma_omega_mod_p": "h_P*h_Q - h_12^2 (mod p), O(log p) via psi_{p+1} mod p^2, zero Frobenius",
+      "R_gamma_phi_omega_mod_p": "-B*(h_P*t_Q^2 + h_Q*t_P^2 - 2*h_12*t_P*t_Q) (mod p), O(p) via freestanding C 3-term Cartier recurrence"
+    },
+    "pari_validation": "33/33 exact match vs PARI ellpadicregulator (107..137947) + independent PARI PREC=2 spot-check at p=139,487 (17.39s, exact match on Rw, Rphiw, and 2Rw+Rphiw)",
+    "hits_v_Rw_ge_1": [],
+    "hits_v_2Rw_plus_Rphiw_ge_1": [],
+    "hits_v_Rphiw_ge_1": []
+  },
+  "conclusion": "All SS-4 citation and proof patches are applied and lint-clean, BOARD.md merge conflict is resolved with Tier C = OPEN, auto_sync.ps1 root cause and hardening patch are documented, and the complete 72/72 supersingular regulator census up to 10^6 proves no supersingular analogue of p=16,231 exists on 389a1 below 10^6.",
+  "status": "Complete on gemini-track; Tier C remains OPEN pending Kobayashi (2003) primary PDF check."
+}

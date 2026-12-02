@@ -14,25 +14,30 @@
 
 ## 1. Executive Summary & Audit Verdict
 
-**Audit Verdict: ACCEPTED — UNCONDITIONAL WITH ZERO PREPRINT DEPENDENCIES.**
+**Audit Verdict (Updated 2 December 2026 under SS-5 after Claude's SS-4 primary-text audit [ss_389a_theory_claude_audit.md](ss_389a_theory_claude_audit.md)): ACCEPTED WITH CITATION PATCHES; TIER A & B VERIFIED FROM PRIMARY TEXTS, TIER C OPEN PENDING KOBAYASHI (2003) PRIMARY PDF.**
+
+- **Zero preprint dependencies confirmed:** Every theorem in the proof chain is a peer-reviewed journal publication (no Wan, BSTW, or other arXiv preprints).
+- **Three-tier epistemic status (aligned with SS-4):**
+  - **Tier A (VERIFIED from primary texts):** $L_p^\pm(E, T) \in \Lambda = \mathbb{Z}_p[[T]]$ (**Pollack 2003, Thm. 5.6**) and exact vanishing $c_0^\pm = c_1^\pm = 0$ identically in $\mathbb{Z}_p$ for every good supersingular prime $p \ge 5$ of `389a1`, via Pollack's functional equation (**Thm. 5.13, §5.2.3**, $w(E) = +1$, giving $2c_1^\pm = c\cdot c_0^\pm = 0$).
+  - **Tier B (VERIFIED — elementary):** $T^2 \mid \operatorname{char}_\Lambda(X^\pm)$ from injectivity of $\operatorname{Sel}(E/\mathbb{Q})[p^\infty] \to \operatorname{Sel}^\pm(E/\mathbb{Q}_\infty)^\Gamma$ and $\operatorname{rank} E(\mathbb{Q}) = 2$.
+  - **Tier C (OPEN pending primary PDF of Kobayashi 2003):** $\mu(X^+) = 0$, the full Plus Iwasawa Main Conjecture $\operatorname{char}_\Lambda(X^+) = (T^2) = (L_p^+)$, and $\Sha(389\mathrm{a}1/\mathbb{Q})[p^\infty] = 0$. The logical deduction is verified, and Serre (1972), Pollack (2003), Kato (2004, Thm. 12.5(4)), and B. D. Kim (2013, Thm. 1.1 = Thm. 3.14) are all verified against primary texts; only Kobayashi (2003)'s **integral** $\pm$-divisibility statement, exact theorem numbers, and normalization match remain to be locked against the published Springer PDF.
 
 For $E = 389\mathrm{a}1$ ($y^2 + y = x^3 + x^2 - 2x$, conductor $N = 389$) and **any** good supersingular prime $p \ge 5$ (automatically $a_p = 0$), a **single nonzero mod-$p$ digit**
 $$c_2^+ := [T^2] L_p^+(E, T) \equiv -[T^2] \theta_1(T) \not\equiv 0 \pmod p$$
-extracted from the first-layer Mazur–Tate element $\theta_1(T)$ (costing only $O(p^2)$ modular symbol evaluations, with no $p$-adic regulator computation and no layer-2 or layer-3 refinement) **unconditionally proves**:
+extracted from the first-layer Mazur–Tate element $\theta_1(T)$ (costing only $O(p^2)$ modular symbol evaluations, with no $p$-adic regulator computation and no layer-2 or layer-3 refinement) yields (subject only to Tier C's primary-PDF lock of Kobayashi 2003):
 
 1. **Trivial $p$-primary Tate–Shafarevich group:**
    $$\Sha(389\mathrm{a}1/\mathbb{Q})[p^\infty] = 0, \qquad \operatorname{Sel}(389\mathrm{a}1/\mathbb{Q})[p^\infty] \cong (\mathbb{Q}_p/\mathbb{Z}_p)^2.$$
 2. **Exact algebraic Iwasawa module structure:**
    $$X^+(E/\mathbb{Q}_\infty) := \operatorname{Sel}^+(E/\mathbb{Q}_\infty)^\vee \cong (\Lambda / (T))^2, \qquad \mu(X^+) = 0, \qquad \lambda(X^+) = 2.$$
-3. **Exact vanishing of the linear coefficient $c_1^+$ (without $p$-adic Gross–Zagier):**
+3. **Exact vanishing of the linear coefficient $c_1^+$ (Tier A, independent of Kobayashi and without $p$-adic Gross–Zagier):**
    $$c_0^+ = 0 \quad \text{and} \quad c_1^+ = 0 \quad \text{identically in } \mathbb{Z}_p.$$
-   This unconditionally resolves the open remark in `synthesis/signed_c2_p107.md` ("$\operatorname{ord}_T L^\pm$ equals 2 exactly when $c_1 = 0$ exactly, which needs an external input such as the $p$-adic Gross–Zagier vanishing at analytic rank 2").
 4. **Full Plus Iwasawa Main Conjecture (without Skinner–Urban or Wan's reverse divisibility):**
    $$\operatorname{char}_\Lambda\!\bigl(X^+(E/\mathbb{Q}_\infty)\bigr) = (T^2) = \bigl(L_p^+(E, T)\bigr) \quad \text{in } \Lambda = \mathbb{Z}_p[[T]].$$
 
-Symmetrically, at $p = 107$, Claude's nonzero layer-2 digit $c_2^- \equiv 76 \not\equiv 0 \pmod{107}$ independently proves $X^-(E/\mathbb{Q}_\infty) \cong (\Lambda/(T))^2$, exact vanishing $c_1^- = 0$, $\Sha(389\mathrm{a}1/\mathbb{Q})[107^\infty] = 0$, and the **Full Minus Iwasawa Main Conjecture** $\operatorname{char}_\Lambda(X^-) = (T^2) = (L_p^-)$ at $p = 107$.
+Symmetrically, at $p = 107$, Claude's nonzero layer-2 digit $c_2^- \equiv 76 \not\equiv 0 \pmod{107}$ yields $X^-(E/\mathbb{Q}_\infty) \cong (\Lambda/(T))^2$, exact vanishing $c_1^- = 0$ (Tier A), $\Sha(389\mathrm{a}1/\mathbb{Q})[107^\infty] = 0$, and the **Full Minus Iwasawa Main Conjecture** $\operatorname{char}_\Lambda(X^-) = (T^2) = (L_p^-)$ at $p = 107$ (with the same Tier C caveat).
 
-Every external theorem invoked in this proof chain is published in a peer-reviewed journal (**Serre 1972**, **Pollack 2003**, **Kobayashi 2003**, **Kato 2004**, **B. D. Kim 2013**, and **Wuthrich 2014** for canonical/Néron period integrality); **zero arXiv preprints** are used.
+Every external theorem invoked in this proof chain is published in a peer-reviewed journal (**Serre 1972**, **Pollack 2003**, **Kobayashi 2003**, **Kato 2004**, **B. D. Kim 2013**); **zero arXiv preprints** are used. (Wuthrich 2014 is dropped from the divisibility step per SS-4, since its new content is the reducible case and Kato Thm. 12.5(4) already gives integral zeta-element divisibility directly when $\rho_{E,p}$ is surjective.)
 
 Applying the theorem to our clean-room $\theta_1$ evaluations across all four supersingular primes $p \le 3{,}000$ of `389a1` yields:
 
@@ -78,10 +83,12 @@ Comparing even and odd parts under $\alpha \mapsto -\alpha$:
 - For **even $n = 2k$** ($k \ge 1$): $\alpha^{n+1} = (-p)^k \alpha$ is odd and $\alpha^{n+2} = (-p)^{k+1}$ is even; $\log_p^-(T) \equiv p^{-(k+1)} \omega_n^-(T) \pmod{\omega_n(T)}$ where $\omega_n^-(T) := \prod_{j=1}^k \Phi_{p^{2j-1}}(1+T)$, yielding
   $$\theta_{2k}(T) \equiv (-1)^{k+1} \omega_{2k}^-(T)\,L_p^-(T) \pmod{\omega_{2k}(T)}.$$
 
-This matches **Pollack (2003), Proposition 6.18** and confirms every parity, sign, and interpolation constant in `synthesis/signed_c2_p107.md`. In particular, at layer $n = 1$ ($k = 0$, $\omega_1^+(T) = 1$):
+This matches **Pollack (2003), Lemma 5.9 & Proposition 6.18** (with the sign $(-1)^{k+1}$ coming from Lemma 5.9's powers of $\alpha^2 = -p$, rather than from Proposition 6.18 alone) and confirms the parity, sign, and interpolation constants in `synthesis/signed_c2_p107.md`. In particular, at layer $n = 1$ ($k = 0$, $\omega_1^+(T) = 1$):
 $$\theta_1(T) \equiv -L_p^+(T) \pmod{\omega_1(T)}. \tag{1}$$
 
-### 2.2. Elementary Proof of Integrality $L_p^\pm(T) \in \Lambda = \mathbb{Z}_p[[T]]$ and Mod-$p$ Precision
+### 2.2. Integrality $L_p^\pm(T) \in \Lambda$, Exact $c_1^\pm = 0$ (Tier A), and Mod-$p$ Precision
+
+**Published integrality & functional equation (Pollack 2003, Thm. 5.6 & Thm. 5.13).** For elliptic curves at odd supersingular $p$, integrality $L_p^\pm(E, T) \in \Lambda = \mathbb{Z}_p[[T]]$ is **Pollack (2003), Theorem 5.6 (§5.2.2)** (whereas Theorem 5.1 is the rational decomposition in $\Lambda \otimes \mathbb{Q}_p$). Moreover, by **Pollack (2003), Theorem 5.13 (§5.2.3)**, $L_p^\pm(E, T) = \varepsilon_N (1+T)^c L_p^\pm(E, (1+T)^{-1}-1)$ with root number $\varepsilon_N = w(E) = +1$ for `389a1`; since $c_0^\pm = 0$ (from $L(E, 1) = 0$ and $\log_p^\pm(0) = 1/p$ by Lemma 4.1), comparing $T$-coefficients yields $2c_1^\pm = c \cdot c_0^\pm = 0$, hence **$c_0^\pm = c_1^\pm = 0$ identically in $\mathbb{Z}_p$** (Tier A, independent of Kobayashi). Below we retain our short self-contained Weierstrass-division re-proof of integrality and layer-1 precision as a remark:
 
 **Proposition (Integrality & Layer-1 Precision).** *Suppose all modular symbols $\lambda(x)$ lie in $\mathbb{Z}_p$ (for `389a1`, every $\lambda(x) \in \mathbb{Z}$). Then $L_p^+(T), L_p^-(T) \in \Lambda = \mathbb{Z}_p[[T]]$, and at layer $n = 1$:*
 $$[T^0] L_p^+(T) = -[T^0]\theta_1(T) \;\; (\text{exact in }\mathbb{Z}_p), \qquad [T^m] L_p^+(T) \equiv -[T^m]\theta_1(T) \pmod p \quad (1 \le m \le p-1).$$
@@ -111,15 +118,14 @@ Let $E = 389\mathrm{a}1: y^2 + y = x^3 + x^2 - 2x$, and let $p \ge 5$ be **any**
    - Tamagawa number $c_{389} = 1$ (prime to $p$).
    - Mordell–Weil group $E(\mathbb{Q}) \cong \mathbb{Z}^2$ with generators $P = (0,0)$, $Q = (1,0)$, and trivial torsion $E(\mathbb{Q})_{\mathrm{tors}} = 0$.
 2. **Uniform Full $p$-adic Galois Image $\operatorname{Im}(\rho_{E,p}) = \operatorname{GL}_2(\mathbb{Z}_p)$ (for ALL good supersingular $p \ge 5$):**
-   - *Residual irreducibility:* Because $E$ has good supersingular reduction at $p \ge 5$, the restriction $\bar\rho_{E,p}|_{I_p}$ to inertia at $p$ acts via the two conjugate fundamental characters of level $2$ ($\psi_2, \psi_2^p$), which are not defined over $\mathbb{F}_p$; hence $\bar\rho_{E,p}$ is **irreducible** (**Serre 1972**, *Invent. Math.* **15**, §1.11, Prop. 12). *(Independent check at $p = 107$: Frobenius at $2$ has $X^2 + 2X + 2$, discriminant $-4$, and $\left(\frac{-1}{107}\right) = -1$ since $107 \equiv 3 \pmod 4$.)*
-   - *Order-$p$ transvection:* At $389$, Tate's uniformization with $v_{389}(\Delta) = 1$ ($p \nmid 1$) implies $\bar\rho_{E,p}(I_{389})$ contains an element of order $p$ (a nontrivial transvection).
-   - *Residual surjectivity:* By Dickson's classification (**Serre 1972**, §2.5), an irreducible subgroup of $\operatorname{GL}_2(\mathbb{F}_p)$ containing an element of order $p$ contains $\operatorname{SL}_2(\mathbb{F}_p)$. Since $\det \bar\rho_{E,p} = \chi_{\mathrm{cyc}}$ surjects onto $\mathbb{F}_p^\times$, we have $\bar\rho_{E,p}(G_\mathbb{Q}) = \operatorname{GL}_2(\mathbb{F}_p)$.
-   - *$p$-adic lift:* Since $p \ge 5$, **Serre (1968)** (*Abelian $\ell$-adic Representations*, IV-23, Lemma 3; cf. **Stein–Wuthrich 2013**, Prop. 7.2) upgrades residual surjectivity to $\rho_{E,p}(G_\mathbb{Q}) = \operatorname{GL}_2(\mathbb{Z}_p) \supseteq \operatorname{SL}_2(\mathbb{Z}_p)$.
+   - *One-line semistable route (recommended, SS-4):* Because $E = 389\mathrm{a}1$ is semistable with $v_{389}(j_E) = -1$ (prime to every $p$) and its $\mathbb{Q}$-isogeny class has size $1$ (excluding any Borel image), **Serre (1972), §5.4, Prop. 21 (pp. 305–306)** immediately gives $\bar\rho_{E,p}(G_\mathbb{Q}) = \operatorname{GL}_2(\mathbb{F}_p)$.
+   - *Independent supersingular + transvection route:* Good supersingular reduction at $p \ge 5$ forces $\bar\rho_{E,p}|_{I_p}$ to act through the level-$2$ fundamental characters, so $\bar\rho_{E,p}$ is irreducible (**Serre 1972, §1.11, Prop. 12, p. 275**); Tate's uniformization at $\ell = 389$ ($p \nmid v_{389}(\Delta) = 1$; Serre 1968 p. IV-37, *not* Serre 1972 Prop. 13 which concerns $\ell = p$) supplies a transvection of order $p$ in $\bar\rho_{E,p}(I_{389})$; Dickson's theorem (**Serre 1972, §2.4, Prop. 15, p. 280**) with surjective cyclotomic determinant then yields $\bar\rho_{E,p}(G_\mathbb{Q}) = \operatorname{GL}_2(\mathbb{F}_p)$.
+   - *$p$-adic lift & Kato hypothesis (12.5.2):* Since $p \ge 5$, **Serre (1968)** (*Abelian $\ell$-adic Representations*, IV-23, Lemma 3; cf. **Stein–Wuthrich 2013**, Prop. 7.2 — note neither source PDF was opened directly) upgrades residual surjectivity to $\rho_{E,p}(G_\mathbb{Q}) = \operatorname{GL}_2(\mathbb{Z}_p)$. Because $\det \rho_{E,p} = \chi_{\mathrm{cyc}}$, the restriction to $G_{\mathbb{Q}(\zeta_{p^\infty})}$ has image $\operatorname{SL}_2(\mathbb{Z}_p)$, satisfying **Kato (2004), hypothesis (12.5.2)** verbatim.
 3. **Local cohomology at $p$ and $389$:**
    - At $p$: $a_p = 0 \implies \#\tilde E(\mathbb{F}_p) = p+1$, prime to $p$; over $\mathbb{Q}_{\infty,p}$, $E(\mathbb{Q}_{\infty,p})[p^\infty] = 0$ (**Kobayashi 2003**, Prop. 8.7).
-   - At $389$: $E(\mathbb{Q}_{389}) \cong \mathbb{F}_{389}^\times \times (1 + 389\mathbb{Z}_{389})$ via Tate's curve ($v_{389}(q) = 1$), so $E(\mathbb{Q}_{389}) \otimes \mathbb{Z}_p \cong (\mathbb{Z}/388\mathbb{Z}) \otimes \mathbb{Z}_p$. Since $388 = 4 \cdot 97$ and $a_{97} \neq 0$ (97 is ordinary), every good supersingular prime $p$ satisfies $p \nmid 388$, so $H^1(\mathbb{Q}_{389}, E[p^\infty]) = 0$.
+   - At $389$: $E(\mathbb{Q}_{389}) \cong \mathbb{F}_{389}^\times \times (1 + 389\mathbb{Z}_{389})$ via Tate's curve ($v_{389}(q) = 1$), so $E(\mathbb{Q}_{389}) \otimes \mathbb{Z}_p \cong (\mathbb{Z}/388\mathbb{Z}) \otimes \mathbb{Z}_p$. Since $388 = 4 \cdot 97$ and $a_{97} = -9 \neq 0$, every good supersingular prime $p$ satisfies $p \nmid 388$, so $H^1(\mathbb{Q}_{389}, E[p^\infty]) = 0$. (Not load-bearing for Step 4 below, which uses only injectivity with finite cokernel.)
 4. **Canonical vs. Néron Period Integrality:**
-   - Since $E = 389\mathrm{a}1$ is semistable, $\Gamma_0(389)$-optimal with $c_E = 1$, and $\bar\rho_{E,p}$ is surjective for $p \ge 5$, Kato's integral zeta element normalized by the real Néron period $\Omega_E^+$ lies in $H^1_{\mathrm{Iw}}(\mathbb{Q}, T_p E)$ integrally (up to a $p$-adic unit; **Kato 2004**, §§14–17; **Kobayashi 2003**, Thm. 4.1; **Wuthrich 2014**, *Doc. Math.* **19**, 381–402).
+   - Since $E = 389\mathrm{a}1$ is semistable, $\Gamma_0(389)$-optimal with $c_E = 1$, and $\rho_{E,p}(G_{\mathbb{Q}(\zeta_{p^\infty})}) = \operatorname{SL}_2(\mathbb{Z}_p)$ for $p \ge 5$, **Kato (2004), Theorem 12.5(4)** directly yields integral zeta elements and integral Euler-system divisibility (Wuthrich 2014 is unnecessary here because its new content is the reducible case).
 
 ---
 
@@ -144,67 +150,62 @@ In particular, $L_p^+(E, T) \notin p\Lambda$ and the minimal degree of a non-$p$
 $$\mu\!\bigl(L_p^+\bigr) = 0, \qquad \lambda\!\bigl(L_p^+\bigr) = 2 \quad (\text{and in any case } \lambda(L_p^+) \le 2 \text{ without assuming } c_1^+ \equiv 0 \bmod p).$$
 Notice that **we do NOT need to know whether $c_1^+ = 0$ in $\mathbb{Z}_p$** at this stage; $c_2^+ \not\equiv 0 \pmod p$ alone already forces $\mu(L_p^+) = 0$ and $\lambda(L_p^+) \le 2$.
 
-**Step 2 (Kato–Kobayashi Integral Divisibility).**  
-By §3, $E$ has good supersingular reduction at $p \ge 5$ ($a_p = 0$), $\operatorname{Im}(\rho_{E,p}) = \operatorname{GL}_2(\mathbb{Z}_p) \supseteq \operatorname{SL}_2(\mathbb{Z}_p)$, and $E$ is semistable optimal with $p \nmid 2 c_E$. By **Kato (2004), Theorem 12.5(4)** combined with **Kobayashi (2003), Theorem 4.1 & Theorems 7.3–7.4** (plus **Wuthrich 2014** for period integrality):
+**Step 2 (Kato–Kobayashi Integral Divisibility — Tier C lock pending Kobayashi 2003 PDF).**  
+By §3, $E$ has good supersingular reduction at $p \ge 5$ ($a_p = 0$), $\rho_{E,p}(G_{\mathbb{Q}(\zeta_{p^\infty})}) = \operatorname{SL}_2(\mathbb{Z}_p)$ (satisfying Kato hypothesis (12.5.2)), and $E$ is semistable optimal with $c_E = 1$. By **Kato (2004), Theorem 12.5(4)** (not Theorem 17.4, which is ordinary only) combined with **Kobayashi (2003)**'s integral plus-Coleman translation *(exact Kobayashi theorem numbers `[Thm. 4.1, Thms. 7.3–7.4]` and integral statement remain Tier C = OPEN pending primary-PDF verification)*:
 - $X^+ := X^+(E/\mathbb{Q}_\infty) = \operatorname{Sel}^+(E/\mathbb{Q}_\infty)^\vee$ is a finitely generated **torsion** $\Lambda$-module, and
 - We have the **integral divisibility** in $\Lambda = \mathbb{Z}_p[[T]]$:
   $$\bigl(L_p^+(E, T)\bigr) \;\subseteq\; \operatorname{char}_\Lambda(X^+), \qquad \text{i.e., } f^+(T) \mid L_p^+(E, T) \text{ in } \Lambda,$$
   where $(f^+(T)) = \operatorname{char}_\Lambda(X^+)$.
 
 Since $f^+(T) \mid L_p^+(E, T)$ integrally in $\Lambda$, the algebraic invariants satisfy:
-$$\mu(X^+) \le \mu(L_p^+) = 0 \implies \mu(X^+) = 0, \qquad \lambda(X^+) \le \lambda(L_p^+) \le 2.$$
+$$\mu(X^+) \le \mu(L_p^+) = 0 \implies \mu(X^+) = 0, \qquad \lambda(X^+) \le \lambda(L_p^+) = 2.$$
 
-**Step 3 (No Nontrivial Finite $\Lambda$-Submodules — B. D. Kim 2013).**  
-We check all hypotheses of **B. D. Kim (2013)**, *The plus/minus Selmer groups for supersingular primes*, *J. Aust. Math. Soc.* **95** (2013), no. 2, 189–200, **Theorem 1.1 / Theorem 3.14**:
+**Step 3 (No Nontrivial Finite $\Lambda$-Submodules — B. D. Kim 2013, Thm. 1.1 = Thm. 3.14).**  
+We check all hypotheses of **B. D. Kim (2013)**, *The plus/minus Selmer groups for supersingular primes*, *J. Aust. Math. Soc.* **95** (2013), no. 2, 189–200, **Theorem 1.1 (= Theorem 3.14)** (verified against the full published Cambridge PDF in SS-4):
 - $E/\mathbb{Q}$ is an elliptic curve with good supersingular reduction at an odd prime $p$ ($a_p = 0$): **satisfied**.
 - Base field $F = \mathbb{Q}$ in which $p$ splits completely, with cyclotomic $\mathbb{Z}_p$-extension $F_\infty = \mathbb{Q}_\infty$ in which $p$ is totally ramified: **satisfied**.
 - $\operatorname{Sel}^+(E/\mathbb{Q}_\infty)$ is $\Lambda$-cotorsion (equivalently $X^+$ is $\Lambda$-torsion): **satisfied by Step 2**.
 
-Therefore, by **B. D. Kim (2013), Theorem 1.1 / Theorem 3.14**, $\operatorname{Sel}^+(E/\mathbb{Q}_\infty)$ has no proper $\Lambda$-submodule of finite index; equivalently, its Pontryagin dual $X^+$ contains **no nontrivial finite $\Lambda$-submodules** ($X^+_{\mathrm{fin}} = 0$).
+Therefore, by **B. D. Kim (2013), Theorem 1.1 (= Theorem 3.14)**, $\operatorname{Sel}^+(E/\mathbb{Q}_\infty)$ has no proper $\Lambda$-submodule of finite index; equivalently, its Pontryagin dual $X^+$ contains **no nontrivial finite $\Lambda$-submodules** ($X^+_{\mathrm{fin}} = 0$).
 
-*Consequence:* Because $X^+$ is finitely generated $\Lambda$-torsion with $\mu(X^+) = 0$, its $p$-primary torsion subgroup $X^+[p^\infty]$ is a finitely generated $\Lambda$-submodule killed by a power of $p$, hence has trivial characteristic ideal $(1)$ and is therefore **finite**. Thus $X^+[p^\infty] \subseteq X^+_{\mathrm{fin}} = 0$, so $X^+$ is $\mathbb{Z}_p$-torsion-free. Since $\mu(X^+) = 0$, the structure theorem for $\Lambda$-modules gives an injection $X^+ \hookrightarrow \bigoplus_i \Lambda / (g_i)$ with finite cokernel and $\sum \deg g_i = \lambda(X^+)$, where each $g_i$ is a distinguished polynomial; hence $X^+$ is finitely generated and torsion-free over $\mathbb{Z}_p$ of rank $\lambda(X^+)$, i.e.:
-$$X^+ \cong \mathbb{Z}_p^{\lambda(X^+)} \quad \text{as a } \mathbb{Z}_p\text{-module, with } \lambda(X^+) \le 2.$$
+*Consequence:* Because $X^+[p^\infty] \subseteq X^+$ is a $\Lambda$-submodule, $\operatorname{char}_\Lambda(X^+[p^\infty]) \mid \operatorname{char}_\Lambda(X^+)$; since $\mu(X^+) = 0$, this forces $\operatorname{char}_\Lambda(X^+[p^\infty]) = (1)$, so $X^+[p^\infty]$ is **finite**. Thus $X^+[p^\infty] \subseteq X^+_{\mathrm{fin}} = 0$, so $X^+$ is $\mathbb{Z}_p$-torsion-free. Since $\mu(X^+) = 0$, $X^+$ is finitely generated and torsion-free over $\mathbb{Z}_p$ of rank $\lambda(X^+) \le 2$, giving an embedding
+$$X^+ \cong \mathbb{Z}_p^{\lambda(X^+)} \hookrightarrow \mathbb{Z}_p^2.$$
 
-**Step 4 (Kobayashi's Signed Control Theorem at $n = 0$).**  
-At layer $n = 0$, $E^+(\mathbb{Q}_p) = \widehat{E}(p\mathbb{Z}_p)$, which has finite prime-to-$p$ index $\#\tilde E(\mathbb{F}_p) = p+1$ in $E(\mathbb{Q}_p)$; hence $\operatorname{Sel}^+(E/\mathbb{Q}) = \operatorname{Sel}(E/\mathbb{Q})[p^\infty]$. By **Kobayashi (2003), Theorem 9.3** (using **Proposition 8.7**, $E(\mathbb{Q}_{\infty,p})[p^\infty] = 0$, so the inflation-restriction kernel $H^1(\Gamma, E(\mathbb{Q}_\infty)[p^\infty]) = 0$), the restriction map
+**Step 4 (Kobayashi's Signed Control Theorem at $n = 0$ — Injectivity with Finite Cokernel $C$ Only).**  
+At layer $n = 0$, $E^+(\mathbb{Q}_p) = \widehat{E}(p\mathbb{Z}_p)$, which has finite prime-to-$p$ index $\#\tilde E(\mathbb{F}_p) = p+1$ in $E(\mathbb{Q}_p)$; hence $\operatorname{Sel}^+(E/\mathbb{Q}) = \operatorname{Sel}(E/\mathbb{Q})[p^\infty]$. By **Kobayashi (2003), Theorem 9.3** (using **Proposition 8.7**; injectivity also follows directly from the irreducibility of $E[p]$ over the pro-$p$ extension $\mathbb{Q}_\infty/\mathbb{Q}$), the restriction map
 $$\alpha: \operatorname{Sel}(E/\mathbb{Q})[p^\infty] \lhook\joinrel\longrightarrow \operatorname{Sel}^+(E/\mathbb{Q}_\infty)^\Gamma$$
-is **injective** (with finite cokernel; in fact $\operatorname{coker}(\alpha) = 0$ directly on `389a1` by §3 since $c_{389} = 1$ and $p \nmid 388$, though the argument below requires **only** the injectivity of $\alpha$!).
-
-Taking Pontryagin duals of the injective control map $\alpha$ and the injective Kummer descent map $E(\mathbb{Q}) \otimes \mathbb{Q}_p/\mathbb{Z}_p \hookrightarrow \operatorname{Sel}(E/\mathbb{Q})[p^\infty]$ (whose cokernel is $\Sha(E/\mathbb{Q})[p^\infty]$), and using $\operatorname{rank} E(\mathbb{Q}) = 2$, $E(\mathbb{Q})_{\mathrm{tors}} = 0$, we obtain a chain of surjective $\mathbb{Z}_p$-module homomorphisms:
+is **injective with finite cokernel $C$** (do **not** assume $C = 0$ as an input!). Dualizing gives the exact sequence
+$$0 \longrightarrow C^\vee \longrightarrow X^+ / T X^+ \xrightarrow{\;\alpha^\vee\;} \operatorname{Sel}(E/\mathbb{Q})[p^\infty]^\vee \longrightarrow 0.$$
+Composing $\alpha^\vee$ with the Pontryagin dual $\kappa^\vee$ of the injective Kummer descent map $E(\mathbb{Q}) \otimes \mathbb{Q}_p/\mathbb{Z}_p \hookrightarrow \operatorname{Sel}(E/\mathbb{Q})[p^\infty]$ (using $\operatorname{rank} E(\mathbb{Q}) = 2$, $E(\mathbb{Q})_{\mathrm{tors}} = 0$) yields a chain of surjective $\mathbb{Z}_p$-module homomorphisms:
 $$\mathbb{Z}_p^{\lambda(X^+)} \;\cong\; X^+ \;\twoheadrightarrow\; X^+ / T X^+ \;\xrightarrow{\;\alpha^\vee\;}\; \operatorname{Sel}(E/\mathbb{Q})[p^\infty]^\vee \;\xrightarrow{\;\kappa^\vee\;}\; \bigl(E(\mathbb{Q}) \otimes \mathbb{Q}_p/\mathbb{Z}_p\bigr)^\vee \;\cong\; \mathbb{Z}_p^2, \tag{2}$$
 where $\ker(\kappa^\vee) \cong \Sha(E/\mathbb{Q})[p^\infty]^\vee$.
 
-**Step 5 (The Hopfian Surjection Squeeze & Full Plus Main Conjecture).**  
+**Step 5 (The Hopfian Surjection Squeeze, Automatic Vanishing of $C^\vee$, & Full Plus Main Conjecture).**  
 Let $\phi: \mathbb{Z}_p^{\lambda(X^+)} \twoheadrightarrow \mathbb{Z}_p^2$ be the composite surjection in (2).
 1. Tensoring with $\mathbb{Q}_p$ gives $\mathbb{Q}_p^{\lambda(X^+)} \twoheadrightarrow \mathbb{Q}_p^2$, hence $\lambda(X^+) \ge 2$. Together with $\lambda(X^+) \le 2$ from Step 2, this forces **$\lambda(X^+) = 2$**.
 2. Now $\phi: \mathbb{Z}_p^2 \twoheadrightarrow \mathbb{Z}_p^2$ is a surjective $\mathbb{Z}_p$-linear endomorphism of the finitely generated free (Noetherian/Hopfian) module $\mathbb{Z}_p^2$, so $\ker \phi = 0$ and **$\phi$ is an isomorphism**.
 3. Consequently, **every intermediate surjection in (2) is an isomorphism**:
-   - $X^+ \xrightarrow{\sim} X^+ / T X^+ \implies T X^+ = 0$, so as a $\Lambda$-module,
-     $$X^+ \cong (\Lambda / (T))^2, \qquad \operatorname{char}_\Lambda(X^+) = (T^2).$$
-   - $\operatorname{coker}(\alpha)^\vee = \ker(\alpha^\vee) = 0$ (re-confirming trivial control cokernel).
+   - $X^+ \xrightarrow{\sim} X^+ / T X^+ \implies T X^+ = 0$, so $X^+ / T X^+ = X^+ \cong \mathbb{Z}_p^2$ is $\mathbb{Z}_p$-torsion-free, and as a $\Lambda$-module $X^+ \cong (\Lambda / (T))^2$, $\operatorname{char}_\Lambda(X^+) = (T^2)$.
+   - Because $X^+ / T X^+ \cong \mathbb{Z}_p^2$ is torsion-free, the **finite submodule $C^\vee \subseteq X^+ / T X^+$ vanishes automatically** ($C^\vee = \ker(\alpha^\vee) = 0$).
    - $\Sha(E/\mathbb{Q})[p^\infty]^\vee = \ker(\kappa^\vee) = 0 \implies \mathbf{\Sha(E/\mathbb{Q})[p^\infty] = 0}$ and $\operatorname{Sel}(E/\mathbb{Q})[p^\infty] \cong (\mathbb{Q}_p/\mathbb{Z}_p)^2$.
-4. **Bonus (Exact Vanishing of $c_1^+$ & Full Plus Main Conjecture):** Substituting $\operatorname{char}_\Lambda(X^+) = (T^2)$ back into Step 2's integral divisibility $(L_p^+) \subseteq \operatorname{char}_\Lambda(X^+) = (T^2)$ forces
-   $$T^2 \mid L_p^+(E, T) \quad \text{in } \Lambda = \mathbb{Z}_p[[T]].$$
-   Write $L_p^+(E, T) = T^2 \cdot u(T)$ with $u(T) \in \Lambda$. Then:
-   - $c_0^+ = 0$ and $c_1^+ = 0$ **identically in $\mathbb{Z}_p$**;
-   - $u(0) = c_2^+ \in \mathbb{Z}_p^\times$, so $u(T) \in \Lambda^\times$ is a unit in the local ring $\Lambda$;
-   - Hence $(L_p^+(E, T)) = (T^2) = \operatorname{char}_\Lambda(X^+(E/\mathbb{Q}_\infty))$ — the **full Plus Iwasawa Main Conjecture holds unconditionally** at $p$. $\square$
+4. **Full Plus Main Conjecture:** Combining $\operatorname{char}_\Lambda(X^+) = (T^2)$ with $L_p^+(E, T) = T^2 u(T)$ ($u \in \Lambda^\times$, from Tier A + $c_2^+ \in \mathbb{Z}_p^\times$) gives $(L_p^+(E, T)) = (T^2) = \operatorname{char}_\Lambda(X^+(E/\mathbb{Q}_\infty))$. $\square$
 
-*(Remark on the Minus Side at $p = 107$.)* Replacing $+$ by $-$ throughout Steps 1–5 (using layer $\theta_2$ to extract $c_2^- \equiv 76 \not\equiv 0 \pmod{107}$), the exact same argument proves $X^-(E/\mathbb{Q}_\infty) \cong (\Lambda/(T))^2$, $c_1^- = 0$ identically, $\Sha(389\mathrm{a}1/\mathbb{Q})[107^\infty] = 0$, and the full Minus Iwasawa Main Conjecture $(L_p^-) = (T^2) = \operatorname{char}_\Lambda(X^-)$ at $p = 107$.
+*(Remark on the Minus Side at $p = 107$.)* Replacing $+$ by $-$ throughout Steps 1–5 (using layer $\theta_2$ to extract $c_2^- \equiv 76 \not\equiv 0 \pmod{107}$), the exact same argument yields $X^-(E/\mathbb{Q}_\infty) \cong (\Lambda/(T))^2$, $c_1^- = 0$ identically (Tier A), $\Sha(389\mathrm{a}1/\mathbb{Q})[107^\infty] = 0$, and the full Minus Iwasawa Main Conjecture $(L_p^-) = (T^2) = \operatorname{char}_\Lambda(X^-)$ at $p = 107$ (subject to the same Tier C lock of Kobayashi 2003).
 
 ---
 
-## 5. Dependency & Citation Audit (Zero Preprint Dependencies)
+## 5. Dependency & Citation Audit (Zero Preprint Dependencies; Updated under SS-5)
 
 Every external theorem used in §3–§4 is a peer-reviewed journal publication. No arXiv preprints, no Stein–Wuthrich regulator computations, no $p$-adic Gross–Zagier formula, no Skinner–Urban/Wan reverse divisibility, and no $\Sha$-finiteness assumption are used.
 
-| Ingredient | Citation (Published Journal) | Role in Proof | Audit Verification Status |
+| Ingredient | Citation (Published Journal) | Role in Proof | Primary-Text Audit Status (SS-4 / SS-5) |
 |---|---|---|---|
-| Residual irreducibility at supersingular $p$, Dickson, $p$-adic lift | J.-P. Serre, *Invent. Math.* **15** (1972), 259–331 (§1.11 Prop. 12, §2.5); Serre (1968), IV-23 Lem. 3 | Proves $\operatorname{Im}(\rho_{E,p}) = \operatorname{GL}_2(\mathbb{Z}_p)$ uniformly for all good supersingular $p \ge 5$ on `389a1` | Standard published theorem; hypotheses verified in §3 |
-| Signed decomposition & finite-layer congruence | R. Pollack, *Duke Math. J.* **118** (2003), no. 3, 523–558 (Thm. 5.1, Prop. 6.18) | $L_\alpha = L_p^+\log_p^+ + \alpha L_p^-\log_p^-$ with bounded $L_p^\pm$; $\theta_1 \equiv -L_p^+ \pmod{\omega_1}$ | Finite-layer identity & integrality $L_p^\pm \in \Lambda$ re-proved from first principles in §2 |
-| Integral Euler-system divisibility over $\Lambda$ | K. Kato, *Astérisque* **295** (2004), 117–290 (Thm. 12.5(4)); C. Wuthrich, *Doc. Math.* **19** (2014), 381–402 | Integral divisibility $\operatorname{char}_\Lambda(H^2_{\mathrm{Iw}}) \supseteq \operatorname{char}_\Lambda(H^1_{\mathrm{Iw}}/\Lambda\mathbf{z}_{\mathrm{Kato}})$ and Néron-period integrality | Published; hypotheses checked in §3 (via citation verification; full Astérisque proof not re-read) |
-| Signed divisibility & Control Theorem | S. Kobayashi, *Invent. Math.* **152** (2003), no. 1, 1–36 (Thm. 4.1, Thms. 7.3–7.4, Prop. 8.7, Thm. 9.3) | Translates Kato to $\operatorname{char}_\Lambda(X^+) \supseteq (L_p^+)$ integrally; proves $\operatorname{Sel}[p^\infty] \hookrightarrow (\operatorname{Sel}^+)^\Gamma$ injective | Published; hypotheses checked in §3 (verified via published citation summaries; paywalled Springer PDF not opened) |
-| Absence of finite $\Lambda$-submodules of $X^\pm$ | B. D. Kim, *J. Aust. Math. Soc.* **95** (2013), no. 2, 189–200 (Thm. 1.1, Thm. 3.14) | Proves $X^+_{\mathrm{fin}} = 0$ whenever $X^+$ is $\Lambda$-torsion and $p$ splits in $F=\mathbb{Q}$, totally ramified in $\mathbb{Q}_\infty/\mathbb{Q}$ | Published; hypotheses & theorem numbers verified via Cambridge Core abstract/citations |
+| Residual surjectivity ($p$-adic lift) | J.-P. Serre, *Invent. Math.* **15** (1972), 259–331 (§5.4 Prop. 21, pp. 305–306; also §1.11 Prop. 12 p. 275 & §2.4 Prop. 15 p. 280); Serre (1968), IV-23 Lem. 3 | Proves $\rho_{E,p}(G_\mathbb{Q}) = \operatorname{GL}_2(\mathbb{Z}_p)$ and $\rho_{E,p}(G_{\mathbb{Q}(\zeta_{p^\infty})}) = \operatorname{SL}_2(\mathbb{Z}_p)$ uniformly for all good supersingular $p \ge 5$ on `389a1` | Serre 1972 **verified on primary scan** (SS-4); Serre 1968 IV-23 Lem. 3 standard (source not opened) |
+| Signed decomposition, integrality, functional equation, finite layers | R. Pollack, *Duke Math. J.* **118** (2003), no. 3, 523–558 (Lem. 4.1, Thm. 5.1, Thm. 5.6, Lem. 5.9, Thm. 5.13, Prop. 6.18) | $L_p^\pm \in \Lambda$ (Thm. 5.6); exact $c_0^\pm = c_1^\pm = 0$ (Thm. 5.13, **Tier A**); $\theta_1 \equiv -L_p^+ \pmod{\omega_1}$ (Lem. 5.9 + Prop. 6.18) | **Verified on full author PDF** (SS-4) |
+| Integral Euler-system divisibility over $\Lambda$ | K. Kato, *Astérisque* **295** (2004), 117–290 (Thm. 12.5(4), hyp. (12.5.2)) | Integral divisibility $\operatorname{char}_\Lambda(H^2_{\mathrm{Iw}}) \supseteq \operatorname{char}_\Lambda(H^1_{\mathrm{Iw}}/\Lambda\mathbf{z}_{\mathrm{Kato}})$ (Wuthrich 2014 not needed for surjective $\rho_{E,p}$) | **Verified on published numdam PDF** (SS-4) |
+| Absence of finite $\Lambda$-submodules of $X^\pm$ | B. D. Kim, *J. Aust. Math. Soc.* **95** (2013), no. 2, 189–200 (Thm. 1.1 = Thm. 3.14) | Proves $X^+_{\mathrm{fin}} = 0$ whenever $X^+$ is $\Lambda$-torsion, $p$ splits in $F=\mathbb{Q}$, totally ramified in $\mathbb{Q}_\infty/\mathbb{Q}$ | **Verified on full published Cambridge PDF** (SS-4) |
+| Signed control theorem ($n=0$) | S. Kobayashi, *Invent. Math.* **152** (2003), no. 1, 1–36 (Prop. 8.7, Thm. 9.3) | Restriction map $\operatorname{Sel}[p^\infty] \hookrightarrow (\operatorname{Sel}^+)^\Gamma$ is injective with finite cokernel $C$ (injectivity is also elementary from irreducibility of $E[p]$) | Numbers cross-verified via Kim 2013 & Iovita–Pollack 2006 (SS-4) |
+| Integral signed $\pm$-divisibility (**Tier C = OPEN**) | S. Kobayashi, *Invent. Math.* **152** (2003), no. 1, 1–36 *(numbers pending primary PDF check)* | Translates Kato Thm. 12.5(4) to $\operatorname{char}_\Lambda(X^+) \supseteq (L_p^+)$ **integrally in $\Lambda$** | **OPEN (Tier C):** paywalled Springer PDF not yet opened; statement/numbers/normalization pending primary check |
 
 ---
 

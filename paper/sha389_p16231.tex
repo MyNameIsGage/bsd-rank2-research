@@ -482,27 +482,25 @@ is surjective.
 \end{lemma}
 
 \begin{proof}
-Because \(E\) has good supersingular reduction at \(p\ge5\), the restriction
-\(\bar\rho_{E,p}|_{I_p}\) to inertia at \(p\) acts through the two conjugate
-fundamental characters of level \(2\), which are not defined over \(\F_p\);
-hence \(\bar\rho_{E,p}\) is irreducible \cite[\S1.11, Prop.~12]{Serre}.
-At \(\ell=389\), split multiplicative reduction of type \(I_1\) satisfies
-\(v_{389}(\Delta_E)=1\), which is prime to \(p\), so Tate's uniformization
-supplies a nontrivial transvection (an element of order \(p\)) in
-\(\bar\rho_{E,p}(I_{389})\). By Dickson's classification
-\cite[\S2.5]{Serre}, an irreducible subgroup of \(\mathrm{GL}_2(\F_p)\)
-containing an element of order \(p\) contains \(\mathrm{SL}_2(\F_p)\). Since
-\(\det\bar\rho_{E,p}\) is the surjective mod-\(p\) cyclotomic character,
-\(\bar\rho_{E,p}\) is surjective onto \(\mathrm{GL}_2(\F_p)\). Because
-\(p\ge5\), Serre's lemma \cite[IV-23, Lem.~3]{Serre68} (cf.\
-\cite[Prop.~7.2]{SW}) lifts this to surjectivity of \(\rho_{E,p}\) onto
-\(\mathrm{GL}_2(\Z_p)\).
+Since \(E=389\mathrm{a}1\) is semistable with \(v_{389}(j_E)=-1\) (prime to
+every \(p\)) and its \(\Q\)-isogeny class has size \(1\) (so \(\bar\rho_{E,p}\)
+cannot land in a Borel subgroup), \cite[\S5.4, Prop.~21, pp.~305--306]{Serre}
+immediately gives \(\bar\rho_{E,p}(\operatorname{Gal}(\overline{\Q}/\Q))=\mathrm{GL}_2(\F_p)\).
+(Equivalently, good supersingular reduction at \(p\ge5\) forces
+\(\bar\rho_{E,p}|_{I_p}\) to be irreducible \cite[\S1.11, Prop.~12, p.~275]{Serre},
+the Tate parametrization at \(\ell=389\) supplies a transvection of order \(p\)
+in \(\bar\rho_{E,p}(I_{389})\) as in Lemma~\ref{lem:image}, and Dickson's
+theorem \cite[\S2.4, Prop.~15, p.~280]{Serre} with surjective cyclotomic
+determinant gives the same conclusion.) Because \(p\ge5\), Serre's lemma
+\cite[IV-23, Lem.~3]{Serre68} (cf.\ \cite[Prop.~7.2]{SW}) lifts this to
+surjectivity of \(\rho_{E,p}\) onto \(\mathrm{GL}_2(\Z_p)\).
 \end{proof}
 
 Fix a good supersingular prime \(p\ge5\) of \(E\) (so \(a_p=0\)), put
 \(\gamma=1+p\), \(T=[\gamma]-1\), \(\Lambda=\Z_p[[T]]\), and
 \(\omega_n(T)=(1+T)^{p^n}-1\). Write \(\lambda(x)=s(x)/2\in\Z_p\) for the
-full-period plus modular symbol of Section~\ref{sec:certificate} (the
+full-period plus modular symbol of Section~\ref{sec:certificate} (matching
+Pollack's normalization \(\Omega_E^+=2\Omega_0\) \cite[\S5.2.1]{Pollack}; the
 connected-period symbol \(s(x)\) differs by the unit \(2\in\Z_p^\times\)).
 Define the \(n\)-th trivial-branch Mazur--Tate element
 \[
@@ -512,42 +510,49 @@ Define the \(n\)-th trivial-branch Mazur--Tate element
 and write \(L_p^\pm(E,T)\) for Pollack's signed \(p\)-adic \(L\)-functions
 in the decomposition
 \(L_\alpha(E,T)=L_p^+(E,T)\log_p^+(T)+\alpha L_p^-(E,T)\log_p^-(T)\)
-with \(\alpha^2=-p\) \cite[Thm.~5.1]{Pollack}.
+with \(\alpha^2=-p\) \cite[Thm.~5.1, Lem.~4.1]{Pollack}.
 
 \begin{lemma}\label{lem:theta1-c2}
 Under the hypotheses above, \(L_p^+(E,T)\in\Lambda=\Z_p[[T]]\) integrally,
+\(c_{0,\mathrm{full}}^+=c_{1,\mathrm{full}}^+=0\) identically in \(\Z_p\),
 and at layer \(n=1\) we have \(\theta_1(T)\equiv-L_p^+(E,T)\pmod{\omega_1(T)}\).
 In particular, writing \(L_p^+(E,T)=\sum_{m\ge0}c_{m,\mathrm{full}}^+T^m\) and
 \(S_m=\sum_{j=0}^{p-1}\binom{j}{m}H_j\) for the connected-period binomial
 moments of \(2\theta_1(T)=\sum_{j=0}^{p-1}H_j(1+T)^j\), we have
-\(c_{0,\mathrm{full}}^+=-S_0/2\) exactly in \(\Z_p\) and
+\(c_{0,\mathrm{full}}^+=-S_0/2=0\) exactly in \(\Z_p\) and
 \[
  c_{m,\mathrm{full}}^+\equiv-\tfrac12 S_m\pmod p\qquad(1\le m\le p-1).
 \]
 \end{lemma}
 
 \begin{proof}
-Evaluating the \(\alpha\)-distribution
+Integrality \(L_p^\pm(E,T)\in\Lambda=\Z_p[[T]]\) for odd \(p\) is
+\cite[Thm.~5.6]{Pollack}. Since \(\operatorname{rank}E(\Q)=2\), we have
+\(L(E,1)=0\), so interpolation \cite[Prop.~2.11, Lem.~4.1]{Pollack} gives
+\(c_{0,\mathrm{full}}^\pm=0\). By Pollack's functional equation
+\cite[\S5.2.3, Thm.~5.13]{Pollack},
+\(L_p^+(E,T)=\varepsilon_N(1+T)^cL_p^+(E,(1+T)^{-1}-1)\) with root number
+\(\varepsilon_N=w(E)=+1\). Expanding \((1+T)^{-1}-1=-T+T^2-\cdots\) and
+comparing \(T\)-coefficients yields \(2c_{1,\mathrm{full}}^+=c\cdot c_{0,\mathrm{full}}^+=0\),
+so \(c_{1,\mathrm{full}}^+=0\) identically in \(\Z_p\) (and likewise
+\(c_{1,\mathrm{full}}^-=0\)).
+
+For the finite-layer congruence, evaluating the \(\alpha\)-distribution
 \(\mu_\alpha(a+p^m\Z_p)=\alpha^{-m}\lambda(a/p^m)-\alpha^{-m-1}\lambda(a/p^{m-1})\)
 at all \(p^n\)-th roots of unity yields
 \(L_\alpha(T)\equiv\alpha^{-(n+1)}\theta_n(T)-\alpha^{-(n+2)}\Phi_{p^n}(1+T)\theta_{n-1}(T)\pmod{\omega_n(T)}\)
 for \(n\ge1\). For odd \(n=2k+1\), taking the \(\alpha\leftrightarrow-\alpha\)
 even part and using \(\log_p^+(T)\equiv p^{-(k+1)}\omega_n^+(T)\pmod{\omega_n(T)}\)
 with \(\omega_n^+(T)=\prod_{j=1}^k\Phi_{p^{2j}}(1+T)\) (empty product \(1\) at
-\(n=1\)) gives \(\theta_{2k+1}(T)\equiv(-1)^{k+1}\omega_{2k+1}^+(T)L_p^+(E,T)\pmod{\omega_{2k+1}(T)}\)
-\cite[Prop.~6.18]{Pollack}. By \cite[Thm.~5.1]{Pollack}, \(L_p^+(E,T)\) is
-bounded, so there is a minimal \(m\in\Z\) with \(G(T)=p^mL_p^+(E,T)\in\Lambda\).
-If \(m\ge1\), then \(G\notin p\Lambda\) has finite \(\lambda\)-invariant
-\(d=\lambda(G)\). Since all 390 Manin symbols of \(E\) are integral,
-\(\theta_{2k+1}\in\Z_p[T]\), and Weierstrass division in \(\Lambda\) by the
-monic distinguished polynomial \(\omega_{2k+1}(T)\) gives
-\(\omega_{2k+1}^+(T)G(T)-(-1)^{k+1}p^m\theta_{2k+1}(T)\in\omega_{2k+1}(T)\Lambda\).
-Reducing modulo \(p\) yields \(T^{\deg\omega_{2k+1}^+}\overline{G}(T)\equiv0\pmod{T^{p^{2k+1}}}\),
-contradicting \(p^{2k+1}-\deg\omega_{2k+1}^+>p^{2k+1}-p^{2k}>d\) for large \(k\).
-Hence \(m\le0\), so \(L_p^+(E,T)\in\Lambda\). Applying Weierstrass division at
-\(n=1\) gives \(L_p^+(E,T)+\theta_1(T)=\omega_1(T)Q_1(T)\) with \(Q_1\in\Lambda\).
-Since \(\omega_1(0)=0\) and \(\omega_1(T)\equiv T^p\pmod p\), the stated exact
-and mod-\(p\) formulas follow upon dividing by \(2\in\Z_p^\times\).
+\(n=1\)) gives
+\(\theta_{2k+1}(T)\equiv(-1)^{k+1}\omega_{2k+1}^+(T)L_p^+(E,T)\pmod{\omega_{2k+1}(T)}\)
+(cf.\ \cite[Lem.~5.9, Prop.~6.18]{Pollack}, with the sign \((-1)^{k+1}\)
+tracking the powers of \(\alpha^2=-p\) in Lemma~5.9). At \(n=1\), applying
+Weierstrass division in \(\Lambda\) by the monic distinguished polynomial
+\(\omega_1(T)=(1+T)^p-1\) gives \(L_p^+(E,T)+\theta_1(T)=\omega_1(T)Q_1(T)\)
+with \(Q_1\in\Lambda\). Since \(\omega_1(0)=0\) and
+\(\omega_1(T)\equiv T^p\pmod p\), the stated exact and mod-\(p\) formulas
+follow upon dividing by \(2\in\Z_p^\times\).
 \end{proof}
 
 \begin{proposition}\label{prop:theta1-cert}
@@ -564,55 +569,61 @@ unconditionally:
 \end{proposition}
 
 \begin{proof}
-By Lemma~\ref{lem:theta1-c2}, \(L_p^+(E,T)\in\Lambda\) has a unit coefficient
-at \(T^2\), so \(\mu(L_p^+)=0\) and \(\lambda(L_p^+)\le2\) (without any
-prior assumption on \(c_{1,\mathrm{full}}^+\) in \(\Z_p\)). By
-Lemma~\ref{lem:ss-surj}, \(\operatorname{Im}(\rho_{E,p})=\mathrm{GL}_2(\Z_p)\supseteq\mathrm{SL}_2(\Z_p)\).
-Moreover \(E\) is semistable and \(\Gamma_0(389)\)-optimal with Manin
-constant \(c_E=1\), so Kato's integral zeta element normalized by the real
-N\'eron period lies integrally in \(H^1_{\mathrm{Iw}}(\Q,T_pE)\)
-\cite{Kato,Wuthrich}. Combining Kato's integral Euler-system divisibility
-\cite[Thm.~12.5(4)]{Kato} with Kobayashi's plus-Coleman translation
-\cite[Thm.~4.1, Thms.~7.3--7.4]{Kobayashi} shows that
+By Lemma~\ref{lem:theta1-c2}, \(L_p^+(E,T)\in\Lambda\) satisfies
+\(c_{0,\mathrm{full}}^+=c_{1,\mathrm{full}}^+=0\) identically and
+\(c_{2,\mathrm{full}}^+\in\Z_p^\times\), so \(L_p^+(E,T)=T^2u(T)\) with
+\(u\in\Lambda^\times\); in particular \(\mu(L_p^+)=0\) and \(\lambda(L_p^+)=2\).
+By Lemma~\ref{lem:ss-surj}, \(\rho_{E,p}(\operatorname{Gal}(\overline{\Q}/\Q))=\mathrm{GL}_2(\Z_p)\),
+and since \(\det\rho_{E,p}=\chi_{\mathrm{cyc}}\), the image of
+\(\operatorname{Gal}(\overline{\Q}/\Q(\zeta_{p^\infty}))\) equals
+\(\mathrm{SL}_2(\Z_p)\), satisfying hypothesis~(12.5.2) of
+\cite[Thm.~12.5(4)]{Kato}. Combining Kato's integral Euler-system
+divisibility \cite[Thm.~12.5(4)]{Kato} with Kobayashi's plus-Coleman
+% TODO(Tier C): lock Kobayashi 2003 theorem numbers after Claude PDF check
+translation \cite[Thm.~4.1, Thms.~7.3--7.4]{Kobayashi} shows that
 \(X^+:=X^+(E/\Q_\infty)\) is finitely generated \(\Lambda\)-torsion and
 satisfies the integral divisibility \((L_p^+(E,T))\subseteq\operatorname{char}_\Lambda(X^+)\)
-in \(\Lambda\). Hence \(\mu(X^+)=0\) and \(\lambda(X^+)\le\lambda(L_p^+)\le2\).
+in \(\Lambda\). Hence \(\mu(X^+)=0\) and \(\lambda(X^+)\le\lambda(L_p^+)=2\).
 
 Because \(p\) is odd, good supersingular for \(E\), splits trivially in
 \(F=\Q\), is totally ramified in \(\Q_\infty/\Q\), and \(X^+\) is
-\(\Lambda\)-torsion, B.~D.~Kim's theorem \cite[Thm.~1.1, Thm.~3.14]{Kim2013}
+\(\Lambda\)-torsion, B.~D.~Kim's theorem \cite[Thm.~1.1 (= Thm.~3.14)]{Kim2013}
 implies that \(X^+\) has no nontrivial finite \(\Lambda\)-submodules. Since
-\(\mu(X^+)=0\), the \(p\)-primary torsion submodule \(X^+[p^\infty]\) is
-finite, hence zero. Thus \(X^+\) is finitely generated and torsion-free over
-\(\Z_p\) of rank \(\lambda(X^+)\), i.e.\ \(X^+\cong\Z_p^{\lambda(X^+)}\) as a
-\(\Z_p\)-module.
+\(X^+[p^\infty]\subseteq X^+\) is a \(\Lambda\)-submodule,
+\(\operatorname{char}_\Lambda(X^+[p^\infty])\mid\operatorname{char}_\Lambda(X^+)\);
+as \(\mu(X^+)=0\), this forces \(\operatorname{char}_\Lambda(X^+[p^\infty])=(1)\),
+so \(X^+[p^\infty]\) is finite, hence zero. Thus \(X^+\) is finitely generated
+and torsion-free over \(\Z_p\) of rank \(\lambda(X^+)\le2\), giving an
+embedding \(X^+\cong\Z_p^{\lambda(X^+)}\hookrightarrow\Z_p^2\).
 
 At layer \(n=0\), \(\Sel^+(E/\Q)=\Sel(E/\Q)[p^\infty]\) since
-\(p\nmid\#\widetilde{E}(\F_p)=p+1\). By Kobayashi's control theorem
-\cite[Prop.~8.7, Thm.~9.3]{Kobayashi}, the restriction map
+\(p\nmid\#\widetilde{E}(\F_p)=p+1\). By Kobayashi's signed control theorem
+\cite[Prop.~8.7, Thm.~9.3]{Kobayashi} (injectivity also follows directly from
+the irreducibility of \(E[p]\) over the pro-\(p\) extension \(\Q_\infty/\Q\)),
+the restriction map
 \(\alpha\colon\Sel(E/\Q)[p^\infty]\to\Sel^+(E/\Q_\infty)^\Gamma\) is
-injective (in fact an isomorphism here, since \(c_{389}=1\) and
-\(p\nmid388=4\cdot97\), as \(97\) is ordinary). Taking Pontryagin duals of
-\(\alpha\) and of the Kummer injection
-\(E(\Q)\otimes\Q_p/\Z_p\hookrightarrow\Sel(E/\Q)[p^\infty]\) (using
-\(\operatorname{rank}E(\Q)=2\) and \(E(\Q)_{\mathrm{tors}}=0\)) yields a
-composite surjection
+injective with finite cokernel \(C\). Dualizing gives the exact sequence
+\[
+ 0\longrightarrow C^\vee\longrightarrow X^+/TX^+
+ \xrightarrow{\;\alpha^\vee\;}\Sel(E/\Q)[p^\infty]^\vee\longrightarrow 0.
+\]
+Composing \(\alpha^\vee\) with the Pontryagin dual \(\kappa^\vee\) of the
+Kummer injection \(E(\Q)\otimes\Q_p/\Z_p\hookrightarrow\Sel(E/\Q)[p^\infty]\)
+(using \(\operatorname{rank}E(\Q)=2\) and \(E(\Q)_{\mathrm{tors}}=0\)) yields
+a composite surjection
 \[
  \Z_p^{\lambda(X^+)}\cong X^+\twoheadrightarrow X^+/TX^+
  \xrightarrow{\;\alpha^\vee\;}\Sel(E/\Q)[p^\infty]^\vee
  \xrightarrow{\;\kappa^\vee\;}\bigl(E(\Q)\otimes\Q_p/\Z_p\bigr)^\vee\cong\Z_p^2,
 \]
 with \(\ker(\kappa^\vee)\cong\Sha(E/\Q)[p^\infty]^\vee\). Since
-\(\lambda(X^+)\le2\), this forces \(\lambda(X^+)=2\); since \(\Z_p^2\) is
-Noetherian (Hopfian), the composite surjection \(\Z_p^2\twoheadrightarrow\Z_p^2\)
-is an isomorphism. Therefore every intermediate map is an isomorphism:
-\(TX^+=0\) (so \(X^+\cong(\Lambda/(T))^2\) and \(\operatorname{char}_\Lambda(X^+)=(T^2)\)),
-\(\ker(\alpha^\vee)=0\), and \(\Sha(E/\Q)[p^\infty]^\vee=\ker(\kappa^\vee)=0\),
-giving~(1) and~(2). Finally, substituting \(\operatorname{char}_\Lambda(X^+)=(T^2)\)
-into \((L_p^+(E,T))\subseteq\operatorname{char}_\Lambda(X^+)\) forces
-\(L_p^+(E,T)=T^2u(T)\) with \(u\in\Lambda\). Since
-\(u(0)=c_{2,\mathrm{full}}^+\in\Z_p^\times\), \(u\in\Lambda^\times\) is a
-unit, proving~(3).
+\(\lambda(X^+)\le2\), this forces \(\lambda(X^+)=2\), and by the Hopfian
+property of \(\Z_p^2\) the composite surjection \(\Z_p^2\twoheadrightarrow\Z_p^2\)
+is an isomorphism. In particular, \(TX^+=0\), so \(X^+/TX^+=X^+\cong\Z_p^2\)
+is \(\Z_p\)-torsion-free; hence the finite submodule \(C^\vee\subseteq X^+/TX^+\)
+vanishes automatically, \(\alpha^\vee\) and \(\kappa^\vee\) are isomorphisms,
+and \(\Sha(E/\Q)[p^\infty]^\vee=\ker(\kappa^\vee)=0\). This proves~(1) and~(2)
+and gives \(\operatorname{char}_\Lambda(X^+)=(T^2)=(L_p^+(E,T))\), proving~(3).
 \end{proof}
 
 \begin{theorem}\label{thm:ss-49k}
@@ -891,10 +902,6 @@ courbes elliptiques}, Invent. Math. \textbf{15} (1972), 259--331.
 \bibitem{SW}
 W.~Stein and C.~Wuthrich, \emph{Algorithms for the arithmetic of elliptic
 curves using Iwasawa theory}, Math. Comp. \textbf{82} (2013), 1757--1792.
-
-\bibitem{Wuthrich}
-C.~Wuthrich, \emph{On the integrality of modular symbols and Kato's Euler
-system for elliptic curves}, Doc. Math. \textbf{19} (2014), 381--402.
 
 \end{thebibliography}
 

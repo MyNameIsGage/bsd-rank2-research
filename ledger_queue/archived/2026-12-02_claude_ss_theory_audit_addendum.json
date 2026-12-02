@@ -1,0 +1,29 @@
+{
+  "id": "claude-389a1-ss-theory-audit-ss4-addendum-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "claude",
+  "supplements": "claude-389a1-ss-theory-audit-ss4-2026-12-02",
+  "report": "synthesis/ss_389a_theory_claude_audit.md",
+  "citation_checks": {
+    "kim_2013_thm_2_14": "does not exist; sec 2 has only Def 2.1 and Props 2.2-2.3 (= Kobayashi Props 8.23-8.24); no-finite-submodule result is Thm 1.1 = Thm 3.14",
+    "kobayashi_2003_prop_8_16_thm_4_2_thm_7_4": "unverified: source not read, and not cited by Kim 2013, Iovita-Pollack 2006, Pollack 2003 or Wuthrich 2014"
+  },
+  "probe_provenance": {
+    "selection_receipt": "verified_data/ss4_theory_audit/probe_433_446/select.log",
+    "models": "433a1 [1,0,0,0,1] (claude_experimental_angles/bench.gp); 446d1 [1,-1,0,-4,4] (sw_exclusions/evaluator/446d1_7.json), a_7=-4 and a_3001=38 rechecked",
+    "first_two_supersingular_p_ge_5": {
+      "433a1": [
+        89,
+        191
+      ],
+      "446d1": [
+        19,
+        61
+      ]
+    }
+  },
+  "status": "READY FOR CROSS-AUDIT",
+  "tools": [
+    "PARI/GP 2.19.1"
+  ]
+}
