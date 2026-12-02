@@ -1,0 +1,25 @@
+{
+  "id": "claude-389a1-signed-c2-p107-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "claude",
+  "report": "synthesis/signed_c2_p107.md",
+  "verification_directory": "verified_data/signed_c2_p107/",
+  "sha_assumption": false,
+  "task": "Prototype Pollack signed quadratic coefficients c2+ and c2- of 389a1 at the supersingular prime 107 from Manin symbols",
+  "curve": "389a1",
+  "coefficient_prime": 107,
+  "normalization": "lambda(x)=mseval(msfromell(E,1),[oo,x]) connected real period; gamma=1+p; trivial Teichmuller branch; full period = value/2",
+  "exact_checks": {
+    "c2_plus_mod_107^2": 3338,
+    "c2_minus_mod_107": 76,
+    "c3_plus_mod_107^2": 6908,
+    "c3_minus_mod_107": 87,
+    "c0_exact": 0,
+    "implementations_agreeing": ["GP mseval layers 1-3", "Python Manin-table layers 1-3"],
+    "pari_dictionary_control": "11a1 at 19: omega-series = L+ log+, phi-omega-series = -L- log-, kappa = 1",
+    "padic_bsd_ratio_to_regulator": "2 (full/connected period) to O(107^2) and O(107)"
+  },
+  "conclusion": "v_107(c2+) = v_107(c2-) = 0; signed mu = 0 and lambda = 2 at 107.",
+  "status": "Ready for cross-audit. PARI built-in mspadicinit at level 41623 overflowed 20 GB, so no direct PARI L-series comparison at 107. Pollack log^pm normalization taken as an external dependency.",
+  "receipt": "verified_data/signed_c2_p107/README.md"
+}
