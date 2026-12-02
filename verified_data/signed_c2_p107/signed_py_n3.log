@@ -1,0 +1,2 @@
+layer n=3: L^+ mod p^2: c0..c3 = [0, 0, 3338, 6908]
+{"curve": "389a1 [0,1,1,-2,0]", "p": 107, "table_sha256": "0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e", "python": "3.13.16", "layers": {"3": {"sign": "+", "precision_exponent": 2, "S_mod_p^(n+2)": [0, 3528123840, 8382101372, 5344869029], "c_mod_p^prec": [0, 0, 3338, 6908]}}}

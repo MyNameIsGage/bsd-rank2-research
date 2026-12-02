@@ -215,3 +215,11 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[TOOL] Twisted L-values.** They give composite-modulus modular symbols without msinit, at about 6 s per character at conductor 3.9·10¹⁰. This applies to the q=2 lead on 63183133.
 - **[PITFALL] ellpadicheight.** Its first component is not the cyclotomic height; use ellpadicregulator on single points.
 - Report: synthesis/claude_final_crossaudit.md. Guide: REVIEWER_GUIDE.md. Replay: `python -B verified_data/claude_final_crossaudit/run_all.py $BSD_GP --full`.
+
+### Signed (Pollack) coefficients at the supersingular prime 107 — Claude, 2026-12-02
+
+- **[VERIFIED NUMERICALLY]** 389a1, p = 107, connected-period symbol: c₂⁺ ≡ 3338 (mod 107²) and c₂⁻ ≡ 76 (mod 107), both units. c₀ = 0 exactly, and c₁ ≡ 0 mod 107² (+) and mod 107 (−). Signed μ = 0 and λ^± = 2. GP (`mseval`) and Python (Manin table) agree on every residue. [Report](signed_c2_p107.md)
+- **[VERIFIED NUMERICALLY · DICTIONARY]** PARI's supersingular `mspadicseries` returns (L⁺log⁺, −L⁻log⁻) in the basis (ω, φω) with κ = 1. This is checked on 11a1 at 19 through T³.
+- **[VERIFIED NUMERICALLY]** The Manin-side T² vector satisfies supersingular p-adic BSD with #Sha = 1: the ratio to `ellpadicregulator` is 2 (full/connected period) to O(107²) and O(107).
+- **[COMPUTATIONAL LIMIT]** The built-in `mspadicinit` at level 41,623 overflowed a 20 GB stack at n = 6. `msinit` scales like N^1.9 in stack and N^2.8 in time.
+- **[LEAD]** A ±-Selmer route to Sha[107^∞] = 0 via Kobayashi divisibility and λ^± = rank is not yet checked.

@@ -1,0 +1,4 @@
+p=17 level=6613 msinit_ms=2759 dim=586 mspadicinit(n=4)_ms=1132 stack_bytes=241958408
+p=29 level=11281 msinit_ms=12409 dim=976 mspadicinit(n=4)_ms=3604 stack_bytes=646992568
+p=43 level=16727 msinit_ms=31915 dim=1432 mspadicinit(n=4)_ms=8591 stack_bytes=1314485088
+p=61 level=23729 msinit_ms=98249 dim=2016 mspadicinit(n=4)_ms=29932 stack_bytes=2690335296

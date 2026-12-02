@@ -1,0 +1,8 @@
+PARI [2, 19, 1]; 389a1 [0,1,1,-2,0], p=107, a_p=0; lambda(x)=mseval(msfromell(E,1),[oo,x]) (connected real period)
+layer n=3 (denominator p^4) wall_ms=343762 S_0=0 S_1 mod p^n=0 S_2 mod p^n=357166 S_3 mod p^n=6420
+layer n=3 L^+ layer precision p^2
+  c0 = 0  v_p>=2
+  c1 = Mod(0, 11449)  v_p>=2
+  c2 = Mod(3338, 11449)  v_p>=0
+  c3 = Mod(6908, 11449)  v_p>=0
+  bins_sha_like_checksum=-4954951148
