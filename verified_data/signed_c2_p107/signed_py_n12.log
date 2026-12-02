@@ -1,0 +1,3 @@
+layer n=1: L^+ mod p^1: c0..c3 = [0, 0, 21, 60]
+layer n=2: L^- mod p^1: c0..c3 = [0, 0, 76, 87]
+{"curve": "389a1 [0,1,1,-2,0]", "p": 107, "table_sha256": "0482754911ce1438cccde9f2b0ccc6992d8b0ac2aa98eafc416e5ecbb937ea7e", "python": "3.13.16", "layers": {"1": {"sign": "+", "precision_exponent": 1, "S_mod_p^(n+2)": [0, 1223331, 1100581, 834219], "c_mod_p^prec": [0, 0, 21, 60]}, "2": {"sign": "-", "precision_exponent": 1, "S_mod_p^(n+2)": [0, 4007150, 63092122, 63043437], "c_mod_p^prec": [0, 0, 76, 87]}}, "table_vs_mseval_samples": 199}

@@ -1,0 +1,5 @@
+PARI [2, 19, 1]; p=107; n=3; a_p=0
+
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+? 

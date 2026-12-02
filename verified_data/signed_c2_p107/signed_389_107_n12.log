@@ -1,0 +1,13 @@
+PARI [2, 19, 1]; 389a1 [0,1,1,-2,0], p=107, a_p=0; lambda(x)=mseval(msfromell(E,1),[oo,x]) (connected real period)
+layer n=1 (denominator p^2) wall_ms=18 S_0=0 S_1 mod p^n=0 S_2 mod p^n=86 S_3 mod p^n=47
+layer n=1 L^+ layer precision p^1
+  c0 = 0  v_p>=1
+  c1 = Mod(0, 107)  v_p>=1
+  c2 = Mod(21, 107)  v_p>=0
+  c3 = Mod(60, 107)  v_p>=0
+layer n=2 (denominator p^3) wall_ms=2264 S_0=0 S_1 mod p^n=0 S_2 mod p^n=8132 S_3 mod p^n=5243
+layer n=2 L^- layer precision p^1
+  c0 = 0  v_p>=1
+  c1 = Mod(0, 107)  v_p>=1
+  c2 = Mod(76, 107)  v_p>=0
+  c3 = Mod(87, 107)  v_p>=0

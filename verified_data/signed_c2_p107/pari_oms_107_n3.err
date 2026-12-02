@@ -1,0 +1,19 @@
+  ***   Warning: new maximum stack size = 11000000000 (10490.417 Mbytes).
+  *** mspadicinit: Warning: increasing stack size to 16000000.
+  *** mspadicinit: Warning: increasing stack size to 32000000.
+  *** mspadicinit: Warning: increasing stack size to 64000000.
+  *** mspadicinit: Warning: increasing stack size to 128000000.
+  *** mspadicinit: Warning: increasing stack size to 256000000.
+  *** mspadicinit: Warning: increasing stack size to 512000000.
+  *** mspadicinit: Warning: increasing stack size to 1024000000.
+  *** mspadicinit: Warning: increasing stack size to 2048000000.
+  *** mspadicinit: Warning: increasing stack size to 4096000000.
+  *** mspadicinit: Warning: increasing stack size to 8192000000.
+  *** mspadicinit: Warning: increasing stack size to 11000000000.
+  ***   at top-level: Wp=mspadicinit(M,p,n,1)
+  ***                    ^--------------------
+  *** mspadicinit: the PARI stack overflows !
+  current stack size: 11000000000 (10490.417 Mbytes)
+  [hint] you can increase 'parisizemax' using default()
+
+... skipping file 'pari_oms_107_n3.gp'

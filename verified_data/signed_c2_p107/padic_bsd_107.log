@@ -1,0 +1,5 @@
+PARI [2, 19, 1]; Tam=1 tors=1
+Manin side  (1-F/p)^-2 L''(0)/2 = [86*107^2 + 97*107^3 + O(107^4), 11*107^2 + O(107^3)]
+Regulator   ellpadicregulator    = [43*107^2 + 102*107^3 + 102*107^4 + 95*107^5 + 75*107^6 + 21*107^7 + 20*107^8 + 92*107^9 + 33*107^10 + 94*107^11 + O(107^12), 59*107^2 + 2*107^3 + 55*107^4 + 13*107^5 + 104*107^6 + 18*107^7 + 104*107^8 + 93*107^9 + 54*107^10 + O(107^11)]
+ratios lhs/R = [2 + O(107^2), 2 + O(107)]  (2 = full/connected real period, 389a1 has two real components)
+full-period lhs/2 - Reg_p*#Sha(=1): [O(107^4), O(107^3)]  zero to the input precision: 1
