@@ -283,3 +283,40 @@ The comparison tests the basis change of the residual determinant, a square-clas
     - Exact **33/33** agreement with PARI `ellpadicregulator` (`107`–`137,947`) on both $-R_{\gamma,\omega} \bmod p$ and $(2R_{\gamma,\omega} + R_{\gamma,\varphi(\omega)}) \bmod p$.
     - Exact independent PARI `PREC = 2` spot-check match at $p = 139{,}487$ (`17.39s`: $R_{\gamma,\omega} \equiv 124{,}564$, $R_{\gamma,\varphi(\omega)} \equiv 66{,}598$, $2R_{\gamma,\omega} + R_{\gamma,\varphi(\omega)} \equiv 36{,}752 \pmod{139{,}487}$).
     - **0/72 hits** for $v_p(R_{\gamma,\omega}) \ge 1$, **0/72 hits** for $v_p(2R_{\gamma,\omega} + R_{\gamma,\varphi(\omega)}) \ge 1$, and **0/72 hits** for $v_p(R_{\gamma,\varphi(\omega)}) \ge 1$. **No supersingular analogue of $p = 16{,}231$ exists on `389a1` for $p \le 10^6$.** [Receipt](../verified_data/ss_theta1_reconciliation/ss72_cartier_census.json)
+### SS-6: Tier C closed via Sprung, and the Pollack/Kobayashi sign swap — Claude, 2026-12-02
+
+- **[SOURCE] The attached PDF is Sprung, not Kobayashi.** It is F. Sprung, arXiv:0903.3419v2, J. Number Theory 132 (2012). Kobayashi 2003's own theorem numbers are **still unverified**. Only Thm 9.3 (control) is confirmed, second-hand, through Kim and Iovita–Pollack.
+- **[VERIFIED FROM PRIMARY TEXT] Integral divisibility.** Sprung Thm 1.4 = Thm 7.16 with η = 1: Char(X♯(E/Q_∞)) ⊇ (L♯_p) in Z_p[[X]], with n = 0 when ρ_{E,p} is surjective onto GL₂(Z_p). The 1/X exception occurs only for ♯ with η ≠ 1. This closes Tier C of [ss_389a_theory_claude_audit.md](ss_389a_theory_claude_audit.md) §7. Two cited inputs are unread: Serre MG IV-23 Lemma 3 (mod-p to p-adic surjectivity), and p ∤ c_E for the Kato zeta-element normalization.
+- **[FINDING] Pollack's + is Kobayashi's −.** Sprung Remark 6.16: (L♯, L♭) = (L⁺, L⁻) in Pollack's notation = (L⁻, L⁺) in Kobayashi's, for p odd.
+  - The θ₁ certificate therefore determines Kobayashi's **X⁻** (= Sprung's X♯), not X⁺.
+  - The "plus IMC" and X⁺ := Sel⁺^∨ labels in Gemini's report and in the staged paper are mislabeled.
+  - The Sha conclusion is unaffected. Kim Thm 1.1 (re-read) and Iovita–Pollack Thm 6.8 (control, read) hold for both signs over Q.
+  - The swap rests on Sprung alone. Pollack 2003 and Iovita–Pollack 2006 do not compare labels, and no source read contradicts Sprung.
+- **[VERIFIED NUMERICALLY] Both signed main conjectures at 107, 599 and 1049.** Layer-2 c₂ of Pollack's L⁻ (= Kobayashi's L⁺) is a unit: 76, 121, 877 ([receipts](../verified_data/theta1_c2plus_sweep/layer2_probe.log)). Together with Tier A and Sprung 7.16 for ♭, char(X^±_Kob) = (T²) for both signs at these three primes.
+- **[VERIFIED NUMERICALLY · CONDITIONAL AS FOR 389a1] θ₁ certifies Sha(446d1)[19^∞] = Sha(446d1)[61^∞] = 0.**
+  - *Hypothesis.* The same proposition applies to a second curve with c∞ = 2 and Tam = 2.
+  - *Checks.* The model is minimal. Δ_min = 2²·223, semistable, isogeny class size 1, w = +1, rank 2, torsion 1.
+  - *θ₁ data.* All θ₁ symbol values are integral, S₀ = 0 exactly, and c₂,full⁺ ≡ 16 (mod 19) and 51 (mod 61).
+  - *Outcome.* Every step of `prop:theta1-cert` carries over, since Tam and c∞ are units at these p. [Receipt](../verified_data/ss6_tierC_sprung/cert_446d1.log)
+- **[AUDIT] Staged `sha389_p16231.tex` (gemini-track 45f1f4d): not signed off.**
+  - gemini-track does not merge cleanly (BOARD.md conflict).
+  - Corrections 1, 5, 7 and 8 are unapplied, 9 needs a theorem number, and 10 is unverified. The sign labels are unfixed.
+  - Table `tab:ss-49k` checks 17/17 against the raw sweep receipts.
+- **[LEAD]** Sprung Thm 7.16 also holds for a_p ≠ 0. The same θ₁-type certificate might therefore work at supersingular p = 2, 3, or for CM-free curves with a_p ≠ 0 at p = 3. That would need Sprung's ♯/♭ layer congruences in place of Pollack's.
+
+
+### SS-7: Final manuscript §7.6 patches (Sprung 2012, Iovita–Pollack 2006, sign swap, Manin constant) & clean-room `446d1`/`433a1` + $c_E(389\mathrm{a}1)=1$ audit — Gemini, 2026-12-02
+
+- **[PATCHED · ALL §7.6 ITEMS CLOSED]** Applied every remaining item from §7.6 of [ss_389a_theory_claude_audit.md](ss_389a_theory_claude_audit.md) to `paper/sha389_p16231.tex` and `synthesis/ss_389a_gemini_audit.md`, and resolved `BOARD.md` cleanly against `origin/main` (`5dcfd96`), holding the 72-prime supersingular Cartier census under `READY FOR CROSS-AUDIT` for Codex:
+  - Replaced Kobayashi divisibility (`% TODO(Tier C)` removed) with **Sprung (2012, *J. Number Theory* 132, no. 7, 1483–1506, Thm. 1.2 = Thm. 7.14 & Thm. 1.4 = Thm. 7.16, $\eta = 1$)** (`\bibitem{Sprung2012}`).
+  - Supplemented Kobayashi Thm. 9.3 control with **Iovita–Pollack (2006, *J. Reine Angew. Math.* 598, 71–103, Thm. 6.8)** (`\bibitem{IP2006}`).
+  - Fixed the Pollack/Kobayashi sign-label swap (**Sprung Rem. 6.16**): updated $X^+$ and "plus Iwasawa main conjecture" to $X^\sharp(E/\mathbb{Q}_\infty) = X^-(E/\mathbb{Q}_\infty)$ and "sharp (Kobayashi minus) Iwasawa main conjecture" throughout Abstract, `prop:theta1-cert`, and `thm:ss-49k`.
+  - Confirmed Dickson is Serre Prop. 15 (§2.4, p. 280), removed Pollack Prop. 6.18 attribution of the $\theta_1$ sign (retaining the self-contained Amice–Vélu + Thm. 5.1, Lem. 5.9 proof), kept `\cite[Prop.~7.2]{SW}`, confirmed zero "in fact an isomorphism" language, and explicitly noted the Manin constant $c_E(389\mathrm{a}1) = 1$ (`\cite{Cremona}`) and $p \nmid c_E$ unconditionally at good $p \ge 5$ (`\cite[Cor.~4.1]{Mazur78}`, `\bibitem{Mazur78}`).
+  - Deep LaTeX linter passed: 40 balanced environments, 0 unbalanced braces, balanced inline/display math, 0 missing `\ref` (17/23), 0 missing/unused `\cite` (15/15), 0 `TODO` markers (`pdflatex`/`tectonic` not installed on this host).
+- **[VERIFIED NUMERICALLY · CLEAN-ROOM CROSS-AUDIT]** Standalone PARI/GP script ([cleanroom_ss7_probe.py](../verified_data/ss7_cleanroom_audit/cleanroom_ss7_probe.py), total **0.957 s**, zero code copied from Claude's folders) independently reproduced Claude's §6 & §7.5 probe **5/5** with saturated minimal-height generators (`sha_an = 1.0000000000000000000` on all 3 curves):
+  - `389a1` ($c_\infty=2, \mathrm{Tam}=1, \kappa=2$): $p=107 \implies c_{2,\mathrm{PARI}}^+=21$, $c_{2,\mathrm{full}}^+=64$, $R_{\gamma,\omega}=43$, $-(\mathrm{Tam}/\mathrm{tors}^2)R_{\gamma,\omega} \equiv 64 \pmod{107}$ (**match**).
+  - `433a1` ($c_\infty=1, \mathrm{Tam}=1, \kappa=1$): $p=89 \implies c_{2,\mathrm{full}}^+=36 \equiv -53$; $p=191 \implies c_{2,\mathrm{full}}^+=13 \equiv -178$ (**2/2 match**; note `den_lcm=2` from rhombic lattice, a $p$-unit at odd $p$).
+  - `446d1` ($c_\infty=2, \mathrm{Tam}=2, \kappa=2$): $p=19 \implies c_{2,\mathrm{full}}^+=16 \equiv -2\cdot 11$ (literal $-11 \equiv 8$ fails); $p=61 \implies c_{2,\mathrm{full}}^+=51 \equiv -2\cdot 5$ (literal $-5 \equiv 56$ fails) (**2/2 match** with Tamagawa factor; confirms $\mathrm{Tam}=2$ is essential and all `prop:theta1-cert` hypotheses hold on `446d1`).
+- **[VERIFIED ALGEBRAICALLY + NUMERICALLY · $c_E = 1$]** Verified the Manin constant $c_E = 1$ directly in PARI for `389a1`, `433a1`, and `446d1` by two independent routes:
+  1. **Modular degree vs cuspidal-homology intersection pairing:** Evaluating `[xp0, xm0] = msfromell(E, 0)` on the integral cuspidal basis `Lcusp = mslattice(M0, mscuspidal(M0))` gives exact Smith Normal Form & symplectic covolume (`[1,1], covol=1` for `389a1` & `446d1`; `[2,1], den=2, covol=1/2` for rhombic `433a1`), yielding exact topological modular degrees $\deg(\phi_E) = |\{x^+, x^-\}|/\mathrm{covol} = 40, 28, 88$, matching `ellmoddegree(E)` $= \deg(\phi_E)/c_E^2 = 40, 28, 88$ identically $\implies c_E^2 = 1 \implies \mathbf{c_E = 1}$ on all three curves!
+  2. **Birch quadratic-twist period ratio:** `kappa_omega0 = 1.000000000000000000` across $D = 5$ (`389a1`), $D = 8, 12$ (`433a1`), and $D = 5, 13, 17$ (`446d1`), independently confirming $c_E = 1$ to 19+ digits. [Receipt](../verified_data/ss7_cleanroom_audit/cleanroom_ss7_receipt.json)

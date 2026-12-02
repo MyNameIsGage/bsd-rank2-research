@@ -1,0 +1,26 @@
+CURVE_BEGIN 389a1
+META N=389 Tam=1 disc=389 c_inf=2 tors=1 w=1 n_iso=1 rk_bounds=[2,2] sha_an=1.0000000000000000000 P=[-2, 0] Q=[0, 0]
+MANIN md=40 ip=-40 den_P=1 gcd_p=1 gcd_m=1 edivs=[1, 1] covol=1 deg_alg=40 cE_sq_moddeg=1
+TWIST D=5 tsum=8 kappa_full=2.000000000000000000 kappa_omega0=1.0000000000000000000
+PRIME p=107 ap=0 den_lcm=1 S0=0 S1_modp=0 c2_pari=21 c2_full=64 v_omega=0 v_phi=0 R_omega=43 R_phi=59 pred_tam=64 pred_lit=64 match_tam=1 match_lit=1
+CURVE_END 389a1
+CURVE_BEGIN 433a1
+META N=433 Tam=1 disc=-433 c_inf=1 tors=1 w=1 n_iso=1 rk_bounds=[2,2] sha_an=1.0000000000000000000 P=[-1, 1] Q=[0, 1]
+MANIN md=28 ip=-14 den_P=2 gcd_p=1/2 gcd_m=1/2 edivs=[2, 1] covol=1/2 deg_alg=28 cE_sq_moddeg=1
+TWIST D=8 tsum=4 kappa_full=1.0000000000000000000 kappa_omega0=1.0000000000000000000
+TWIST D=12 tsum=4 kappa_full=1.0000000000000000000 kappa_omega0=1.0000000000000000000
+PRIME p=89 ap=0 den_lcm=2 S0=0 S1_modp=0 c2_pari=36 c2_full=36 v_omega=0 v_phi=0 R_omega=53 R_phi=61 pred_tam=36 pred_lit=36 match_tam=1 match_lit=1
+PRIME p=191 ap=0 den_lcm=2 S0=0 S1_modp=0 c2_pari=13 c2_full=13 v_omega=0 v_phi=0 R_omega=178 R_phi=142 pred_tam=13 pred_lit=13 match_tam=1 match_lit=1
+CURVE_END 433a1
+CURVE_BEGIN 446d1
+META N=446 Tam=2 disc=892 c_inf=2 tors=1 w=1 n_iso=1 rk_bounds=[2,2] sha_an=1.0000000000000000000 P=[-2, 2] Q=[1, 0]
+MANIN md=88 ip=-88 den_P=1 gcd_p=1 gcd_m=1 edivs=[1, 1] covol=1 deg_alg=88 cE_sq_moddeg=1
+TWIST D=5 tsum=8 kappa_full=2.000000000000000000 kappa_omega0=1.0000000000000000000
+TWIST D=13 tsum=8 kappa_full=2.000000000000000000 kappa_omega0=1.0000000000000000000
+TWIST D=17 tsum=16 kappa_full=2.000000000000000000 kappa_omega0=1.0000000000000000000
+PRIME p=19 ap=0 den_lcm=1 S0=0 S1_modp=0 c2_pari=13 c2_full=16 v_omega=0 v_phi=0 R_omega=11 R_phi=6 pred_tam=16 pred_lit=8 match_tam=1 match_lit=0
+PRIME p=61 ap=0 den_lcm=1 S0=0 S1_modp=0 c2_pari=41 c2_full=51 v_omega=0 v_phi=0 R_omega=5 R_phi=2 pred_tam=51 pred_lit=56 match_tam=1 match_lit=0
+CURVE_END 446d1
+
+--- STDERR ---
+  ***   Warning: new maximum stack size = 512000000 (488.281 Mbytes).

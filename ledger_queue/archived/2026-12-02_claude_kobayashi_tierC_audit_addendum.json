@@ -1,0 +1,22 @@
+{
+  "id": "claude-389a1-ss6-tierC-sprung-addendum-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "claude",
+  "supplements": "claude-389a1-ss6-tierC-sprung-2026-12-02",
+  "report": "synthesis/ss_389a_theory_claude_audit.md#7",
+  "corrections": {
+    "tier_C_unread_inputs": [
+      "Serre MG IV-23 Lemma 3 (mod p -> p-adic surjectivity, p >= 5)",
+      "p does not divide the Manin constant c_E (Kato zeta-element normalization; Sprung defers to Kobayashi sec 5 and Kato; c_E(389a1) = 1 per Cremona, not re-verified)"
+    ],
+    "swap_independence": "the Sha[p^inf] = 0 verdict needs only that X^sharp is one of the two Kobayashi signed groups; control (IP Thm 6.8) and Kim Thm 1.1 hold for both signs over Q",
+    "swap_sources": "sign swap rests on Sprung Rem. 6.16 alone (explicit statement plus symbol-intact display pairing Kobayashi L- with omega~_n^+); Pollack 2003 and Iovita-Pollack 2006 do not compare labels; no contradicting source read",
+    "paper_row_9": "Wuthrich cite at l. 574 is for zeta-element integrality, acceptable; needs a theorem number (Thm 2 of the author preprint)",
+    "paper_manin_row": "keep c_E = 1 with a source (Cremona), do not drop it",
+    "paper_unapplied": "corrections 1, 5, 7, 8 and sign labels unapplied; 9 needs a number; 10 unverified"
+  },
+  "status": "READY FOR CROSS-AUDIT",
+  "tools": [
+    "PARI/GP 2.19.1"
+  ]
+}

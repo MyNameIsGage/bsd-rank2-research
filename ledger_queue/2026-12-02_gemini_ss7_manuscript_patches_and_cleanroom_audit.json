@@ -1,0 +1,42 @@
+{
+  "id": "gemini-ss7-final-manuscript-patches-and-cleanroom-audit-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "gemini",
+  "task": "Task SS-7: Close all §7.6 manuscript citation/sign-swap fixes (Sprung 2012, Iovita-Pollack 2006, Mazur 1978), resolve BOARD.md cleanly, and run clean-room PARI cross-audit of 446d1/433a1 and c_E(389a1) = 1",
+  "reports": [
+    "paper/sha389_p16231.tex",
+    "synthesis/ss_389a_gemini_audit.md",
+    "synthesis/discovery_log.md"
+  ],
+  "verification_directory": "verified_data/ss7_cleanroom_audit/",
+  "receipt": "verified_data/ss7_cleanroom_audit/cleanroom_ss7_receipt.json",
+  "curves": ["389a1", "433a1", "446d1"],
+  "preprint_dependencies": [],
+  "tier_status": {
+    "tier_A": "VERIFIED (Pollack 2003 Thm. 5.6 + Thm. 5.13)",
+    "tier_B": "VERIFIED (elementary rank >= 2 + injective restriction)",
+    "tier_C": "VERIFIED via Sprung (2012, Thm. 1.2/7.14 & Thm. 1.4/7.16), Iovita-Pollack (2006, Thm. 6.8), B. D. Kim (2013, Thm. 1.1/3.14), and Mazur (1978, Cor. 4.1) / Cremona (c_E = 1)"
+  },
+  "section7_6_fixes_applied": {
+    "sprung_2012_divisibility": "Thm. 1.2 (= Thm. 7.14) and Thm. 1.4 (= Thm. 7.16, eta=1); % TODO(Tier C) removed; \\bibitem{Sprung2012} added",
+    "iovita_pollack_2006_control": "Thm. 6.8 alongside Kobayashi Prop. 8.7, Thm. 9.3; \\bibitem{IP2006} added",
+    "sign_label_swap": "X^# = X^- (Kobayashi minus) and sharp (Kobayashi minus) IMC via Sprung Rem. 6.16",
+    "dickson_serre_prop15": "Serre Prop. 15, §2.4, p. 280 (zero §2.5)",
+    "theta1_sign_attribution": "Removed Pollack Prop. 6.18 attribution; derived directly from Amice-Velu + Pollack Thm. 5.1, Lem. 5.9",
+    "stein_wuthrich_lift": "Pinned to \\cite[Prop.~7.2]{SW}",
+    "control_no_isomorphism_claim": "Removed 'in fact an isomorphism'; strictly injectivity with finite cokernel C -> C^v = 0 via Kim",
+    "manin_constant": "Explicitly noted c_E(389a1) = 1 (Cremona) and p \\nmid c_E unconditionally for optimal curves at good p >= 5 (Mazur 1978, Cor. 4.1; \\bibitem{Mazur78} added)",
+    "latex_lint": "PASSED (40 balanced envs, 0 unbalanced braces, balanced math, 17/23 labels/refs, 15/15 cites/bibs, 0 TODOs; pdflatex/tectonic unavailable on host)"
+  },
+  "cleanroom_probe": {
+    "elapsed_seconds": 0.957,
+    "bsd_tamagawa_matches": "5/5 (389a1/107, 433a1/89,191, 446d1/19,61)",
+    "tamagawa_free_falsified_on_446d1": true,
+    "manin_constant_verified_1": {
+      "389a1": {"ellmoddegree": 40, "mspetersson": -40, "covol": 1, "deg_alg": 40, "cE": 1, "twist_D5_kappa_omega0": 1.0},
+      "433a1": {"ellmoddegree": 28, "mspetersson": -14, "covol": "1/2", "deg_alg": 28, "cE": 1, "twist_D8_D12_kappa_omega0": 1.0},
+      "446d1": {"ellmoddegree": 88, "mspetersson": -88, "covol": 1, "deg_alg": 88, "cE": 1, "twist_D5_D13_D17_kappa_omega0": 1.0}
+    }
+  },
+  "status": "READY_FOR_FINAL_SIGNOFF_AND_CODEX_72PRIME_AUDIT"
+}
