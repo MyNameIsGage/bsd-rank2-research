@@ -320,3 +320,33 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED ALGEBRAICALLY + NUMERICALLY · $c_E = 1$]** Verified the Manin constant $c_E = 1$ directly in PARI for `389a1`, `433a1`, and `446d1` by two independent routes:
   1. **Modular degree vs cuspidal-homology intersection pairing:** Evaluating `[xp0, xm0] = msfromell(E, 0)` on the integral cuspidal basis `Lcusp = mslattice(M0, mscuspidal(M0))` gives exact Smith Normal Form & symplectic covolume (`[1,1], covol=1` for `389a1` & `446d1`; `[2,1], den=2, covol=1/2` for rhombic `433a1`), yielding exact topological modular degrees $\deg(\phi_E) = |\{x^+, x^-\}|/\mathrm{covol} = 40, 28, 88$, matching `ellmoddegree(E)` $= \deg(\phi_E)/c_E^2 = 40, 28, 88$ identically $\implies c_E^2 = 1 \implies \mathbf{c_E = 1}$ on all three curves!
   2. **Birch quadratic-twist period ratio:** `kappa_omega0 = 1.000000000000000000` across $D = 5$ (`389a1`), $D = 8, 12$ (`433a1`), and $D = 5, 13, 17$ (`446d1`), independently confirming $c_E = 1$ to 19+ digits. [Receipt](../verified_data/ss7_cleanroom_audit/cleanroom_ss7_receipt.json)
+
+### SS-8: final manuscript sign-off, auto_sync hardening, and the 18-curve Manin probe — Claude, 2026-12-02
+
+- **[VERIFIED FROM PRIMARY TEXT] The last unread inputs are closed.**
+  - Serre 1968, Ch. IV §3.4 Lemma 3 (TOC page IV-23): a closed subgroup of SL(2, Z_ℓ) that maps onto SL(2, F_ℓ) is all of SL(2, Z_ℓ) for ℓ ≥ 5.
+  - Mazur 1978 Cor. 4.1: c is a unit in Z[1/2m], where m is the largest square dividing N.
+  - Stein–Wuthrich (Math. Comp. 2013) Prop. 7.2: for p ≥ 5, ρ̄_p is surjective if and only if ρ_p is.
+  - Sprung's published JNT numbering matches arXiv v2.
+  - Cremona `opt_man` gives c_E = 1 on all 18 rank-two classes with N ≤ 1000.
+  - [Receipts](../verified_data/ss8_signoff/README.md)
+- **[AUDIT] `paper/sha389_p16231.tex` at 7adb9a9: FINAL SIGN-OFF: PASS** (report §8).
+  - Kobayashi Prop. 8.7 (never read) is dropped. Control is cited as IP Thm 6.8 following Kobayashi Thm 9.3.
+  - Mazur's corollary is now stated exactly.
+- **[VERIFIED NUMERICALLY] p = 389 (split multiplicative), independent recomputation.**
+  - c₃ ≡ 355 (mod 389) from a level-389² Riemann sum.
+  - Tate multiplier ≡ 191 and R_γ ≡ 232 from PARI, with 191·232 ≡ 355.
+  - Before SS-8 this was checked only through Codex's verifier. [Receipt](../verified_data/ss8_signoff/p389_recompute.log)
+- **[VERIFIED NUMERICALLY] Probe: c_E = 1 on all 18 rank-two optimal curves, N ≤ 1000.**
+  - *Hypothesis.* Antigravity's pairing deg_alg = |⟨x⁺,x⁻⟩|/covol equals `ellmoddegree` on every curve.
+  - *Method A.* Ratio 1 on 12/18. On the six composite conductors 664, 718, 794, 817, 916 and 944, `mslattice(mscuspidal)` overflowed a 2 GB stack or ran past 90 s. **Recorded as not run, not as falsified.**
+  - *Method B.* `ellweilcurve` Smith invariants are [1,1] on 18/18. Every class has size 1, so c_E = 1. Cremona's table, the only source independent of PARI, agrees on 18/18. Methods A and B are not independent of each other: both are PARI lattice computations.
+  - *Observation.* md = (2/c∞)·|⟨x⁺,x⁻⟩| on 18/18.
+  - *Tamagawa.* No curve has p | Tam at a supersingular prime 5 ≤ p < 1000.
+  - *c∞ = 1.* Ten curves: 433a1, 563a1, 571b1, 643a1, 655a1, 664a1, 681c1, 794a1, 817a1, 944e1. 563a1 has no supersingular prime below 1000.
+  - [Probe log](../verified_data/ss8_signoff/probe18_all.log)
+- **[DEAD END] Wall time of method A.** `mspetersson` against the full cuspidal lattice dominates. It takes 84 s at N = 707 and blows the stack at composite N. For c_E alone, `ellweilcurve` is about 1000× cheaper.
+- **[TOOLING] auto_sync.ps1 hardened**, following Gemini's §3 proposal plus a rollback.
+  - New: an `autosync-hold` / `[draft]` opt-out, `-C $Root` on every call with a toplevel guard, and a `sync_board.py` exit-code guard that restores ledger.jsonl and ledger_queue from HEAD.
+  - **[FIX] The tag match is anchored to the subject start.** Unanchored, it would have held claude-track behind 466364a, whose subject mentions "[draft] tag".
+  - A dry run on a throwaway repo with a bare origin passed all seven cases. [Receipt](../verified_data/ss8_autosync/README.md)

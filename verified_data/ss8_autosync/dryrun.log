@@ -1,25 +1,32 @@
 == run 1: normal + held + draft
-﻿[2026-12-02 15:28:20] Auto-sync started
-[2026-12-02 15:28:20] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
-[2026-12-02 15:28:21] HELD: not merging gemini-track into main (autosync-hold=true; tip subject: gemini work)
-[2026-12-02 15:28:22] Auto-sync finished
+﻿[2026-12-02 15:56:57] Auto-sync started
+[2026-12-02 15:56:57] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
+[2026-12-02 15:56:58] HELD: not merging gemini-track into main (autosync-hold=true; tip subject: gemini work)
+[2026-12-02 15:56:59] Auto-sync finished
 main files: BOARD.md a.txt ledger.jsonl ledger_queue/archived/.keep ledger_queue/archived/2026-12-02_good.json scripts/auto_sync.ps1 scripts/sync_board.py 
 ledger: {"id":"seed","date":"2026-12-02"} {"id":"good-1","date":"2026-12-02"} 
 origin/main == main: yes
 == run 2: bad queue file (second file malformed, first good)
-﻿[2026-12-02 15:28:24] Auto-sync started
-[2026-12-02 15:28:24] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
-[2026-12-02 15:28:25] HELD: not merging gemini-track into main (autosync-hold=true; tip subject: gemini work)
-[2026-12-02 15:28:25] ERROR: sync_board.py exited 1; nothing committed, ledger.jsonl and ledger_queue restored from HEAD
-[2026-12-02 15:28:26] Auto-sync finished
+﻿[2026-12-02 15:57:01] Auto-sync started
+[2026-12-02 15:57:01] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
+[2026-12-02 15:57:02] HELD: not merging gemini-track into main (autosync-hold=true; tip subject: gemini work)
+[2026-12-02 15:57:02] ERROR: sync_board.py exited 1; nothing committed, ledger.jsonl and ledger_queue restored from HEAD
+[2026-12-02 15:57:02] Auto-sync finished
 tracked tree clean: yes
 ledger: {"id":"seed","date":"2026-12-02"} {"id":"good-1","date":"2026-12-02"} 
 == run 3: Root pointed at a subdirectory
-﻿[2026-12-02 15:28:27] Auto-sync started
-[2026-12-02 15:28:27] REFUSED: git toplevel 'C:/Users/BanyAI/AppData/Local/Temp/claude/049bf3e090d16447/34ff2fc1-f082-47ac-97c0-931bdbb694fa/scratchpad/ss8_sync_test/work' does not match Root 'C:\Users\BanyAI\AppData\Local\Temp\claude\049bf3e090d16447\34ff2fc1-f082-47ac-97c0-931bdbb694fa\scratchpad\ss8_sync_test\work\scripts'
+﻿[2026-12-02 15:57:03] Auto-sync started
+[2026-12-02 15:57:04] REFUSED: git toplevel 'C:/Users/BanyAI/AppData/Local/Temp/claude/049bf3e090d16447/34ff2fc1-f082-47ac-97c0-931bdbb694fa/scratchpad/ss8_sync_test/work' does not match Root 'C:\Users\BanyAI\AppData\Local\Temp\claude\049bf3e090d16447\34ff2fc1-f082-47ac-97c0-931bdbb694fa\scratchpad\ss8_sync_test\work\scripts'
+== run 4: a subject that only MENTIONS [draft] mid-line must not hold the branch
+﻿[2026-12-02 15:57:05] Auto-sync started
+[2026-12-02 15:57:05] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
+[2026-12-02 15:57:06] HELD: not merging gemini-track into main (autosync-hold=true; tip subject: gemini work)
+[2026-12-02 15:57:06] ERROR: sync_board.py exited 1; nothing committed, ledger.jsonl and ledger_queue restored from HEAD
+[2026-12-02 15:57:07] Auto-sync finished
+m.txt on main: m.txt
 == clear hold, rerun: gemini-track should merge now
-﻿[2026-12-02 15:28:28] Auto-sync started
-[2026-12-02 15:28:29] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
-[2026-12-02 15:28:30] Auto-sync finished
-main files: BOARD.md a.txt g.txt ledger.jsonl ledger_queue/archived/.keep ledger_queue/archived/2026-12-02_a_good.json ledger_queue/archived/2026-12-02_good.json scripts/auto_sync.ps1 scripts/sync_board.py 
+﻿[2026-12-02 15:57:08] Auto-sync started
+[2026-12-02 15:57:08] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)
+[2026-12-02 15:57:10] Auto-sync finished
+main files: BOARD.md a.txt g.txt ledger.jsonl ledger_queue/archived/.keep ledger_queue/archived/2026-12-02_a_good.json ledger_queue/archived/2026-12-02_good.json m.txt scripts/auto_sync.ps1 scripts/sync_board.py 
 ledger: {"id":"seed","date":"2026-12-02"} {"id":"good-1","date":"2026-12-02"} {"id":"good-2","date":"2026-12-02"} 

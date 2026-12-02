@@ -42,6 +42,12 @@ echo "ledger: $(tr '\n' ' ' < ledger.jsonl)"
 echo "== run 3: Root pointed at a subdirectory"
 run "$(cygpath -w "$T/work/scripts")"
 cat .git/auto_sync.log
+echo "== run 4: a subject that only MENTIONS [draft] mid-line must not hold the branch"
+: > .git/auto_sync.log
+git checkout -q claude-track; echo m > m.txt; git add -A; git commit -qm "harden script (hold flag / [draft] tag)"; git checkout -q main
+run "$(cygpath -w "$T/work")"
+cat .git/auto_sync.log
+echo "m.txt on main: $(git ls-files m.txt)"
 echo "== clear hold, rerun: gemini-track should merge now"
 : > .git/auto_sync.log
 git config --unset branch.gemini-track.autosync-hold
