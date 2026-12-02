@@ -235,3 +235,8 @@ The comparison tests the basis change of the residual determinant, a square-clas
   - *Outcome.* Layer 2 confirms it at 107, 599 and 1049 (76, 121, 877).
   - *Open check.* The remaining 14 predictions, all units, can be checked by layer 2 at cost p³/2.
 - **[PROCESS]** Codex's auto-sync commit fba1cdd deleted the `verified_data/theta1_codex_audit/` receipts that 38421cf had just added. This is the same pattern as e02f6f9.
+- **[PROCESS FIX]** All of these came from the post-commit hook's `scripts/auto_sync.ps1`: e02f6f9 and fba1cdd (dropped receipts), 6b95d5e and cd6b856 (stray commits on claude-track; cd6b856 even reverted the first fix), and the committed BOARD conflict markers.
+  - *Root cause.* Git exports the committing worktree's `GIT_DIR` and `GIT_INDEX_FILE` to hooks, and the PowerShell child inherits them (checked with an env probe). After `Set-Location` to the main checkout, every git call acted on the committing worktree's branch and index but read the main checkout's files. So `git add -A` committed main's tree onto the agent's branch, which deletes the agent's newest files.
+  - *Script fix.* The script now drops all `GIT_*` variables first, and the local hook unsets them too. It skips a main checkout that is dirty, mid-merge or mid-rebase, or not on main. It stages only `ledger.jsonl` and `ledger_queue`. It aborts conflicting merges and refuses merges that add conflict markers.
+  - *Where to look.* Each skip, abort or refusal is logged to `.git/auto_sync.log` as CONFLICT, REFUSED or SKIPPED. Check that log when a track did not reach main.
+  - *sync_board.py.* It now merges origin/main instead of rebasing, and it aborts on conflicts.
