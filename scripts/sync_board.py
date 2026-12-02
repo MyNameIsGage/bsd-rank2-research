@@ -49,11 +49,17 @@ def process_queue():
             shutil.move(str(qfile), str(ARCHIVE_DIR / qfile.name))
     return added
 
+def merge_or_abort(ref):
+    """Merge ref; on conflict abort (never leave main mid-merge) and stop with an error."""
+    if run(["git", "merge", "--no-edit", ref], check=False).returncode != 0:
+        subprocess.run(["git", "merge", "--abort"], cwd=ROOT)
+        raise SystemExit(f"Merge of {ref} conflicted and was aborted; resolve it by hand, then rerun.")
+
 def merge_tracks():
     for branch in TRACKS:
         res = subprocess.run(["git", "rev-parse", "--verify", branch], cwd=ROOT, capture_output=True, text=True)
         if res.returncode == 0:
-            run(["git", "merge", "--no-edit", branch])
+            merge_or_abort(branch)
 
 def main():
     parser = argparse.ArgumentParser()
@@ -64,11 +70,12 @@ def main():
         merge_tracks()
     added = process_queue()
     if args.push:
-        status = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-        if status or added > 0:
-            run(["git", "add", "ledger.jsonl", "ledger_queue", "BOARD.md"])
+        run(["git", "add", "--", "ledger.jsonl", "ledger_queue", "BOARD.md"])
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode != 0:
             run(["git", "commit", "-m", f"Sync board and append {added} queued ledger entries"])
-        run(["git", "pull", "--rebase", "origin", "main"])
+        # Merge, not rebase: a rebase flattens the track merges and replays old commits.
+        run(["git", "fetch", "origin", "main"])
+        merge_or_abort("origin/main")
         run(["git", "push", "origin", "main"])
 
 if __name__ == "__main__":
