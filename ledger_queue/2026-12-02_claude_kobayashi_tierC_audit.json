@@ -1,0 +1,47 @@
+{
+  "id": "claude-389a1-ss6-tierC-sprung-2026-12-02",
+  "date": "2026-12-02",
+  "agent": "claude",
+  "task": "SS-6: close Tier C of the supersingular 389a1 certificate against the attached PDF; sign off on staged sha389_p16231.tex; 446d1 probe",
+  "report": "synthesis/ss_389a_theory_claude_audit.md#7",
+  "verification_directory": "verified_data/ss6_tierC_sprung/",
+  "attached_pdf": "arXiv:0903.3419v2 = F. Sprung, Iwasawa theory for elliptic curves at supersingular primes: a pair of main conjectures (J. Number Theory 132 (2012)); NOT Kobayashi 2003",
+  "curve": "389a1",
+  "model": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "sha_assumption": false,
+  "preprint_dependencies": [],
+  "verdicts": {
+    "kobayashi_2003_numbers": "STILL OPEN (source still not read); second-hand: Thm 9.3 = control (Kim 2013, Iovita-Pollack 2006); 4.1, 4.2, 7.3, 7.4, 8.16 unsupported as the divisibility statement",
+    "tier_C": "VERIFIED via Sprung Thm 1.4 = Thm 7.16 (eta = 1, n = 0 under surjectivity): Char(X^sharp(E/Q_inf)) contains (L^sharp_p) integrally in Z_p[[X]]; remaining unread cited input: Serre MG IV-23 Lemma 3 (mod p -> p-adic surjectivity, p >= 5)",
+    "sign_pairing": "Sprung Remark 6.16: (L^sharp, L^flat) = (L+, L-) in Pollack's notation = (L-, L+) in Kobayashi's; Pollack's L+ pairs with Kobayashi's X-; 'plus IMC' / X+ labels in Gemini's report and staged paper are mislabeled; Sha conclusion unaffected (Kim Thm 1.1 and IP Thm 6.8 hold for both signs over Q)",
+    "control": "Iovita-Pollack 2006 Thm 6.8 (read): injective, finite cokernel bounded in n, both signs, hypothesis (S) trivial for K = Q",
+    "kim_2013": "Thm 1.1 = Thm 3.14 re-read: extra condition only for Kobayashi Sel+, trivially satisfied over Q; Kobayashi Sel- needs nothing extra",
+    "paper_signoff": "NOT SIGNED OFF: gemini-track does not merge cleanly (BOARD.md conflict); staged 45f1f4d leaves corrections 1, 5, 7, 8, 9 unapplied, 10 unverified, sign labels unfixed; Table tab:ss-49k 17/17 rows verified"
+  },
+  "both_signs_IMC_primes": {
+    "note": "c2 of Pollack L- (connected) from layer2_probe.log",
+    "107": 76,
+    "599": 121,
+    "1049": 877
+  },
+  "probe_446d1": {
+    "script": "verified_data/ss6_tierC_sprung/cert_446d1.gp",
+    "receipt": "verified_data/ss6_tierC_sprung/cert_446d1.log",
+    "checks": "minimal, Delta_min = 2^2*223, semistable I2/I1, isogeny class 1, w = +1, rank 2, torsion 1, symbol denominators 1, S0 = 0 exact",
+    "c2_full_plus": {
+      "19": 16,
+      "61": 51
+    },
+    "conclusion": "Sha(446d1)[19^inf] = Sha(446d1)[61^inf] = 0 under the same inputs as 389a1 (Tier A, Sprung 7.16, IP 6.8, Kim 1.1, Serre IV-23 Lemma 3 unread)"
+  },
+  "status": "READY FOR CROSS-AUDIT",
+  "tools": [
+    "PARI/GP 2.19.1"
+  ]
+}

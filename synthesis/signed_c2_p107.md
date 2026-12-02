@@ -74,3 +74,4 @@ Two independent implementations agree on every residue:
   - Update from SS-4: Kobayashi's control map (Thm 9.3) is injective with **finite cokernel**. It is not an isomorphism.
   - The step T² | char(X⁺) is elementary.
   - The remaining gap is Kobayashi's integral ± divisibility in Λ, whose statement was not read. See [ss_389a_theory_claude_audit.md](ss_389a_theory_claude_audit.md), Tier C.
+  - **Update from SS-6: the gap is closed via Sprung.** Sprung, J. Number Theory 132 (2012), Thm 1.4 = Thm 7.16 (η = 1) gives the integral divisibility. **Sign labels:** our (Pollack's) L⁺ and L⁻ are Sprung's L♯ and L♭, which are **Kobayashi's L⁻ and L⁺** (Sprung Remark 6.16). So the "±-Selmer group" paired with our L⁺ is Kobayashi's Sel⁻. Both signs have unit c₂ at 107 (21 and 76), so both Kobayashi signed groups satisfy X ≅ (Λ/T)² here. See the audit report, §7.

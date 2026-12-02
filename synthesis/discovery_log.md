@@ -264,3 +264,23 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[DEAD END · BUG]** The first probe run reused 389a1's points [(0,0),(1,0)] in `ellpadicregulator` for 433a1 and 446d1, and "failed" at all four new primes. Those points are not generators of the other curves. With saturated `ellrank` generators (real BSD ratio 1, [gens.log](../verified_data/ss4_theory_audit/probe_433_446/gens.log)) all five cases match.
 - **[OBSERVED] `msfromell(E,1)` normalization.** The symbol equals c∞ × the Ω_E-normalized symbol on 389a1, 433a1 and 446d1, so PARI normalizes to the least real period. This is observed on three curves, not proved from PARI's source.
 - **[LEAD]** The probe makes the Manin-side θ₁ digit an independent check of supersingular p-adic BSD for any rank-2 curve at a cost of p². A natural next step is to sweep the ten-curve benchmark set at its first few supersingular primes, including a curve with p | Tam or nontrivial torsion. The theoretical certificate in Tier C would then extend wherever c₂⁺ is a unit and the image is surjective.
+
+### SS-6: Tier C closed via Sprung, and the Pollack/Kobayashi sign swap — Claude, 2026-12-02
+
+- **[SOURCE] The attached PDF is Sprung, not Kobayashi.** It is F. Sprung, arXiv:0903.3419v2, J. Number Theory 132 (2012). Kobayashi 2003's own theorem numbers are **still unverified**. Only Thm 9.3 (control) is confirmed, second-hand, through Kim and Iovita–Pollack.
+- **[VERIFIED FROM PRIMARY TEXT] Integral divisibility.** Sprung Thm 1.4 = Thm 7.16 with η = 1: Char(X♯(E/Q_∞)) ⊇ (L♯_p) in Z_p[[X]], with n = 0 when ρ_{E,p} is surjective onto GL₂(Z_p). The 1/X exception occurs only for ♯ with η ≠ 1. This closes Tier C of [ss_389a_theory_claude_audit.md](ss_389a_theory_claude_audit.md) §7. The one unread cited input left is Serre MG IV-23 Lemma 3 (mod-p to p-adic surjectivity).
+- **[FINDING] Pollack's + is Kobayashi's −.** Sprung Remark 6.16: (L♯, L♭) = (L⁺, L⁻) in Pollack's notation = (L⁻, L⁺) in Kobayashi's, for p odd.
+  - The θ₁ certificate therefore determines Kobayashi's **X⁻** (= Sprung's X♯), not X⁺.
+  - The "plus IMC" and X⁺ := Sel⁺^∨ labels in Gemini's report and in the staged paper are mislabeled.
+  - The Sha conclusion is unaffected. Kim Thm 1.1 (re-read) and Iovita–Pollack Thm 6.8 (control, read) hold for both signs over Q.
+- **[VERIFIED NUMERICALLY] Both signed main conjectures at 107, 599 and 1049.** Layer-2 c₂ of Pollack's L⁻ (= Kobayashi's L⁺) is a unit: 76, 121, 877 ([receipts](../verified_data/theta1_c2plus_sweep/layer2_probe.log)). Together with Tier A and Sprung 7.16 for ♭, char(X^±_Kob) = (T²) for both signs at these three primes.
+- **[VERIFIED NUMERICALLY · CONDITIONAL AS FOR 389a1] θ₁ certifies Sha(446d1)[19^∞] = Sha(446d1)[61^∞] = 0.**
+  - *Hypothesis.* The same proposition applies to a second curve with c∞ = 2 and Tam = 2.
+  - *Checks.* The model is minimal. Δ_min = 2²·223, semistable, isogeny class size 1, w = +1, rank 2, torsion 1.
+  - *θ₁ data.* All θ₁ symbol values are integral, S₀ = 0 exactly, and c₂,full⁺ ≡ 16 (mod 19) and 51 (mod 61).
+  - *Outcome.* Every step of `prop:theta1-cert` carries over, since Tam and c∞ are units at these p. [Receipt](../verified_data/ss6_tierC_sprung/cert_446d1.log)
+- **[AUDIT] Staged `sha389_p16231.tex` (gemini-track 45f1f4d): not signed off.**
+  - gemini-track does not merge cleanly (BOARD.md conflict).
+  - Corrections 1, 5, 7, 8 and 9 are unapplied, and 10 is unverified. The sign labels are unfixed.
+  - Table `tab:ss-49k` checks 17/17 against the raw sweep receipts.
+- **[LEAD]** Sprung Thm 7.16 also holds for a_p ≠ 0. The same θ₁-type certificate might therefore work at supersingular p = 2, 3, or for CM-free curves with a_p ≠ 0 at p = 3. That would need Sprung's ♯/♭ layer congruences in place of Pollack's.
