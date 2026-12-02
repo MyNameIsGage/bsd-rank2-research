@@ -1,0 +1,4 @@
+389a1 N=389 analytic_rank=2 w=1 Tam=1 tors=1 disc_sign=1 isogeny_class_size=1 first_two_ss_p>=5=[107, 599]
+433a1 N=433 analytic_rank=2 w=1 Tam=1 tors=1 disc_sign=-1 isogeny_class_size=1 first_two_ss_p>=5=[89, 191]
+446d1 N=446 analytic_rank=2 w=1 Tam=2 tors=1 disc_sign=1 isogeny_class_size=1 first_two_ss_p>=5=[19, 61]
+446d1 provenance: a_7=-4 (receipt -4)  a_3001=38 (table 38)

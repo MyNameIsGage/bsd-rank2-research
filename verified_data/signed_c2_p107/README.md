@@ -12,8 +12,8 @@ Prototype. Every number here was produced by the scripts in this directory with 
 
 Let θ_n = Σ_{a∈(Z/p^{n+1})^×} λ(a/p^{n+1})·(1+T)^{j(a)}, where ⟨a⟩ = γ^{j(a)}. Evaluating μ_α at the characters of Γ_n and taking the α ↔ −α average or difference gives:
 
-- **n = 2k+1:** θ_n ≡ (−1)^{k+1} ω_n⁺ L⁺ (mod ω_n), with ω_n⁺ = ∏_{even 1≤m≤n} Φ_{p^m}(1+T) (Pollack's convention, no factor T; Kobayashi's ω_n⁺ is T times this, his ω̃_n⁺ equals it).
-- **n = 2k:** θ_n ≡ (−1)^{k+1} ω_n⁻ L⁻ (mod ω_n), with ω_n⁻ = ∏_{odd 1≤m≤n} Φ_{p^m}(1+T) (= Kobayashi's ω̃_n⁻).
+- **n = 2k+1:** θ_n ≡ (−1)^{k+1} ω_n⁺ L⁺ (mod ω_n), with ω_n⁺ = ∏_{even 1≤m≤n} Φ_{p^m}(1+T) (Pollack's convention, no factor T; in Iovita–Pollack 2006 §4, following Kobayashi 2003 (not read here), ω_n⁺ is T times this and ω̃_n⁺ equals it).
+- **n = 2k:** θ_n ≡ (−1)^{k+1} ω_n⁻ L⁻ (mod ω_n), with ω_n⁻ = ∏_{odd 1≤m≤n} Φ_{p^m}(1+T) (= ω̃_n⁻ in the Iovita–Pollack/Kobayashi notation).
 
 These use log^±(ζ−1) = p^{−1−#}·ω_n^±(ζ−1) at characters of Γ_n. Working modulo T⁴ fixes c₀ exactly. It fixes c₁, c₂ and c₃ modulo p^⌈n/2⌉ for L⁺ and modulo p^{n/2} for L⁻, because the indeterminacy is T·ω_n^∓·Λ. Consequently layer 1 gives L⁺ mod p, layer 2 gives L⁻ mod p, layer 3 gives L⁺ mod p², and layer 4 gives L⁻ mod p².
 

@@ -191,6 +191,18 @@ Steps 3–5 are logically sound. One remark in Step 3, "X^+[p^∞] … has trivi
 
 Gemini's §5 table says Kobayashi and Kim were checked through "published citation summaries" and an abstract. Kim has now been checked against the full published text. Kobayashi still has not.
 
+### Numbers named in the assignment that are not otherwise covered above
+
+- **Kim Thm 2.14: no such statement.** In the full published text, §2 contains only Def 2.1 and Props 2.2 and 2.3, which are quoted from Kobayashi Props 8.23 and 8.24.
+  - The no-finite-submodule result for X^± over Q is **Thm 1.1 = Thm 3.14**.
+  - Other numbered items: Thm 1.2, Thm 1.3, Lemmas 3.3 and 3.9, Props 3.1–3.15 and Cor 3.11.
+- **Kobayashi Prop 8.16: unverified.** The source was not read. No text available here cites "8.16" (Kim 2013, Iovita–Pollack 2006, Pollack 2003, Wuthrich 2014).
+  - For control, Kim cites Kobayashi **Thm 9.3**, or Iovita–Pollack Prop 4.28.
+  - For local points, Kim cites Kobayashi Props **8.7, 8.12(ii), 8.23 and 8.24**.
+- **Kobayashi Thm 4.1, Thm 4.2, Thm 7.3 and Thm 7.4: unverified.** The source was not read, and none of the available texts cites these numbers.
+  - The "Lemma 7.4" in Iovita–Pollack is that paper's own lemma.
+  - The "[2, Lemma 4.2]" in Kim refers to Kim's reference [2], not to Kobayashi.
+
 ## 6. Exploratory probe (30%): c₂,full⁺ versus R_{γ,ω} on 433a1 and 446d1
 
 **Hypothesis.** At a good supersingular p ≥ 5 of a rank-2 curve, c₂,full⁺ ≡ −(Tam·#Sha/tors²)·R_{γ,ω} (mod p).
