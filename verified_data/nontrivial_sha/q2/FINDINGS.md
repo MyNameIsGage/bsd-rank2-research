@@ -53,7 +53,7 @@ The Python run checks the Legendre symbols against direct Kummer coordinates of 
 Run the following in this directory in PowerShell on the research machine.
 
 ~~~powershell
-$gpExe = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
+$gpExe = 'gp'
 & $gpExe -fq descent.gp
 & $gpExe -fq finite_group_check.gp | Set-Content -Encoding utf8NoBOM finite_group_replay.log
 python -B localizations.py --compare-gp finite_group_replay.log

@@ -28,9 +28,9 @@ C_SRC = OUT_DIR / "ss72_cartier_kernel.c"
 DLL_PATH = OUT_DIR / "ss72_cartier_kernel.dll"
 CLANG_EXE = os.environ.get(
     "BSD_CC",
-    "C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/leanenv/lean-4.36.0-windows/bin/clang.exe",
+    "clang",
 )
-GP_EXE = "C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+GP_EXE = os.environ.get("BSD_GP", "gp")
 
 
 def compile_kernel():

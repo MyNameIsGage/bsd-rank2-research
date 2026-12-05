@@ -1,7 +1,8 @@
 """Build the stratified Direction-1 sample from Cremona's allbsd (cached, N<10000) and write GP chunk jobs.
 Split is FROZEN by conductor: train N<7000, held-out 7000<=N<10000 (decided before any search)."""
 import random, json, hashlib, pathlib
-SRC = r'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/ten/allbsd.txt'
+import os
+SRC = os.environ.get('BSD_ALLBSD', 'allbsd.txt')  # Cremona allbsd.txt, N < 10000
 raw = open(SRC,'rb').read()
 rows = [l.split() for l in raw.decode().splitlines()]
 random.seed(20261201)

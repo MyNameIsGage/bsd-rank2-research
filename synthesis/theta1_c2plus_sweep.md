@@ -79,7 +79,7 @@ The connected and full periods differ by the factor 2, which is a unit at odd p,
 ## Replay
 
 ```powershell
-$GP = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
+$GP = 'gp'
 Set-Location verified_data/theta1_c2plus_sweep
 python -B theta1.py --primes 107 599 1049 2957 6661 8263 9397 9551 14633 15101 28591 30671 30869 31799 34781 36263 45161 --gp $GP --out replay.json
 ```

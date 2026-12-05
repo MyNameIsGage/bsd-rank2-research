@@ -3,4 +3,4 @@ error error("not a function in function call")
   ***   expected character: ',' or ')' instead of: ...ft(T),x,y,b,lift(t)]);if(
   ***   ++accepted==8,break))
   ***   ^---------------------
-... skipping file 'C:\Users\BanyAI\Documents\BSD_Codex\verified_data\kurihara_length2_codex_audit\pairs\local.gp'
+... skipping file 'BSD_Codex\verified_data\kurihara_length2_codex_audit\pairs\local.gp'

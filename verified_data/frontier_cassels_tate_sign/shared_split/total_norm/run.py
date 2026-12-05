@@ -16,7 +16,7 @@ inputs=dict(f1=pts["first"]["field"],f2=pts["second"]["field"],sig=[pts["generat
             Bco=read(data/"2834-cocycle.json")["cocycle_xy"],
             Xfun=read(data/"2834-first-orbit.json")["curve_function_coefficients"],
             Yfun=read(data.parent/"reverse2834/tower.json")["first_orbit_function"],common=read(rec)["common_norm_in_degree48"])
-GP=os.environ.get("BSD_GP") or shutil.which("gp") or str(Path.home()/"Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+GP=os.environ.get("BSD_GP") or shutil.which("gp") or "gp"
 src='read("norm.gp");read("reduction.gp");\n'+"".join(k+"="+json.dumps(v)+";\n" for k,v in inputs.items())
 def call(expr):
     r=subprocess.run([GP,"-fq","-s","220M"],cwd=here,input=src+"iferr(print("+expr+"),e,print(e);quit(1));quit(0)\n",capture_output=True,text=True,timeout=70)

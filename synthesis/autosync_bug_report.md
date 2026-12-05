@@ -8,14 +8,14 @@
 
 ## 1. Root Cause of the `fba1cdd` Deletion Bug
 
-When Codex committed `38421cf` (*"Independently evaluate the first signed layer at all 17 supersingular primes"*, adding 13 files / 1,124 lines under `verified_data/theta1_codex_audit/`) in `C:\Users\BanyAI\Documents\BSD_Codex`, Git fired the repository's shared `post-commit` hook, which launched the **pre-fix** `scripts/auto_sync.ps1` (`4743591`).
+When Codex committed `38421cf` (*"Independently evaluate the first signed layer at all 17 supersingular primes"*, adding 13 files / 1,124 lines under `verified_data/theta1_codex_audit/`) in `BSD_Codex`, Git fired the repository's shared `post-commit` hook, which launched the **pre-fix** `scripts/auto_sync.ps1` (`4743591`).
 
 Two defects interacted to delete Codex's newly committed files from `codex-track` HEAD (`fba1cdd`, 14 files / 1,149 deletions):
 
 1. **Leaked Git Hook Environment Variables (`GIT_DIR`, `GIT_INDEX_FILE`):**
-   Git exports the committing worktree's `GIT_DIR` (`BSD_Blackboard/.git/worktrees/BSD_Codex`) and `GIT_INDEX_FILE` into hook subprocesses. Although `auto_sync.ps1` ran `Set-Location C:\Users\BanyAI\Documents\BSD_Blackboard`, every bare `git` invocation honored the inherited `GIT_DIR` and `GIT_INDEX_FILE`—targeting **`codex-track`'s branch and index** while reading **the `BSD_Blackboard` (`main`) working tree**.
+   Git exports the committing worktree's `GIT_DIR` (`BSD_Blackboard/.git/worktrees/BSD_Codex`) and `GIT_INDEX_FILE` into hook subprocesses. Although `auto_sync.ps1` ran `Set-Location BSD_Blackboard`, every bare `git` invocation honored the inherited `GIT_DIR` and `GIT_INDEX_FILE`—targeting **`codex-track`'s branch and index** while reading **the `BSD_Blackboard` (`main`) working tree**.
 2. **Unscoped `git add -A` on a Cross-Worktree Tree/Index Mismatch:**
-   Because `verified_data/theta1_codex_audit/` existed in `codex-track`'s index (just committed at `38421cf`) but did **not** exist on disk in `BSD_Blackboard` (`main`), `auto_sync.ps1`'s blanket `git add -A` + `git commit -m "Auto-sync ledger queue and board"` interpreted the missing directory in `BSD_Blackboard` as **13 deleted files** and committed those deletions straight onto `codex-track` (`fba1cdd`). The physical files remained untouched (now untracked) on disk in `C:\Users\BanyAI\Documents\BSD_Codex`.
+   Because `verified_data/theta1_codex_audit/` existed in `codex-track`'s index (just committed at `38421cf`) but did **not** exist on disk in `BSD_Blackboard` (`main`), `auto_sync.ps1`'s blanket `git add -A` + `git commit -m "Auto-sync ledger queue and board"` interpreted the missing directory in `BSD_Blackboard` as **13 deleted files** and committed those deletions straight onto `codex-track` (`fba1cdd`). The physical files remained untouched (now untracked) on disk in `BSD_Codex`.
 
 The exact same mechanism produced `e02f6f9` (dropping `supersingular_389a1_49009` receipts) and `cd6b856`.
 

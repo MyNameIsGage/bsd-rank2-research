@@ -40,7 +40,7 @@ def coefficients():
 def main():
     gp = sys.argv[1] if len(sys.argv) > 1 else os.getenv("BSD_GP") or shutil.which("gp.exe") or shutil.which("gp")
     if not gp:
-        gp = Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+        gp = "gp"
     proc = subprocess.run([str(gp), "-fq"], input=(HERE / "heights.gp").read_bytes(), capture_output=True, timeout=70, check=True)
     output = proc.stdout.decode().replace("\r", "")
     if proc.stderr or output.splitlines()[-1] != "PASS":

@@ -7,8 +7,7 @@ import subprocess
 
 HERE=Path(__file__).resolve().parent
 DATA=HERE.parent/'cyclic_fields'
-GP=os.environ.get('BSD_GP') or shutil.which('gp.exe') or shutil.which('gp') or str(
-    Path.home()/'Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe')
+GP=os.environ.get('BSD_GP') or shutil.which('gp.exe') or shutil.which('gp') or "gp"
 SRC=(DATA/'norm.gp').read_text()+'\n'+(HERE/'reduce.gp').read_text()
 
 

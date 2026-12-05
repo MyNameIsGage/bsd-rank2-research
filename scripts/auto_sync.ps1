@@ -6,9 +6,15 @@ $env:BSD_AUTO_SYNCING = "1"
 # That is how e02f6f9, fba1cdd, 6b95d5e and cd6b856 happened. Drop them all.
 Get-ChildItem Env: | Where-Object { $_.Name -like 'GIT_*' } | ForEach-Object { Remove-Item "Env:$($_.Name)" -ErrorAction SilentlyContinue }
 # Overridable for testing on a scratch clone; defaults are the live setup.
-$Root = if ($env:BSD_SYNC_ROOT) { $env:BSD_SYNC_ROOT } else { "C:\Users\BanyAI\Documents\BSD_Blackboard" }
+# Default Root: the main checkout, found from the shared git dir so this works when launched from any worktree.
+$Root = if ($env:BSD_SYNC_ROOT) { $env:BSD_SYNC_ROOT } else {
+    $common = (git -C $PSScriptRoot rev-parse --path-format=absolute --git-common-dir 2>$null)
+    if (-not $common) { exit 0 }
+    Split-Path -Parent $common }
+# Default worktrees: sibling folders of the main checkout.
+$Parent = Split-Path -Parent $Root
 $Worktrees = if ($env:BSD_SYNC_WORKTREES) { $env:BSD_SYNC_WORKTREES -split ';' } else {
-    @("C:\Users\BanyAI\Documents\BSD_Codex", "C:\Users\BanyAI\Documents\BSD_Codex_2", "C:\Users\BanyAI\Documents\BSD_Claude", "C:\Users\BanyAI\Documents\BSD_Gemini") }
+    @("BSD_Codex", "BSD_Codex_2", "BSD_Claude", "BSD_Gemini") | ForEach-Object { Join-Path $Parent $_ } }
 $Branches = @("codex-track", "codex-track-2", "claude-track", "gemini-track")
 $GitDir   = (git -C $Root rev-parse --absolute-git-dir 2>$null)
 if (-not $GitDir) { exit 0 }

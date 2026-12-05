@@ -95,7 +95,7 @@ Run from the project root using Python 3.13.16 and PARI/GP 2.19.1. The first scr
 
 ~~~powershell
 $d = 'verified_data/nontrivial_sha'
-$g = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
+$g = 'gp'
 python -B "$d/benchmark.py" --gp $g
 python -B "$d/catalogue_minima.py"
 python -B "$d/intervals/certify.py" --gp $g

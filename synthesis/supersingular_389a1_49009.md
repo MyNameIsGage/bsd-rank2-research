@@ -39,6 +39,6 @@ The first entry, 107, matches the supersingular control a₁₀₇ = 0 already r
 **Reproduce** (from `verified_data/supersingular_389a1_49009/`):
 
 ```powershell
-& 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe' -fq sweep.gp
+& gp -fq sweep.gp
 python -B pointcount.py
 ```

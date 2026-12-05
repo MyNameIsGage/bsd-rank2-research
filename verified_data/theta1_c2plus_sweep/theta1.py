@@ -36,8 +36,7 @@ I8, I32, I64, U64 = ctypes.c_int8, ctypes.c_int32, ctypes.c_int64, ctypes.c_uint
 def compile_native(directory):
     cc = os.environ.get("BSD_CC") or shutil.which("clang") or shutil.which("cc")
     if not cc and os.name == "nt":
-        cc = str(Path.home() / "Documents/Codex/2026-11-27/g/work/leanenv"
-                 / "lean-4.36.0-windows/bin/clang.exe")
+        cc = "clang"
     lib = Path(directory) / ("theta1.dll" if os.name == "nt" else "theta1.so")
     flags = ["-O3", "-shared"]
     if os.name == "nt":

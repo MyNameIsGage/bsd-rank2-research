@@ -22,7 +22,7 @@ def one(n,owner,xx):
           xx["denominator" if short else "point_den"],marks[owner],marks[1-owner],E,F]
     formula="weights("+",".join([*map(str,args),*maps])+")"
     src='read("kummer.gp");\niferr(print('+formula+'),e,print(e);quit(1));quit(0)\n'
-    gp=os.environ.get("BSD_GP") or shutil.which("gp") or str(Path.home()/"Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+    gp=os.environ.get("BSD_GP") or shutil.which("gp") or "gp"
     r=subprocess.run([gp,"-fq","-s","250M"],cwd=here,input=src,capture_output=True,text=True,timeout=70)
     if r.returncode or r.stderr.strip():raise RuntimeError(r.stdout[-1300:]+r.stderr[-1300:])
     rank,rc=json.loads(r.stdout)

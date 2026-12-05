@@ -18,7 +18,7 @@ LIMIT = 2_000_000
 def main():
     gp = sys.argv[1] if len(sys.argv) > 1 else os.getenv("BSD_GP") or shutil.which("gp.exe") or shutil.which("gp")
     if not gp:
-        gp = Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+        gp = "gp"
     cmd = f"E=ellinit([1,-1,0,-672055191,-6705708066275]);print(E.omega[1]);print(ellan(E,{LIMIT}));quit;\n"
     proc = subprocess.run([str(gp), "-fq", "-s", "250M"], input=cmd.encode(), capture_output=True, timeout=65, check=True)
     if proc.stderr:

@@ -96,7 +96,7 @@ python -B verified_data/mt_converse_audit/compare.py
 In Windows PowerShell on the original PC, the equivalent replay is
 
 ~~~powershell
-$gpExe = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
+$gpExe = 'gp'
 & $gpExe -fq verified_data/mt_converse_audit/local_arithmetic.gp | Set-Content -Encoding ascii verified_data/mt_converse_audit/local_arithmetic.jsonl
 python -B verified_data/mt_converse_audit/analytic_replay.py --gp $gpExe --output verified_data/mt_converse_audit/analytic_receipt.json
 python -B verified_data/mt_converse_audit/compare.py

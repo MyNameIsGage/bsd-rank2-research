@@ -16,8 +16,7 @@ data = read("2834-points.json")
 inputs = [data["first"]["field"], data["second"]["field"], data["quartic"],
           read("2834-first-chord.json")["jacobian_difference_xy"],
           read("2834-cocycle.json")["cocycle_xy"]]
-gp = os.environ.get("BSD_GP") or shutil.which("gp") or shutil.which("gp.exe") or str(
-    Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+gp = os.environ.get("BSD_GP") or shutil.which("gp") or shutil.which("gp.exe") or "gp"
 mode = next((name for name in ("inert", "imageWitness", "sieve") if "--" + name in sys.argv), "probe")
 program = "\n".join((HERE / name).read_text() for name in ("chord.gp", "sieve.gp", "inert.gp"))
 cmd = "iferr(print(" + mode + "(" + repr(inputs) + ")),e,print(e);quit(1));quit(0)\n"

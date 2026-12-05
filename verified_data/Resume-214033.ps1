@@ -1,10 +1,12 @@
 $ErrorActionPreference = 'Stop'
-Set-Location 'C:\Users\BanyAI\Documents\Codex\2026-11-27\g'
+# BSD_G_ROOT: the original authoring tree holding work\ and outputs\ (not included in this repository).
+if (-not $env:BSD_G_ROOT) { throw 'Set BSD_G_ROOT to the original authoring tree before resuming.' }
+Set-Location $env:BSD_G_ROOT
 $runDir = (Resolve-Path '.\work\levelraise\intermediate7r').Path
 $packageDir = (Resolve-Path '.\outputs\level_raising\intermediate7r').Path
 $gpExe = (Resolve-Path '.\work\cyclotomic-tools\bin\gp.exe').Path
 function Invoke-CheckedPython {
-    & 'C:/Program Files/Python313/python.exe' -B @args
+    & python -B @args
     if ($LASTEXITCODE -ne 0) { throw "Python exited with code $LASTEXITCODE" }
 }
 Invoke-CheckedPython "$packageDir\resume_check.py" 214033 --data "$runDir" --against "$packageDir\receipts\214033\checkpoint.json"

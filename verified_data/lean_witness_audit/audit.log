@@ -1,4 +1,4 @@
-$ C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lake.EXE env lean -DwarningAsError=true Audit.lean
+$ <g>\work\leanenv\lean-4.36.0-windows\bin\lake.EXE env lean -DwarningAsError=true Audit.lean
 RankTwoBSD.Arithmetic.ArithmeticKummerSequence {E : WeierstrassCurve ℚ} [E.IsElliptic] {q : ℕ} [Fact (Nat.Prime q)]
   (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)
   (D : RankTwoBSD.Arithmetic.FullPointLocalization E) : Type

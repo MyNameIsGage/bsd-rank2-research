@@ -4,7 +4,7 @@ Standalone 17-prime reconciliation script for 389a1 at all odd supersingular
 primes p < 49,009 across three tracks:
   - Claude: verified_data/theta1_c2plus_sweep/sweep.json & summary.json
   - Codex:  git commit 38421cf (codex-track history) AND read-only inspection of
-            C:/Users/BanyAI/Documents/BSD_Codex/verified_data/theta1_codex_audit/receipts/moments.json
+            <BSD_Codex worktree>/verified_data/theta1_codex_audit/receipts/moments.json
   - Gemini: verified_data/ss_389a_gemini_audit/theta1_receipt.json (p = 107, 599, 1049, 2957)
             plus fresh SHA-256 verification of Gemini's 4 bin vectors.
 
@@ -13,6 +13,7 @@ verified_data/ss_theta1_reconciliation/.
 """
 
 import hashlib
+import os
 import json
 import subprocess
 from pathlib import Path
@@ -23,8 +24,10 @@ OUT_DIR = Path(__file__).resolve().parent
 CLAUDE_SWEEP = ROOT / "verified_data" / "theta1_c2plus_sweep" / "sweep.json"
 CLAUDE_SUMMARY = ROOT / "verified_data" / "theta1_c2plus_sweep" / "summary.json"
 GEMINI_RECEIPT = ROOT / "verified_data" / "ss_389a_gemini_audit" / "theta1_receipt.json"
-CODEX_WT_MOMENTS = Path("C:/Users/BanyAI/Documents/BSD_Codex/verified_data/theta1_codex_audit/receipts/moments.json")
-CODEX_WT_CSV = Path("C:/Users/BanyAI/Documents/BSD_Codex/verified_data/theta1_codex_audit/receipts/results.csv")
+# Codex worktree root; set BSD_CODEX_WT to read the receipts from a separate checkout.
+CODEX_WT = Path(os.environ.get("BSD_CODEX_WT", ROOT))
+CODEX_WT_MOMENTS = CODEX_WT / "verified_data" / "theta1_codex_audit" / "receipts" / "moments.json"
+CODEX_WT_CSV = CODEX_WT / "verified_data" / "theta1_codex_audit" / "receipts" / "results.csv"
 CODEX_COMMIT = "38421cf"
 
 

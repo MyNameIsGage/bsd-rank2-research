@@ -17,6 +17,7 @@ Verifies:
 """
 
 import argparse
+import os
 import csv
 import json
 from math import comb, gcd
@@ -25,7 +26,7 @@ import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-GP_EXE = r"C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\cyclotomic-tools\bin\gp.exe"
+GP_EXE = os.environ.get("BSD_GP", "gp")
 DATA = ROOT / "verified_data"
 AUDIT_DIR = DATA / "equation_star_audit"
 RECEIPT_FILE = AUDIT_DIR / "audit_receipt.json"

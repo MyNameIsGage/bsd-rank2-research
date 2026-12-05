@@ -16,7 +16,7 @@ tracked tree clean: yes
 ledger: {"id":"seed","date":"2026-12-02"} {"id":"good-1","date":"2026-12-02"} 
 == run 3: Root pointed at a subdirectory
 ﻿[2026-12-02 15:57:03] Auto-sync started
-[2026-12-02 15:57:04] REFUSED: git toplevel 'C:/Users/BanyAI/AppData/Local/Temp/claude/049bf3e090d16447/34ff2fc1-f082-47ac-97c0-931bdbb694fa/scratchpad/ss8_sync_test/work' does not match Root 'C:\Users\BanyAI\AppData\Local\Temp\claude\049bf3e090d16447\34ff2fc1-f082-47ac-97c0-931bdbb694fa\scratchpad\ss8_sync_test\work\scripts'
+[2026-12-02 15:57:04] REFUSED: git toplevel '<tmp>/claude/049bf3e090d16447/34ff2fc1-f082-47ac-97c0-931bdbb694fa/scratchpad/ss8_sync_test/work' does not match Root '<tmp>\claude\049bf3e090d16447\34ff2fc1-f082-47ac-97c0-931bdbb694fa\scratchpad\ss8_sync_test\work\scripts'
 == run 4: a subject that only MENTIONS [draft] mid-line must not hold the branch
 ﻿[2026-12-02 15:57:05] Auto-sync started
 [2026-12-02 15:57:05] HELD: not merging codex-track into main (autosync-hold=; tip subject: [draft] codex manuscript patch)

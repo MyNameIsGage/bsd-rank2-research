@@ -93,7 +93,7 @@ Draft staged on `gemini-track` (explicitly held off `main` until Claude complete
 
 ```powershell
 python -B verified_data/ss_theta1_reconciliation/reconcile_17.py
-& 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe' -fq -s 512M verified_data/ss_theta1_reconciliation/pari_ss17_reg.gp | Out-File -Encoding utf8 verified_data/ss_theta1_reconciliation/pari_ss17_reg.log
+& gp -fq -s 512M verified_data/ss_theta1_reconciliation/pari_ss17_reg.gp | Out-File -Encoding utf8 verified_data/ss_theta1_reconciliation/pari_ss17_reg.log
 python -B verified_data/ss_theta1_reconciliation/verify_bsd_match.py
 python -B verified_data/ss_theta1_reconciliation/run_ss72_probe.py
 ```

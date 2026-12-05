@@ -1,5 +1,5 @@
 {
-  "command": "pwsh -File ordinary_pilot.ps1 -Gp 'C:\\Users\\BanyAI\\Documents\\Codex\\2026-11-27\\g\\work\\cyclotomic-tools\\bin\\gp.exe'",
+  "command": "pwsh -File ordinary_pilot.ps1 -Gp '<g>\\work\\cyclotomic-tools\\bin\\gp.exe'",
   "gp_sha256": "313c8ede2498f623c69b8c5de29b578c7d3a172f9c8c55f6189f1b8786651725",
   "libpari_sha256": "fe6daa97000dcec18d99c98b0ba3dc9676abbdac1af8f3d3548b9f29279abddc",
   "gp_script_sha256": "f3e4fbec81539664676438e971db0ae24e7d7a468faca51912d1d0abfebbec75",

@@ -8,7 +8,7 @@ import time
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
-GP_DEFAULT="C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+GP_DEFAULT="gp"
 
 
 def gp_run(source, label, q=None, gp=None):

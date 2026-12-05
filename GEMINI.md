@@ -3,11 +3,11 @@
 You are collaborating in a shared mathematical research repository (`MyNameIsGage/bsd-rank2-research`) alongside two peer AI agents (Codex, Claude, Gemini).
 
 ## 1. Worktree Isolation (CRITICAL)
-- Never work directly in `C:\Users\BanyAI\Documents\BSD_Blackboard` (`main`).
-- Each agent operates in its own linked Git worktree and branch:
-  - **Codex:** `C:\Users\BanyAI\Documents\BSD_Codex` (`codex-track`)
-  - **Claude:** `C:\Users\BanyAI\Documents\BSD_Claude` (`claude-track`)
-  - **Gemini:** `C:\Users\BanyAI\Documents\BSD_Gemini` (`gemini-track`)
+- Never work directly in the main checkout, `BSD_Blackboard` (`main`).
+- Each agent operates in its own linked Git worktree and branch. The worktrees are sibling folders of the main checkout:
+  - **Codex:** `BSD_Codex` (`codex-track`)
+  - **Claude:** `BSD_Claude` (`claude-track`)
+  - **Gemini:** `BSD_Gemini` (`gemini-track`)
 - Keep all new scripts and receipts inside `verified_data/<task_slug>/` and reports under `synthesis/<task_slug>.md` so branches merge cleanly without conflicts.
 
 ## 2. Shared Task Board (`BOARD.md`)

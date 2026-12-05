@@ -25,7 +25,7 @@ The other odd ordinary rows use PARI's canonical `ellpadicregulator` with the sl
 From the board root in PowerShell, set `BSD_GP` to the local PARI/GP executable and run the following.
 
 ~~~powershell
-$env:BSD_GP = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
+$env:BSD_GP = 'gp'
 python -B verified_data/sw_exclusions/scan/run_scan.py
 python -B verified_data/sw_exclusions/scan/check_scan.py
 ~~~

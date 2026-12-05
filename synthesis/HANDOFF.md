@@ -29,10 +29,11 @@ The broader BSD study verified the basis $(0,0),(1,0)$, regulator $0.15246017794
 To continue on this PC, run the following in PowerShell. The script first verifies the saved checkpoint and stops on a failed step. Only its read-only preflight was executed after the stop.
 
 ```powershell
-& 'C:\Users\BanyAI\Documents\BSD_Blackboard\verified_data\Resume-214033.ps1'
+$env:BSD_G_ROOT = '<path to the original authoring tree>'
+& ./verified_data/Resume-214033.ps1
 ```
 
-The [resume script](../verified_data/Resume-214033.ps1) uses the [original computation directory](<C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/levelraise/intermediate7r>) and its existing PARI/GP and compiled libraries. A second [checkpoint archive](../verified_data/214033-checkpoint.zip) contains the generated graph, weights, old line, independent prefix, vectors, moments and coordinate samples. All 17 data files were read back from the ZIP and matched against the source hashes. The archive is 513,705,554 bytes. Its SHA-256 is `ca58dbb86184c6d9e400a3a5f1c159c2b9ccc95eca13abebd441c374aed3a4cc`. [Per-file manifest](../verified_data/214033-checkpoint.json)
+The [resume script](../verified_data/Resume-214033.ps1) uses the original computation directory (`<g>/work/levelraise/intermediate7r`, not in this repository) and its existing PARI/GP and compiled libraries. A second [checkpoint archive](../verified_data/214033-checkpoint.zip) contains the generated graph, weights, old line, independent prefix, vectors, moments and coordinate samples. All 17 data files were read back from the ZIP and matched against the source hashes. The archive is 513,705,554 bytes. Its SHA-256 is `ca58dbb86184c6d9e400a3a5f1c159c2b9ccc95eca13abebd441c374aed3a4cc`. [Per-file manifest](../verified_data/214033-checkpoint.json)
 
 For recovery elsewhere, extract the research archive into an empty folder, then extract the checkpoint ZIP into its `intermediate7r` directory so that `214033/sequence/progress.json` is under that directory. The bundled `intermediate7r/README.md` describes the Windows OpenCL, compiler and PARI/GP setup. The adjacent `RESUME_214033.md` gives the individual continuation commands. Once the intermediate packet is measured, `intermediate_graph13/apply_actual.py` compares its labelled order with the actual 214033 constraints.
 
@@ -49,4 +50,4 @@ For the unresolved **203659** rank, there is a separate decisive test at $389\cd
 | [Checkpoint archive](../verified_data/214033-checkpoint.zip), [manifest](../verified_data/214033-checkpoint.json) and [resume script](../verified_data/Resume-214033.ps1) | Restart state for 214033 and the exact continuation command |
 | [Release verification](../verified_data/verification.json) and [research ledger](../ledger.jsonl) | Delivered archive digests, PDF checks and replay outcomes, plus the safe-stop entry |
 
-Final verification replayed 21 entry points from fresh extractions of the two research archives. Both delivered PDFs matched their archive copies byte for byte. A separate fresh extraction of the checkpoint ZIP passed the same read-only preflight as the original run directory. The completed 203659 sequence, graph and operator data also remain in the [original 203659 run directory](<C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/levelraise/intermediate7r/203659>).
+Final verification replayed 21 entry points from fresh extractions of the two research archives. Both delivered PDFs matched their archive copies byte for byte. A separate fresh extraction of the checkpoint ZIP passed the same read-only preflight as the original run directory. The completed 203659 sequence, graph and operator data also remain in the original 203659 run directory (`<g>/work/levelraise/intermediate7r/203659`, not in this repository).

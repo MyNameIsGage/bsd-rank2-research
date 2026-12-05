@@ -1,8 +1,8 @@
 #!/bin/sh
 # Dry-run of the hardened auto_sync.ps1 on a throwaway repo with a bare origin.
 set -e
-SRC=/c/Users/BanyAI/Documents/BSD_Claude
-T=/c/Users/BanyAI/AppData/Local/Temp/claude/049bf3e090d16447/34ff2fc1-f082-47ac-97c0-931bdbb694fa/scratchpad/ss8_sync_test
+SRC=${BSD_SRC:-$(git rev-parse --show-toplevel)}
+T=${TMPDIR:-/tmp}/ss8_sync_test
 rm -rf "$T"; mkdir -p "$T"; cd "$T"
 git init -q -b main work
 cd work

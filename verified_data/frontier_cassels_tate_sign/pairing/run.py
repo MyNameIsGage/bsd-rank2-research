@@ -4,7 +4,7 @@ import subprocess
 import sys
 
 here = Path(__file__).resolve().parent
-gp = os.environ.get("BSD_GP") or Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+gp = os.environ.get("BSD_GP") or shutil.which("gp") or "gp"
 if len(sys.argv) != 3 or sys.argv[2] not in {"2834", "196794"}:
     raise SystemExit("Usage: python -B run.py SCRIPT_STEM 2834|196794")
 stem, target = sys.argv[1:]

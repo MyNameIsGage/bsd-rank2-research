@@ -7,6 +7,7 @@ Rules fixed by Cremona-Mazur / Agashe-Stein visibility theory BEFORE looking at 
 Only curves with certified-irreducible rho_bar_q (some Frobenius with irreducible char poly mod q) are scored.
 Ground truth: q | Sha_an(E) from Cremona's allbsd. Frozen split: train N<7000, test 7000<=N<10000."""
 import glob, json, collections
+import os
 def primes(n):
     s=[1]*n; s[0]=s[1]=0
     for i in range(2,int(n**.5)+1):
@@ -17,7 +18,7 @@ ap = {}
 for f in glob.glob('ap_*.txt'):
     for l in open(f):
         k, v = l.strip().split(';'); ap[k] = [int(x) for x in v.strip('[]').split(',')]
-rows = [l.split() for l in open(r'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/ten/allbsd.txt')]
+rows = [l.split() for l in open(os.environ.get('BSD_ALLBSD', 'allbsd.txt'))]
 opt = {r[0]+r[1]: dict(N=int(r[0]), rank=int(r[4]), sha=int(round(float(r[10]))), tam=int(r[6]), tors=int(r[5])) for r in rows if r[2]=='1'}
 bylevel = collections.defaultdict(list)
 for k, d in opt.items(): bylevel[d['N']].append(k)

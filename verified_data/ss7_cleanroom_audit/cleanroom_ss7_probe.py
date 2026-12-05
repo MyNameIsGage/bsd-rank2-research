@@ -20,7 +20,7 @@ import os
 import subprocess
 import time
 
-GP_EXE = "C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+GP_EXE = os.environ.get("BSD_GP", "gp")
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 GP_SCRIPT = r"""
