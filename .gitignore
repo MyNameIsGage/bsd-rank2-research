@@ -1,3 +1,5 @@
 ﻿*.pyz
 *.zip
 campaigns/
+__pycache__/
+*.pyc

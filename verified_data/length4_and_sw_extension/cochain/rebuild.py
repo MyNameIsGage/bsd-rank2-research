@@ -19,7 +19,7 @@ import moments as m
 from prime_traces import chunks, trace_file, LAST, STEP
 
 CACHE = HERE / "cache"
-DEFAULT_GP = Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+DEFAULT_GP = "gp"
 
 
 def read_gp(gp, lo, hi):

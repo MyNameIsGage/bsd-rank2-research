@@ -37,7 +37,7 @@ def read(path):
 def gp(expression):
     binary = os.environ.get("BSD_GP") or shutil.which("gp.exe") or shutil.which("gp")
     if not binary:
-        binary = Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+        binary = "gp"
     code = (HERE / "check.gp").read_text() + '\niferr(' + expression + ',err,print(err);quit(1));quit(0)\n'
     run = subprocess.run([binary, "-fq", "-s", "500M"], input=code, text=True,
                          stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=DEADLINE, check=True)

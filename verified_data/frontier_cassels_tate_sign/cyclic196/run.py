@@ -9,7 +9,7 @@ from time import monotonic
 HERE = Path(__file__).resolve().parent
 SEARCH = HERE.parent / "cyclic_fields"
 MODELS = HERE.parent / "models196"
-GP = os.environ.get("BSD_GP") or shutil.which("gp") or str(Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+GP = os.environ.get("BSD_GP") or shutil.which("gp") or "gp"
 if hasattr(sys, "set_int_max_str_digits"):
     sys.set_int_max_str_digits(0)
 LIB = '\n'.join(f'read("{path}");' for path in [

@@ -1166,16 +1166,16 @@ scan [5668028,500000000] found 1880 eligible in 1.4s
 300663413 2 1 5 5 1 tw=0.09 th=88.154
 Process SpawnPoolWorker-48:
 Traceback (most recent call last):
-  File "C:\Program Files\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+  File "<python>\Lib\multiprocessing\pool.py", line 131, in worker
     put((job, i, result))
     ~~~^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\queues.py", line 394, in put
+  File "<python>\Lib\multiprocessing\queues.py", line 394, in put
     self._writer.send_bytes(obj)
     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+  File "<python>\Lib\multiprocessing\connection.py", line 205, in send_bytes
     self._send_bytes(m[offset:offset + size])
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+  File "<python>\Lib\multiprocessing\connection.py", line 294, in _send_bytes
     ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 BrokenPipeError: [WinError 232] The pipe is being closed
@@ -1183,22 +1183,22 @@ BrokenPipeError: [WinError 232] The pipe is being closed
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
-  File "C:\Program Files\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+  File "<python>\Lib\multiprocessing\process.py", line 313, in _bootstrap
     self.run()
     ~~~~~~~~^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\process.py", line 108, in run
+  File "<python>\Lib\multiprocessing\process.py", line 108, in run
     self._target(*self._args, **self._kwargs)
     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+  File "<python>\Lib\multiprocessing\pool.py", line 136, in worker
     put((job, i, (False, wrapped)))
     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\queues.py", line 394, in put
+  File "<python>\Lib\multiprocessing\queues.py", line 394, in put
     self._writer.send_bytes(obj)
     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+  File "<python>\Lib\multiprocessing\connection.py", line 205, in send_bytes
     self._send_bytes(m[offset:offset + size])
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+  File "<python>\Lib\multiprocessing\connection.py", line 294, in _send_bytes
     ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 BrokenPipeError: [WinError 232] The pipe is being closed

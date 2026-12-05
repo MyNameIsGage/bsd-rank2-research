@@ -1,4 +1,4 @@
-Python 3.13.16 p=16231 command: ['C:\\Users\\BanyAI\\Documents\\Codex\\2026-11-27\\g\\work\\cyclotomic-tools\\bin\\gp.exe', '-fq']
+Python 3.13.16 p=16231 command: ['<g>\\work\\cyclotomic-tools\\bin\\gp.exe', '-fq']
 cache SHA256 cdb6a02398f294b7f9f0664820bed195fc386aa07761f6530431ad600dbb178b
 GP program SHA256 e363524e4c72e002d87b2276ad37b325a9258456066b25d17373199a5bc5ca41
   ***   Warning: new maximum stack size = 256000000 (244.141 Mbytes).

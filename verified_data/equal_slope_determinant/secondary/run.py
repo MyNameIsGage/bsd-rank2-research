@@ -15,7 +15,7 @@ if (here / (tag + "-result.json")).exists():
     raise ValueError("checkpoint exists, choose a new probe tag")
 ts = datetime.datetime.now(datetime.timezone.utc)
 if tag in ("S1", "S4"):
-    gp = shutil.which("gp") or str(Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+    gp = shutil.which("gp") or "gp"
     args = [gp, "-fq", str(here / ("slopes.gp" if tag == "S1" else "edgecases.gp"))]
 else:
     args = [sys.executable, "-B", str(here / "mixed.py"), *sys.argv[2:]]

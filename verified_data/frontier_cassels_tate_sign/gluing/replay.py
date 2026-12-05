@@ -7,8 +7,7 @@ import shutil
 import subprocess
 
 HERE=Path(__file__).resolve().parent
-GP=os.environ.get('BSD_GP') or shutil.which('gp.exe') or shutil.which('gp') or str(
-    Path.home()/'Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe')
+GP=os.environ.get('BSD_GP') or shutil.which('gp.exe') or shutil.which('gp') or "gp"
 MODELS={2834:([1,-1,1,-8109,-279017],[1,0,0,-607,5721],[[-10,109],[-28,45]],[4931,5531,6971]),
         196794:([1,-1,0,-672055191,-6705708066275],[1,-1,0,234,256],[[2,26],[-1,5],[29,161]],[6451,10301,12491])}
 

@@ -3,8 +3,9 @@ Each function writes the GP job files into jobs/ exactly as used. Run order and 
 NOTE: rank2_meta.json is the frozen record of the rank-2 dataset and its train/test split (split = parity of the
 last integer in the source file name, decided before any rank-2 analysis). Rebuilding it re-reads searches/."""
 import json, glob, random, re
+import os
 
-ALLBSD = r'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/ten/allbsd.txt'
+ALLBSD = os.environ.get('BSD_ALLBSD', 'allbsd.txt')  # Cremona allbsd.txt
 
 
 def allbsd():

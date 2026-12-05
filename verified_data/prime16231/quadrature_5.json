@@ -109,7 +109,7 @@
   "python": "3.13.16",
   "compiler": "clang version 23.1.1",
   "compile_command": [
-    "C:\\Users\\BanyAI\\Documents\\Codex\\2026-11-27\\g\\work\\leanenv\\lean-4.36.0-windows\\bin\\clang.exe",
+    "<g>\\work\\leanenv\\lean-4.36.0-windows\\bin\\clang.exe",
     "-O3",
     "-shared",
     "--target=x86_64-w64-windows-gnu",
@@ -117,8 +117,8 @@
     "-nostdlib",
     "-fuse-ld=lld",
     "-Wl,--entry,layer_dll_main",
-    "C:\\Users\\BanyAI\\Documents\\BSD_Blackboard\\verified_data\\prime16231\\quadrature.c",
+    "BSD_Blackboard\\verified_data\\prime16231\\quadrature.c",
     "-o",
-    "C:\\Users\\BanyAI\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ad7acbf2-8c8c-4a4f-855c-fd947a33e3e9}\\Temp\\tmpljc8z2nq\\layer.dll"
+    "<tmp>\\tmpljc8z2nq\\layer.dll"
   ]
 }

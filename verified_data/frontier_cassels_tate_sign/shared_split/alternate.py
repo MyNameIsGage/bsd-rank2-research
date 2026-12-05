@@ -16,7 +16,7 @@ small=sorted({r["disc"]:r for r in records}.values(),key=lambda r:abs(r["disc"])
 r=small[pick]
 compact=0 if (row,pick)==(8,1) else 1
 src='read("descent.gp");\nrankTwo([1,-1,0,-672055191,-6705708066275],Polrev('+str(r["reduced"])+",'z),Vec(factor(196794)[,1]),0,"+str(compact)+");\nquit;\n"
-gp=os.environ.get("BSD_GP") or shutil.which("gp") or str(Path.home()/"Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+gp=os.environ.get("BSD_GP") or shutil.which("gp") or "gp"
 out={"row":row,"pick":pick,"record":r}
 try:
     t=subprocess.run([gp,"-fq","-s","720M"],input=src,capture_output=True,text=True,cwd=here,timeout=70)

@@ -85,7 +85,7 @@ def compile_and_prepare(gp, jobs,prime_data):
     env=dict(os.environ, TMPDIR=str(CACHE/"tmp"),TMP=str(CACHE/"tmp"),TEMP=str(CACHE/"tmp"))
     cc=env.get("BSD_CC") or shutil.which("clang") or shutil.which("cc")
     if not cc and os.name=="nt":
-        cc=str(Path.home()/"Documents/Codex/2026-11-27/g/work/leanenv/lean-4.36.0-windows/bin/clang.exe")
+        cc="clang"
     flags=["-O3","-shared"]
     if os.name=="nt":
         flags+=["--target=x86_64-w64-windows-gnu","-ffreestanding","-nostdlib","-fuse-ld=lld",

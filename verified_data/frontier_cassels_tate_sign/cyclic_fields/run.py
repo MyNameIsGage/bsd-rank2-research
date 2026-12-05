@@ -13,8 +13,7 @@ import subprocess
 
 HERE = Path(__file__).resolve().parent
 MODELS = HERE.parent / 'models196'
-GP = os.environ.get('BSD_GP') or shutil.which('gp.exe') or shutil.which('gp') or str(
-    Path.home() / 'Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe')
+GP = os.environ.get('BSD_GP') or shutil.which('gp.exe') or shutil.which('gp') or "gp"
 SOURCE = (MODELS / 'geometry.gp').read_text() + '\n' + (HERE / 'search.gp').read_text()
 
 

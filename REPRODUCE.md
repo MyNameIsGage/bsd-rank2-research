@@ -2,12 +2,11 @@
 
 Work in a fresh copy of the evidence directory. The included target table permits the first replay without PARI. Starting from the curve instead requires PARI/GP 2.19.1. The main code uses Python 3.13.16, its standard library, and Clang 23.1.1. The separate Windows implementation uses the 64-bit .NET Framework C# compiler from the independent receipt. The default native build is 64-bit. BSD_CC may be set to the full path of a suitable Clang executable.
 
-From the BSD_Blackboard directory in PowerShell on the original PC, the following commands reproduce the target. On another PC, set the two executable paths to locally installed equivalents. All evidence outputs from the original run are already included, so use distinct replay filenames or run in a copy.
+From the repository root in PowerShell, the following commands reproduce the target. Set the two executable paths to your local PARI/GP 2.19.1 and Clang 23.1.1. All evidence outputs from the original run are already included, so use distinct replay filenames or run in a copy.
 
 ~~~powershell
-$g = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g'
-$gpExe = "$g/work/cyclotomic-tools/bin/gp.exe"
-$env:BSD_CC = "$g/work/leanenv/lean-4.36.0-windows/bin/clang.exe"
+$gpExe = 'gp'              # or the full path to gp.exe
+$env:BSD_CC = 'clang'       # or the full path to clang.exe
 Set-Location verified_data/prime16231
 python -B quadrature.py 16231 --workers 12 --output replay_16231.json
 ~~~
@@ -58,7 +57,8 @@ The authoritative synthesis and historical handoff are in synthesis/. The benchm
 The archived 214033 checkpoint stops at power 326264 of 5220214. All 17 saved data members passed the earlier extraction/hash preflight. The original ZIP has SHA-256 ca58dbb86184c6d9e400a3a5f1c159c2b9ccc95eca13abebd441c374aed3a4cc. Its historical timing estimate has not been remeasured. If a future assignment selects that intermediate Hecke count, the original script starts with a read-only checkpoint verification and then resumes in the original run directory:
 
 ~~~powershell
-& 'C:\Users\BanyAI\Documents\BSD_Blackboard\verified_data\Resume-214033.ps1'
+$env:BSD_G_ROOT = '<path to the original authoring tree>'
+& ./verified_data/Resume-214033.ps1
 ~~~
 
 The current assignment records this command for recovery. It did not run it. The large checkpoint ZIP remains in its original location and is omitted from the portable coefficient evidence. [Restart script](verified_data/Resume-214033.ps1) · [Checkpoint manifest](verified_data/214033-checkpoint.json)

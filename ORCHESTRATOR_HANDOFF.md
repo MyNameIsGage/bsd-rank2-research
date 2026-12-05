@@ -29,7 +29,7 @@ The auxiliary full layer modulo \(p\) gives a unit quartic coefficient, \(12954\
 
 ## Recovered review and research roots
 
-The authoritative index for this run is **C:\Users\BanyAI\Documents\BSD_Blackboard\RESEARCH_STATE.md**. The original authoring root is **C:\Users\BanyAI\Documents\Codex\2026-11-27\g**. Write *g* for that root below. The review text was recovered in its dated screenshot. Its supporting files and saved reruns were located directly. The original chat transcript and complete histories of all earlier chats were not recovered. [Review capture](https://chatgpt.com/library?file_id=libfile_fde3_f-845f04aca6b48191b0b882768eccfbdc_4c4b6c87363c8191940ff2659fd46061&account_id=personal)
+The authoritative index for this run is **RESEARCH_STATE.md** in this repository. The original authoring root is a separate working folder on the author's PC, not included here. Write *g* for that root below. The review text was recovered in its dated screenshot. Its supporting files and saved reruns were located directly. The original chat transcript and complete histories of all earlier chats were not recovered. [Review capture](https://chatgpt.com/library?file_id=libfile_fde3_f-845f04aca6b48191b0b882768eccfbdc_4c4b6c87363c8191940ff2659fd46061&account_id=personal)
 
 | Artifact | Actual location and verification |
 |---|---|

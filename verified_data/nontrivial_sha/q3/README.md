@@ -48,7 +48,7 @@ The 50 primes start at 193 and end at 23,311. The machine-readable rows contain 
 Run the following in this directory in PowerShell. The first script reads the fixed coefficients locally. The last command independently checks the output of the second.
 
 ~~~powershell
-$gpExe = 'C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\cyclotomic-tools\bin\gp.exe'
+$gpExe = 'gp'
 & $gpExe -fq lower_certificate.gp
 python localize.py
 python verify_local.py $gpExe

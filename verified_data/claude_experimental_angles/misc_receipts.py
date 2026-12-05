@@ -1,5 +1,6 @@
 """Receipts for numbers first computed inline: rank-2 visibility counts (N<10^4), twist-set size, rank-2 positive factorizations."""
 import json, glob, subprocess
+import os
 exec(open('d2_visibility.py').read().split("res = {}")[0])
 out = {'rank2_optimal_N_lt_1e4_with_rank_ge3_congruent_partner': {}}
 for q in (3, 5, 7):
@@ -13,7 +14,7 @@ out['twist_rank2_rows'] = sum(1 for g in glob.glob('searches/tw*_*.txt') for _ i
 out['twist_rank2_sha_gt1'] = sum(1 for g in glob.glob('searches/tw*_*.txt') for l in open(g) if l.split(';')[4] not in ('1', 'NA'))
 M = json.load(open('rank2_meta.json'))
 pos = [r for r in M if r['sha'] > 1]
-gp = r'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
+gp = os.environ.get('BSD_GP', 'gp')
 cmd = 'foreach([' + ','.join(str(r['N']) for r in pos) + '],N,print(N," ",factor(N)))'
 fac = subprocess.run([gp, '-q'], input=cmd, capture_output=True, text=True).stdout.strip().splitlines()
 out['rank2_sha4_factorizations'] = {r['ainvs']: f for r, f in zip(pos, [l for l in fac if not l.startswith(' ')])}

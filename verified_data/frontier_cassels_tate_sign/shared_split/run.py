@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 here=Path(__file__).resolve().parent
-gp=os.environ.get("BSD_GP") or shutil.which("gp") or str(Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+gp=os.environ.get("BSD_GP") or shutil.which("gp") or "gp"
 src=(here/(sys.argv[1]+".gp")).read_text(encoding="utf-8")
 try:
     r=subprocess.run([gp,"-fq","-s","400M"],input=src,cwd=here,capture_output=True,text=True,timeout=70)

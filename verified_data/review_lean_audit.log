@@ -1,10 +1,10 @@
 Released source verification. Fresh project modules and original pinned dependency cache. Project build cache excluded.
-Release root: C:\Users\BanyAI\Documents\Codex\2026-11-27\g\outputs\RankTwoBSD
-Compiled output: C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74
-Working directory for every command: C:\Users\BanyAI\Documents\Codex\2026-11-27\g\outputs\RankTwoBSD
-LEAN_PATH=C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\lean-verified-delivery\.lake\packages\Qq\.lake\build\lib\lean
+Release root: <g>\outputs\RankTwoBSD
+Compiled output: <tmp>\BSD_released_lean_audit_eq35si74
+Working directory for every command: <g>\outputs\RankTwoBSD
+LEAN_PATH=<tmp>\BSD_released_lean_audit_eq35si74;<g>\work\lean-verified-delivery\.lake\packages\aesop\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\batteries\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\importGraph\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\LeanSearchClient\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\mathlib\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\plausible\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\proofwidgets\.lake\build\lib\lean;<g>\work\lean-verified-delivery\.lake\packages\Qq\.lake\build\lib\lean
 LEAN_NUM_THREADS=2
-lean executable: C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\leanenv\lean-4.36.0-windows\bin\lean.exe
+lean executable: <g>\work\leanenv\lean-4.36.0-windows\bin\lean.exe
 Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 mathlib manifest and dependency checkout HEAD: ('fc4f59e577feb1a4956671bc04ac18aaaf8cd842', 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842')
 release = prior verified delivery Audit.lean sha256 02930ef091c74790c98cb8479119c5f6050c1b99152546847a0a51386783625e
@@ -22,20 +22,20 @@ release = prior verified delivery RankTwoBSD\Primary.lean sha256 44070636e2515e4
 release = prior verified delivery RankTwoBSD\Tower.lean sha256 09ab0a8afce9f4a22cbca55c4017f06b279bb14e74ce87ff23609eb941f55e9e
 release = prior verified delivery RankTwoBSD\Translation.lean sha256 dc4af3d37c185a3e50efd8130ceb125c32ee21ae7407ac12047e8dda43bb99fe
 release = prior verified delivery RankTwoBSD.lean sha256 563007ca883efebb9a560bb221952d658a92d6c14fc0fbdab7445f0a154d16f6
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Kummer.olean RankTwoBSD\Kummer.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Density.olean RankTwoBSD\Density.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\PoitouTate.olean RankTwoBSD\PoitouTate.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Primary.olean RankTwoBSD\Primary.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Translation.olean RankTwoBSD\Translation.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Arithmetic.olean RankTwoBSD\Arithmetic.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\KummerDiagram.olean RankTwoBSD\KummerDiagram.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Tower.olean RankTwoBSD\Tower.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\FixedPrime.olean RankTwoBSD\FixedPrime.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\LocalMaps.olean RankTwoBSD\LocalMaps.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\ArithmeticKummer.olean RankTwoBSD\ArithmeticKummer.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Finiteness.olean RankTwoBSD\Finiteness.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD\Examples.olean RankTwoBSD\Examples.lean [exit 0]
-lean -o C:\Users\BanyAI\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f69d0db7-2957-4512-af80-79b3ca39ea96}\Temp\BSD_released_lean_audit_eq35si74\RankTwoBSD.olean RankTwoBSD.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Kummer.olean RankTwoBSD\Kummer.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Density.olean RankTwoBSD\Density.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\PoitouTate.olean RankTwoBSD\PoitouTate.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Primary.olean RankTwoBSD\Primary.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Translation.olean RankTwoBSD\Translation.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Arithmetic.olean RankTwoBSD\Arithmetic.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\KummerDiagram.olean RankTwoBSD\KummerDiagram.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Tower.olean RankTwoBSD\Tower.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\FixedPrime.olean RankTwoBSD\FixedPrime.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\LocalMaps.olean RankTwoBSD\LocalMaps.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\ArithmeticKummer.olean RankTwoBSD\ArithmeticKummer.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Finiteness.olean RankTwoBSD\Finiteness.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD\Examples.olean RankTwoBSD\Examples.lean [exit 0]
+lean -o <tmp>\BSD_released_lean_audit_eq35si74\RankTwoBSD.olean RankTwoBSD.lean [exit 0]
 lean Audit.lean [exit 0]
 RankTwoBSD.Arithmetic.ArithmeticKummerSequence {E : WeierstrassCurve ℚ} [E.IsElliptic] {q : ℕ} [Fact (Nat.Prime q)]
   (T : RankTwoBSD.Arithmetic.ResidualCoefficients E q) (δ : T.LocalKummerMaps)

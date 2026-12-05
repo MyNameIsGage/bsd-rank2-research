@@ -29,8 +29,7 @@ I8 = ctypes.c_int8
 def compile_native(directory, source="finite_layer.c"):
     clang = os.environ.get("BSD_CC") or shutil.which("clang") or shutil.which("cc")
     if not clang and os.name == "nt":
-        clang = str(Path.home() / "Documents/Codex/2026-11-27/g/work/leanenv"
-                    / "lean-4.36.0-windows/bin/clang.exe")
+        clang = "clang"
     lib = Path(directory) / ("layer.dll" if os.name == "nt" else "layer.so")
     flags = ["-O3", "-shared"]
     if os.name == "nt":

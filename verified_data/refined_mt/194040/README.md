@@ -47,8 +47,8 @@ On the original Windows host, these PowerShell commands perform the full replay 
 
 ~~~powershell
 $d = 'verified_data/refined_mt/194040'
-$gp = 'C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe'
-$npPython = 'C:/Users/BanyAI/openbb-terminal/openbb-terminal/.venv/Scripts/python.exe'
+$gp = 'gp'
+$npPython = 'python'
 & $gp -fq "$d/search.gp" | Set-Content -Encoding ascii "$d/primes.jsonl"
 & $npPython -B "$d/rebuild.py" --gp $gp --edges "$env:TEMP/194040-edges.i16" --receipt "$env:TEMP/194040-edge-receipt.json"
 python -B "$d/sum.py" --edges "$env:TEMP/194040-edges.i16" --output "$env:TEMP/194040-rebuilt-bins.json"

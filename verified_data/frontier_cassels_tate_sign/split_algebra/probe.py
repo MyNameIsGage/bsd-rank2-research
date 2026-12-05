@@ -18,8 +18,7 @@ F = [pts["first"]["field"], pts["second"]["field"], pts["quartic"],
      read(SRC / "2834-first-chord.json")["jacobian_difference_xy"],
      read(SRC / "2834-cocycle.json")["cocycle_xy"],
      [pts["generator_denominator"], pts["generator_numerators"]]]
-gp = os.environ.get("BSD_GP") or shutil.which("gp.exe") or shutil.which("gp") or str(
-    Path.home() / "Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe")
+gp = os.environ.get("BSD_GP") or shutil.which("gp.exe") or shutil.which("gp") or "gp"
 cli = argparse.ArgumentParser()
 cli.add_argument("mode",choices=["involution","local","lattice","counter","normExact","normLocal","reflected","reverseSieve"])
 args = cli.parse_args()

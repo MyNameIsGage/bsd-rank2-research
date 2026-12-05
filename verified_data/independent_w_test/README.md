@@ -2,7 +2,7 @@
 
 All code here was written for this test. Nothing under `verified_data/` outside this directory was imported, called or copied. `compare_project_lifts.py` only **reads** the project's published data table `../uniformity_lemma/combinations/lifts.csv`, and only after `q7_389a1_part1.csv` existed. Report: `../../synthesis/independent_w_test.md`.
 
-Software: Python 3.13.16 (numpy, numba 0.68.1, mpmath), PARI/GP 2.19.1 at `C:\Users\BanyAI\Documents\Codex\2026-11-27\g\work\cyclotomic-tools\bin\gp.exe`, Windows 11, 32 logical cores.
+Software: Python 3.13.16 (numpy, numba 0.68.1, mpmath), PARI/GP 2.19.1 at `<g>\work\cyclotomic-tools\bin\gp.exe`, Windows 11, 32 logical cores.
 
 ## Files
 

@@ -13,12 +13,13 @@ PARI stack overflow, and every prime skipped due to the runtime budget honestly.
 """
 
 import concurrent.futures
+import os
 import json
 import subprocess
 import time
 from pathlib import Path
 
-GP_EXE = "C:/Users/BanyAI/Documents/Codex/2026-11-27/g/work/cyclotomic-tools/bin/gp.exe"
+GP_EXE = os.environ.get("BSD_GP", "gp")
 OUT_DIR = Path(__file__).resolve().parent
 BUDGET_SEC = 80.0
 WORKERS = 8
