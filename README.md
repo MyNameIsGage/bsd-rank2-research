@@ -10,7 +10,7 @@ The computation here gives **c₂ ≡ 9534·p (mod p²)**. With v_p(R_γ) = 1, t
 
 **Status:** preprint, not peer reviewed. No specialist has checked the argument yet. Corrections are very welcome.
 
-- Preprint: [doi.org/10.5281/zenodo.24754590](https://doi.org/10.5281/zenodo.24754590)
+- Preprint: [doi.org/10.5281/zenodo.24754589](https://doi.org/10.5281/zenodo.24754589) (always the latest version; v2 is [10.5281/zenodo.25027350](https://doi.org/10.5281/zenodo.25027350))
 - Paper source: [`paper/sha389_p16231.tex`](paper/sha389_p16231.tex)
 - Author: Gage Selmes, independent researcher, North Vancouver, BC. Not a professional mathematician. See [How AI was used](#how-ai-was-used).
 
