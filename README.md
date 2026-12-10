@@ -78,7 +78,7 @@ The last check is the strongest single piece of evidence. The two sides of the p
 
 ## Related work
 
-J. A. Kasa's repository [jaknewman/bsd-389a1-p16231-computational-certificate](https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate), begun in October 2026, also treats p = 16231 for 389a1. It reports the same residue c₂ ≡ 9534·p (mod p²), assembled from archived large-scale computations with a different decomposition of the sum, and describes its conclusion as conditional pending review. This project was carried out without reference to that repository and shares no code or data with it. The agreement of the two residues is further evidence for the result.
+J. A. Kasa's repository [jaknewman/bsd-389a1-p16231-computational-certificate](https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate), begun in October 2026, also treats p = 16231 for 389a1. It reports the same residue c₂ ≡ 9534·p (mod p²), assembled from archived large-scale computations with a different decomposition of the sum, and describes its conclusion as conditional pending review. To the author's knowledge, this project was carried out without reference to that repository, and the two repositories share no code or data. The agreement of the two residues is further evidence for the result.
 
 ## Where to look in the paper
 
