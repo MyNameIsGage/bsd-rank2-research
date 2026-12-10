@@ -123,7 +123,6 @@ of normalized \(p\)-adic regulators of \(E\) over all \(78\,423\) good
 ordinary primes \(5\le p\le10^6\) finds positive valuation only at
 \(16\,231\) (Proposition~\ref{prop:census389}). The supersingular primes
 and a wider census over other rank-two curves will be treated separately.
-
 \section{The \texorpdfstring{\(p\)}{p}-adic bound}\label{sec:bound}
 
 We recall the setting of \cite{SW}. Let \(A/\Q\) be an elliptic curve of
@@ -237,6 +236,46 @@ Because \(\ell(b+p^3t)\equiv\ell(b)\pmod{p^2}\), the integrand is constant
 modulo \(p^2\) on discs of depth three, so \(c_2\bmod p^2\) is a finite
 Riemann sum over \((\Z/p^3\Z)^\times\). Evaluated directly, it requires
 on the order of \(p^3\) modular symbols.
+
+\subsection{Normalization and precision}\label{sec:normalization}
+We collect the conventions in one place, so that the value of \(c_2\) can be
+compared with other implementations.
+\begin{itemize}
+\item \emph{Modular symbol and sign.} \(s(x)\) is the value on the path
+\(\infty\to x\) of the plus modular symbol returned by PARI's
+\texttt{msfromell(E,1)} and evaluated with \texttt{mseval}. It is
+normalized by the period \(\Omega_0\) of the identity component, and on the
+390 Manin symbols of level 389 it takes integer values. Replacing \(s\) by
+\(-s\) replaces \(L_p\) by \(-L_p\).
+\item \emph{Period.} The factor \(\tfrac12\) in \(\mu\) converts to the full
+real period \(\Omega_E=2\Omega_0\) used in Section~\ref{sec:bound} and in
+\cite{SW}.
+\item \emph{Generator and branch.} \(\gamma=1+p\),
+\(T=\gamma^{s-1}-1\), and \(L_p\) is the branch of the trivial power
+\(\omega^0\) of the Teichm\"uller character.
+\item \emph{Unit root.} \(\alpha\) is the unit root of \(X^2-128X+p\),
+known modulo \(p^2\).
+\item \emph{Invariance of the conclusion.} By the proof of
+Proposition~\ref{prop:bound}, \(c_0=c_1=0\). If \(\gamma\) is replaced by
+another topological generator \(\gamma'\) of \(1+p\Z_p\), then \(c_2\) is
+multiplied by the unit \(\bigl(\log_p\gamma/\log_p\gamma'\bigr)^2\), and
+\(R_\gamma\) by the same unit. A change of sign, or of \(\Omega_0\) against
+\(\Omega_E\), multiplies \(c_2\) by \(\pm1\) or \(2^{\pm1}\). None of these
+choices changes \(v_p(c_2)\), which is all that the proof of
+Theorem~\ref{thm:main} uses. With the conventions above, the \(p\)-adic
+Birch and Swinnerton-Dyer quotient computed in
+Section~\ref{sec:proof16231} is \(1\) modulo \(p\), which checks that the
+analytic and algebraic normalizations agree.
+\item \emph{Precision.} The measure \(\mu\) takes values in \(\Z_p\),
+since the Manin symbols are integers and \(\alpha\) and \(2\) are units. The
+code computes \(\ell(x)\) from \(x^{p-1}\bmod p^3\), which determines
+\(\ell(x)\) modulo \(p^2\) because \(v_p(\log_p(1+p))=1\). Since
+\(F(y+p^2\delta)-F(y)=p^2\delta\bigl(y-\tfrac12\bigr)+p^4\delta^2/2\), the
+integrand is constant modulo \(p^2\) on discs of depth three. The depth-three
+Riemann sum therefore gives \(c_2\bmod p^2\) exactly, with no truncation
+error. Lemma~\ref{lem:parent} is an exact congruence modulo \(p^2\), and it
+needs \(S_b\) only modulo \(p\).
+\end{itemize}
 
 \subsection{Reduction to depth two}
 
@@ -356,12 +395,19 @@ with a direct depth-three sum of classical modular symbols, and with the
 \(T^2\) coefficient of the \(p\)-adic \(L\)-series computed by PARI's
 implementation of overconvergent modular symbols
 (\texttt{mspadicseries}), an independent algorithm.
+\item At the same primes, Sage's \texttt{padic\_lseries} with its default
+eclib modular symbols, normalized by \(L(E,1)/\Omega_E\), gives the same
+\(c_2\bmod p^2\) (namely \(24\), \(42\), \(511\)), with \(c_0\) and \(c_1\)
+vanishing to the computed precision. Sage's native modular symbols,
+normalized by their own period, give exactly half of these values, as the
+factor \(2=\Omega_E/\Omega_0\) of Section~\ref{sec:normalization}
+predicts.
 \end{itemize}
 A separate computation gives the coefficients \(c_0,\ldots,c_4\) modulo
 \(p\) as \(0,0,0,0,12\,954\). Hence the analytic cyclotomic Iwasawa
 invariants of \(E\) at \(p\) are \(\mu=0\) and \(\lambda=4\).
 
-\subsection{Proof of Theorem~\ref{thm:main} at \texorpdfstring{\(p=16\,231\)}{p = 16231}}
+\subsection{Proof of Theorem~\ref{thm:main} at \texorpdfstring{\(p=16\,231\)}{p = 16231}}\label{sec:proof16231}
 Frobenius at 2 has \(a_2=-2\) and discriminant \(-4\), a nonsquare
 modulo \(p\) since \(p\equiv3\pmod4\). By Lemma~\ref{lem:image},
 \(\bar\rho_{E,p}\) is surjective. The normalized regulator satisfies
@@ -527,11 +573,12 @@ receipts and row tables are in \arch{verified_data/prime16231/} and
 The author is an independent researcher, not a professional mathematician.
 The computer code, the computations and drafts of this paper were produced
 with the assistance of AI systems (OpenAI Codex, Anthropic Claude and Google
-Gemini). Two checks do not rely on code written for this project: at small
-primes the method agrees with PARI's overconvergent modular symbols, and at
-\(p=16\,231\) the computed \(c_2\) agrees with the value that the \(p\)-adic
-Birch and Swinnerton-Dyer formula predicts from PARI's
-\texttt{ellpadicregulator} when \(\#\Sha(E/\Q)[p^\infty]=1\). The argument
+Gemini). Three checks do not rely on code written for this project: at
+small primes the method agrees with PARI's overconvergent modular symbols
+and with Sage's \texttt{padic\_lseries}, and at \(p=16\,231\) the computed
+\(c_2\) agrees with the value that the \(p\)-adic Birch and Swinnerton-Dyer
+formula predicts from PARI's \texttt{ellpadicregulator} when
+\(\#\Sha(E/\Q)[p^\infty]=1\). The argument
 has not yet been reviewed by a specialist, and corrections are welcome. The
 author takes full responsibility for the content.
 
