@@ -76,10 +76,6 @@ The last check is the strongest single piece of evidence. The two sides of the p
 - The theorems used (Kato's divisibility, Stein–Wuthrich Thm. 6.1 and Prop. 7.2) are applied, not re-proved. Their hypotheses are checked in the paper, Sections 2 and 3.6.
 - PARI's overconvergent code cannot reach p = 16231 directly. It would build a modular symbol space at level 389·p with a dense matrix of about 8 TiB.
 
-## Related work
-
-J. A. Kasa's repository [jaknewman/bsd-389a1-p16231-computational-certificate](https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate), begun in October 2026, also treats p = 16231 for 389a1. It reports the same residue c₂ ≡ 9534·p (mod p²), assembled from archived large-scale computations with a different decomposition of the sum, and describes its conclusion as conditional pending review. To the author's knowledge, this project was carried out without reference to that repository, and the two repositories share no code or data. The agreement of the two residues is further evidence for the result.
-
 ## Where to look in the paper
 
 - Section 2: the bound from Stein–Wuthrich and the image lemma.
