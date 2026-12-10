@@ -11,7 +11,7 @@ The computation here gives **c₂ ≡ 9534·p (mod p²)**. With v_p(R_γ) = 1, t
 **Status:** preprint, not peer reviewed. No specialist has checked the argument yet. Corrections are very welcome.
 
 - Preprint: [doi.org/10.5281/zenodo.24754589](https://doi.org/10.5281/zenodo.24754589) (always the latest version; v2 is [10.5281/zenodo.25027350](https://doi.org/10.5281/zenodo.25027350))
-- Paper source: [`paper/sha389_p16231.tex`](paper/sha389_p16231.tex)
+- Paper source: [`paper/sha389_p16231_focused.tex`](paper/sha389_p16231_focused.tex) (the version submitted to Mathematics of Computation; section numbers below refer to it)
 - Author: Gage Selmes, independent researcher, North Vancouver, BC. Not a professional mathematician. See [How AI was used](#how-ai-was-used).
 
 ## How the computation works
@@ -49,8 +49,9 @@ python3 -B quadrature.py 11 --output replay_11.json   # expect 42
 python3 -B quadrature.py 23 --output replay_23.json   # expect 511
 gp -fq quadrature_controls.gp    # direct depth-three sums; ends with PASS
 
-# 4. Checks that use only PARI built-ins, none of this project's code
+# 4. Checks that use only PARI and Sage built-ins, none of this project's code
 gp -fq external_checks.gp
+python3 sage_comparison.py      # needs Sage, or passagemath-schemes, -eclib and -graphs; about 25 s
 ```
 
 [`REPRODUCE.md`](REPRODUCE.md) has the full replay, including the second implementation and the input audits.
@@ -63,6 +64,7 @@ gp -fq external_checks.gp
 | Row table rebuilt from the curve under PARI 2.15.4 on Linux, byte-identical to the original | A corrupted or platform-specific table | Partly. The build script is project code, the symbols come from PARI's `mseval` |
 | At p = 5, 11, 23, the Hecke-row method matches a direct depth-three sum of modular symbols | Errors in the depth reduction (Lemma 3.1) and the Hecke-row step | Partly. The direct sum is a short GP script |
 | At p = 5, 11, 23, the method matches PARI's overconvergent modular symbols (`mspadicseries`) | Normalization or convention errors (period, generator, branch) | No. PARI built-in, a different algorithm |
+| At p = 5, 11, 23, the method matches Sage's `padic_lseries` (eclib modular symbols, exact match; Sage's native symbols give exactly half, the expected period factor 2) | Normalization errors, and bugs shared with PARI | No. Sage built-in |
 | At p = 16231, PARI's `ellpadicregulator` gives (1 − 1/α)² R_γ = 9534p + O(p²), exactly the c₂ computed from modular symbols | A wrong second digit. If c₂ were wrong, matching this by chance has probability about 1/16231 | No. PARI built-in, using heights and not L-values |
 
 The last check is the strongest single piece of evidence. The two sides of the p-adic BSD formula were computed by unrelated methods, and they agree in the exact digit the proof needs. This is evidence, not part of the proof, because it assumes #Sha = 1.
@@ -71,15 +73,20 @@ The last check is the strongest single piece of evidence. The two sides of the p
 
 - No human specialist has reviewed the argument.
 - The project code was written with AI assistance. The two internal implementations share the same modular symbol table and Hecke identity, so they are not fully independent of each other.
-- The theorems used (Kato's divisibility, Stein–Wuthrich Thm. 6.1 and Prop. 7.2) are applied, not re-proved. Their hypotheses are checked in the paper, Sections 2 and 3.5.
+- The theorems used (Kato's divisibility, Stein–Wuthrich Thm. 6.1 and Prop. 7.2) are applied, not re-proved. Their hypotheses are checked in the paper, Sections 2 and 3.6.
 - PARI's overconvergent code cannot reach p = 16231 directly. It would build a modular symbol space at level 389·p with a dense matrix of about 8 TiB.
+
+## Related work
+
+J. A. Kasa's repository [jaknewman/bsd-389a1-p16231-computational-certificate](https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate), begun in October 2026, also treats p = 16231 for 389a1. It reports the same residue c₂ ≡ 9534·p (mod p²), assembled from archived large-scale computations with a different decomposition of the sum, and describes its conclusion as conditional pending review. This project was carried out without reference to that repository and shares no code or data with it. The agreement of the two residues is further evidence for the result.
 
 ## Where to look in the paper
 
 - Section 2: the bound from Stein–Wuthrich and the image lemma.
-- Section 3.2: the reduction from depth three to depth two (Lemma 3.1). This is the step most worth checking.
-- Section 3.3: the Hecke-row evaluation.
-- Section 3.5: the proof at 16231, with all valuations.
+- Section 3.2: normalization (period, generator, branch, unit root, sign) and why the residue is exact modulo p².
+- Section 3.3: the reduction from depth three to depth two (Lemma 3.1). This is the step most worth checking.
+- Section 3.4: the Hecke-row evaluation.
+- Section 3.6: the proof at 16231, with all valuations.
 
 ## Repository layout
 

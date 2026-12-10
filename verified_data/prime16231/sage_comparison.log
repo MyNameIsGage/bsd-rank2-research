@@ -1,0 +1,10 @@
+passagemath-schemes 10.8.16 / passagemath-eclib 10.8.16 / Python 3.13.18
+== Sage padic_lseries, implementation=eclib, normalize=L_ratio
+p= 5 n=4: c0=O(5^6), c1=O(5^3); c2 = 4 + 4*5 + 5^2 + O(5^3) (precision p^3), c2 mod p^2 = 24, expected 24: MATCH
+p=11 n=4: c0=O(11^6), c1=O(11^3); c2 = 9 + 3*11 + 10*11^2 + O(11^3) (precision p^3), c2 mod p^2 = 42, expected 42: MATCH
+p=23 n=3: c0=O(23^5), c1=O(23^2); c2 = 5 + 22*23 + O(23^2) (precision p^2), c2 mod p^2 = 511, expected 511: MATCH
+== Sage padic_lseries, implementation=sage, normalize=period
+p= 5 n=4: c0=O(5^6), c1=O(5^3); c2 = 2 + 2*5 + 3*5^2 + O(5^3) (precision p^3), c2 mod p^2 = 12, expected 12 (= quadrature/2): MATCH
+p=11 n=4: c0=O(11^6), c1=O(11^3); c2 = 10 + 11 + 5*11^2 + O(11^3) (precision p^3), c2 mod p^2 = 21, expected 21 (= quadrature/2): MATCH
+p=23 n=3: c0=O(23^5), c1=O(23^2); c2 = 14 + 22*23 + O(23^2) (precision p^2), c2 mod p^2 = 520, expected 520 (= quadrature/2): MATCH
+PASS
