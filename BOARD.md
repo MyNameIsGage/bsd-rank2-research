@@ -57,9 +57,9 @@ Last synced: 2026-12-01
   - *Formulas.* $e\equiv b_2+12B/A$, with $f=x^3+\tfrac{b_2}4x^2+\tfrac{b_4}2x+\tfrac{b_6}4$. With $t=-x/y$ (original $y$), $\sigma/t=1+\tfrac{a_1}2t+\tfrac{8(a_1^2+a_2)+e}{24}t^2+(\tfrac{a_1^3+2a_1a_2+2a_3}4+\tfrac{a_1e}{16})t^3+O(t^4)$. These reduce to §6 for 389a1.
   - *Checks.* The σ formula is proved symbolically from the Mazur–Tate ODE. Test A gives 3954/3954 against `ellpadics2` (q ≤ 5000). Test B gives 708/708 regulators mod q² against `ellpadicregulator` (q ≤ 700).
   - *Edge cases.*
-    - The 389a1 formula fails on all four $a_1=1$ curves (571b1 shares 389a1's $a_1,a_2,a_3$).
+    - The 389a1 formula fails mod $q^2$ on all four $a_1=1$ curves (571b1 shares 389a1's $a_1,a_2,a_3$).
     - 446d1 needs $n=\operatorname{lcm}(m,2)$, or the basis $\{2P,Q\}$ for an EDS/ψ_n kernel ($\psi_n(P)/d(nP)=2^{\lfloor n^2/4\rfloor}$).
-    - At $q=5$ with $a_5=-4$, $m=2q$ and the truncation is unsafe.
+    - At every $q\mid m$ prime the $t^3$ kernel is valid iff $q^2R_\gamma\not\equiv0$. $q=5$ with $a_5=-4$ gives $m=2q$ and fails on 446d1.
     - At anomalous primes the cubic term is required.
   - *To audit.* Independently re-derive the e formula (Cartier/V step, which was not read from Katz in this task) and the σ expansion. Replay Test B without `verified_data/regulator_census_general_model/`.
   - [Receipts](verified_data/regulator_census_general_model/README.md)

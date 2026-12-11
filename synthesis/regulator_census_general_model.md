@@ -12,10 +12,10 @@
    $$\log\frac{\sigma_q(t)}{t}=\frac{a_1}{2}t+\frac{5a_1^2+8a_2+e}{24}t^2+\Bigl(\frac{a_1^3}{8}+\frac{a_1a_2}{3}+\frac{a_3}{2}+\frac{a_1e}{24}\Bigr)t^3+O(t^4).$$
    [PROVED symbolically in PARI from the Mazur–Tate ODE with generic $a_i$, and VERIFIED NUMERICALLY against PARI heights.]
 3. **Reduction to 389a1.** With $(a_1,a_2,a_3)=(0,1,1)$ and $b_2=4$, the formulas become $e\equiv4+12B/A$ and $\sigma/t=1+\tfrac{8+e}{24}t^2+\tfrac12t^3+O(t^4)$. This is exactly §6, including the cubic term $\tfrac12t^3$ used at anomalous primes.
-4. **The verbatim 389a1 formula is wrong for four of the five curves.** 571b1 has the same $(a_1,a_2,a_3)=(0,1,1)$, so the §6 formulas apply to it unchanged. On 433a1, 446d1, 563a1 and 643a1 ($a_1=1$), transplanting $(8+e)/24$, or dropping the linear term $a_1t/2$, corrupts the **first** digit of $R_\gamma$ at every tested prime.
+4. **The verbatim 389a1 formula is wrong for four of the five curves.** 571b1 has the same $(a_1,a_2,a_3)=(0,1,1)$, so the §6 formulas apply to it unchanged. On 433a1, 446d1, 563a1 and 643a1 ($a_1=1$), transplanting $(8+e)/24$, or dropping the linear term $a_1t/2$, gives the wrong $R_\gamma$ mod $q^2$ at every tested prime (469/469). This control was not split into first- and second-digit failures.
 5. **446d1 needs a component-group correction.** $c_2=2$, and $P=(2,0)$ and $P+Q=(-2,2)$ reduce to the node at 2.
    - With true denominators, take $n=\operatorname{lcm}(m,2)$.
-   - A division-polynomial kernel with $d=\psi_n(U)$ is wrong at **every** $q$, because $\psi_n(P)/d(nP)=2^{\lfloor n^2/4\rfloor}$. Use the basis $\{2P,Q\}$ with polarization point $2P+Q=(3/4,-11/8)$, and divide by 4.
+   - A division-polynomial kernel with $d=\psi_n(U)$ was wrong at every tested $q$ (0/24 for $q<120$), because $\psi_n(P)/d(nP)=2^{\lfloor n^2/4\rfloor}$ ($n\le12$). Use the basis $\{2P,Q\}$ with polarization point $2P+Q=(3/4,-11/8)$, and divide by 4.
 6. **q = 5 with a₅ = −4 (433a1, 446d1, 563a1).** Here $m=10=2q$, so $q\mid m$ without being anomalous. The $t^3$-truncated series gets even the leading digit of $R_\gamma$ wrong on 446d1. Use the full σ series or PARI.
 
 ## 1. Conventions
@@ -56,7 +56,7 @@ because $b_2/12-s_2=e/12$.
 
 **Symbolic proof** ([`sigma_symbolic.gp`](../verified_data/regulator_census_general_model/sigma_symbolic.gp) / [log](../verified_data/regulator_census_general_model/sigma_symbolic.log)).
 - The formal group is built with generic $a_1,\dots,a_6,e$, and the ODE is solved coefficient by coefficient to $O(t^{9})$.
-- The residual is zero through $t^6$.
+- The ODE residual vanishes through $t^6$ by construction, since those coefficients were solved for. The independent checks are the next two items.
 - Oddness $\sigma(\iota t)=-\sigma(t)$, with $\iota t=x/(y+a_1x+a_3)$, forces the free coefficient to $a_1/2$. The oddness residual is zero through $t^7$.
 - The $t^1,t^2,t^3$ coefficients and the log expansion match the closed forms.
 
@@ -75,11 +75,13 @@ Both parameters give the same $R_\gamma$ at every Test B prime.
 |---|---|---|---|---|
 | $q\nmid m$ | $q^3$ | $t$, $t^2$ (the $t^3$ term is $O(q^3)$) | $q$ (Cartier) | $H_U$ and $R_\gamma$ mod $q^2$ |
 | $m=q$ (anomalous) | $q^4$ | $t$, $t^2$, $t^3$ | $q$ suffices for the **leading digit** | $q^2R_\gamma$ mod $q$, which decides $v=-2$ only |
-| $q=5$, $m=10$ | — | truncation can fail at the leading digit | — | use the full series or PARI |
+| $q=5$, $m=10$ | $q^4$ (as anomalous) | $t$, $t^2$, $t^3$ | — | leading digit only if $v(R_\gamma)=-2$; failed on 446d1 ($v=-1$) |
 
 For $q\nmid m$ the linear term $\tfrac{a_1}{2}t$ and the shifted quadratic coefficient $(5a_1^2+8a_2+e)/24$ both matter at the precision needed. When $a_1=0$ the log has no $t$-term, which is why §6 never needed one.
 
-In the anomalous case $H_U$ has valuation $-2$, and $R_\gamma$ (valuation $-2$) arises after a cancellation of two orders. The $t^3$-truncation therefore fixes only the $q^{-2}$ digit of $R_\gamma$. With the full ODE series, agreement with PARI is to $O(q^{3})$. Dropping the cubic term (control N3) breaks the leading digit.
+In the anomalous case every $H_U$ and $\langle P,Q\rangle$ has valuation $-2$, while $R_\gamma$ has valuation $-2$. The determinant therefore cancels two orders ([`probe_anomalous_heights.gp`](../verified_data/regulator_census_general_model/probe_anomalous_heights.gp) · [log](../verified_data/regulator_census_general_model/probe_anomalous_heights.log): 389a1 at 859, 563a1 at 71 and 223, 433a1 at 541). The $t^3$-truncation therefore fixes $R_\gamma$ only mod $q^{-1}$. With the full ODE series, agreement with PARI is to $O(q^{4})$ (working precision $q^9$). Dropping the cubic term (control N3) breaks the leading digit.
+
+**Rule for every $q\mid m$ prime.** The $t^3$ kernel is valid exactly when $q^2R_\gamma\not\equiv0\pmod q$. Otherwise, fall back to the full series or PARI. This is why 446d1 at $q=5$ ($v=-1$) fails. An $m=q$ prime with $v\ge-1$ would fail in the same way, but none occurred among the 17 tested. Separately, note that $q=5$ with $a_5=-4$ gives $m=2q$, which escapes a test written as `m == q`.
 
 ## 4. Numerical verification
 
@@ -153,7 +155,7 @@ In every tested row, changing the second digit of $e$ (values $0,\dots,30$ scann
 
 ## 6. Exploration (≈30%)
 
-- [VERIFIED NUMERICALLY] *Hypothesis: for integral $U$ on a minimal model, $|\psi_n(U)|=d(nU)$ iff $U\in E^0(\mathbf Q_\ell)$ for all $\ell$.* The ratio was 1 for all integral points in $E^0$ tested on 389a1, 446d1 and 643a1 ($n\le12$). On 446d1 the excess is exactly $2^{\lfloor n^2/4\rfloor}$ for both singular points. This is consistent with the $I_2$ local height correction of $-\tfrac14\log2$ per unit of $\hat h$.
-- [VERIFIED NUMERICALLY] *Anomalous primes: the leading digit $q^2R_\gamma\bmod q$ does not depend on the second digit of $E_2$.* This holds at all 20 tested $q\mid m$ primes ≤ 3000 on the six curves. Numerically, the $E_2$-dependence of the anomalous heights is aligned with their dominant rank-one part.
+- [VERIFIED NUMERICALLY] *Hypothesis: for integral $U$ on a minimal model, $|\psi_n(U)|=d(nU)$ iff $U\in E^0(\mathbf Q_\ell)$ for all $\ell$.* The ratio was 1 for all integral points in $E^0$ tested on 389a1, 446d1 and 643a1 ($n\le12$). On 446d1 the excess is exactly $2^{\lfloor n^2/4\rfloor}$ for both singular points ($n\le12$).
+- [VERIFIED NUMERICALLY] *Anomalous primes: the leading digit $q^2R_\gamma\bmod q$ does not depend on the second digit of $E_2$.* This holds at all 20 tested $q\mid m$ primes ≤ 3000 on the six curves. [INFERENCE, not separately measured] The $E_2$-dependence of the anomalous heights should be aligned with the dominant part of the Gram matrix.
   - [CONJECTURE / LEAD] Find a proof of this alignment. It would remove the need for the "two-digit" argument in §6.
-- [VERIFIED NUMERICALLY] 571b1 and 389a1 share $(a_1,a_2,a_3)=(0,1,1)$. Their σ expansions agree to $O(t^4)$, where $a_4$ first enters.
+- [OBSERVATION, read off the formula] 571b1 and 389a1 share $(a_1,a_2,a_3)=(0,1,1)$. Their σ expansions agree to $O(t^4)$, where $a_4$ first enters.
