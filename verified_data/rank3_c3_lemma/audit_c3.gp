@@ -40,7 +40,7 @@ F3(y) = y*(y-1)*(y-2)/6;
 dF3(y) = (3*y^2 - 6*y + 2)/6;
 modp2(z, p) = lift(Mod(truncate(z + O(p^2)), p^2));   \\ residue of a p-adic integer mod p^2
 
-{foreach([7, 11], p,
+{foreach([7, 11, 13], p,
   my(K = 8, st = setup(p, K), ap = st[1], al = st[2], c = vector(4), A3, B3, B3half, C3, Dser, Dc, mom = vector(3), t0 = getabstime());
   print("\n=== p = ", p, "  a_p = ", ap, "  alpha mod p^2 = ", modp2(al, p), "  (ordinary, m = ", p + 1 - ap, ")");
   \\ (A) brute force depth 3: c_0..c_3 and raw moments
@@ -51,22 +51,39 @@ modp2(z, p) = lift(Mod(truncate(z + O(p^2)), p^2));   \\ residue of a p-adic int
   A3 = c[4];
   print("(A) brute force (depth 3):  c_0, c_1, c_2, c_3 mod p^2 = ", vector(4, j, modp2(c[j], p)));
   \\ (B) depth-2 lemma
-  B3 = 0; B3half = 0;
+  B3 = 0; B3half = 0; Bconst = 0; Blin = 0; Bwrong = 0; npar = 0; okpar = 0; okpair = 0; okrep = 0; nlin0 = 0;
+  my(rhs = (bb) -> my(y = ell(bb, p, K), Sb = sum(t = 0, p - 1, t * s((bb + p^2*t) / p^3)));
+                   [F3(y) * mu(bb, 2, p, al), p * al^(-3) / (2*bb) * dF3(y) * Sb, p * al^(-3) / (2*bb) * (y - 1/2) * Sb]);
   for(b = 1, p^2 - 1, if(b % p == 0, next);
-    my(y = ell(b, p, K), Sb = sum(t = 0, p - 1, t * s((b + p^2*t) / p^3)), term);
-    term = F3(y) * mu(b, 2, p, al) + p * al^(-3) / (2*b) * dF3(y) * Sb;
-    B3 += term; if(b < p^2 / 2, B3half += term));
+    my(r = rhs(b), term = r[1] + r[2], lhs, rm, rr);
+    B3 += term; Bconst += r[1]; Blin += r[2]; Bwrong += r[1] + r[3]; if(b < p^2 / 2, B3half += term);
+    \\ per-parent: lemma RHS vs the depth-3 integral over b + p^2 Z_p
+    lhs = sum(t = 0, p - 1, F3(ell(b + p^2*t, p, K)) * mu(b + p^2*t, 3, p, al));
+    npar++; okpar += (modp2(lhs, p) == modp2(term, p)); nlin0 += (modp2(r[2], p) == 0);
+    \\ per-parent pairing: term(b) == term(p^2 - b);  representative invariance: RHS(b) == RHS(b + p^2)
+    rm = rhs(p^2 - b); okpair += (modp2(rm[1] + rm[2], p) == modp2(term, p));
+    rr = rhs(b + p^2); okrep += (modp2(rr[1] + rr[2], p) == modp2(term, p)));
   print("(B) depth-2 lemma:          c_3 mod p^2 = ", modp2(B3, p), "    paired half-sum x 2 = ", modp2(2*B3half, p));
+  print("    constant-term total = ", modp2(Bconst, p), "   linear-term total = ", modp2(Blin, p), " = ", modp2(Blin, p)/p, " p   (linear term nonzero at ",
+        npar - nlin0, "/", npar, " parents)");
+  print("    per parent: lemma == depth-3 integral over b + p^2 Z_p at ", okpar, "/", npar, ";  term(b) == term(p^2-b) at ", okpair, "/", npar,
+        ";  RHS(b) == RHS(b+p^2) at ", okrep, "/", npar);
+  print("    negative control: same sum with the rank-2 linear weight (y - 1/2) instead of F3'(y): ", modp2(Bwrong, p), if(modp2(Bwrong,p) != modp2(B3,p), "  (differs, as it must)", "  (DOES NOT DIFFER)"));
   \\ (C) raw moments
   C3 = (mom[3] - 3*mom[2] + 2*mom[1]) / 12;
   print("(C) raw moments:            M1, M2, M3 mod p^2 = ", vector(3, k, modp2(mom[k], p)), "   (M3 - 3 M2 + 2 M1)/12 = ", modp2(C3, p));
   \\ (D) PARI overconvergent
-  Dser = truncate(mspadicseries(mspadicmoments(mspadicinit(M, p, if(p == 7, 4, 3)), phi)));
-  Dc = vector(5, j, polcoef(Dser, j - 1) / 2);
-  print("(D) mspadicseries / 2:      c_0..c_4 mod p^2 = ", vector(5, j, modp2(Dc[j], p)));
-  print("    agreement c_3:  A==B ", modp2(A3,p) == modp2(B3,p), "   A==C ", modp2(A3,p) == modp2(C3,p), "   A==D ", modp2(A3,p) == modp2(Dc[4],p),
-        "   pairing B==2*half ", modp2(B3,p) == modp2(2*B3half,p), "   c_0=c_1=c_2=0 (A and D): ",
-        vector(3, j, modp2(c[j],p)) == [0,0,0] && vector(3, j, modp2(Dc[j],p)) == [0,0,0]);
+  if(p == 13,
+    print("(D) not attempted at p = 13 (PARI overconvergent symbols already needed ~8 GB at p = 11)");
+    print("    agreement c_3:  A==B ", modp2(A3,p) == modp2(B3,p), "   A==C ", modp2(A3,p) == modp2(C3,p), "   pairing B==2*half ", modp2(B3,p) == modp2(2*B3half,p),
+          "   c_0=c_1=c_2=0 (A): ", vector(3, j, modp2(c[j],p)) == [0,0,0]),
+    Dser = truncate(mspadicseries(mspadicmoments(mspadicinit(M, p, if(p == 7, 4, 3)), phi)));
+    Dc = vector(5, j, polcoef(Dser, j - 1) / 2);
+    print("(D) mspadicseries / 2:      c_0..c_4 mod p^2 = ", vector(5, j, modp2(Dc[j], p)));
+    print("    agreement c_3:  A==B ", modp2(A3,p) == modp2(B3,p), "   A==C ", modp2(A3,p) == modp2(C3,p), "   A==D ", modp2(A3,p) == modp2(Dc[4],p),
+          "   pairing B==2*half ", modp2(B3,p) == modp2(2*B3half,p), "   c_0=c_1=c_2=0 (A and D): ",
+          vector(3, j, modp2(c[j],p)) == [0,0,0] && vector(3, j, modp2(Dc[j],p)) == [0,0,0]);
+  );
   \\ p-adic BSD consistency at small p: c_3 vs (1 - 1/alpha)^2 R_gamma * #Sha_an * Tam / tors^2  (all factors 1 here)
   my(L = log(1 + p + O(p^K)), Rg = ellpadicregulator(E, p, K, [[-2,3],[-1,3],[0,2]]) / L^3, pred = (1 - 1/al)^2 * Rg);
   print("    p-adic BSD check: v(R_gamma) = ", valuation(Rg, p), "   (1-1/alpha)^2 R_gamma mod p^2 = ", modp2(pred, p),
