@@ -1,0 +1,32 @@
+=== 16811a1  [0, 0, 1, -1, 6]
+  minimal model: 1   conductor N = 16811 = Mat([16811, 1])   squarefree: 1   Delta = [-1, 1; 16811, 1]
+  Tamagawa product = 1   local data [p, kodaira, c_p]: [[16811, 5, 1]]
+  torsion = 1   j = -110592/16811   CM: 0   isogeny class size = 1
+  analytic rank = 3   L^(r)(1) (ellanalyticrank) = 16.231970480419480894657239718373268179
+  ellrank: [lower, upper] = [3, 3]   points: [[-2, 0], [0, 2], [1, 2]]
+  saturated basis (<1000) = [[0, 2], [1, 2], [-2, 0]]   real regulator = 0.84700223921541012052410287828147546157
+  #Sha_an = L^(3)(1)/3! * tors^2 / (Omega_E Reg Tam) = 0.99999999999999999999999999999999999999
+=== 18097b1  [1, 1, 1, -10, 6]
+  minimal model: 1   conductor N = 18097 = Mat([18097, 1])   squarefree: 1   Delta = Mat([18097, 1])
+  Tamagawa product = 1   local data [p, kodaira, c_p]: [[18097, 5, 1]]
+  torsion = 1   j = 111284641/18097   CM: 0   isogeny class size = 1
+  analytic rank = 3   L^(r)(1) (ellanalyticrank) = 24.641663143743592668491586608721137259
+  ellrank: [lower, upper] = [3, 3]   points: [[-4, 2], [-13/4, 41/8], [14, 46]]
+  saturated basis (<1000) = [[2, -1], [0, 2], [3, -6]]   real regulator = 1.1075578754610291734579984750859975728
+  #Sha_an = L^(3)(1)/3! * tors^2 / (Omega_E Reg Tam) = 1.0000000000000000000000000000000000000
+=== 18562c1  [1, 0, 1, -20, 30]
+  minimal model: 1   conductor N = 18562 = [2, 1; 9281, 1]   squarefree: 1   Delta = [2, 2; 9281, 1]
+  Tamagawa product = 2   local data [p, kodaira, c_p]: [[2, 6, 2], [9281, 5, 1]]
+  torsion = 1   j = 822656953/37124   CM: 0   isogeny class size = 1
+  analytic rank = 3   L^(r)(1) (ellanalyticrank) = 24.583064962047204799474056489519026879
+  ellrank: [lower, upper] = [3, 3]   points: [[-5, 5], [-1, 7], [23, 97]]
+  saturated basis (<1000) = [[3, -1], [2, -2], [-1, 7]]   real regulator = 0.56674857488512761121462489661605399740
+  #Sha_an = L^(3)(1)/3! * tors^2 / (Omega_E Reg Tam) = 0.99999999999999999999999999999999999996
+=== 18745a1  [0, 1, 1, -146, 636]
+  minimal model: 1   conductor N = 18745 = [5, 1; 23, 1; 163, 1]   squarefree: 1   Delta = [-1, 1; 5, 2; 23, 2; 163, 1]
+  Tamagawa product = 4   local data [p, kodaira, c_p]: [[5, 6, 2], [23, 6, 2], [163, 5, 1]]
+  torsion = 1   j = -346540109824/2155675   CM: 0   isogeny class size = 1
+  analytic rank = 3   L^(r)(1) (ellanalyticrank) = 19.477853336428837192007373735125107511
+  ellrank: [lower, upper] = [3, 3]   points: [[-14, 11], [-13, 22], [32, 172]]
+  saturated basis (<1000) = [[9, -12], [7, 2], [58/9, 44/27]]   real regulator = 0.30988917736899827657289346902341147556
+  #Sha_an = L^(3)(1)/3! * tors^2 / (Omega_E Reg Tam) = 0.99999999999999999999999999999999999996

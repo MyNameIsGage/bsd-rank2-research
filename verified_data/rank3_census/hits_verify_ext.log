@@ -1,0 +1,48 @@
+=== 16811a1  q = 2909  a_q = -16  m = 2926  class ordinary  (census: v_R = 1, digit 573, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 1076903 * q^1   (digits: 573 q + 370 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[16811, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [3, -3, -3]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 5817984   (1-1/alpha)^2 mod q^2 = 213574 (v = 0)   Tam = 1   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 6079810 = 2090 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 0   1 s
+=== 18097b1  q = 43  a_q = 2  m = 42  class ordinary  (census: v_R = 1, digit 9, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 1084 * q^1   (digits: 9 q + 25 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[18097, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [3, -1, -11]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 905   (1-1/alpha)^2 mod q^2 = 226 (v = 0)   Tam = 1   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 559 = 13 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 18562c1  q = 1553  a_q = 26  m = 1528  class ordinary  (census: v_R = 1, digit 1230, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 2131946 * q^1   (digits: 1230 q + 1372 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[2, 2, 2], [9281, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [5, -3, -11]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 1020347   (1-1/alpha)^2 mod q^2 = 1611691 (v = 0)   Tam = 2   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 863468 = 556 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 0   0 s
+=== 18745a1  q = 281  a_q = 9  m = 273  class ordinary  (census: v_R = 1, digit 164, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 20958 * q^1   (digits: 164 q + 74 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[5, 2, 2], [23, 2, 2], [163, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [7, -4, -12]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 43845   (1-1/alpha)^2 mod q^2 = 28583 (v = 0)   Tam = 4   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 45241 = 161 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 18745a1  q = 21433  a_q = 58  m = 21376  class ordinary  (census: v_R = 1, digit 13957, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 406662266 * q^1   (digits: 13957 q + 18973 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[5, 2, 2], [23, 2, 2], [163, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [19, -6, -40]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 118803177   (1-1/alpha)^2 mod q^2 = 326447037 (v = 0)   Tam = 4   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 108000887 = 5039 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 0   23 s
+16811a1: plus symbol on 2803 generators integral: 0, content 1/2;  Manin constant (ellweilcurve): [[1, 1]]
+18097b1: plus symbol on 3015 generators integral: 1, content 1;  Manin constant (ellweilcurve): [[1, 1]]
+  ***   at top-level: ...1])[1]),M,phi,v);[M,phi]=msfromell(E,1);v=msev
+  ***                                             ^---------------------
+  *** msfromell: the PARI stack overflows !
+  current stack size: 2000000000 (1907.349 Mbytes)
+  [hint] set 'parisizemax' to a nonzero value in your GPRC
+
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+
+? 
+... skipping file 'hits_verify_ext.gp'

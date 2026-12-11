@@ -1,0 +1,52 @@
+=== 11197a1  q = 7  a_q = -5  m = 13  class ordinary  (census: v_R = 1, digit 4, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 32 * q^1   (digits: 4 q + 4 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 3 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[11197, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [5, -2, -16]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 16   (1-1/alpha)^2 mod q^2 = 16 (v = 0)   Tam = 1   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 7 = 1 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 11197a1  q = 67  a_q = -12  m = 80  class ordinary  (census: v_R = 1, digit 7, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 945 * q^1   (digits: 7 q + 14 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[11197, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [5, -2, -16]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 1864   (1-1/alpha)^2 mod q^2 = 975 (v = 0)   Tam = 1   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 3886 = 58 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 12279a1  q = 7  a_q = -4  m = 12  class ordinary  (census: v_R = 1, digit 2, pari)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 44 * q^1   (digits: 2 q + 6 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = n/a (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[3, 2, 2], [4093, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [2, -2, -4]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 10   (1-1/alpha)^2 mod q^2 = 16 (v = 0)   Tam = 2   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 7 = 1 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 12279a1  q = 233  a_q = -21  m = 255  class ordinary  (census: v_R = 1, digit 20, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 37067 * q^1   (digits: 20 q + 159 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[3, 2, 2], [4093, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [7, -4, -12]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 25842   (1-1/alpha)^2 mod q^2 = 8583 (v = 0)   Tam = 2   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 25863 = 111 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 12279a1  q = 241  a_q = -21  m = 263  class ordinary  (census: v_R = 1, digit 136, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 10740 * q^1   (digits: 136 q + 44 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[3, 2, 2], [4093, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [11, -5, -19]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 5522   (1-1/alpha)^2 mod q^2 = 8770 (v = 0)   Tam = 2   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 5302 = 22 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 13766a1  q = 73  a_q = 8  m = 66  class ordinary  (census: v_R = 1, digit 21, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 4328 * q^1   (digits: 21 q + 59 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[2, 4, 4], [6883, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [29, -6, -80]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 665   (1-1/alpha)^2 mod q^2 = 1122 (v = 0)   Tam = 2   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 2847 = 39 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+=== 13766a1  q = 757  a_q = -7  m = 765  class ordinary  (census: v_R = 1, digit 373, kernel)
+  PARI: v(R_gamma) = 1   R_gamma mod q^3 = 144203 * q^1   (digits: 373 q + 190 q^2)
+  Cartier e == b2 - 12 ellpadics2 (mod q): 1   kernel vs PARI: v(diff) = 2 (need >= 2)
+  Lemma 2.2: multiplicative l with q not | ord_l(Delta): [[2, 4, 4], [6883, 1, 1]] [l, I_n, ord]   good l' with a^2-4l' nonzero nonsquare mod q: [3, -2, -8]   => surjective: 1   isogeny class size 1
+  alpha mod q^2 = 491286   (1-1/alpha)^2 mod q^2 = 368753 (v = 0)   Tam = 2   tors = 1
+  predicted c_3 (if #Sha[q] = 1) = (1-1/alpha)^2 R_gamma Tam / tors^2 == 363360 = 480 * q  (mod q^2)   Prop 2.1: v(#Sha[q^oo]) <= v(c_3) - 1
+  SW Thm 1.1 range (N <= 30000, q < 1000): 1   0 s
+11197a1: plus symbol on 1865 generators integral: 1, content 1;  Manin constant (ellweilcurve): [[1, 1]]
+12279a1: plus symbol on 2729 generators integral: 1, content 1;  Manin constant (ellweilcurve): [[1, 1]]
+13766a1: plus symbol on 3443 generators integral: 0, content 1/2;  Manin constant (ellweilcurve): [[1, 1]]
