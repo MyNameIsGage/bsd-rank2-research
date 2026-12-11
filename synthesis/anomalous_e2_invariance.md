@@ -35,7 +35,7 @@ Assume $q\ge5$ is good ordinary for $E$ and $q\nmid c_\ell$ for every Tamagawa n
    $$R(e+\Delta)=R(e)-\frac{\Delta}{12L}\,Q,\qquad Q:=\Lambda^{\mathsf T}\operatorname{adj}(G_e)\Lambda ,$$
    and $Q$ does not depend on $e$. So $R$ is an affine function of $E_2$.
 2. **(Denominators.)** $q^{2\varepsilon}G_e$ has entries in $\mathbf Z_q$, and $v_q(R(e))\ge-2\varepsilon$.
-3. **(Leading part.)** If $\varepsilon=1$, let $\varphi:\mathcal L\to\mathcal L/\mathcal L_1\cong\mathbf Z/q$ be the reduction functional. Then $q^2G_e\equiv a\,\varphi\varphi^{\mathsf T}$ and $\Lambda\equiv b\,\varphi\pmod q$ for some $a,b\in\mathbf F_q$. In particular the $q^{-2}$-part of $G_e$ has rank $\le1$.
+3. **(Leading part.)** If $\varepsilon=1$, let $\varphi:\mathcal L\to\mathcal L/\mathcal L_1\cong\mathbf Z/q$ be the reduction functional. Then $q^2G_e\equiv a\,\varphi\varphi^{\mathsf T}$ and $\Lambda\equiv b\,\varphi\pmod q$ for some $a,b\in\mathbf F_q$. In particular the $q^{-2}$-part of $G_e$ has rank $\le1$. Moreover $b\ne0$ iff $E(\mathbf Q_q)[q]=0$. In that case $q^2G_e\equiv(a/b^2)\,\Lambda\Lambda^{\mathsf T}\pmod q$: the leading part is aligned with the $E_2$ direction.
 4. **(Shift size.)** $Q\in q^{2-2\varepsilon}\mathbf Z_q$, hence
    $$R(e+\Delta)-R(e)\in q^{\,v_q(\Delta)+1-2\varepsilon}\,\mathbf Z_q .$$
 
@@ -48,8 +48,12 @@ Here $\varepsilon=1$ iff $q\mid m$ and some $P_i$ has reduction of order divisib
 - **(d)** If $\varepsilon=0$ (in particular if $q\nmid m$), $v_q(R_\gamma)\ge0$ and $R_\gamma\bmod q^2$ depends only on $E_2\bmod q$. This is why the Cartier value $e\bmod q$ suffices in the ordinary census (RC-1 precision table).
 
 **Remark (an $E_2$-free formula for the leading digit).** For $W\in\Gamma_1$ and $e\in\mathbf Z_q$, $H_e(W)\equiv\log_q(A_W)/L\pmod q$.
-- *Proof.* Put $u=d_W/t_W$. Since $x=t^{-2}-a_1t^{-1}-a_2-\cdots$, we get $A_W=u^2(1-a_1t-a_2t^2-\cdots)$, so $\log A_W\equiv2\log u-a_1t\pmod{q^2}$. Also $\log(\sigma_e/t)\equiv a_1t/2\pmod{q^2}$, because the $t^2$ coefficient $(5a_1^2+8a_2+e)/24$ (RC-1) and the higher ones are integral.
-- *Consequence.* With $\varepsilon=1$, $q^2R_\gamma\equiv\det G_1\pmod q$ is computable from Fermat quotients of the numerators $A_W$ on a basis of $\mathcal L_1$.
+- *Proof.* Put $u=d_W/t_W$. Since $x=t^{-2}-a_1t^{-1}-a_2-\cdots$ (integral coefficients), we get $A_W=u^2(1-a_1t+O(t^2))$, so $\log A_W\equiv2\log u-a_1t\pmod{q^2}$.
+  - Argue on values, not coefficients: the series $\log(\sigma/t)$ has non-integral coefficients (e.g. $1/q$ at $t^q$).
+  - Put $s=\sigma_e(t_W)/t_W-1$. By Step 2, $\sigma_{e^\ast}/t\in1+t\mathbf Z_q[[t]]$. Since $\sigma/t=1+\tfrac{a_1}2t+O(t^2)$ (RC-1), $s\equiv a_1t/2\pmod{q^2}$. Then $\log(1+s)\equiv s\pmod{q^2}$, because $v(s)\ge1$ and $q\ge3$.
+  - The factor $\exp((e-e^\ast)z^2/24)\in1+q^2\mathbf Z_q$ does not change this.
+  - So $\log(d/\sigma)=\log u-\log(1+s)\equiv\tfrac12\log A_W\pmod{q^2}$.
+- *Consequence.* With $\varepsilon=1$, $q^2R_\gamma\equiv(\det S)^2\det G_1\pmod q$ (notation of Step 4). This is computable from Fermat quotients of the numerators $A_W$ on a basis of $\mathcal L_1$.
 - *Checks.* [VERIFIED NUMERICALLY] at 8 (curve, $q$) cases, `probe_q5_and_fermat.log` (b).
 
 ## Proof
@@ -65,7 +69,7 @@ Here $\varepsilon=1$ iff $q\mid m$ and some $P_i$ has reduction of order divisib
 
 **Step 2 (integrality on $\Gamma_1$).** Let $W\in\Gamma_1$ and $e\in\mathbf Z_q$.
 - From $x=A/d^2$, $y=B/d^3$ and $t=-Ad/B$ we get $d/t=-B/A$. Since $q\mid d$ and $\gcd(A,d)=\gcd(B,d)=1$, this is a unit, so its Iwasawa logarithm lies in $q\mathbf Z_q$.
-- By Mazur–Tate, $\sigma_{e^\ast}(t)/t\in1+t\mathbf Z_q[[t]]$. Also $\exp((e-e^\ast)z^2/24)\in1+q^2\mathbf Z_q$ when $v(z)\ge1$ and $q\ge5$. Hence $\log(\sigma_e(t_W)/t_W)\in q\mathbf Z_q$.
+- By Mazur–Tate, $\sigma_{e^\ast}(t)/t\in1+t\mathbf Z_q[[t]]$. This uses $e^\ast\in\mathbf Z_q$ (integrality of $s_2$ at good ordinary $q\ge5$, Katz), so $e\in\mathbf Z_q$ gives $e-e^\ast\in\mathbf Z_q$. Also $\exp((e-e^\ast)z^2/24)\in1+q^2\mathbf Z_q$ when $v(z)\ge1$ and $q\ge5$. Hence $\log(\sigma_e(t_W)/t_W)\in q\mathbf Z_q$.
 - Therefore $H_e(W)\in\tfrac{2}{L}q\mathbf Z_q=\mathbf Z_q$. Since $q$ is odd, polarization keeps $\langle\,,\rangle_e$ $\mathbf Z_q$-valued on $\mathcal L_1$.
 
 **Step 3 (the index).**
@@ -84,14 +88,22 @@ Here $\varepsilon=1$ iff $q\mid m$ and some $P_i$ has reduction of order divisib
   So integrality, valuations and $Q$ (up to the unit $(\det S)^2$) can be computed in the basis $f$.
 - **(2).** The entries of $G_f$ lie in $q^{-2\varepsilon}\mathbf Z_q$, and $v(\det G_f)=v(\det G_1)-2\varepsilon\ge-2\varepsilon$.
 - **(3).** Let $\varepsilon=1$. The matrix $q^2G_f$ has entries $g_{11}$, $q\,g_{1j}$ and $q^2g_{ij}$ ($i,j\ge2$), so $q^2G_f\equiv g_{11}E_{11}\pmod q$. Moreover $\varphi(f_1)$ generates $\mathbf Z/q$ and $\varphi(f_j)=0$ for $j\ge2$. By Step 0, $\lambda(f_j)\in q\mathbf Z_q$ for $j\ge2$ and $\lambda(f_1)=\log_E(qf_1)/q\in\mathbf Z_q$, so $\Lambda_f\equiv\lambda(f_1)\,\varphi$.
-- **(4).** We have $\operatorname{adj}(G_f)=\det(G_f)G_f^{-1}=q^{-2\varepsilon}D\operatorname{adj}(G_1)D$. Hence
+  - **The criterion for $b$.** Let $\mathcal P$ be the pro-$q$ part of $E(\mathbf Q_q)$. It contains $E_1(\mathbf Q_q)$ with index $q$, and $\log_E:E_1\to q\mathbf Z_q$ is an isomorphism for $q\ge3$.
+    - Either $\mathcal P\cong\mathbf Z_q$ (non-split, $E(\mathbf Q_q)[q]=0$) or $\mathcal P\cong\mathbf Z/q\oplus E_1$ (split).
+    - In the non-split case, a generator $g$ has $qg$ generating $E_1$, so $v(\log_E g)=0$. In the split case, $\log_E(\mathcal P)=q\mathbf Z_q$.
+    - $\log_E$ kills the prime-to-$q$ part, and the $\mathcal P$-component of $f_1$ is not in $E_1$ (as $\varphi(f_1)\ne0$). Hence $b\ne0$ iff $E(\mathbf Q_q)[q]=0$.
+    - When $b\ne0$, $\varphi\equiv b^{-1}\Lambda$, which gives the aligned form.
+- **(4).** The matrix $G_f=D^{-1}G_1D^{-1}$, and $\operatorname{adj}(XYZ)=\operatorname{adj}Z\,\operatorname{adj}Y\,\operatorname{adj}X$. With $\operatorname{adj}(D^{-1})=\det(D^{-1})\,D=q^{-\varepsilon}D$, this gives $\operatorname{adj}(G_f)=q^{-2\varepsilon}D\operatorname{adj}(G_1)D$. Hence
   $$Q=q^{-2\varepsilon}(D\Lambda_f)^{\mathsf T}\operatorname{adj}(G_1)(D\Lambda_f).$$
   - Every entry of $D\Lambda_f=(q^\varepsilon\lambda(f_1),\lambda(f_2),\dots)$ lies in $q\mathbf Z_q$: $q^\varepsilon\lambda(f_1)=\log_E(q^\varepsilon f_1)$ with $q^\varepsilon f_1\in\mathcal L_1$, and the other entries lie in $q\mathbf Z_q$ by Step 0.
   - So the quadratic form lies in $q^2\mathbf Z_q$ and $Q\in q^{2-2\varepsilon}\mathbf Z_q$.
   - With (1) and $v(\Delta/12L)=v(\Delta)-1$ this gives (4).
 - **Corollary.** (a)–(d) follow from (2) and (4). $\square$
 
-**What the proof does *not* need.** It does not need $\Lambda$ to be "aligned" with the leading part beyond (3). Both $q^2G$ and $\Lambda$ reduce to multiples of the same functional $\varphi$, but the two scalars $a,b$ are independent: either can vanish without the other. The only input is $\lambda\equiv0$ on $\mathcal L_1$. In the case of 5077a1 at 5, $b=0$ ($\lambda\equiv0\bmod q$) and also $a=0$, but $v(R_\gamma)=-2$ still holds through $\det G_1$.
+**What the proof does *not* need: alignment.**
+- The valuation bounds (2) and (4) use only $\lambda\equiv0$ on $\mathcal L_1$. They do not use alignment of $\Lambda$ with the leading part of $G$.
+- Alignment holds whenever $E(\mathbf Q_q)[q]=0$, by (3). It can fail only if $E(\mathbf Q_q)[q]\ne0$ (so $b=0$) and $a\ne0$. That combination was not observed.
+- The one split case tested, 5077a1 at $q=5$, has $E(\mathbf Q_5)[5]\cong\mathbf Z/5$, $b=0$, and also $a=0$; $v(R_\gamma)=-2$ comes from $\det G_1$. `probe_local_torsion.log`: the criterion matches $\Lambda\bmod q$ at 12/12 anomalous cases.
 
 **Exact hypotheses.**
 - **Essential:** $q\ge5$ good ordinary and $q\nmid\prod c_\ell$. If $q\mid c_\ell$, the $E^0$ condition adds a second index-$q$ step and the bounds weaken by $q^{2}$ per step.
@@ -100,6 +112,7 @@ Here $\varepsilon=1$ iff $q\mid m$ and some $P_i$ has reduction of order divisib
 
 **Cited, not re-read in this task** (CLAUDE.md §4):
 - Mazur–Tate integrality of the canonical σ, $\sigma\in t\mathbf Z_q[[t]]$.
+- Integrality of $E_2$ / $s_2$ at good ordinary $q\ge5$ (Katz).
 - The height formula $h(W)\propto\log_q(d_W/\sigma(W))$ for $W\in E_1\cap E^0$ (Mazur–Stein–Tate §2–3).
 
 Both normalizations are checked numerically against PARI in RC-1 (708/708 regulators). The ODE characterization of $\sigma_e$ was verified symbolically in RC-1.
@@ -111,7 +124,7 @@ Both normalizations are checked numerically against PARI in RC-1 (708/708 regula
   - Observed on all four such curves (433a1, 446d1, 563a1, 5077a1; `probe_q5_and_fermat.log` (a)). These cases are therefore one family, not independent instances.
 - **Rank $r\ge2$.** Covered: $\mathcal L/\mathcal L_1$ is cyclic of order $\le q$ whatever the rank, so $v(R_\gamma)\ge-2$, not $-2(r-1)$. Tested on the rank-3 curve 5077a1 at $q=5$ and $q=887$.
 - **$v_q(R_\gamma)=-1$.** Corollary (b)–(c): the $q^{-1}$ digit depends only on $E_2\bmod q$. Numerically, on (446d1, 5) and (563a1, 5), the change for $\Delta\in q\mathbf Z_q$ is even smaller than the bound: $v(\Delta R)=v(\Delta)$, because $v(Q)=1$ there.
-  - This extra factor is not explained by the lemma. It also occurs at (5077a1, 5), where $v(R)=-2$, but not at (433a1, 5), where $v(Q)=0$. [OBSERVATION]
+  - This extra factor is not explained by the lemma. It also occurs at (5077a1, 5), where $v(R)=-2$, so $v(Q)=1$ holds at 3 of the 4 $m=10$ cases. The exception is (433a1, 5), where $v(Q)=0$. [OBSERVATION]
 
 ## Numerical verification
 
@@ -136,13 +149,13 @@ Each case tests:
 | 643a1 (2) | 971 | yes | 1 | −2 | 1 | 0 | ✓ | ≥ 8 | 1 |
 | 5077a1 (3) | 5 ($m=10$) | yes | 1 | −2 | **0** | 1 | ✓ | ≥ 6 | 1 |
 | 5077a1 (3) | 887 | yes | 1 | −2 | 1 | 0 | ✓ | ≥ 7 | 1 |
-| controls (8 rows) | 7, 11, 13 | no | 0 | 0 or 1 | — | 2 (8/8) | ✓ | ≥ 8 | 1 |
+| controls (9 rows, all 7 curves) | 7, 11, 13 | no | 0 | 0 or 1 | — | 2 (9/9) | ✓ | ≥ 8 | 1 |
 
-**Sharpness.**
-- $v(Q)=0$ at 9 of the 12 anomalous rows, so (4) is attained.
-- A unit $\Delta$ changes $R$ at exactly $q^{-1}$ there: rows $\Delta=1$ and $1+q$ at 17, 71, 223, 541, 859, 887, 971 and 1993. So the $q^{-2}$ digit is $E_2$-free, but the $q^{-1}$ digit genuinely depends on $E_2\bmod q$.
-- The non-anomalous controls have $v(Q)=2$ exactly, the value (4) gives for $\varepsilon=0$.
+**Sharpness** (anomalous rows).
+- $v(Q)=0$ at 9 of the 12 anomalous cases, so (4) is attained.
+- A unit $\Delta$ changes $R$ at exactly $q^{-1}$ there: the rows with a unit $\Delta$ at 433a1/5 and at $q$ = 17, 71, 223, 541, 859, 887, 971 and 1993: 9 cases, all with $v(Q)=0$. At the three $v(Q)=1$ cases the change is $q^0$. So the $q^{-2}$ digit is $E_2$-free, but the $q^{-1}$ digit genuinely depends on $E_2\bmod q$.
+- The 9 non-anomalous controls have $v(Q)=2$ exactly, the value (4) gives for $\varepsilon=0$.
 
 **Consistency with other data.**
 - **Census counts (as reported, not reproduced).** The 10⁵ census reported in the task found 70 anomalous primes on the five curves: 68 with $v=-2$, and 2 with $v=-1$, at $(446\mathrm d1,5)$ and $(563\mathrm a1,5)$. This agrees with Corollary (a).
-- **Paper §6.** The 26 anomalous primes of 389a1 below $10^6$ have $v=-2$. The paper's observation that "$q^4R_\gamma\bmod q^3$ is affine in the next digit, with equal values at 0 and 1" is the special case $\Delta\in\{0,q\}$ of (1) and (4). The lemma removes the need for that two-lift check.
+- **Paper §6** (`paper/sha389_p16231.tex`, before Prop. `census389`). For 389a1 the paper says the scaled determinant $q^4R_\gamma\bmod q^3$ is affine in the next unknown digit of the unit root, and that its values at digits 0 and 1 agree, with valuation two, in all 26 anomalous cases. This is the special case $\Delta\in\{0,q\}$ of (1) and (4). The lemma removes the need for that two-lift check.

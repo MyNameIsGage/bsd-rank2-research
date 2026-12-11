@@ -372,12 +372,14 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[CONJECTURE / LEAD]** Find a structural reason why the $E_2$ second-digit term is aligned with the dominant rank-one part of the anomalous height Gram matrix. It would replace the "two-lift" argument of §6 by a proof that the leading digit does not depend on $E_2\bmod q^2$.
 
 ## 2026-12-11 — RC-2: anomalous E₂-invariance (Claude)
-- **[VERIFIED NUMERICALLY + PROOF]** At good ordinary $q\ge5$, shifting $E_2$ by $\Delta$ shifts the $q$-adic height Gram matrix by the rank-one form $-\tfrac{\Delta}{12L}\Lambda\Lambda^{\mathsf T}$. So $R_\gamma$ is affine in $E_2$ (matrix determinant lemma).
+- **[VERIFIED NUMERICALLY + PROOF, modulo cited Mazur–Tate σ-integrality, Katz E₂-integrality and the MST height formula]** At good ordinary $q\ge5$, shifting $E_2$ by $\Delta$ shifts the $q$-adic height Gram matrix by the rank-one form $-\tfrac{\Delta}{12L}\Lambda\Lambda^{\mathsf T}$. So $R_\gamma$ is affine in $E_2$ (matrix determinant lemma).
   - With the index-$q$ $E_1$-sublattice, $\lambda\equiv0\pmod q$ there. This gives $v(R)\ge-2$ and $\Delta R\in q^{v(\Delta)-1}\mathbf Z_q$, in any rank, including $m=2q$.
   - 21/21 cases ([report](anomalous_e2_invariance.md), `verified_data/anomalous_e2_invariance/`).
-- **[FALSIFIED as stated] "The q⁻² part is aligned with the E₂ direction."** Only the weaker statement holds: both reduce to multiples of the reduction functional, with independent scalars. At 5077a1 with q = 5, $\Lambda\equiv0$ and the $q^{-2}$ part of $G$ also vanishes, yet $v(R)=-2$.
-- **[VERIFIED NUMERICALLY] An $E_2$-free leading digit.** On $E_1\cap E^0$ points, $H(W)\equiv\log_q(A_W)/L\pmod q$, where $A_W$ is the numerator of $x$. 8/8 cases.
+- **[PROVED, NOT NEEDED FOR THE BOUNDS] Alignment.** $q^2G$ and $\Lambda$ both reduce to multiples of the reduction functional. $\Lambda\not\equiv0$ iff $E(\mathbf Q_q)[q]=0$, and then $q^2G\equiv c\Lambda\Lambda^{\mathsf T}$.
+  - Verified 12/12. The only split case is 5077a1/5, where $\Lambda\equiv0$ and $q^2G\equiv0$.
+  - [OPEN] Whether a split case can have $q^2G\not\equiv0$.
+- **[VERIFIED NUMERICALLY + PROOF] An $E_2$-free leading digit.** On $E_1\cap E^0$ points, $H(W)\equiv\log_q(A_W)/L\pmod q$, where $A_W$ is the numerator of $x$. 8/8 cases.
 - **[OBSERVATION / LEAD]**
-  - $v(Q)=1$ (one more than the lemma gives) at all three $q=5$, $m=10$ cases: 446d1, 563a1 and 5077a1. 433a1 has $v(Q)=0$.
+  - $v(Q)=1$, one more than the lemma gives, at 3 of the 4 $q=5$, $m=10$ cases (446d1, 563a1, 5077a1). 433a1 has $v(Q)=0$.
   - All $m=2q$ curves have $j\equiv1728\pmod5$, since Frobenius is in $\mathbf Z[i]$.
   - Unexplained.

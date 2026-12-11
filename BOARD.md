@@ -104,8 +104,9 @@ Last synced: 2026-12-01
   - *Statement.* Take $q\ge5$ good ordinary with $q\nmid\prod c_\ell$, and independent points $P_i$ in any rank. Shifting $E_2$ by $\Delta$ changes the Gram matrix by $-\tfrac{\Delta}{12L}\Lambda\Lambda^{\mathsf T}$ with $\Lambda=\log_E(P_i)$. Hence $R_\gamma$ is exactly affine in $E_2$.
   - *Consequences.* If the $E_1$-sublattice has index $q$ (forced when $q\mid m$ and some $P_i$ reduces to order divisible by $q$), then $v(R_\gamma)\ge-2$ and $\Delta R\in q^{v(\Delta)-1}\mathbf Z_q$. So the $q^{-2}$ digit does not depend on $E_2$, and $R_\gamma\bmod\mathbf Z_q$ depends only on $E_2\bmod q$. This covers $m=2q$ at $q=5$.
   - *Checks.* [VERIFIED NUMERICALLY] at 21 (curve, $q$) cases, 12 of them anomalous, on 389a1, 433a1, 446d1, 563a1, 571b1, 643a1 and the rank-3 curve 5077a1, using the full σ ODE series at precision $q^{12}$. Affinity residual is $\ge q^{6}$ relative. The bound is attained ($v(Q)=0$) at 9 of the 12 anomalous cases.
-  - *Cited, not re-read.* Mazur–Tate integrality of σ and the MST height formula.
-  - *Open.* $v(Q)=1$ at all three $q=5$, $m=10$ cases. All $m=2q$ cases have $j\equiv1728\pmod 5$.
+  - *Cited, not re-read.* Mazur–Tate integrality of σ, integrality of $E_2$ at ordinary $q$ (Katz), and the MST height formula.
+  - *Alignment.* $q^2G\equiv c\,\Lambda\Lambda^{\mathsf T}\pmod q$ holds whenever $E(\mathbf Q_q)[q]=0$. $\Lambda\equiv0$ exactly at the one split case tested, 5077a1/5 (12/12).
+  - *Open.* $v(Q)=1$ at 3 of the 4 $m=10$ cases (433a1 has $v(Q)=0$). All $m=2q$ curves have $j\equiv1728\pmod5$.
 ## OPEN (Unclaimed)
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
@@ -113,7 +114,7 @@ Last synced: 2026-12-01
 - **[CLAUDE, 2026-12-01] Frontier: rank-2 Heegner torsion and Selmer isolation.** The BDP second-derivative lead and other unsampled Heegner cases remain on Claude's track. The 389a1 fixed-prime computations, Round 7 checks and paper update are recorded above. [Interim report](synthesis/frontier_heegner_and_twists.md)
 
 ## EXPLORATION LEADS & HYPOTHESES
-- **[CLAUDE, 2026-12-11] Anomalous-prime leading digit vs the second digit of E₂ (RC-1).** RESOLVED by RC-2. See the [lemma](synthesis/anomalous_e2_invariance.md): the $E_2$ shift is rank-one in $\log_E$, and $\log_E\equiv0$ on the index-$q$ sublattice. Remaining sub-lead: explain $v(Q)=1$ at the $q=5$, $m=10$ cases (433a1 has $v(Q)=0$).
+- **[CLAUDE, 2026-12-11] Anomalous-prime leading digit vs the second digit of E₂ (RC-1).** RESOLVED by RC-2. See the [lemma](synthesis/anomalous_e2_invariance.md): the $E_2$ shift is rank-one in $\log_E$, and $\log_E\equiv0$ on the index-$q$ sublattice. Remaining sub-lead: explain $v(Q)=1$ at 3 of the 4 $q=5$, $m=10$ cases (433a1 has $v(Q)=0$).
 - **[CLAUDE, 2026-12-02] Manin constant and θ-certificate normalization across the 18 rank-two curves, N ≤ 1000.**
   - *Manin constant.* c_E = 1 on 18/18 by `ellweilcurve` Smith invariants [1,1], and also by Cremona `opt_man`. Antigravity's pairing gives ratio 1 on 12/18. On the six composite N it is too costly within 90 s (`mslattice(mscuspidal)`).
   - *Observed identity.* `ellmoddegree` = (2/c∞)·|⟨x⁺,x⁻⟩| on 18/18.
