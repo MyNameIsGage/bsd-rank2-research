@@ -1,0 +1,251 @@
+{
+  "traces_verified_vs_pari_ellan": 47950,
+  "sw_exclusions_5_50k_verified": 25655,
+  "spot_checks_verified": 24,
+  "spot_check_details": [
+    {
+      "curve": "446d1",
+      "q": 409,
+      "method": "direct",
+      "valuation": 0,
+      "lead_mod_q": 309
+    },
+    {
+      "curve": "433a1",
+      "q": 53479,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 23768
+    },
+    {
+      "curve": "433a1",
+      "q": 58189,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 54806
+    },
+    {
+      "curve": "433a1",
+      "q": 76403,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 13701
+    },
+    {
+      "curve": "446d1",
+      "q": 5,
+      "method": "direct",
+      "valuation": -1,
+      "lead_mod_q": 2
+    },
+    {
+      "curve": "446d1",
+      "q": 87523,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 85544
+    },
+    {
+      "curve": "446d1",
+      "q": 90359,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 26396
+    },
+    {
+      "curve": "446d1",
+      "q": 91019,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 18863
+    },
+    {
+      "curve": "446d1",
+      "q": 95621,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 36403
+    },
+    {
+      "curve": "446d1",
+      "q": 97327,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 8920
+    },
+    {
+      "curve": "563a1",
+      "q": 5,
+      "method": "direct",
+      "valuation": -1,
+      "lead_mod_q": 3
+    },
+    {
+      "curve": "563a1",
+      "q": 59113,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 43517
+    },
+    {
+      "curve": "563a1",
+      "q": 70003,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 6428
+    },
+    {
+      "curve": "563a1",
+      "q": 74449,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 32528
+    },
+    {
+      "curve": "571b1",
+      "q": 53017,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 24990
+    },
+    {
+      "curve": "571b1",
+      "q": 57853,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 34081
+    },
+    {
+      "curve": "571b1",
+      "q": 60103,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 1761
+    },
+    {
+      "curve": "571b1",
+      "q": 78803,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 66884
+    },
+    {
+      "curve": "571b1",
+      "q": 79829,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 63869
+    },
+    {
+      "curve": "571b1",
+      "q": 84589,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 65332
+    },
+    {
+      "curve": "571b1",
+      "q": 93763,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 54203
+    },
+    {
+      "curve": "643a1",
+      "q": 52579,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 33221
+    },
+    {
+      "curve": "643a1",
+      "q": 71389,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 43413
+    },
+    {
+      "curve": "643a1",
+      "q": 79657,
+      "method": "projected",
+      "valuation": -2,
+      "lead_mod_q": 69735
+    }
+  ],
+  "anomalous_v5_minus1_probe": [
+    {
+      "curve": "433a1",
+      "q": 5,
+      "a_q": -4,
+      "v_R_gamma": -2,
+      "v_euler_sq": 2,
+      "v_euler_R": 0,
+      "v_c2": 0,
+      "lambda_an": 2,
+      "Tam": 1,
+      "c_inf": 1,
+      "c2_over_Tam_eul_R_mod_q": 1,
+      "series_valuations_0_to_8": [
+        10,
+        8,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "curve": "446d1",
+      "q": 5,
+      "a_q": -4,
+      "v_R_gamma": -1,
+      "v_euler_sq": 2,
+      "v_euler_R": 1,
+      "v_c2": 1,
+      "lambda_an": 6,
+      "Tam": 2,
+      "c_inf": 2,
+      "c2_over_Tam_eul_R_mod_q": 2,
+      "series_valuations_0_to_8": [
+        10,
+        8,
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "curve": "563a1",
+      "q": 5,
+      "a_q": -4,
+      "v_R_gamma": -1,
+      "v_euler_sq": 2,
+      "v_euler_R": 1,
+      "v_c2": 1,
+      "lambda_an": 6,
+      "Tam": 1,
+      "c_inf": 1,
+      "c2_over_Tam_eul_R_mod_q": 1,
+      "series_valuations_0_to_8": [
+        10,
+        8,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "elapsed_sec": 4.006,
+  "status": "PASS"
+}

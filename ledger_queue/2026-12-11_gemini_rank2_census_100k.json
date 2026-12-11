@@ -1,0 +1,43 @@
+{
+  "id": "gemini-rank2-census-5curves-100k-2026-12-11",
+  "date": "2026-12-11",
+  "agent": "gemini",
+  "task": "Generalized Section 6 p-adic regulator census (5 <= q <= 10^5) on 433a1, 446d1, 563a1, 571b1, 643a1",
+  "reports": [
+    "synthesis/rank2_census_5curves_100k.md",
+    "synthesis/discovery_log.md"
+  ],
+  "verification_directory": "experiments/rank2_census/",
+  "receipts": [
+    "experiments/rank2_census/results/audit_5_200.json",
+    "experiments/rank2_census/results/census_summary.json",
+    "experiments/rank2_census/results/cross_verification.json"
+  ],
+  "census_counts": {
+    "curves": ["433a1", "446d1", "563a1", "571b1", "643a1"],
+    "range": "5 <= q <= 100,000",
+    "total_good_ordinary_pairs": 47780,
+    "total_supersingular_pairs": 165,
+    "total_bad_pairs": 5,
+    "total_anomalous_pairs": 70,
+    "audit_5_200_pairs": "255/255 exact PARI matches incl. 389a1 (0 mismatches)",
+    "traces_verified_ellan": 47950,
+    "sw_exclusions_5_50k_verified": 25655
+  },
+  "exceptional_primes_v_ge_1": [
+    {"curve": "433a1", "q": 13, "valuation": 1, "new_above_50k": false},
+    {"curve": "433a1", "q": 78467, "valuation": 1, "new_above_50k": true},
+    {"curve": "446d1", "q": 7, "valuation": 1, "new_above_50k": false},
+    {"curve": "446d1", "q": 3001, "valuation": 1, "new_above_50k": false},
+    {"curve": "563a1", "q": 4723, "valuation": 1, "new_above_50k": false},
+    {"curve": "563a1", "q": 15773, "valuation": 1, "new_above_50k": false},
+    {"curve": "571b1", "q": 4211, "valuation": 1, "new_above_50k": false},
+    {"curve": "643a1", "q": 91513, "valuation": 1, "new_above_50k": true}
+  ],
+  "anomalous_v_minus1_probe": [
+    {"curve": "446d1", "q": 5, "v_R_gamma": -1, "v_c2": 1, "mu": 0, "lambda": 6},
+    {"curve": "563a1", "q": 5, "v_R_gamma": -1, "v_c2": 1, "mu": 0, "lambda": 6}
+  ],
+  "preprint_dependencies": [],
+  "status": "READY_FOR_CROSS_AUDIT"
+}

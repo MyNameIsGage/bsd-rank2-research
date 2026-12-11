@@ -1,0 +1,180 @@
+{
+  "curve": "446d1",
+  "conductor": 446,
+  "model": [
+    1,
+    -1,
+    0,
+    -4,
+    4
+  ],
+  "basis": [
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "tamagawa_lcm": 2,
+  "u_points_E0": [
+    [
+      "3",
+      "-5"
+    ],
+    [
+      "5",
+      "7"
+    ],
+    [
+      "35",
+      "-222"
+    ]
+  ],
+  "interval": [
+    5,
+    100000
+  ],
+  "total_primes_checked": 9590,
+  "good_ordinary_total": 9561,
+  "good_ordinary_nonanomalous": 9548,
+  "good_ordinary_anomalous": 13,
+  "supersingular_count": 28,
+  "bad_count": 1,
+  "valuation_counts": {
+    "-1": 1,
+    "1": 2,
+    "0": 9546,
+    "-2": 12
+  },
+  "anomalous_primes": [
+    {
+      "q": 5,
+      "a_q": -4,
+      "valuation": -1,
+      "E2_mod_q": 0
+    },
+    {
+      "q": 17,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 1
+    },
+    {
+      "q": 1153,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 804
+    },
+    {
+      "q": 3821,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 572
+    },
+    {
+      "q": 6029,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 638
+    },
+    {
+      "q": 7393,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 2209
+    },
+    {
+      "q": 13711,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 980
+    },
+    {
+      "q": 19471,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 8838
+    },
+    {
+      "q": 87523,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 77792
+    },
+    {
+      "q": 90359,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 11752
+    },
+    {
+      "q": 91019,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 53230
+    },
+    {
+      "q": 95621,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 54295
+    },
+    {
+      "q": 97327,
+      "a_q": 1,
+      "valuation": -2,
+      "E2_mod_q": 1323
+    }
+  ],
+  "exceptional_primes": [
+    {
+      "q": 7,
+      "a_q": -4,
+      "reduction": "ordinary",
+      "E2_mod_q": 6,
+      "valuation": 1,
+      "R_scaled": 14,
+      "pari_cert": {
+        "q": 7,
+        "valuation": 1,
+        "leading_unit_mod_q": 2,
+        "leading_unit_mod_q2": 2,
+        "abs_prec": 5,
+        "E2_mod_q_frobenius": 6
+      }
+    },
+    {
+      "q": 3001,
+      "a_q": 38,
+      "reduction": "ordinary",
+      "E2_mod_q": 768,
+      "valuation": 1,
+      "R_scaled": 2430810,
+      "pari_cert": {
+        "q": 3001,
+        "valuation": 1,
+        "leading_unit_mod_q": 810,
+        "leading_unit_mod_q2": 1654361,
+        "abs_prec": 4,
+        "E2_mod_q_frobenius": 768
+      }
+    }
+  ],
+  "E2_zeros_mod_q": [
+    5,
+    67,
+    173
+  ],
+  "harmonic_sum_good_ordinary": 1.7948362514467482,
+  "timings_sec": {
+    "cartier": 0.655,
+    "heights": 2.758,
+    "total": 3.867
+  },
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "csv_sha256_lf": "b70e63debb977e42446fa9611ae3b1c6d4b782b184dc4c506ec939b41cf5067f"
+}

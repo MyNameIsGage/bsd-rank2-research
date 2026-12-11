@@ -1,0 +1,84 @@
+{
+  "audit_range": [
+    5,
+    200
+  ],
+  "curves": {
+    "389a1": {
+      "primes_5_to_200": 44,
+      "good_ordinary_checked": 43,
+      "anomalous_checked": 0,
+      "supersingular": 1,
+      "bad": 0,
+      "exceptional_hits_le_200": [],
+      "mismatches": [],
+      "status": "PASS"
+    },
+    "433a1": {
+      "primes_5_to_200": 44,
+      "good_ordinary_checked": 42,
+      "anomalous_checked": 1,
+      "supersingular": 2,
+      "bad": 0,
+      "exceptional_hits_le_200": [
+        [
+          13,
+          1
+        ]
+      ],
+      "mismatches": [],
+      "status": "PASS"
+    },
+    "446d1": {
+      "primes_5_to_200": 44,
+      "good_ordinary_checked": 42,
+      "anomalous_checked": 2,
+      "supersingular": 2,
+      "bad": 0,
+      "exceptional_hits_le_200": [
+        [
+          7,
+          1
+        ]
+      ],
+      "mismatches": [],
+      "status": "PASS"
+    },
+    "563a1": {
+      "primes_5_to_200": 44,
+      "good_ordinary_checked": 44,
+      "anomalous_checked": 2,
+      "supersingular": 0,
+      "bad": 0,
+      "exceptional_hits_le_200": [],
+      "mismatches": [],
+      "status": "PASS"
+    },
+    "571b1": {
+      "primes_5_to_200": 44,
+      "good_ordinary_checked": 43,
+      "anomalous_checked": 0,
+      "supersingular": 1,
+      "bad": 0,
+      "exceptional_hits_le_200": [],
+      "mismatches": [],
+      "status": "PASS"
+    },
+    "643a1": {
+      "primes_5_to_200": 44,
+      "good_ordinary_checked": 41,
+      "anomalous_checked": 0,
+      "supersingular": 3,
+      "bad": 0,
+      "exceptional_hits_le_200": [],
+      "mismatches": [],
+      "status": "PASS"
+    }
+  },
+  "total_pairs_checked": 264,
+  "total_good_ordinary_checked": 255,
+  "total_anomalous_checked": 5,
+  "total_mismatches": 0,
+  "elapsed_sec": 2.185,
+  "overall_status": "PASS"
+}
