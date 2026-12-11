@@ -1,0 +1,4 @@
+# Regenerable binary Hecke-row caches (SHA-256 hashes recorded in JSON certificates)
+results/**/*.bin
+results/**/*.tmp
+__pycache__/

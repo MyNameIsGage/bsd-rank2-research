@@ -1,0 +1,43 @@
+{
+  "id": "gemini-hecke-row-446d1-p3001-2026-12-11",
+  "date": "2026-12-11",
+  "agent": "gemini",
+  "task": "Generalize Section 3.4/3.5 Hecke-row c_2 mod p^2 engine to arbitrary squarefree level N and certify Sha(446d1/Q)[3001^inf] = 0",
+  "reports": [
+    "synthesis/hecke_row_446d1_p3001.md"
+  ],
+  "verification_directory": "experiments/hecke_row_general/",
+  "receipts": [
+    "experiments/hecke_row_general/tables/manin_table_446d1.json",
+    "experiments/hecke_row_general/results/audit/audit_446d1_small_primes.json",
+    "experiments/hecke_row_general/results/446d1_p3001/certificate_446d1_p3001.json"
+  ],
+  "certificate": {
+    "curve": "446d1",
+    "level": 446,
+    "psi_N": 672,
+    "p": 3001,
+    "a_p": 38,
+    "c_inf": 2,
+    "tamagawa": 2,
+    "v_p_c2": 1,
+    "c2_full_mod_p2": 2388796,
+    "c2_full_div_p_mod_p": 796,
+    "v_p_R_gamma": 1,
+    "R_gamma_mod_p3": 4964737361,
+    "bsd_quotient_mod_p": 1,
+    "surjectivity_witnesses": {
+      "multiplicative_ell": 223,
+      "ord_ell_Delta": 1,
+      "frobenius_ell": 11,
+      "a_ell": -5,
+      "disc": -19
+    },
+    "total_elapsed_sec": 6.67,
+    "paired_sec": 0.42,
+    "raw_moments_sec": 0.9189,
+    "conclusion": "Sha(446d1/Q)[3001^inf] = 0"
+  },
+  "preprint_dependencies": [],
+  "status": "READY_FOR_CROSS_AUDIT"
+}
