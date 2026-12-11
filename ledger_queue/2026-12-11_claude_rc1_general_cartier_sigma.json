@@ -1,0 +1,45 @@
+{
+ "id": "claude-rc1-general-weierstrass-cartier-sigma-census-2026-12-11",
+ "date": "2026-12-11",
+ "agent": "claude",
+ "task": "RC-1: generalize the Section 6 Cartier/sigma regulator census of paper/sha389_p16231.tex to arbitrary minimal Weierstrass models (433a1, 446d1, 563a1, 571b1, 643a1)",
+ "report": "synthesis/regulator_census_general_model.md",
+ "verification_directory": "verified_data/regulator_census_general_model/",
+ "receipt": "verified_data/regulator_census_general_model/verify_general.log",
+ "status": "READY FOR CROSS-AUDIT",
+ "curve": [
+  "389a1",
+  "433a1",
+  "446d1",
+  "563a1",
+  "571b1",
+  "643a1"
+ ],
+ "sha_assumption": false,
+ "preprint_dependencies": [],
+ "key_findings": {
+  "e_formula": "E2(E,omega) == b2 + 12 B/A mod q, A=[x^(q-1)]f^j, B=[x^(q-2)]f^j, f = x^3 + b2/4 x^2 + b4/2 x + b6/4",
+  "sigma_formula": "sigma/t = 1 + a1/2 t + (8(a1^2+a2)+e)/24 t^2 + ((a1^3+2a1a2+2a3)/4 + a1 e/16) t^3 + O(t^4), t=-x/y (original y)",
+  "log_sigma": "log(sigma/t) = a1/2 t + (5a1^2+8a2+e)/24 t^2 + (a1^3/8 + a1a2/3 + a3/2 + a1 e/24) t^3 + O(t^4)",
+  "normalization": "R_gamma = ellpadicregulator / log_q(1+q)^2",
+  "edge_cases": [
+   "a1=1 on 433a1, 446d1, 563a1, 643a1: verbatim 389a1 formula fails at first digit (469/469)",
+   "446d1: c_2=2, P and P+Q singular at 2; need n=lcm(m,2) (true denominators) or basis {2P,Q} (EDS kernel; psi_n(P)/d(nP)=2^floor(n^2/4))",
+   "q=5 with a_5=-4 (433a1, 446d1, 563a1): m=2q; t^3 truncation wrong at leading digit on 446d1",
+   "anomalous m=q: cubic term required; leading digit independent of E2 mod q^2 (20/20 tested)",
+   "q<=13: A mod q does not determine a_q"
+  ]
+ },
+ "verification": {
+  "symbolic_ode": "PASS (generic a_i, through t^6)",
+  "test_A_e_vs_ellpadics2": "3954/3954 (q<=5000)",
+  "test_B_regulator_mod_q2": "708/708 (q<=700)",
+  "N1_naive_fails_a1_curves": "469/469",
+  "N4_component_fails_446d1": "41/41",
+  "anomalous_full_sigma_vs_pari": "20/20 to O(q^4)",
+  "psi_basis_fix_446d1": "24/24 vs 0/24 uncorrected"
+ },
+ "tools": [
+  "PARI/GP 2.19.1"
+ ]
+}

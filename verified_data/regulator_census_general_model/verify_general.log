@@ -1,0 +1,111 @@
+  ***   Warning: new maximum stack size = 4000000000 (3814.697 Mbytes).
+RC-1 verify_general.gp  [2, 19, 1]
+
+=== 389a1  a = [0, 1, 1, -2, 0]  N = 389 = Mat([389, 1])  b2 = 4  disc = Mat([389, 1])
+  on curve: [1, 1]   torsion order: 1   Tamagawa product: 1
+  l = 389: Kodaira 5, c_l = 1, singular reduction of (P,Q,P+Q): [0, 0, 0]
+  saturation (primes < 200): real-height regulator ratio = 1.0000000000000000000000000000000000000
+  a_5 = -3
+  Test A  (a_q == A and e == b2+12B/A vs b2-12*ellpadics2): 662/662 e-matches; a_q != A at 0 primes; q in [5,5000]
+  Test B  (general sigma, Cartier e, n = lcm(m,c)) R_gamma == PARI mod q^2: 120/120  (good ordinary non-anomalous q in [5,700])
+          completed-square parameter t'=-x/Y with 1+(2b2+e)t'^2/24: 120/120 agree
+          N1 (389a1 formula (8+e)/24 transplanted): 0/120 FAIL mod q^2
+          N2 (general formula without a1 t/2):      0/120 FAIL mod q^2
+          N4 (n = m, no component-group correction; only primes with lcm(m,c) != m): 0/0 FAIL mod q^2   [c-multiplier = 1]
+  anomalous / q|m primes q < 20000: [[859, 1], [1213, 1], [1493, 1], [1951, 1], [2521, 1], [12697, 1]]
+    q=859 a_q=1 m=859 n=859: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=1213 a_q=1 m=1213 n=1213: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=1493 a_q=1 m=1493 n=1493: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=1951 a_q=1 m=1951 n=1951: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=2521 a_q=1 m=2521 n=2521: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+
+=== 433a1  a = [1, 0, 0, 0, 1]  N = 433 = Mat([433, 1])  b2 = 1  disc = [-1, 1; 433, 1]
+  on curve: [1, 1]   torsion order: 1   Tamagawa product: 1
+  l = 433: Kodaira 5, c_l = 1, singular reduction of (P,Q,P+Q): [0, 0, 0]
+  saturation (primes < 200): real-height regulator ratio = 1.0000000000000000000000000000000000000
+  a_5 = -4   ** q=5 with m = 10 = 2q (q | m, not anomalous) **
+  Test A  (a_q == A and e == b2+12B/A vs b2-12*ellpadics2): 660/660 e-matches; a_q != A at 0 primes; q in [5,5000]
+    note: v_q(R_gamma) = 1 at q = 13
+  Test B  (general sigma, Cartier e, n = lcm(m,c)) R_gamma == PARI mod q^2: 118/118  (good ordinary non-anomalous q in [5,700])
+          completed-square parameter t'=-x/Y with 1+(2b2+e)t'^2/24: 118/118 agree
+          N1 (389a1 formula (8+e)/24 transplanted): 118/118 FAIL mod q^2
+          N2 (general formula without a1 t/2):      118/118 FAIL mod q^2
+          N4 (n = m, no component-group correction; only primes with lcm(m,c) != m): 0/0 FAIL mod q^2   [c-multiplier = 1]
+  anomalous / q|m primes q < 20000: [[5, -4], [541, 1], [2029, 1], [4993, 1], [5101, 1], [14923, 1], [16763, 1], [18133, 1], [18679, 1]]
+    q=5 a_q=-4 m=10 n=10: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=541 a_q=1 m=541 n=541: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=2029 a_q=1 m=2029 n=2029: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+
+=== 446d1  a = [1, -1, 0, -4, 4]  N = 446 = [2, 1; 223, 1]  b2 = -3  disc = [2, 2; 223, 1]
+  on curve: [1, 1]   torsion order: 1   Tamagawa product: 2
+  l = 2: Kodaira 6, c_l = 2, singular reduction of (P,Q,P+Q): [1, 0, 1]
+  l = 223: Kodaira 5, c_l = 1, singular reduction of (P,Q,P+Q): [0, 0, 0]
+  saturation (primes < 200): real-height regulator ratio = 1.0000000000000000000000000000000000000
+  a_5 = -4   ** q=5 with m = 10 = 2q (q | m, not anomalous) **
+  Test A  (a_q == A and e == b2+12B/A vs b2-12*ellpadics2): 662/662 e-matches; a_q != A at 0 primes; q in [5,5000]
+    note: v_q(R_gamma) = 1 at q = 7
+  Test B  (general sigma, Cartier e, n = lcm(m,c)) R_gamma == PARI mod q^2: 117/117  (good ordinary non-anomalous q in [5,700])
+          completed-square parameter t'=-x/Y with 1+(2b2+e)t'^2/24: 117/117 agree
+          N1 (389a1 formula (8+e)/24 transplanted): 117/117 FAIL mod q^2
+          N2 (general formula without a1 t/2):      117/117 FAIL mod q^2
+          N4 (n = m, no component-group correction; only primes with lcm(m,c) != m): 41/41 FAIL mod q^2   [c-multiplier = 2]
+  anomalous / q|m primes q < 20000: [[5, -4], [17, 1], [1153, 1], [3821, 1], [6029, 1], [7393, 1], [13711, 1], [19471, 1]]
+    q=5 a_q=-4 m=10 n=10: v(R_gamma)=-1 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit WRONG | t^3-truncated, Cartier e: WRONG | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=17 a_q=1 m=17 n=34: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=1153 a_q=1 m=1153 n=2306: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+
+=== 563a1  a = [1, 1, 1, -15, 16]  N = 563 = Mat([563, 1])  b2 = 5  disc = [-1, 1; 563, 1]
+  on curve: [1, 1]   torsion order: 1   Tamagawa product: 1
+  l = 563: Kodaira 5, c_l = 1, singular reduction of (P,Q,P+Q): [0, 0, 0]
+  saturation (primes < 200): real-height regulator ratio = 1.0000000000000000000000000000000000000
+  a_5 = -4   ** q=5 with m = 10 = 2q (q | m, not anomalous) **
+  Test A  (a_q == A and e == b2+12B/A vs b2-12*ellpadics2): 663/663 e-matches; a_q != A at 0 primes; q in [5,5000]
+  Test B  (general sigma, Cartier e, n = lcm(m,c)) R_gamma == PARI mod q^2: 118/118  (good ordinary non-anomalous q in [5,700])
+          completed-square parameter t'=-x/Y with 1+(2b2+e)t'^2/24: 118/118 agree
+          N1 (389a1 formula (8+e)/24 transplanted): 118/118 FAIL mod q^2
+          N2 (general formula without a1 t/2):      118/118 FAIL mod q^2
+          N4 (n = m, no component-group correction; only primes with lcm(m,c) != m): 0/0 FAIL mod q^2   [c-multiplier = 1]
+  anomalous / q|m primes q < 20000: [[5, -4], [71, 1], [223, 1], [401, 1], [4243, 1]]
+    q=5 a_q=-4 m=10 n=10: v(R_gamma)=-1 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 1 | N3 no-cubic: OK
+    q=71 a_q=1 m=71 n=71: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=223 a_q=1 m=223 n=223: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=401 a_q=1 m=401 n=401: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+
+=== 571b1  a = [0, 1, 1, -4, 2]  N = 571 = Mat([571, 1])  b2 = 4  disc = [-1, 1; 571, 1]
+  on curve: [1, 1]   torsion order: 1   Tamagawa product: 1
+  l = 571: Kodaira 5, c_l = 1, singular reduction of (P,Q,P+Q): [0, 0, 0]
+  saturation (primes < 200): real-height regulator ratio = 1.0000000000000000000000000000000000000
+  a_5 = -2
+  Test A  (a_q == A and e == b2+12B/A vs b2-12*ellpadics2): 655/655 e-matches; a_q != A at 0 primes; q in [5,5000]
+  Test B  (general sigma, Cartier e, n = lcm(m,c)) R_gamma == PARI mod q^2: 119/119  (good ordinary non-anomalous q in [5,700])
+          completed-square parameter t'=-x/Y with 1+(2b2+e)t'^2/24: 119/119 agree
+          N1 (389a1 formula (8+e)/24 transplanted): 0/119 FAIL mod q^2
+          N2 (general formula without a1 t/2):      0/119 FAIL mod q^2
+          N4 (n = m, no component-group correction; only primes with lcm(m,c) != m): 0/0 FAIL mod q^2   [c-multiplier = 1]
+  anomalous / q|m primes q < 20000: [[1993, 1], [2593, 1], [4139, 1], [5419, 1], [6763, 1]]
+    q=1993 a_q=1 m=1993 n=1993: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=2593 a_q=1 m=2593 n=2593: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+
+=== 643a1  a = [1, 0, 0, -4, 3]  N = 643 = Mat([643, 1])  b2 = 1  disc = [-1, 1; 643, 1]
+  on curve: [1, 1]   torsion order: 1   Tamagawa product: 1
+  l = 643: Kodaira 5, c_l = 1, singular reduction of (P,Q,P+Q): [0, 0, 0]
+  saturation (primes < 200): real-height regulator ratio = 1.0000000000000000000000000000000000000
+  a_5 = -2
+  Test A  (a_q == A and e == b2+12B/A vs b2-12*ellpadics2): 652/652 e-matches; a_q != A at 0 primes; q in [5,5000]
+  Test B  (general sigma, Cartier e, n = lcm(m,c)) R_gamma == PARI mod q^2: 116/116  (good ordinary non-anomalous q in [5,700])
+          completed-square parameter t'=-x/Y with 1+(2b2+e)t'^2/24: 116/116 agree
+          N1 (389a1 formula (8+e)/24 transplanted): 116/116 FAIL mod q^2
+          N2 (general formula without a1 t/2):      116/116 FAIL mod q^2
+          N4 (n = m, no component-group correction; only primes with lcm(m,c) != m): 0/0 FAIL mod q^2   [c-multiplier = 1]
+  anomalous / q|m primes q < 20000: [[971, 1], [1409, 1], [2851, 1], [3109, 1], [3511, 1], [5101, 1], [6709, 1], [7681, 1], [8779, 1], [12251, 1], [17137, 1]]
+    q=971 a_q=1 m=971 n=971: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=1409 a_q=1 m=1409 n=1409: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+    q=2851 a_q=1 m=2851 n=2851: v(R_gamma)=-2 | full-sigma v(R-PARI)=4 | t^3-truncated, exact e: leading digit OK | t^3-truncated, Cartier e: OK | min v(R(2nd digit d)-R(0)), d<=30: 0 | N3 no-cubic: WRONG
+
+SUMMARY [curve, eOK, eTot, regOK, regTot, N1fail, N2fail, #anomalous<20000]:
+  ["389a1", 662, 662, 120, 120, 0, 0, 6]
+  ["433a1", 660, 660, 118, 118, 118, 118, 9]
+  ["446d1", 662, 662, 117, 117, 117, 117, 8]
+  ["563a1", 663, 663, 118, 118, 118, 118, 5]
+  ["571b1", 655, 655, 119, 119, 0, 0, 5]
+  ["643a1", 652, 652, 116, 116, 116, 116, 11]
