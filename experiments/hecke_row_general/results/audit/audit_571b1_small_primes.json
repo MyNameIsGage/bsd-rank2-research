@@ -1,0 +1,101 @@
+{
+  "curve": "571b1",
+  "level": 571,
+  "psi_N": 572,
+  "c_inf": 1,
+  "tamagawa": 1,
+  "primes": [
+    7
+  ],
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "results": {
+    "7": {
+      "rows": {
+        "p": 7,
+        "a_p": -4,
+        "level": 571,
+        "psi_N": 572,
+        "hecke_entries": 4004,
+        "hecke_rows_verified": 572,
+        "gp_path_spotchecks": 30,
+        "cache_file": "C:\\Users\\BanyAI\\Documents\\BSD_Gemini\\experiments\\hecke_row_general\\results\\audit\\rows_571b1_7.bin",
+        "cache_bytes": 38920,
+        "cache_sha256": "251bcffd9009ec96164801d648e8206aa53da66f84b3ffd81c76558b1162d090",
+        "elapsed_sec": 0.071
+      },
+      "paired": {
+        "method": "section_3_4_paired_half_range",
+        "p": 7,
+        "a_p": -4,
+        "alpha_mod_p2": 10,
+        "paired_unit_discs": 21,
+        "packets_validated": 13,
+        "coarse_half_raw": 32,
+        "correction_half_raw_mod_p": 5,
+        "half_sum_raw_mod_p2": 18,
+        "c2_connected_mod_p2": 18,
+        "c2_full_mod_p2": 18,
+        "integration_sec": 0.0028,
+        "total_sec": 0.0048
+      },
+      "raw_moments": {
+        "method": "section_3_5_raw_moments_full_range",
+        "p": 7,
+        "full_unit_discs": 42,
+        "base_m1": 0,
+        "base_m2": 23,
+        "corr_w1_mod_p": 0,
+        "corr_w2_mod_p": 0,
+        "moment_j_mod_p2": 0,
+        "moment_j2_mod_p2": 23,
+        "c2_connected_mod_p2": 18,
+        "c2_full_mod_p2": 18,
+        "integration_sec": 0.0011,
+        "total_sec": 0.0018
+      },
+      "direct_depth3": {
+        "method": "direct_depth3_bruteforce",
+        "p": 7,
+        "moment_j_mod_p2": 0,
+        "moment_j2_mod_p2": 23,
+        "c2_connected_mod_p2": 18,
+        "c2_full_mod_p2": 18,
+        "elapsed_sec": 0.0009
+      },
+      "pari": {
+        "p": 7,
+        "a_p": -4,
+        "v_R_gamma": 0,
+        "R_gamma_unit_mod_p2": 44,
+        "R_gamma_mod_p3": 44,
+        "R_gamma_abs_prec": 5,
+        "alpha_mod_p2": 10,
+        "euler_sq_mod_p2": 16,
+        "v_Tam_eul_R": 0,
+        "Tam_eul_R_mod_p2": 18,
+        "Tam_eul_R_unit_mod_p": 4,
+        "lemma22_multiplicative_witnesses": [
+          {
+            "ell": 571,
+            "ord_ell_Delta": 1,
+            "tamagawa_c_ell": 1
+          }
+        ],
+        "lemma22_nonsplit_frobenius_witness": {
+          "ell": 2,
+          "a_ell": -2,
+          "disc": -4,
+          "legendre_mod_p": -1
+        },
+        "pari_mspadicseries": {
+          "v_c2": 0,
+          "c2_connected_mod_p2": 18,
+          "c2_full_mod_p2": 18
+        }
+      },
+      "all_methods_exact_match_mod_p2": true
+    }
+  },
+  "overall_status": "PASS"
+}

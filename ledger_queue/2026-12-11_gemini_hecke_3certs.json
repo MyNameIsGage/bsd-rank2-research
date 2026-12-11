@@ -1,0 +1,51 @@
+{
+  "id": "gemini-hecke-row-3certs-571b1-563a1-2026-12-11",
+  "date": "2026-12-11",
+  "agent": "gemini",
+  "task": "Certify Sha(571b1/Q)[4211^inf]=0, Sha(563a1/Q)[4723^inf]=0, and Sha(563a1/Q)[15773^inf]=0 with generalized Hecke-row engine + feasibility benchmark for p > 50,000",
+  "reports": [
+    "synthesis/hecke_row_certificates_batch2.md"
+  ],
+  "verification_directory": "experiments/hecke_row_general/",
+  "receipts": [
+    "experiments/hecke_row_general/results/audit/audit_571b1_small_primes.json",
+    "experiments/hecke_row_general/results/audit/audit_563a1_small_primes.json",
+    "experiments/hecke_row_general/results/571b1_p4211/certificate_571b1_p4211.json",
+    "experiments/hecke_row_general/results/563a1_p4723/certificate_563a1_p4723.json",
+    "experiments/hecke_row_general/results/563a1_p15773/certificate_563a1_p15773.json"
+  ],
+  "certificates": [
+    {
+      "curve": "571b1",
+      "p": 4211,
+      "c2_full_mod_p2": 15509113,
+      "v_p_c2": 1,
+      "v_p_R_gamma": 1,
+      "bsd_quotient_mod_p": 1,
+      "total_elapsed_sec": 15.979,
+      "conclusion": "Sha(571b1/Q)[4211^inf] = 0"
+    },
+    {
+      "curve": "563a1",
+      "p": 4723,
+      "c2_full_mod_p2": 22117809,
+      "v_p_c2": 1,
+      "v_p_R_gamma": 1,
+      "bsd_quotient_mod_p": 1,
+      "total_elapsed_sec": 19.005,
+      "conclusion": "Sha(563a1/Q)[4723^inf] = 0"
+    },
+    {
+      "curve": "563a1",
+      "p": 15773,
+      "c2_full_mod_p2": 43596572,
+      "v_p_c2": 1,
+      "v_p_R_gamma": 1,
+      "bsd_quotient_mod_p": 1,
+      "total_elapsed_sec": 176.889,
+      "conclusion": "Sha(563a1/Q)[15773^inf] = 0"
+    }
+  ],
+  "preprint_dependencies": [],
+  "status": "READY_FOR_CROSS_AUDIT"
+}
