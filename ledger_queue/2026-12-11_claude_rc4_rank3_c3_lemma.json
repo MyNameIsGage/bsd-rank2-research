@@ -1,0 +1,36 @@
+{
+ "id": "claude-rc4-rank3-c3-depth2-lemma-2026-12-11",
+ "date": "2026-12-11",
+ "agent": "claude",
+ "task": "RC-4: rank-3 depth-2 lemma for c_3 mod p^2, raw-moment formula, small-prime audit, Prop 2.1 hypotheses at (5077a1, 661)",
+ "report": "synthesis/rank3_c3_lemma.md",
+ "verification_directory": "verified_data/rank3_c3_lemma/",
+ "receipt": "verified_data/rank3_c3_lemma/audit_c3.log",
+ "status": "READY FOR CROSS-AUDIT",
+ "curve": "5077a1",
+ "curves": [
+  "5077a1",
+  "389a1"
+ ],
+ "sha_assumption": false,
+ "preprint_dependencies": [],
+ "depends_on": [
+  "claude-rc3-rank3-5077a1-padic-regulator-census-2026-12-11"
+ ],
+ "cited_not_reread": [
+  "Kato 2004 Thm 17.4 (used via Stein-Wuthrich Thm 7.3, which was read)",
+  "Schneider / Perrin-Riou / Jones leading-term theorem (used via Stein-Wuthrich Thm 6.1, which was read)",
+  "references behind Stein-Wuthrich Prop 7.2",
+  "Serre transvection + irreducibility criterion behind paper Lemma 2.2"
+ ],
+ "key_findings": {
+  "lemma": "int_{b+p^2 Z_p} binom(l,3) dmu == F3(y) mu(b+p^2 Z_p) + p alpha^-3/(2b) * (3y^2-6y+2)/6 * S_b mod p^2 (p>=5); holds for any weight with p-integral Taylor coefficients; S_b, Hecke rows and +-b pairing unchanged from rank 2",
+  "raw_moments": "c_3 == (M3 - 3 M2 + 2 M1)/12 mod p^2, M_k = int l^k d(2 mu)",
+  "audit": "5077a1 at p = 7, 11, 13: brute force = lemma = raw moments = 30, 32, 47 mod p^2; PARI mspadicseries/2 agrees at 7, 11; per-parent lemma vs depth-3 integral 42/42, 110/110, 156/156; b -> -b and b -> b+p^2 invariant per parent; negative control with weight y - 1/2 gives 37, 120, 164; c_0 = c_1 = c_2 = 0; c_3 == (1-1/alpha)^2 R_gamma mod p^2 exactly",
+  "normalization": "PARI msfromell(E,1) symbol = x^+/Omega_0 (Birch twist ratio 1 at D = 5, 8); integral on all 845 generators, content 1, Manin constant 1",
+  "p661": "a_661 = 10; surjective via l = 5077 (I_1) and l' = 11 (a^2 - 4l' = -8 nonsquare mod 661); alpha == 43636, (1-1/alpha)^2 == 211382 mod 661^2; R_gamma == 660 p + 361 p^2 mod p^3; predicted c_3 == 138*661 mod 661^2 if #Sha[661] = 1; bound v(#Sha[661^oo]) <= v(c_3) - 1",
+  "sw_check": "Stein-Wuthrich read at source: Thm 6.1 and Thm 7.3 have no rank restriction; eps_p = (1-1/alpha)^2 covers anomalous primes; Thm 1.1 already gives Sha(5077a1)[661] = 0 (rank >= 2, N <= 30000, p < 1000, surjective), so the 661 engine run is an independent reproduction",
+  "not_done": "c_3 mod 661^2 itself not computed",
+  "exploration": "'linear-term total vanishes' falsified (Lambda(F3') = 0 at p = 7, 11 but 12*13 at p = 13); PARI overconvergent mspadicinit at level 5077 needs ~8 GB at p = 11, infeasible as a check at 661"
+ }
+}
