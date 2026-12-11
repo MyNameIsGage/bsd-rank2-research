@@ -350,3 +350,23 @@ The comparison tests the basis change of the residual determinant, a square-clas
   - New: an `autosync-hold` / `[draft]` opt-out, `-C $Root` on every call with a toplevel guard, and a `sync_board.py` exit-code guard that restores ledger.jsonl and ledger_queue from HEAD.
   - **[FIX] The tag match is anchored to the subject start.** Unanchored, it would have held claude-track behind 466364a, whose subject mentions "[draft] tag".
   - A dry run on a throwaway repo with a bare origin passed all seven cases. [Receipt](../verified_data/ss8_autosync/README.md)
+
+### RC-1: general-Weierstrass Cartier/σ formulas for the regulator census — Claude, 2026-12-11
+
+- **[PROVED symbolically / VERIFIED NUMERICALLY] General formulas.**
+  - $e\equiv b_2+12B/A\pmod q$ matches `ellpadics2` at 3954/3954 (curve, q) pairs, q ≤ 5000, on 389a1, 433a1, 446d1, 563a1, 571b1 and 643a1.
+  - σ/t is solved from the ODE with generic $a_i$:
+    $$\sigma/t=1+\tfrac{a_1}{2}t+\tfrac{8(a_1^2+a_2)+e}{24}t^2+\bigl(\tfrac{a_1^3+2a_1a_2+2a_3}{4}+\tfrac{a_1e}{16}\bigr)t^3+O(t^4),\qquad t=-x/y .$$
+  - Truncated-σ regulators match PARI mod $q^2$ at 708/708 non-anomalous pairs, q ≤ 700.
+  - [Report](regulator_census_general_model.md) · [Receipts](../verified_data/regulator_census_general_model/README.md)
+- **[FALSIFIED] "The 389a1 σ formula transfers verbatim."** It fails at the first digit at 469/469 pairs on the four curves with $a_1=1$. It is correct for 571b1, which shares $(a_1,a_2,a_3)=(0,1,1)$ with 389a1.
+- **[VERIFIED NUMERICALLY] Component-group trap on 446d1** ($c_2=2$; $P$ and $P+Q$ are singular at 2).
+  - With true denominators, $n=m$ fails at 41/41 odd-$m$ primes, and $n=\operatorname{lcm}(m,2)$ passes.
+  - An EDS kernel gives $|\psi_n(P)|/d(nP)=2^{\lfloor n^2/4\rfloor}$, so it is wrong at every $q$. The basis $\{2P,Q\}$ fixes it (24/24).
+  - The existing 18-curve census used PARI and is unaffected.
+- **[VERIFIED NUMERICALLY] q = 5 with a₅ = −4** (433a1, 446d1, 563a1) gives $m=10=2q$. This is a third case, missing from the §6 dichotomy. On 446d1 the $t^3$-truncation gets the leading digit wrong ($v=-1$). Use the full series.
+- **[VERIFIED NUMERICALLY] Anomalous primes.**
+  - $v_q(R_\gamma)=-2$ at all 17 tested $m=q$ primes ≤ 3000 on the six curves.
+  - Changing the second digit of $E_2$ (0..30 scanned) never changes the leading digit at the 20 tested $q\mid m$ primes.
+  - Without the cubic σ term the leading digit is wrong at 19/20.
+- **[CONJECTURE / LEAD]** Find a structural reason why the $E_2$ second-digit term is aligned with the dominant rank-one part of the anomalous height Gram matrix. It would replace the "two-lift" argument of §6 by a proof that the leading digit does not depend on $E_2\bmod q^2$.

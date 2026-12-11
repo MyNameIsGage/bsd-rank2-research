@@ -1,0 +1,10 @@
+2P = [3, -5]  2P+Q = [3/4, -11/8]  integral: 0
+  q=7 m=12 v(RP)=1 corrected v(R-RP)=2 uncorrected v(R-RP)=1
+  q=11 m=17 v(RP)=0 corrected v(R-RP)=2 uncorrected v(R-RP)=0
+  q=13 m=20 v(RP)=0 corrected v(R-RP)=2 uncorrected v(R-RP)=0
+  q=23 m=29 v(RP)=0 corrected v(R-RP)=2 uncorrected v(R-RP)=0
+  q=29 m=33 v(RP)=0 corrected v(R-RP)=3 uncorrected v(R-RP)=0
+  q=31 m=30 v(RP)=0 corrected v(R-RP)=2 uncorrected v(R-RP)=0
+  q=37 m=33 v(RP)=0 corrected v(R-RP)=2 uncorrected v(R-RP)=0
+446d1, good ordinary non-anomalous q < 120: corrected basis (2P,Q) agrees mod q^2 at 24/24; uncorrected (P,Q) with psi_n denominators agrees at 0/24
+? 
