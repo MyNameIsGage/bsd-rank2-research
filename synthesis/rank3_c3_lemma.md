@@ -6,7 +6,7 @@
 - *"Lemma 2.2" = `lem:image`;*
 - *the task's "§3.5 raw-moment check" is the paper's §3.4, "Result and checks".*
 
-*SW = Stein–Wuthrich, *Math. Comp.* 82 (2013), read at source for this task (wstein.org/papers/shark/shark.pdf). Receipts: [`verified_data/rank3_c3_lemma/`](../verified_data/rank3_c3_lemma/README.md).*
+*SW = Stein–Wuthrich, *Math. Comp.* 82 (2013), read at source for this task in the authors' copy at wstein.org/papers/shark/shark.pdf (not the *Math. Comp.* final version). Receipts: [`verified_data/rank3_c3_lemma/`](../verified_data/rank3_c3_lemma/README.md).*
 
 ## Summary
 
@@ -24,7 +24,7 @@
   So $\Sha(5077\mathrm{a1}/\mathbf Q)[661^\infty]=0$ already follows from SW Thm 1.1, since a $p$-group with trivial $p$-torsion is trivial. That theorem is computer-assisted; SW §12.4 describes the computation.
   - **What the engine run is now.** An *independent reproduction* of SW at this pair, not a new result.
   - **No new exceptional pairs above SW's range.** RC-3 found no other exceptional prime for 5077a1 up to $10^5$, so there are none above 1000.
-  - **The new frontier** for 5077a1 is the depth-1 range $p>1000$ (§5).
+  - **Outside SW Thm 1.1's range** for 5077a1 is the depth-1 range $p>1000$ (§5). No literature search was done for later work covering it.
 - **Lemma 3.1 extends unchanged to $c_3$.**
   - The depth-2 reduction holds for any polynomial weight $F$ whose Taylor coefficients $F^{(k)}/k!$ are $p$-integral.
   - For $F_3=\binom y3$ only the two weights change: $F(y)\to F_3(y)$ and $(y-\tfrac12)\to F_3'(y)=(3y^2-6y+2)/6$.
@@ -37,7 +37,7 @@
   - $c_0=c_1=c_2=0$ is observed at all three primes, and $c_3\equiv(1-\alpha^{-1})^2R_\gamma\pmod{p^2}$ holds exactly.
 - **Proposition 2.1 at 661 with $r=3$.** I checked SW Thm 6.1, Prop 7.2 and Thm 7.3 at source: none has a rank restriction. Lemma 2.2 holds with $\ell=5077$, $\ell'=11$.
   - If $\#\Sha[661]=1$, the $p$-adic BSD formula predicts $c_3\equiv(1-\alpha^{-1})^2R_\gamma\equiv138\cdot661\pmod{661^2}$.
-  - SW's Thm 1.1 asserts exactly that $v(c_3)=1$ here.
+  - SW Thm 1.1 asserts $\Sha[661]=0$. The computation behind it (SW §12.4) checked that the $p$-adic BSD order is $1+O(p)$, which amounts to $v(c_3)=1$ here.
 - **Not done here.** $c_3\bmod661^2$ itself was not computed.
 
 ## 1. The depth-2 lemma for $c_3$
@@ -155,10 +155,10 @@ In general, Prop. 2.1 gives $v_{661}(\#\Sha[661^\infty])\le v_{661}(c_3)-1$.
   - invariance under $b\to b+p^2$ on a sample of parents.
 - **Expected:** $138\cdot661$.
 
-**New ground.** For 5077a1, every exceptional prime $\le10^5$ lies inside SW's range. Above 1000 the remaining work is non-exceptional:
+**Beyond SW Thm 1.1's range** (no literature search done for later work). For 5077a1, every exceptional prime $\le10^5$ lies inside SW's range. Above 1000 the remaining work is non-exceptional:
 - $R_\gamma$ is a unit (RC-3) at every non-anomalous good ordinary $p\in(1000,10^5]$.
 - So $\Sha[p^\infty]=0$ needs only $c_3\not\equiv0\pmod p$: the *depth-1* analogue of the lemma (the paper's mod-$p$ sweep), plus Lemma 2.2 at each $p$.
-- RC-3's anomalous primes above 1000 additionally need $c_3\bmod p^3$, because $v(\epsilon_p)=2$.
+- RC-3's anomalous primes above 1000 also need only $c_3\bmod p$. There $v(\epsilon_p)=2$ and $v(R_\gamma)=-2$ (RC-3), so Prop. 2.1 gives $v(\#\Sha[p^\infty])\le v(c_3)$.
 
 ## 6. Exploration ([`probe_linear_functional.log`](../verified_data/rank3_c3_lemma/probe_linear_functional.log))
 
