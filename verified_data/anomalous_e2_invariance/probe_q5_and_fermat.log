@@ -1,0 +1,13 @@
+(a) 433a1: a_5 = -4  j mod 5 = Mod(3, 5)  #E(F_5) = 10  group = [10]
+(a) 446d1: a_5 = -4  j mod 5 = Mod(3, 5)  #E(F_5) = 10  group = [10]
+(a) 563a1: a_5 = -4  j mod 5 = Mod(3, 5)  #E(F_5) = 10  group = [10]
+(a) 5077a1: a_5 = -4  j mod 5 = Mod(3, 5)  #E(F_5) = 10  group = [10]
+(a) 389a1: a_5 = -3  j mod 5 = Mod(2, 5)  #E(F_5) = 9  group = [9]
+(b) 446d1 q=5: min v(H(nU) - log_q(A_nU)/L) over generators = 1  (claim: >= 1)
+(b) 446d1 q=17: min v(H(nU) - log_q(A_nU)/L) over generators = 1  (claim: >= 1)
+(b) 446d1 q=7: min v(H(nU) - log_q(A_nU)/L) over generators = 1  (claim: >= 1)
+(b) 563a1 q=5: min v(H(nU) - log_q(A_nU)/L) over generators = 2  (claim: >= 1)
+(b) 563a1 q=71: min v(H(nU) - log_q(A_nU)/L) over generators = 1  (claim: >= 1)
+(b) 563a1 q=13: min v(H(nU) - log_q(A_nU)/L) over generators = 1  (claim: >= 1)
+(b) 5077a1 q=5: min v(H(nU) - log_q(A_nU)/L) over generators = 5  (claim: >= 1)
+(b) 5077a1 q=7: min v(H(nU) - log_q(A_nU)/L) over generators = 3  (claim: >= 1)
