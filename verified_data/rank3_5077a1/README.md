@@ -14,3 +14,4 @@ The report is [`synthesis/rank3_5077a1.md`](../../synthesis/rank3_5077a1.md). Ev
 | `make_hits.py` | `hits_list.gp`, `census_summary.json` | Selects the hits and anomalous primes; writes the summary | — |
 | `hits_verify.gp` | `hits_verify.log`, `.time` | PARI `ellpadicregulator` + `ellpadics2` at every hit and anomalous prime, plus the split flag | 11/11 confirmed; split only at $q=5$ |
 | `probe_fermat_det.gp` | `probe_fermat_det.log` | Exploration: $E_2$-free Fermat-quotient determinant vs the census for $q\le5000$; rank at 661 | 651/651; only zero is 661; rank 2 |
+| `probe_v1_digit.gp` | `probe_v1_digit.log` | Exploration: is the unit digit $-1$ at $v=1$ primes? | No: 1 (433a1/13), 2 (446d1/7), −1 (661) |
