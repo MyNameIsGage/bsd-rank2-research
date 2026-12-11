@@ -44,6 +44,7 @@ DEFAULT_CLANG = str(
 I32 = ctypes.c_int32
 I64 = ctypes.c_int64
 U32 = ctypes.c_uint32
+U64 = ctypes.c_uint64
 
 
 def find_clang() -> str:
@@ -92,13 +93,19 @@ def compile_engine(work_dir: Path) -> tuple[ctypes.CDLL, list[str], str]:
     pI32 = ctypes.POINTER(I32)
     pI64 = ctypes.POINTER(I64)
     pU32 = ctypes.POINTER(U32)
+    pU64 = ctypes.POINTER(U64)
 
     lib.build_hecke_row_raw.argtypes = [
         I32, I32, I32, I32, I32, I32,
         pI32, pI32, pI32, pI32,
-        pI32, pI32,
+        pI32, pI32, pU64, pI64,
     ]
     lib.build_hecke_row_raw.restype = None
+
+    lib.finalize_hecke_row.argtypes = [
+        I32, I32, pU64, pU64, pI32, I32, I32, pU32,
+    ]
+    lib.finalize_hecke_row.restype = I32
 
     lib.eval_branch.argtypes = [
         I64, I32, I32, pI32,
@@ -205,6 +212,7 @@ def build_rows_cache(
 
     base_off, inv_u, mod_tab, symbols, _ = prepare_c_tables(table, p)
     invp = [0] + [pow(x, -1, p) for x in range(1, p)]
+    invp_c = (I32 * p)(*invp)
     kernel = [invp[-j % p] for j in range(p)]
     if p * (p - 1) ** 2 >= (1 << 64):
         raise ValueError("Packed convolution digit may overflow uint64")
@@ -221,43 +229,38 @@ def build_rows_cache(
         va, vb, vc, vd = reps[y]
         raw_buf = (I32 * p)()
         inf_val = I32(0)
+        b_mod_u64 = (U64 * p)()
+        row_sum = I64(0)
         lib.build_hecke_row_raw(
             p, N, va, vb, vc, vd,
             base_off, inv_u, mod_tab, symbols,
-            raw_buf, ctypes.byref(inf_val),
+            raw_buf, ctypes.byref(inf_val), b_mod_u64, ctypes.byref(row_sum),
         )
-        row_int = list(raw_buf)
         inf_int = inf_val.value
 
         # EXACT INTEGER HECKE IDENTITY ON EVERY ROW!
-        if sum(row_int) + inf_int != ap * nums[y]:
+        if row_sum.value != ap * nums[y]:
             raise AssertionError(
                 f"Hecke row identity failed at y={y} (rep={reps[y]}): "
-                f"sum={sum(row_int) + inf_int} != a_p*s={ap * nums[y]}"
+                f"sum={row_sum.value} != a_p*s={ap * nums[y]}"
             )
 
-        b_mod = [v % p for v in row_int]
-        packed = int.from_bytes(little_endian_bytes("Q", b_mod), "little")
-        expanded = array("Q")
-        expanded.frombytes((packed * packed_kernel).to_bytes(16 * p, "little"))
-        if sys.byteorder != "little":
-            expanded.byteswap()
-        h_mod = [(expanded[s] + expanded[p + s]) % p for s in range(p)]
+        packed = int.from_bytes(bytes(b_mod_u64), "little")
+        exp_bytes = (packed * packed_kernel).to_bytes(16 * p, "little")
+        exp_c = (U64 * (2 * p)).from_buffer_copy(exp_bytes)
+        out_row_u32 = (U32 * (3 + 2 * p))()
+        ok = lib.finalize_hecke_row(
+            p, inf_int, b_mod_u64, exp_c, invp_c,
+            y % p, (47 * y + 13) % p, out_row_u32,
+        )
+        if not ok:
+            raise AssertionError(f"Cauchy convolution mismatch at y={y}")
 
-        # Spot-check Cauchy transform against direct O(p) sum at 2 points per row
-        for s in (y % p, (47 * y + 13) % p):
-            direct = sum(v * invp[(u - s) % p] for u, v in enumerate(b_mod)) % p
-            if h_mod[s] != direct:
-                raise AssertionError(f"Cauchy convolution mismatch at y={y}, s={s}")
-
-        U = sum(b_mod) % p
-        W = sum(u * v for u, v in enumerate(b_mod)) % p
-        Binf = inf_int % p
-        row_bytes = little_endian_bytes("I", [U, W, Binf] + b_mod + h_mod)
+        row_bytes = bytes(out_row_u32)
         row_samples = {}
         if y in sample_rows:
             for u in sample_u_set:
-                row_samples[(y, u)] = row_int[u]
+                row_samples[(y, u)] = raw_buf[u]
             row_samples[(y, p)] = inf_int
         return y, row_bytes, row_samples
 
