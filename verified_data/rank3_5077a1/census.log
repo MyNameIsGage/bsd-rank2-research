@@ -1,0 +1,22 @@
+progress q=10007  2 s
+progress q=10009  2 s
+progress q=40009  21 s
+progress q=70001  57 s
+progress q=70003  57 s
+progress q=70009  57 s
+progress q=90001  90 s
+progress q=90007  90 s
+
+primes 5 <= q <= 100000, q != 5077: ordinary (incl. anomalous) = 9550  [non-anomalous 9540, anomalous 10]   supersingular = 39   PARI fallbacks = 3   Cartier A != a_q mod q: 0   time = 112 s
+anomalous and exceptional (v_R >= 1) primes [q, a_q, m, class, v_R, digit, method]:
+  [5, -4, 10, "anomalous", -2, 1, "pari"]
+  [661, 10, 652, "ordinary", 1, 660, "kernel"]
+  [887, 1, 887, "anomalous", -2, 835, "kernel"]
+  [2381, 1, 2381, "anomalous", -2, 493, "kernel"]
+  [23539, 1, 23539, "anomalous", -2, 12061, "kernel"]
+  [26863, 1, 26863, "anomalous", -2, 3825, "kernel"]
+  [36241, 1, 36241, "anomalous", -2, 17336, "kernel"]
+  [63853, 1, 63853, "anomalous", -2, 58484, "kernel"]
+  [70351, 1, 70351, "anomalous", -2, 24716, "kernel"]
+  [70627, 1, 70627, "anomalous", -2, 21871, "kernel"]
+  [96697, 1, 96697, "anomalous", -2, 83413, "kernel"]

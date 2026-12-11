@@ -1,0 +1,14 @@
+q | class | v_R kernel | v_R PARI | Cartier e == e* mod q | v(R_ker - R_PARI) (need) | E(Q_q)[q] | secs
+5 | anomalous | -2 | -2 | 1 | n/a (psi_2 == 0: PARI-only prime) (>= 0) | != 0 (split) | 0
+661 | ordinary | 1 | 1 | 1 | 2 (>= 2) | - | 0
+887 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 0
+2381 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 0
+23539 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 15
+26863 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 17
+36241 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 27
+63853 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 56
+70351 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 66
+70627 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 67
+96697 | anomalous | -2 | -2 | 1 | 0 (>= 0) | = 0 | 93
+
+all hits confirmed by PARI: 1
