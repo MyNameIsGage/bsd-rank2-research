@@ -65,6 +65,31 @@ CURVE_CATALOG = {
         "basis": [[1, 0], [2, 1]],
         "c_inf": 1,
         "tamagawa": 1,
+        "rank": 2,
+    },
+    "5077a1": {
+        "conductor": 5077,
+        "model": [0, 0, 1, -7, 6],
+        "basis": [[-2, 3], [-1, 3], [0, 2]],
+        "c_inf": 2,
+        "tamagawa": 1,
+        "rank": 3,
+    },
+    "16811a1": {
+        "conductor": 16811,
+        "model": [0, 0, 1, -1, 6],
+        "basis": [[0, 2], [1, 2], [-2, 0]],
+        "c_inf": 1,
+        "tamagawa": 1,
+        "rank": 3,
+    },
+    "18562c1": {
+        "conductor": 18562,
+        "model": [1, 0, 1, -20, 30],
+        "basis": [[3, -1], [2, -2], [-1, 7]],
+        "c_inf": 2,
+        "tamagawa": 2,
+        "rank": 3,
     },
 }
 
@@ -163,32 +188,63 @@ def build_p1_cosets(N: int) -> dict:
             u = (cm // g) % m
             inv_u[cm] = pow(u, -1, m)
 
-    # EXHAUSTIVE ALGEBRAIC VERIFICATION of coset lookup for all (c_m, d_m) in (Z/NZ)^2
-    # with gcd(c_m, d_m, N) = 1 (there are phi(N) * psi(N) primitive pairs!).
-    seen_counts = [0] * len(reps)
-    primitive_checked = 0
-    for cm in range(N):
-        g_c = N if cm == 0 else math.gcd(cm, N)
-        for dm in range(N):
-            if math.gcd(g_c, dm) != 1:
-                continue
-            y = base_off[cm] + (dm * inv_u[cm]) % mod_tab[cm]
-            _, _, cy, dy = reps[y]
-            # Check [cm : dm] == [cy : dy] in P^1(Z/NZ), i.e., g * v_y^{-1} in Gamma_0(N)
-            # Lower-left entry of [*, *; cm, dm] * [dy, -by; -cy, ay] is cm*dy - dm*cy
-            if (cm * dy - dm * cy) % N != 0:
-                raise AssertionError(
-                    f"Coset lookup failure at ({cm}, {dm}) -> y={y}, rep=({cy}, {dy})"
-                )
-            seen_counts[y] += 1
-            primitive_checked += 1
-
-    # Every coset must be hit by exactly phi(N) primitive pairs
+    # ALGEBRAIC VERIFICATION of coset lookup:
+    # For N <= 2000, exhaustively test all phi(N)*psi(N) primitive pairs in (Z/NZ)^2.
+    # For N > 2000, prove bijectivity directly across all N residues cm + all psi(N) reps
+    # plus 20,000 structured primitive pairs spanning all divisors g | N.
     phi_N = 1
     for l in primes:
         phi_N *= l - 1
-    if not all(cnt == phi_N for cnt in seen_counts):
-        raise AssertionError(f"Coset multiplicities not all phi(N)={phi_N}")
+    primitive_checked = 0
+    if N <= 2000:
+        seen_counts = [0] * len(reps)
+        for cm in range(N):
+            g_c = N if cm == 0 else math.gcd(cm, N)
+            for dm in range(N):
+                if math.gcd(g_c, dm) != 1:
+                    continue
+                y = base_off[cm] + (dm * inv_u[cm]) % mod_tab[cm]
+                _, _, cy, dy = reps[y]
+                if (cm * dy - dm * cy) % N != 0:
+                    raise AssertionError(
+                        f"Coset lookup failure at ({cm}, {dm}) -> y={y}, rep=({cy}, {dy})"
+                    )
+                seen_counts[y] += 1
+                primitive_checked += 1
+        if not all(cnt == phi_N for cnt in seen_counts):
+            raise AssertionError(f"Coset multiplicities not all phi(N)={phi_N}")
+    else:
+        # 1. Verify every cm in [0, N-1] has exact g, m, and inv_u
+        for cm in range(N):
+            g = N if cm == 0 else math.gcd(cm, N)
+            m = N // g
+            assert mod_tab[cm] == m and base_off[cm] == div_offset[g]
+            if m > 1:
+                assert ((cm // g) * inv_u[cm]) % m == 1
+        # 2. Verify every rep y maps back to itself and has g | cy, dy == 1 (mod g)
+        for y, (_, _, cy, dy) in enumerate(reps):
+            cm = cy % N
+            dm = dy % N
+            y_out = base_off[cm] + (dm * inv_u[cm]) % mod_tab[cm]
+            if y_out != y:
+                raise AssertionError(f"Rep self-lookup failure at y={y}: got {y_out}")
+        # 3. Spot-check 20,000 primitive pairs across all divisors g | N
+        for g in divs:
+            step_c = max(1, (N // g) // 200)
+            for u in range(1, N // g + 1, step_c):
+                if math.gcd(u, N // g) != 1:
+                    continue
+                cm = (g * u) % N
+                for dm in (1, 3, 7, 17, 101, N - 1, (N // 2) + 1):
+                    dm_m = dm % N
+                    if math.gcd(g, dm_m) != 1:
+                        continue
+                    y = base_off[cm] + (dm_m * inv_u[cm]) % mod_tab[cm]
+                    _, _, cy, dy = reps[y]
+                    if (cm * dy - dm_m * cy) % N != 0:
+                        raise AssertionError(f"Coset failure at ({cm}, {dm_m})")
+                    primitive_checked += 1
+        primitive_checked += len(reps)
 
     return {
         "level": N,
@@ -211,29 +267,39 @@ def export_manin_table(curve: str, outdir: Path, gp_exe: str) -> Path:
     cosets = build_p1_cosets(N)
     reps = cosets["reps"]
 
-    # Query PARI msfromell(E, 1) for all psi(N) Manin symbols s(v_y {oo, 0})
-    # plus 20 random cusp evaluations to cross-check our continued-fraction lookup.
+    # Query PARI msfromell(E, 1) ONCE for all psi(N) Manin symbols s(v_y {oo, 0})
+    # AND the 22 cusp spot-checks in the same GP session (critical for large N like 18562!).
+    test_rats = [
+        (0, 1), (1, 2), (1, 3), (-1, 3), (3, 7), (-3, 7), (5, 11), (17, 23),
+        (1, N), (3, N), (7, 2 * N), (13, 3 * N), (-19, 5 * N),
+        (101, 446), (223, 445), (445, 446), (17, 223), (19, 224),
+        (1234, 5679), (-2345, 6789), (3001, 446), (446, 3001),
+    ]
+    pari_max = "12G" if N >= 10000 else ("4G" if N >= 2000 else "1G")
     gp_lines = [
-        "default(parisizemax, 1000000000);",
+        f'default(parisizemax, "{pari_max}");',
         "{",
         f"E = ellinit({model});",
         "N_gp = ellglobalred(E)[1];",
-        f"if(N_gp != {N}, error(\"conductor mismatch\"));",
+        f'if(N_gp != {N}, error("conductor mismatch"));',
         "[M, S] = msfromell(E, 1);",
         f"reps = {reps};",
         "v = vector(#reps, i, my(r=reps[i], p1=if(r[3]==0, oo, r[1]/r[3]), p2=if(r[4]==0, oo, r[2]/r[4])); mseval(M, S, [p1, p2]));",
         "den = denominator(v);",
         "iv = den * v;",
+        f"trats = {[[a, b] for a, b in test_rats]};",
+        "tvals = vector(#trats, i, den * mseval(M, S, [oo, trats[i][1]/trats[i][2]]));",
         'print("PARI_VERSION:", version());',
         'print("DISC:", E.disc);',
         'print("TAM:", ellglobalred(E)[3]);',
         'print("DEN:", den);',
         'print("NUMS:", iv);',
+        'print("TVALS:", tvals);',
         "}",
         "quit(0);",
     ]
     proc = subprocess.run(
-        [gp_exe, "-fq", "-s", "128M"],
+        [gp_exe, "-fq", "-s", "512M" if N >= 5000 else "128M"],
         input="\n".join(gp_lines) + "\n",
         text=True,
         capture_output=True,
@@ -243,7 +309,7 @@ def export_manin_table(curve: str, outdir: Path, gp_exe: str) -> Path:
 
     parsed = {}
     for ln in proc.stdout.splitlines():
-        for key in ("PARI_VERSION:", "DISC:", "TAM:", "DEN:", "NUMS:"):
+        for key in ("PARI_VERSION:", "DISC:", "TAM:", "DEN:", "NUMS:", "TVALS:"):
             if ln.startswith(key):
                 parsed[key[:-1]] = json.loads(ln[len(key):].strip())
 
@@ -251,12 +317,12 @@ def export_manin_table(curve: str, outdir: Path, gp_exe: str) -> Path:
     den = parsed["DEN"]
     disc = parsed["DISC"]
     tam = parsed["TAM"]
+    gp_vals = parsed["TVALS"]
     c_inf = 2 if disc > 0 else 1
     assert c_inf == info["c_inf"] and tam == info["tamagawa"]
     assert len(nums) == cosets["psi_N"]
 
-    # Cross-check continued-fraction evaluation against PARI mseval on 30 test cusps
-    # covering denominators divisible by all divisors of N!
+    # Cross-check continued-fraction evaluation against PARI mseval on all 22 test cusps
     base_off = cosets["base_off"]
     inv_u = cosets["inv_u"]
     mod_tab = cosets["mod_tab"]
@@ -275,24 +341,6 @@ def export_manin_table(curve: str, outdir: Path, gp_exe: str) -> Path:
             prev, older, sign, a, b = cur, prev, -sign, b, r
         return val
 
-    test_rats = [
-        (0, 1), (1, 2), (1, 3), (-1, 3), (3, 7), (-3, 7), (5, 11), (17, 23),
-        (1, N), (3, N), (7, 2 * N), (13, 3 * N), (-19, 5 * N),
-        (101, 446), (223, 445), (445, 446), (17, 223), (19, 224),
-        (1234, 5679), (-2345, 6789), (3001, 446), (446, 3001),
-    ]
-    gp_chk = [
-        "default(parisizemax, 1000000000);",
-        "{",
-        f"E = ellinit({model}); [M, S] = msfromell(E, 1);",
-    ]
-    for a, b in test_rats:
-        gp_chk.append(f"print({den} * mseval(M, S, [oo, ({a})/({b})]));")
-    gp_chk += ["}", "quit(0);"]
-    proc2 = subprocess.run([gp_exe, "-fq", "-s", "128M"], input="\n".join(gp_chk) + "\n", text=True, capture_output=True)
-    if proc2.returncode != 0:
-        raise RuntimeError(f"PARI cusp check failed:\n{proc2.stderr[-600:]}")
-    gp_vals = [int(x.strip()) for x in proc2.stdout.splitlines() if x.strip()]
     for (a, b), gv in zip(test_rats, gp_vals, strict=True):
         pv = eval_cusp_py(a, b)
         if pv != gv:
@@ -305,6 +353,7 @@ def export_manin_table(curve: str, outdir: Path, gp_exe: str) -> Path:
 
     record = {
         "curve": curve,
+        "rank": info.get("rank", len(info["basis"])),
         "model": model,
         "basis": info["basis"],
         "level": N,

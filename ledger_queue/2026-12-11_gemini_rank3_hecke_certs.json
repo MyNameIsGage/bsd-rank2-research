@@ -1,0 +1,66 @@
+{
+  "id": "gemini-rank3-hecke-certs-16811a1-18562c1-2026-12-11",
+  "date": "2026-12-11",
+  "agent": "gemini",
+  "task": "Extend hecke_row_general with rank-3 (c_3 mod p^2) mode per RC-4, audit on 5077a1/16811a1/18562c1, and certify Sha(16811a1/Q)[2909^inf]=0 and Sha(18562c1/Q)[1553^inf]=0",
+  "reports": [
+    "synthesis/rank3_hecke_certificates.md"
+  ],
+  "verification_directory": "experiments/hecke_row_general/",
+  "receipts": [
+    "experiments/hecke_row_general/results/audit/audit_5077a1_small_primes.json",
+    "experiments/hecke_row_general/results/audit/audit_16811a1_small_primes.json",
+    "experiments/hecke_row_general/results/audit/audit_18562c1_small_primes.json",
+    "experiments/hecke_row_general/results/16811a1_p2909/certificate_16811a1_p2909.json",
+    "experiments/hecke_row_general/results/18562c1_p1553/certificate_18562c1_p1553.json"
+  ],
+  "small_prime_audits": {
+    "5077a1": {"p7": 30, "p11": 32, "p13": 47, "matches_rc4": true},
+    "16811a1": {"p7": 2, "p11": 40, "p13": 41, "common_denominator": 2},
+    "18562c1": {"p7": 15, "p11": 84, "p13": 139, "common_denominator": 1}
+  },
+  "certificates": [
+    {
+      "curve": "16811a1",
+      "rank": 3,
+      "level": 16811,
+      "psi_N": 16812,
+      "p": 2909,
+      "a_p": -16,
+      "c_inf": 1,
+      "tamagawa": 1,
+      "common_denominator": 2,
+      "c3_full_mod_p2": 6079810,
+      "c3_full_div_p_mod_p": 2090,
+      "matches_rc5_prediction": true,
+      "v_p_c3": 1,
+      "v_p_R_gamma": 1,
+      "bsd_quotient_mod_p": 1,
+      "rows_cache_sha256": "1c26d44ad58d010f980af810c057f6db9a492a05c548a8e2804ed6e010ebf528",
+      "total_elapsed_sec": 82.122,
+      "conclusion": "Sha(16811a1/Q)[2909^inf] = 0"
+    },
+    {
+      "curve": "18562c1",
+      "rank": 3,
+      "level": 18562,
+      "psi_N": 27846,
+      "p": 1553,
+      "a_p": 26,
+      "c_inf": 2,
+      "tamagawa": 2,
+      "common_denominator": 1,
+      "c3_full_mod_p2": 863468,
+      "c3_full_div_p_mod_p": 556,
+      "matches_rc5_prediction": true,
+      "v_p_c3": 1,
+      "v_p_R_gamma": 1,
+      "bsd_quotient_mod_p": 1,
+      "rows_cache_sha256": "2a3d4e13f4481fc22aabf61c7ab7e21cc4f5b9b3d55d6802c394f0ee4f3b4e18",
+      "total_elapsed_sec": 68.34,
+      "conclusion": "Sha(18562c1/Q)[1553^inf] = 0"
+    }
+  ],
+  "preprint_dependencies": [],
+  "status": "READY_FOR_CROSS_AUDIT"
+}

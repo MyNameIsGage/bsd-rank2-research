@@ -1,0 +1,135 @@
+{
+  "curve": "18562c1",
+  "rank": 3,
+  "p": 1553,
+  "model": [
+    1,
+    0,
+    1,
+    -20,
+    30
+  ],
+  "basis": [
+    [
+      3,
+      -1
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      -1,
+      7
+    ]
+  ],
+  "level": 18562,
+  "psi_N": 27846,
+  "discriminant": 37124,
+  "c_inf": 2,
+  "tamagawa": 2,
+  "common_denominator": 1,
+  "manin_table_sha256": "dd5dcc397a28b745888ca0042a133b8878a0b46bd5b552c7436eee1a32ffe208",
+  "rows_cache": {
+    "p": 1553,
+    "a_p": 26,
+    "level": 18562,
+    "psi_N": 27846,
+    "hecke_entries": 43244838,
+    "hecke_rows_verified": 27846,
+    "gp_path_spotchecks": 50,
+    "cache_file": "C:\\Users\\BanyAI\\Documents\\BSD_Gemini\\experiments\\hecke_row_general\\results\\18562c1_p1553\\rows_18562c1_1553.bin",
+    "cache_bytes": 346292880,
+    "cache_sha256": "2a3d4e13f4481fc22aabf61c7ab7e21cc4f5b9b3d55d6802c394f0ee4f3b4e18",
+    "elapsed_sec": 66.645
+  },
+  "section_3_4_paired": {
+    "method": "section_3_4_paired_half_range",
+    "rank": 3,
+    "p": 1553,
+    "a_p": 26,
+    "alpha_mod_p2": 1020347,
+    "paired_unit_discs": 1205128,
+    "packets_validated": 13,
+    "coarse_half_raw": 2042195,
+    "correction_half_raw_mod_p": 794,
+    "half_sum_raw_mod_p2": 863468,
+    "c3_connected_mod_p2": 1726936,
+    "c3_full_mod_p2": 863468,
+    "cr_connected_mod_p2": 1726936,
+    "cr_full_mod_p2": 863468,
+    "integration_sec": 0.173,
+    "total_sec": 0.2754
+  },
+  "section_3_5_raw_moments": {
+    "method": "section_3_5_raw_moments_full_range",
+    "rank": 3,
+    "p": 1553,
+    "full_unit_discs": 2410256,
+    "base_m1": 894528,
+    "base_m2": 1029639,
+    "base_m3": 1980075,
+    "corr_w1_mod_p": 977,
+    "corr_w2_mod_p": 890,
+    "corr_w3_mod_p": 738,
+    "moment_j_mod_p2": 0,
+    "moment_j2_mod_p2": 0,
+    "moment_j3_mod_p2": 714380,
+    "c3_connected_mod_p2": 1726936,
+    "c3_full_mod_p2": 863468,
+    "cr_connected_mod_p2": 1726936,
+    "cr_full_mod_p2": 863468,
+    "integration_sec": 0.3267,
+    "total_sec": 0.3466
+  },
+  "pari_certificate": {
+    "rank": 3,
+    "p": 1553,
+    "a_p": 26,
+    "v_R_gamma": 1,
+    "R_gamma_unit_mod_p2": 2131946,
+    "R_gamma_mod_p3": 3310912138,
+    "R_gamma_abs_prec": 5,
+    "alpha_mod_p2": 1020347,
+    "euler_sq_mod_p2": 1611691,
+    "v_Tam_eul_R": 1,
+    "Tam_eul_R_mod_p2": 863468,
+    "Tam_eul_R_unit_mod_p": 556,
+    "lemma22_multiplicative_witnesses": [
+      {
+        "ell": 2,
+        "ord_ell_Delta": 2,
+        "tamagawa_c_ell": 2
+      },
+      {
+        "ell": 9281,
+        "ord_ell_Delta": 1,
+        "tamagawa_c_ell": 1
+      }
+    ],
+    "lemma22_nonsplit_frobenius_witness": {
+      "ell": 5,
+      "a_ell": -3,
+      "disc": -11,
+      "legendre_mod_p": -1
+    }
+  },
+  "proposition_2_1_verdict": {
+    "rank": 3,
+    "v_p_R_gamma": 1,
+    "v_p_c3_full": 1,
+    "c3_full_mod_p2": 863468,
+    "c3_full_div_p_mod_p": 556,
+    "Tam_eul_R_mod_p2": 863468,
+    "Tam_eul_R_div_p_mod_p": 556,
+    "bsd_quotient_mod_p": 1,
+    "exact_mod_p2_match": true,
+    "zero_slack_sha_trivial": true,
+    "surjectivity_lemma_2_2_verified": true,
+    "conclusion": "Sha(18562c1/Q)[1553^inf] = 0"
+  },
+  "total_elapsed_sec": 68.34,
+  "compiler": "clang version 23.1.1",
+  "python": "3.13.16",
+  "c_source_sha256": "c594502f45442313f37db302f9f1593a9950e8d094259c26a39d4f672b5c7796"
+}

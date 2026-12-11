@@ -77,6 +77,17 @@ static inline u64 binom2_mod_u64(u64 n, u64 m) {
     return mul_mod_u64(x, y, m);
 }
 
+/* Exact binomial(n, 3) = n(n-1)(n-2)/6 mod m for 0 <= n < m < 2^64 via __uint128_t. */
+static inline u64 binom3_mod_u64(u64 n, u64 m) {
+    if (n < 3) return 0;
+    u64 a = n, b = n - 1, c = n - 2;
+    if ((a & 1ULL) == 0) a >>= 1; else b >>= 1;
+    if (a % 3 == 0) a /= 3;
+    else if (b % 3 == 0) b /= 3;
+    else c /= 3;
+    return mul_mod_u64(mul_mod_u64(a, b, m), c, m);
+}
+
 /* Exact continued-fraction evaluation of s({oo, a/b}) using floor division.
  * If b == 0 (cusp oo), returns 0.
  */
@@ -432,4 +443,189 @@ EXPORT void direct_depth3(
     }
     out[0] = (i64)(m1 % Q);
     out[1] = (i64)(m2 % Q);
+}
+
+/* ============================================================================
+ * RANK-3 (c_3 mod p^2) INTEGRATORS (RC-4 Lemma 3.1 + Section 3.5 Raw Moments)
+ * ============================================================================ */
+
+/* Section 3.4 paired half-range depth-2 integrator for c_3 (rank 3) over b in [first, end).
+ * Swaps only the two Lemma 3.1 weights:
+ *   F_3(y)  = binom(y, 3) = y(y-1)(y-2)/6 (mod p^2, via __uint128_t + divq)
+ *   F_3'(y) = (3y^2 - 6y + 2)/6 (mod p)
+ * Outputs out[0] = coarse mod p^2, out[1] = correction mod p, out[2] = (coarse + p*correction) mod p^2.
+ */
+EXPORT void block_paired_r3(
+    i64 first, i64 end, i32 p, i32 N,
+    const i32 *inv_p,
+    const i32 *base_off, const i32 *inv_u, const i32 *mod_tab,
+    const i32 *v_invs_mod_p,
+    const i32 *symbols,
+    const u32 *rows,
+    const i32 *teich1, const i32 *teich2,
+    const i32 *parent,
+    i64 alpha_inv_mod_p2,
+    i64 out[3]
+) {
+    const u64 Q = (u64)p * (u64)p;
+    const i64 inv6_p = (i64)inv_p[6 % p];
+    const u64 ai = (u64)alpha_inv_mod_p2;
+    const u64 ia2 = mul_mod_u64(ai, ai, Q);
+    const u64 ia3 = mul_mod_u64(ia2, ai, Q);
+    const i64 ia3_p = (i64)(ia3 % (u64)p);
+
+    i32 a = (i32)(first % p);
+    i64 digit = first / p;
+    u64 coarse_total = 0;
+    i64 corr_total = 0;
+
+    for (i64 b = first; b < end; ++b) {
+        if (a != 0) {
+            i32 val[2];
+            evaluate_general(
+                b, (i64)Q, p, N,
+                inv_p, base_off, inv_u, mod_tab, v_invs_mod_p, symbols, rows, val
+            );
+            i32 j = rem_i32((digit - teich1[a]) * inv_p[a], p);
+            i64 carry = ((i64)teich1[a] + (i64)a * j - digit) / p;
+            i64 j_binom_p = ((i64)j * (j - 1) / 2) % p;
+            i64 second = (i64)teich2[a] + (i64)teich1[a] * j
+                       + (i64)a * j_binom_p + carry;
+            i32 h = rem_i32(-(second % p) * inv_p[a], p);
+            u64 log_idx = (u64)j + (u64)p * (u64)h;
+            u64 binom3 = binom3_mod_u64(log_idx, Q);
+            u64 t_a = mul_signed_mod_u64(ia2, (i64)val[0], Q);
+            u64 t_b = mul_signed_mod_u64(ia3, (i64)parent[a], Q);
+            u64 mass = (t_a >= t_b) ? (t_a - t_b) : (Q - t_b + t_a);
+            u64 prod = mul_mod_u64(binom3, mass, Q);
+            coarse_total += prod;
+            if (coarse_total >= Q) coarse_total -= Q;
+
+            i64 j64 = (i64)j;
+            i64 f3p_num = rem_i32(3 * j64 * j64 - 6 * j64 + 2, p);
+            i64 f3p = (f3p_num * inv6_p) % p;
+            corr_total = (corr_total + (((ia3_p * f3p) % p) * inv_p[a] % p) * val[1]) % p;
+        }
+        if (++a == p) {
+            a = 0;
+            ++digit;
+        }
+    }
+
+    out[0] = (i64)(coarse_total % Q);
+    out[1] = rem_i32(corr_total, p);
+    out[2] = (i64)((coarse_total + (u64)p * (u64)out[1]) % Q);
+}
+
+/* Section 3.5 independent full-range raw-moment integrator for rank 3 (M_1, M_2, M_3 mod p^2).
+ * Outputs:
+ *   out[0..2] = base (m1, m2, m3) mod p^2
+ *   out[3..5] = corr (w1, w2, w3) mod p
+ */
+EXPORT void block_raw_moments_r3(
+    i32 k_first, i32 k_end, i32 p, i32 N,
+    const i32 *inv_p,
+    const i64 *inv_q,
+    const i64 *base_log,
+    const i32 *base_off, const i32 *inv_u, const i32 *mod_tab,
+    const i32 *v_invs_mod_p,
+    const i32 *symbols,
+    const u32 *rows,
+    const i32 *parent,
+    i64 alpha_inv_mod_p2,
+    i64 out[6]
+) {
+    const u64 Q = (u64)p * (u64)p;
+    const u64 ai = (u64)alpha_inv_mod_p2;
+    const u64 ia2 = mul_mod_u64(ai, ai, Q);
+    const u64 ia3 = mul_mod_u64(ia2, ai, Q);
+    const i64 ia3_p = (i64)(ia3 % (u64)p);
+
+    u64 m1 = 0, m2 = 0, m3 = 0;
+    i64 w1 = 0, w2 = 0, w3 = 0;
+    for (i32 k = k_first; k < k_end; ++k) {
+        i64 kp = (i64)k * (i64)p;
+        for (i32 a = 1; a < p; ++a) {
+            i64 b = kp + a;
+            i32 val[2];
+            evaluate_general(
+                b, (i64)Q, p, N,
+                inv_p, base_off, inv_u, mod_tab, v_invs_mod_p, symbols, rows, val
+            );
+            u64 h_arg = mul_mod_u64((u64)k, (u64)inv_q[a], Q);
+            u64 step = log_step_mod_p2(h_arg, p, Q);
+            u64 j = (u64)base_log[a] + step;
+            if (j >= Q) j -= Q;
+
+            u64 t_a = mul_signed_mod_u64(ia2, (i64)val[0], Q);
+            u64 t_b = mul_signed_mod_u64(ia3, (i64)parent[a], Q);
+            u64 mass = (t_a >= t_b) ? (t_a - t_b) : (Q - t_b + t_a);
+
+            u64 term1 = mul_mod_u64(mass, j, Q);
+            m1 += term1;
+            if (m1 >= Q) m1 -= Q;
+
+            u64 j2 = mul_mod_u64(j, j, Q);
+            u64 term2 = mul_mod_u64(mass, j2, Q);
+            m2 += term2;
+            if (m2 >= Q) m2 -= Q;
+
+            u64 j3 = mul_mod_u64(j2, j, Q);
+            u64 term3 = mul_mod_u64(mass, j3, Q);
+            m3 += term3;
+            if (m3 >= Q) m3 -= Q;
+
+            i64 jp = (i64)(j % (u64)p);
+            i64 corr = ((ia3_p * inv_p[a]) % p) * val[1] % p;
+            w1 = (w1 + corr) % p;
+            w2 = (w2 + 2 * jp % p * corr) % p;
+            w3 = (w3 + (3 * jp % p * jp % p) * corr) % p;
+        }
+    }
+    out[0] = (i64)(m1 % Q);
+    out[1] = (i64)(m2 % Q);
+    out[2] = (i64)(m3 % Q);
+    out[3] = rem_i32(w1, p);
+    out[4] = rem_i32(w2, p);
+    out[5] = rem_i32(w3, p);
+}
+
+/* Direct depth-3 brute-force integrator for rank 3 (M_0, M_1, M_2, M_3 mod p^2).
+ * Zero Hecke-row cache — pure modular symbol sums over (Z/p^3 Z)^x!
+ */
+EXPORT void direct_depth3_r3(
+    i32 p, i32 N,
+    const i32 *base_off, const i32 *inv_u, const i32 *mod_tab,
+    const i32 *symbols,
+    const i64 *exponent_table,
+    i64 alpha_inv_mod_p2,
+    i64 out[4]
+) {
+    const u64 Q = (u64)p * (u64)p;
+    const i64 M3 = (i64)Q * (i64)p;
+    const u64 ai = (u64)alpha_inv_mod_p2;
+    const u64 ia2 = mul_mod_u64(ai, ai, Q);
+    const u64 ia3 = mul_mod_u64(ia2, ai, Q);
+    const u64 ia4 = mul_mod_u64(ia3, ai, Q);
+
+    u64 m0 = 0, m1 = 0, m2 = 0, m3 = 0;
+    for (i64 x = 1; x < M3; ++x) {
+        if (x % p == 0) continue;
+        i32 s3 = eval_cusp_i64(x, M3, N, base_off, inv_u, mod_tab, symbols);
+        i32 s2 = eval_cusp_i64(x % (i64)Q, (i64)Q, N, base_off, inv_u, mod_tab, symbols);
+        u64 t_a = mul_signed_mod_u64(ia3, (i64)s3, Q);
+        u64 t_b = mul_signed_mod_u64(ia4, (i64)s2, Q);
+        u64 mass = (t_a >= t_b) ? (t_a - t_b) : (Q - t_b + t_a);
+        u64 e = (u64)exponent_table[x];
+        u64 e2 = mul_mod_u64(e, e, Q);
+        u64 e3 = mul_mod_u64(e2, e, Q);
+        m0 = (m0 + mass) % Q;
+        m1 = (m1 + mul_mod_u64(mass, e, Q)) % Q;
+        m2 = (m2 + mul_mod_u64(mass, e2, Q)) % Q;
+        m3 = (m3 + mul_mod_u64(mass, e3, Q)) % Q;
+    }
+    out[0] = (i64)(m0 % Q);
+    out[1] = (i64)(m1 % Q);
+    out[2] = (i64)(m2 % Q);
+    out[3] = (i64)(m3 % Q);
 }

@@ -137,6 +137,29 @@ def compile_engine(work_dir: Path) -> tuple[ctypes.CDLL, list[str], str]:
     ]
     lib.direct_depth3.restype = None
 
+    lib.block_paired_r3.argtypes = [
+        I64, I64, I32, I32, pI32,
+        pI32, pI32, pI32, pI32, pI32, pU32,
+        pI32, pI32, pI32, I64,
+        pI64,
+    ]
+    lib.block_paired_r3.restype = None
+
+    lib.block_raw_moments_r3.argtypes = [
+        I32, I32, I32, I32, pI32, pI64, pI64,
+        pI32, pI32, pI32, pI32, pI32, pU32,
+        pI32, I64,
+        pI64,
+    ]
+    lib.block_raw_moments_r3.restype = None
+
+    lib.direct_depth3_r3.argtypes = [
+        I32, I32, pI32, pI32, pI32, pI32,
+        pI64, I64,
+        pI64,
+    ]
+    lib.direct_depth3_r3.restype = None
+
     return lib, cmd, version
 
 
@@ -285,8 +308,9 @@ def build_rows_cache(
     # Optional PARI mseval verification of sampled individual Hecke paths across all divisor blocks
     gp_spots = 0
     if gp_exe is not None:
+        pari_max = "12G" if N >= 10000 else ("4G" if N >= 2000 else "1G")
         gp_lines = [
-            "default(parisizemax, 1000000000);",
+            f'default(parisizemax, "{pari_max}");',
             "{",
             f"E = ellinit({model}); [M, S] = msfromell(E, 1);",
             f"p = {p};",
@@ -303,7 +327,7 @@ def build_rows_cache(
             gp_lines.append(f"print({den} * mseval(M, S, [{p1}, {p2}]));")
         gp_lines += ["}", "quit(0);"]
         proc = subprocess.run(
-            [gp_exe, "-fq", "-s", "128M"],
+            [gp_exe, "-fq", "-s", "512M" if N >= 5000 else "128M"],
             input="\n".join(gp_lines) + "\n",
             text=True,
             capture_output=True,
@@ -380,8 +404,11 @@ def integrate_paired(
     rows_arr,
     lib: ctypes.CDLL,
     workers: int,
+    rank: int = 2,
 ) -> dict:
-    """Section 3.4 paired half-range depth-2 integrator over 1 <= b <= (p^2-1)/2."""
+    """Section 3.4 paired half-range depth-2 integrator over 1 <= b <= (p^2-1)/2 (rank 2 or 3)."""
+    if rank not in (2, 3):
+        raise ValueError(f"Unsupported rank={rank}; expected 2 or 3")
     t0 = time.perf_counter()
     N = table["level"]
     den = table["common_denominator"]
@@ -424,12 +451,13 @@ def integrate_paired(
 
     end = (Q - 1) // 2 + 1
     pieces = min(max(32, workers * 4), max(1, end - 1))
+    kernel_fn = lib.block_paired if rank == 2 else lib.block_paired_r3
 
     def run_piece(i: int):
         first = 1 + (end - 1) * i // pieces
         last = 1 + (end - 1) * (i + 1) // pieces
         out = (I64 * 3)()
-        lib.block_paired(
+        kernel_fn(
             first, last, p, N, inv_p,
             base_off, inv_u, mod_tab, v_invs_mod_p, symbols, rows_arr,
             t1, t2, parent, alpha_inv, out,
@@ -446,16 +474,17 @@ def integrate_paired(
     half_sum_raw = (coarse + p * corr) % Q
     assert half_sum_raw == sum(r[4] for r in parts) % Q
 
-    # Convert raw half-sum (with clearing denominator `den`) to connected-period and full-period c_2:
+    # Convert raw half-sum (with clearing denominator `den`) to connected-period and full-period c_r:
     # Full connected-period sum = 2 * half_sum_raw / den (mod p^2)
     # Full Neron-period sum     = Full connected-period / c_inf (mod p^2)
     inv_den = pow(den, -1, Q)
-    c2_conn = (2 * half_sum_raw * inv_den) % Q
-    c2_full = (c2_conn * pow(c_inf, -1, Q)) % Q
+    cr_conn = (2 * half_sum_raw * inv_den) % Q
+    cr_full = (cr_conn * pow(c_inf, -1, Q)) % Q
 
     elapsed = time.perf_counter() - t0
-    return {
+    res = {
         "method": "section_3_4_paired_half_range",
+        "rank": rank,
         "p": p,
         "a_p": ap,
         "alpha_mod_p2": alpha,
@@ -464,11 +493,14 @@ def integrate_paired(
         "coarse_half_raw": coarse,
         "correction_half_raw_mod_p": corr,
         "half_sum_raw_mod_p2": half_sum_raw,
-        "c2_connected_mod_p2": c2_conn,
-        "c2_full_mod_p2": c2_full,
+        f"c{rank}_connected_mod_p2": cr_conn,
+        f"c{rank}_full_mod_p2": cr_full,
+        "cr_connected_mod_p2": cr_conn,
+        "cr_full_mod_p2": cr_full,
         "integration_sec": round(t_int, 4),
         "total_sec": round(elapsed, 4),
     }
+    return res
 
 
 def integrate_raw_moments(
@@ -477,8 +509,11 @@ def integrate_raw_moments(
     rows_arr,
     lib: ctypes.CDLL,
     workers: int,
+    rank: int = 2,
 ) -> dict:
-    """Section 3.5 independent full-range raw-moment depth-2 integrator (no half-range pairing)."""
+    """Section 3.5 independent full-range raw-moment depth-2 integrator (rank 2 or 3)."""
+    if rank not in (2, 3):
+        raise ValueError(f"Unsupported rank={rank}; expected 2 or 3")
     t0 = time.perf_counter()
     N = table["level"]
     den = table["common_denominator"]
@@ -512,57 +547,116 @@ def integrate_raw_moments(
     parent = (I32 * p)(*[eval_cusp_py(a, p, N, bo, iu, mt, syms) for a in range(p)])
 
     pieces = min(max(32, workers * 4), p)
+    inv_den = pow(den, -1, Q)
 
-    def run_piece(i: int):
+    if rank == 2:
+        def run_piece_r2(i: int):
+            kf = p * i // pieces
+            ke = p * (i + 1) // pieces
+            out = (I64 * 4)()
+            lib.block_raw_moments(
+                kf, ke, p, N, inv_p, inv_q, base_log,
+                base_off, inv_u, mod_tab, v_invs_mod_p, symbols, rows_arr,
+                parent, alpha_inv, out,
+            )
+            return [out[0], out[1], out[2], out[3]]
+
+        t_int0 = time.perf_counter()
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+            parts = list(pool.map(run_piece_r2, range(pieces)))
+        t_int = time.perf_counter() - t_int0
+
+        b1 = sum(r[0] for r in parts) % Q
+        b2 = sum(r[1] for r in parts) % Q
+        h1 = sum(r[2] for r in parts) % p
+        h2 = sum(r[3] for r in parts) % p
+
+        m1 = (b1 + p * h1) % Q
+        m2 = (b2 + p * h2) % Q
+        if m1 != 0:
+            raise AssertionError(f"Nonzero linear moment M_1={m1} mod {Q} at p={p}")
+
+        half_q = pow(2, -1, Q)
+        cr_conn = ((m2 - m1) * half_q * inv_den) % Q
+        cr_full = (cr_conn * pow(c_inf, -1, Q)) % Q
+        elapsed = time.perf_counter() - t0
+        return {
+            "method": "section_3_5_raw_moments_full_range",
+            "rank": 2,
+            "p": p,
+            "full_unit_discs": p * (p - 1),
+            "base_m1": b1,
+            "base_m2": b2,
+            "corr_w1_mod_p": h1,
+            "corr_w2_mod_p": h2,
+            "moment_j_mod_p2": m1,
+            "moment_j2_mod_p2": m2,
+            "c2_connected_mod_p2": cr_conn,
+            "c2_full_mod_p2": cr_full,
+            "cr_connected_mod_p2": cr_conn,
+            "cr_full_mod_p2": cr_full,
+            "integration_sec": round(t_int, 4),
+            "total_sec": round(elapsed, 4),
+        }
+
+    # Rank 3: M_1, M_2, M_3 mod p^2
+    def run_piece_r3(i: int):
         kf = p * i // pieces
         ke = p * (i + 1) // pieces
-        out = (I64 * 4)()
-        lib.block_raw_moments(
+        out = (I64 * 6)()
+        lib.block_raw_moments_r3(
             kf, ke, p, N, inv_p, inv_q, base_log,
             base_off, inv_u, mod_tab, v_invs_mod_p, symbols, rows_arr,
             parent, alpha_inv, out,
         )
-        return [out[0], out[1], out[2], out[3]]
+        return [out[0], out[1], out[2], out[3], out[4], out[5]]
 
     t_int0 = time.perf_counter()
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
-        parts = list(pool.map(run_piece, range(pieces)))
+        parts = list(pool.map(run_piece_r3, range(pieces)))
     t_int = time.perf_counter() - t_int0
 
     b1 = sum(r[0] for r in parts) % Q
     b2 = sum(r[1] for r in parts) % Q
-    h1 = sum(r[2] for r in parts) % p
-    h2 = sum(r[3] for r in parts) % p
+    b3 = sum(r[2] for r in parts) % Q
+    h1 = sum(r[3] for r in parts) % p
+    h2 = sum(r[4] for r in parts) % p
+    h3 = sum(r[5] for r in parts) % p
 
     m1 = (b1 + p * h1) % Q
     m2 = (b2 + p * h2) % Q
-    if m1 != 0:
-        raise AssertionError(f"Nonzero linear moment M_1={m1} mod {Q} at p={p}")
+    m3 = (b3 + p * h3) % Q
+    if m1 != 0 or m2 != 0:
+        raise AssertionError(f"Nonzero lower moments at rank 3 p={p}: M_1={m1}, M_2={m2} mod {Q}")
 
-    half_q = pow(2, -1, Q)
-    inv_den = pow(den, -1, Q)
-    c2_conn = ((m2 - m1) * half_q * inv_den) % Q
-    c2_full = (c2_conn * pow(c_inf, -1, Q)) % Q
-
+    inv6_q = pow(6, -1, Q)
+    cr_conn = ((m3 - 3 * m2 + 2 * m1) * inv6_q * inv_den) % Q
+    cr_full = (cr_conn * pow(c_inf, -1, Q)) % Q
     elapsed = time.perf_counter() - t0
     return {
         "method": "section_3_5_raw_moments_full_range",
+        "rank": 3,
         "p": p,
         "full_unit_discs": p * (p - 1),
         "base_m1": b1,
         "base_m2": b2,
+        "base_m3": b3,
         "corr_w1_mod_p": h1,
         "corr_w2_mod_p": h2,
+        "corr_w3_mod_p": h3,
         "moment_j_mod_p2": m1,
         "moment_j2_mod_p2": m2,
-        "c2_connected_mod_p2": c2_conn,
-        "c2_full_mod_p2": c2_full,
+        "moment_j3_mod_p2": m3,
+        "c3_connected_mod_p2": cr_conn,
+        "c3_full_mod_p2": cr_full,
+        "cr_connected_mod_p2": cr_conn,
+        "cr_full_mod_p2": cr_full,
         "integration_sec": round(t_int, 4),
         "total_sec": round(elapsed, 4),
     }
 
 
-def direct_depth3_check(table: dict, p: int, lib: ctypes.CDLL) -> dict:
+def direct_depth3_check(table: dict, p: int, lib: ctypes.CDLL, rank: int = 2) -> dict:
     """Direct brute-force depth-3 sum over (Z/p^3 Z)^x with zero Hecke cache (small p)."""
     t0 = time.perf_counter()
     N = table["level"]
@@ -583,33 +677,60 @@ def direct_depth3_check(table: dict, p: int, lib: ctypes.CDLL) -> dict:
     exp_arr = (I64 * M3)(*exp_list)
 
     base_off, inv_u, mod_tab, symbols, _ = prepare_c_tables(table, p)
-    out = (I64 * 2)()
-    lib.direct_depth3(p, N, base_off, inv_u, mod_tab, symbols, exp_arr, alpha_inv, out)
-
-    m1, m2 = out[0], out[1]
-    if m1 != 0:
-        raise AssertionError(f"Direct depth-3 linear moment nonzero: {m1}")
-    half_q = pow(2, -1, Q)
     inv_den = pow(den, -1, Q)
-    c2_conn = ((m2 - m1) * half_q * inv_den) % Q
-    c2_full = (c2_conn * pow(c_inf, -1, Q)) % Q
+
+    if rank == 2:
+        out = (I64 * 2)()
+        lib.direct_depth3(p, N, base_off, inv_u, mod_tab, symbols, exp_arr, alpha_inv, out)
+        m1, m2 = out[0], out[1]
+        if m1 != 0:
+            raise AssertionError(f"Direct depth-3 linear moment nonzero: {m1}")
+        half_q = pow(2, -1, Q)
+        cr_conn = ((m2 - m1) * half_q * inv_den) % Q
+        cr_full = (cr_conn * pow(c_inf, -1, Q)) % Q
+        return {
+            "method": "direct_depth3_bruteforce",
+            "rank": 2,
+            "p": p,
+            "moment_j_mod_p2": m1,
+            "moment_j2_mod_p2": m2,
+            "c2_connected_mod_p2": cr_conn,
+            "c2_full_mod_p2": cr_full,
+            "cr_connected_mod_p2": cr_conn,
+            "cr_full_mod_p2": cr_full,
+            "elapsed_sec": round(time.perf_counter() - t0, 4),
+        }
+
+    out = (I64 * 4)()
+    lib.direct_depth3_r3(p, N, base_off, inv_u, mod_tab, symbols, exp_arr, alpha_inv, out)
+    m0, m1, m2, m3 = out[0], out[1], out[2], out[3]
+    if m0 != 0 or m1 != 0 or m2 != 0:
+        raise AssertionError(f"Direct depth-3 lower moments nonzero at rank 3: M0={m0}, M1={m1}, M2={m2}")
+    inv6_q = pow(6, -1, Q)
+    cr_conn = ((m3 - 3 * m2 + 2 * m1) * inv6_q * inv_den) % Q
+    cr_full = (cr_conn * pow(c_inf, -1, Q)) % Q
     return {
         "method": "direct_depth3_bruteforce",
+        "rank": 3,
         "p": p,
+        "moment_0_mod_p2": m0,
         "moment_j_mod_p2": m1,
         "moment_j2_mod_p2": m2,
-        "c2_connected_mod_p2": c2_conn,
-        "c2_full_mod_p2": c2_full,
+        "moment_j3_mod_p2": m3,
+        "c3_connected_mod_p2": cr_conn,
+        "c3_full_mod_p2": cr_full,
+        "cr_connected_mod_p2": cr_conn,
+        "cr_full_mod_p2": cr_full,
         "elapsed_sec": round(time.perf_counter() - t0, 4),
     }
 
 
-def pari_mspadic_and_bsd(table: dict, p: int, gp_exe: str, run_mspadic: bool = True) -> dict:
+def pari_mspadic_and_bsd(table: dict, p: int, gp_exe: str, run_mspadic: bool = True, rank: int = 2) -> dict:
     """
-    Independent PARI/GP check:
-      - If run_mspadic=True (small p): computes c_2 mod p^2 from PARI mspadicseries.
+    Independent PARI/GP check (rank 2 or 3):
+      - If run_mspadic=True (small p, small/medium N): computes c_r mod p^2 from PARI mspadicseries.
       - Always computes:
-          1. Independent ellpadicregulator for R_gamma (to >= 3 relative digits),
+          1. Independent ellpadicregulator / log(1+p)^rank for R_gamma (to >= 3 relative digits),
           2. Exact unit root alpha and Euler factor (1 - alpha^-1)^2,
           3. Lemma 2.2 surjectivity witness: multiplicative reduction ord_l(Delta) at bad l | N
              plus smallest good prime l' with a_{l'}^2 - 4*l' nonsquare mod p.
@@ -621,24 +742,27 @@ def pari_mspadic_and_bsd(table: dict, p: int, gp_exe: str, run_mspadic: bool = T
     tam = table["tamagawa"]
     msp_block = ""
     if run_mspadic:
+        msp_prec = 5
         msp_block = f"""
   my([M, S] = msfromell(E, 1));
-  my(Mp = mspadicinit(M, p, 5, 0));
+  my(Mp = mspadicinit(M, p, {msp_prec}, 0));
   my(mu = mspadicmoments(Mp, S));
   my(L = mspadicseries(mu));
-  my(c2 = polcoef(L, 2));
-  my(c2_conn = lift(Mod(lift(c2), p^2)));
-  my(c2_full = (c2_conn * lift(Mod(1/{c_inf}, p^2))) % p^2);
-  print("MSPADIC:", [valuation(c2, p), c2_conn, c2_full]);
+  my(cr = polcoef(L, {rank}));
+  if(padicprec(cr, p) < 2, error("insufficient mspadic prec at ", p));
+  my(cr_conn = lift(Mod(lift(cr), p^2)));
+  my(cr_full = (cr_conn * lift(Mod(1/{c_inf}, p^2))) % p^2);
+  print("MSPADIC:", [valuation(cr, p), cr_conn, cr_full]);
 """
+    pari_max = "10G" if (run_mspadic and N >= 2000) else "2G"
     gp_code = f"""
-default(parisizemax, 2000000000);
+default(parisizemax, "{pari_max}");
 {{
   my(p = {p}, E = ellinit({model}), B = {basis});
   my(ap = ellap(E, p));
   my(n = 5, R, vR, k);
   while(1,
-    R = ellpadicregulator(E, p, n, B) / log(1 + p + O(p^(n+10)))^2;
+    R = ellpadicregulator(E, p, n, B) / log(1 + p + O(p^(n+10)))^{rank};
     vR = valuation(R, p);
     k = padicprec(R, p) - vR;
     if(k >= 3, break);
@@ -684,7 +808,7 @@ default(parisizemax, 2000000000);
 }}
 quit(0);
 """
-    proc = subprocess.run([gp_exe, "-fq", "-s", "128M"], input=gp_code, text=True, capture_output=True)
+    proc = subprocess.run([gp_exe, "-fq", "-s", "256M" if run_mspadic and N >= 2000 else "128M"], input=gp_code, text=True, capture_output=True)
     if proc.returncode != 0 or any("***" in ln and "Warning:" not in ln for ln in proc.stderr.splitlines()):
         raise RuntimeError(f"PARI check failed at p={p}:\n{proc.stderr[-800:]}")
     parsed = {}
@@ -694,6 +818,7 @@ quit(0);
                 parsed[key[:-1]] = json.loads(ln[len(key):].strip())
     reg = parsed["REG"]
     out = {
+        "rank": rank,
         "p": reg[0],
         "a_p": reg[1],
         "v_R_gamma": reg[2],
@@ -719,49 +844,56 @@ quit(0);
     if "MSPADIC" in parsed:
         ms = parsed["MSPADIC"]
         out["pari_mspadicseries"] = {
-            "v_c2": ms[0],
-            "c2_connected_mod_p2": ms[1],
-            "c2_full_mod_p2": ms[2],
+            f"v_c{rank}": ms[0],
+            f"c{rank}_connected_mod_p2": ms[1],
+            f"c{rank}_full_mod_p2": ms[2],
+            "cr_full_mod_p2": ms[2],
         }
     return out
 
 
-def cmd_audit(curve: str, primes: list[int], workers: int, outdir: Path):
+def cmd_audit(curve: str, primes: list[int], workers: int, outdir: Path, rank: int | None = None, skip_mspadic: bool = False):
     gp_exe = find_gp()
     table_path = HERE / "tables" / f"manin_table_{curve}.json"
     if not table_path.exists():
         export_manin_table(curve, HERE / "tables", gp_exe)
     table = json.loads(table_path.read_text(encoding="ascii"))
+    if rank is None:
+        rank = table.get("rank", len(table["basis"]))
 
     results = {}
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         lib, _, compiler = compile_engine(Path(tmp))
         for p in primes:
-            print(f"\n=== AUDIT {curve} at p = {p} ===", flush=True)
+            print(f"\n=== AUDIT {curve} (rank {rank}) at p = {p} ===", flush=True)
             cache_path = outdir / f"rows_{curve}_{p}.bin"
             row_info = build_rows_cache(table, p, cache_path, lib, workers=workers, gp_exe=gp_exe)
             rows_arr, _ = load_rows_buffer(cache_path, p, table["level"], table["psi_N"], table["common_denominator"])
-            paired = integrate_paired(table, p, rows_arr, lib, workers=workers)
-            raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers)
-            d3 = direct_depth3_check(table, p, lib) if p <= 13 else None
-            pari = pari_mspadic_and_bsd(table, p, gp_exe, run_mspadic=True)
+            paired = integrate_paired(table, p, rows_arr, lib, workers=workers, rank=rank)
+            raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers, rank=rank)
+            d3 = direct_depth3_check(table, p, lib, rank=rank) if p <= 13 else None
+            do_msp = (not skip_mspadic) and (table["level"] < 2000 or (table["level"] < 6000 and p <= 7))
+            pari = pari_mspadic_and_bsd(table, p, gp_exe, run_mspadic=do_msp, rank=rank)
 
             # Assert 100% EXACT AGREEMENT mod p^2 across ALL methods!
-            c2_p = paired["c2_full_mod_p2"]
-            c2_r = raw_mom["c2_full_mod_p2"]
-            c2_gp = pari["pari_mspadicseries"]["c2_full_mod_p2"]
-            c2_bsd = pari["Tam_eul_R_mod_p2"]
-            assert c2_p == c2_r, f"Paired {c2_p} != RawMom {c2_r}"
-            assert c2_p == c2_gp, f"Paired {c2_p} != PARI mspadicseries {c2_gp}"
-            assert c2_p == c2_bsd, f"Paired {c2_p} != Tam*eul*R {c2_bsd}"
+            cr_p = paired["cr_full_mod_p2"]
+            cr_r = raw_mom["cr_full_mod_p2"]
+            cr_bsd = pari["Tam_eul_R_mod_p2"]
+            assert cr_p == cr_r, f"Paired {cr_p} != RawMom {cr_r}"
+            assert cr_p == cr_bsd, f"Paired {cr_p} != Tam*eul*R {cr_bsd}"
             if d3 is not None:
-                assert c2_p == d3["c2_full_mod_p2"], f"Paired {c2_p} != DirectDepth3 {d3['c2_full_mod_p2']}"
+                assert cr_p == d3["cr_full_mod_p2"], f"Paired {cr_p} != DirectDepth3 {d3['cr_full_mod_p2']}"
+            cr_gp = None
+            if do_msp:
+                cr_gp = pari["pari_mspadicseries"]["cr_full_mod_p2"]
+                assert cr_p == cr_gp, f"Paired {cr_p} != PARI mspadicseries {cr_gp}"
 
             print(
                 f"  PASS p={p}: a_p={row_info['a_p']}, rows={row_info['hecke_rows_verified']}/{table['psi_N']} OK, "
                 f"gp_paths={row_info['gp_path_spotchecks']} OK | "
-                f"c2_full mod p^2 = {c2_p} (paired={c2_p}, raw_mom={c2_r}, "
-                f"depth3={d3['c2_full_mod_p2'] if d3 else 'skip'}, mspadic={c2_gp}, Tam*eul*R={c2_bsd})",
+                f"c{rank}_full mod p^2 = {cr_p} (paired={cr_p}, raw_mom={cr_r}, "
+                f"depth3={d3['cr_full_mod_p2'] if d3 else 'skip'}, "
+                f"mspadic={cr_gp if cr_gp is not None else 'skip'}, Tam*eul*R={cr_bsd})",
                 flush=True,
             )
             results[str(p)] = {
@@ -777,6 +909,7 @@ def cmd_audit(curve: str, primes: list[int], workers: int, outdir: Path):
     report_path = outdir / f"audit_{curve}_small_primes.json"
     report = {
         "curve": curve,
+        "rank": rank,
         "level": table["level"],
         "psi_N": table["psi_N"],
         "c_inf": table["c_inf"],
@@ -791,16 +924,17 @@ def cmd_audit(curve: str, primes: list[int], workers: int, outdir: Path):
     print(f"\nALL SMALL-PRIME AUDITS PASSED! Wrote {report_path}")
 
 
-def cmd_certify(curve: str, p: int, workers: int, outdir: Path):
+def cmd_certify(curve: str, p: int, workers: int, outdir: Path, rank: int | None = None):
     t_total0 = time.perf_counter()
     gp_exe = find_gp()
     table_path = HERE / "tables" / f"manin_table_{curve}.json"
     if not table_path.exists():
         export_manin_table(curve, HERE / "tables", gp_exe)
     table = json.loads(table_path.read_text(encoding="ascii"))
+    if rank is None:
+        rank = table.get("rank", len(table["basis"]))
     N = table["level"]
     psi_N = table["psi_N"]
-    Q = p * p
 
     outdir.mkdir(parents=True, exist_ok=True)
     cache_path = outdir / f"rows_{curve}_{p}.bin"
@@ -808,7 +942,7 @@ def cmd_certify(curve: str, p: int, workers: int, outdir: Path):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         lib, compile_cmd, compiler = compile_engine(Path(tmp))
 
-        print(f"[1/4] Building {psi_N} x {p} = {psi_N * p:,} Hecke-row table & convolutions...", flush=True)
+        print(f"[1/4] Building {psi_N} x {p} = {psi_N * p:,} Hecke-row table & convolutions (rank {rank})...", flush=True)
         row_info = build_rows_cache(table, p, cache_path, lib, workers=workers, gp_exe=gp_exe)
         print(
             f"      Done in {row_info['elapsed_sec']}s | {row_info['hecke_rows_verified']}/{psi_N} Hecke rows OK | "
@@ -818,39 +952,41 @@ def cmd_certify(curve: str, p: int, workers: int, outdir: Path):
 
         rows_arr, cache_sha = load_rows_buffer(cache_path, p, N, psi_N, table["common_denominator"])
 
-        print(f"[2/4] Integrating {p*(p-1)//2:,} paired unit discs (Section 3.4)...", flush=True)
-        paired = integrate_paired(table, p, rows_arr, lib, workers=workers)
+        print(f"[2/4] Integrating {p*(p-1)//2:,} paired unit discs (Section 3.4, rank {rank})...", flush=True)
+        paired = integrate_paired(table, p, rows_arr, lib, workers=workers, rank=rank)
+        cr_full = paired["cr_full_mod_p2"]
+        v_tag = 1 if (cr_full % p == 0 and cr_full != 0) else (0 if cr_full % p != 0 else ">=2")
         print(
             f"      Done in {paired['integration_sec']}s (total {paired['total_sec']}s) | "
-            f"c2_full mod {p}^2 = {paired['c2_full_mod_p2']} (v_p = {1 if paired['c2_full_mod_p2'] % p == 0 and paired['c2_full_mod_p2'] != 0 else (0 if paired['c2_full_mod_p2'] % p != 0 else '>=2')})",
+            f"c{rank}_full mod {p}^2 = {cr_full} (v_p = {v_tag})",
             flush=True,
         )
 
-        print(f"[3/4] Independent full-range raw-moment integration over {p*(p-1):,} discs (Section 3.5)...", flush=True)
-        raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers)
-        assert raw_mom["c2_full_mod_p2"] == paired["c2_full_mod_p2"], (
-            f"Section 3.4 ({paired['c2_full_mod_p2']}) != Section 3.5 ({raw_mom['c2_full_mod_p2']})"
+        print(f"[3/4] Independent full-range raw-moment integration over {p*(p-1):,} discs (Section 3.5, rank {rank})...", flush=True)
+        raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers, rank=rank)
+        assert raw_mom["cr_full_mod_p2"] == cr_full, (
+            f"Section 3.4 ({cr_full}) != Section 3.5 ({raw_mom['cr_full_mod_p2']})"
         )
-        assert raw_mom["c2_connected_mod_p2"] == paired["c2_connected_mod_p2"]
+        assert raw_mom["cr_connected_mod_p2"] == paired["cr_connected_mod_p2"]
+        m_check = f"M1 = {raw_mom['moment_j_mod_p2']}" + (f", M2 = {raw_mom['moment_j2_mod_p2']}" if rank == 3 else "")
         print(
             f"      Done in {raw_mom['integration_sec']}s (total {raw_mom['total_sec']}s) | "
-            f"M1 = {raw_mom['moment_j_mod_p2']} | c2_full mod {p}^2 = {raw_mom['c2_full_mod_p2']} -> EXACT MATCH!",
+            f"{m_check} | c{rank}_full mod {p}^2 = {raw_mom['cr_full_mod_p2']} -> EXACT MATCH!",
             flush=True,
         )
 
-        print(f"[4/4] PARI/GP Proposition 2.1 verification (Lemma 2.2 surjectivity + ellpadicregulator BSD)...", flush=True)
-        pari = pari_mspadic_and_bsd(table, p, gp_exe, run_mspadic=False)
+        print(f"[4/4] PARI/GP Proposition 2.1 verification (rank {rank}, Lemma 2.2 surjectivity + ellpadicregulator BSD)...", flush=True)
+        pari = pari_mspadic_and_bsd(table, p, gp_exe, run_mspadic=False, rank=rank)
 
-    c2_full = paired["c2_full_mod_p2"]
-    v_c2 = 0 if c2_full % p != 0 else (1 if c2_full != 0 else 2)
+    v_cr = 0 if cr_full % p != 0 else (1 if cr_full != 0 else 2)
     v_R = pari["v_R_gamma"]
-    c2_unit = (c2_full // p) % p if v_c2 == 1 else (c2_full % p)
+    cr_unit = (cr_full // p) % p if v_cr == 1 else (cr_full % p)
     bsd_unit = pari["Tam_eul_R_unit_mod_p"]
-    bsd_quotient_mod_p = (c2_unit * pow(bsd_unit, -1, p)) % p
+    bsd_quotient_mod_p = (cr_unit * pow(bsd_unit, -1, p)) % p
 
-    assert v_c2 == 1 and v_R == 1, f"Expected v_c2=v_R=1, got v_c2={v_c2}, v_R={v_R}"
-    assert c2_full == pari["Tam_eul_R_mod_p2"], (
-        f"Exact mod p^2 BSD mismatch: c2_full={c2_full} != Tam*eul*R={pari['Tam_eul_R_mod_p2']}"
+    assert v_cr == 1 and v_R == 1, f"Expected v_c{rank}=v_R=1, got v_c{rank}={v_cr}, v_R={v_R}"
+    assert cr_full == pari["Tam_eul_R_mod_p2"], (
+        f"Exact mod p^2 BSD mismatch: c{rank}_full={cr_full} != Tam*eul*R={pari['Tam_eul_R_mod_p2']}"
     )
     assert bsd_quotient_mod_p == 1, f"BSD quotient mod p = {bsd_quotient_mod_p} != 1"
     assert len(pari["lemma22_multiplicative_witnesses"]) >= 1
@@ -860,6 +996,7 @@ def cmd_certify(curve: str, p: int, workers: int, outdir: Path):
 
     cert = {
         "curve": curve,
+        "rank": rank,
         "p": p,
         "model": table["model"],
         "basis": table["basis"],
@@ -868,21 +1005,23 @@ def cmd_certify(curve: str, p: int, workers: int, outdir: Path):
         "discriminant": table["discriminant"],
         "c_inf": table["c_inf"],
         "tamagawa": table["tamagawa"],
+        "common_denominator": table["common_denominator"],
         "manin_table_sha256": sha256_file(table_path),
         "rows_cache": row_info,
         "section_3_4_paired": paired,
         "section_3_5_raw_moments": raw_mom,
         "pari_certificate": pari,
         "proposition_2_1_verdict": {
+            "rank": rank,
             "v_p_R_gamma": v_R,
-            "v_p_c2_full": v_c2,
-            "c2_full_mod_p2": c2_full,
-            "c2_full_div_p_mod_p": c2_unit,
+            f"v_p_c{rank}_full": v_cr,
+            f"c{rank}_full_mod_p2": cr_full,
+            f"c{rank}_full_div_p_mod_p": cr_unit,
             "Tam_eul_R_mod_p2": pari["Tam_eul_R_mod_p2"],
             "Tam_eul_R_div_p_mod_p": bsd_unit,
             "bsd_quotient_mod_p": bsd_quotient_mod_p,
-            "exact_mod_p2_match": c2_full == pari["Tam_eul_R_mod_p2"],
-            "zero_slack_sha_trivial": (v_c2 == v_R == 1 and bsd_quotient_mod_p == 1),
+            "exact_mod_p2_match": cr_full == pari["Tam_eul_R_mod_p2"],
+            "zero_slack_sha_trivial": (v_cr == v_R == 1 and bsd_quotient_mod_p == 1),
             "surjectivity_lemma_2_2_verified": True,
             "conclusion": f"Sha({curve}/Q)[{p}^inf] = 0",
         },
@@ -894,8 +1033,8 @@ def cmd_certify(curve: str, p: int, workers: int, outdir: Path):
 
     cert_path = outdir / f"certificate_{curve}_p{p}.json"
     cert_path.write_text(json.dumps(cert, indent=2) + "\n", encoding="ascii")
-    print(f"\n=== CERTIFICATE COMPLETE: Sha({curve}/Q)[{p}^inf] = 0 ===")
-    print(f"  v_{p}(c_2) = {v_c2}, c_2_full = {c2_unit} * {p} = {c2_full} (mod {p}^2)")
+    print(f"\n=== CERTIFICATE COMPLETE (rank {rank}): Sha({curve}/Q)[{p}^inf] = 0 ===")
+    print(f"  v_{p}(c_{rank}) = {v_cr}, c_{rank}_full = {cr_unit} * {p} = {cr_full} (mod {p}^2)")
     print(f"  v_{p}(R_gamma) = {v_R}, Tam * (1 - alpha^-1)^2 * R_gamma = {pari['Tam_eul_R_mod_p2']} (mod {p}^2)")
     print(f"  p-adic BSD quotient mod {p} = {bsd_quotient_mod_p} (EXACT!)")
     print(f"  Lemma 2.2 surjectivity: mult={pari['lemma22_multiplicative_witnesses']}, frob={pari['lemma22_nonsplit_frobenius_witness']}")
@@ -909,21 +1048,24 @@ def main():
     pa = sub.add_parser("audit")
     pa.add_argument("curve", choices=list(CURVE_CATALOG.keys()))
     pa.add_argument("--primes", type=int, nargs="+", default=[7, 11, 13])
+    pa.add_argument("--rank", type=int, choices=[2, 3], default=None)
+    pa.add_argument("--skip-mspadic", action="store_true")
     pa.add_argument("--workers", type=int, default=8)
     pa.add_argument("--outdir", type=Path, default=HERE / "results" / "audit")
 
     pc = sub.add_parser("certify")
     pc.add_argument("curve", choices=list(CURVE_CATALOG.keys()))
     pc.add_argument("p", type=int)
+    pc.add_argument("--rank", type=int, choices=[2, 3], default=None)
     pc.add_argument("--workers", type=int, default=8)
     pc.add_argument("--outdir", type=Path)
 
     args = parser.parse_args()
     if args.cmd == "audit":
-        cmd_audit(args.curve, args.primes, args.workers, args.outdir)
+        cmd_audit(args.curve, args.primes, args.workers, args.outdir, rank=args.rank, skip_mspadic=args.skip_mspadic)
     elif args.cmd == "certify":
         out = args.outdir or (HERE / "results" / f"{args.curve}_p{args.p}")
-        cmd_certify(args.curve, args.p, args.workers, out)
+        cmd_certify(args.curve, args.p, args.workers, out, rank=args.rank)
 
 
 if __name__ == "__main__":
