@@ -6,6 +6,8 @@
 
 **ACCEPTED WITH CORRECTIONS.** *(SS-4 verdict: not certified unconditional. SS-6 update: Tier C is verified via Sprung, with two cited inputs that were not read; see the box below and §7.)*
 
+> **SS-8 (same day): FINAL SIGN-OFF: PASS (§8).** Both remaining inputs are now read in their primary sources: Serre 1968 IV-23 Lemma 3, and p ∤ c_E (Mazur 1978 Cor. 4.1, plus Cremona's `opt_man` row c_E(389a1) = 1). Also read: SW Prop. 7.2 and Sprung's published JNT numbering. Kobayashi Prop. 8.7 is dropped from the paper. p = 389 was recomputed independently.
+
 - No preprint is needed (Wan, BSTW). That part of Gemini's claim holds.
 - The headline "unconditional" rests on one published statement whose text this audit could not open: Kobayashi's **integral** ± divisibility char(X^±) ⊇ (L_p^±) in Λ.
 - Ten citation numbers or labels must be fixed before anything goes into the paper. See the list at the end.
@@ -350,3 +352,92 @@ The precondition is not met. At 13:55 on 2 Dec, auto-sync could not merge `gemin
 | new | Kobayashi control cite | l. 592 `[Prop. 8.7, Thm. 9.3]`: Thm 9.3 is confirmed second-hand. Add Iovita–Pollack Thm 6.8, which was read. |
 | new | Manin constant | ll. 571–572 assert c_E = 1 without a source. **Keep it, and cite Cremona's tables.** It is the normalization input for Kato's zeta elements, which Sprung defers to Kobayashi §5 and Kato. |
 | table | `tab:ss-49k`, 17 rows | **17/17 verified** against the raw `theta1_c2plus_sweep/sweep.log`. The c₂,full⁺ column equals connected/2 mod p. Paired cusps equal p(p−1)/2. The −R_{γ,ω} column equals the `padic_bsd_predict.log` predictions. The 17 primes are exactly the odd supersingular p < 49,009 (`facts.log`). |
+
+## 8. SS-8: final line-by-line sign-off of `paper/sha389_p16231.tex`
+
+The precondition now holds. Antigravity merged SS-7 to `origin/main` at `7adb9a9` with no conflicts. I audited that file.
+- **SS-8 edits.** Three micro-audit fixes, on `claude-track`. Line numbers below are for the patched file.
+- **Receipts.** [verified_data/ss8_signoff/](../verified_data/ss8_signoff/README.md).
+
+### 8.1 The §7.6 list, item by item
+
+| # | Item | In `7adb9a9` | SS-8 |
+|---|---|---|---|
+| 1 | Dickson = Serre 1972 Prop. 15, §2.4, p. 280 | ✓ l. 494 | Read in SS-4 |
+| 2 | No Prop. 13 for the ℓ ≠ p transvection | ✓ The main route is Prop. 21, §5.4, pp. 305–306 (l. 488), read in SS-4 | — |
+| 3 | Functional equation = Pollack §5.2.3 Thm 5.13 | ✓ l. 534, with ε_N = w(E) = +1, so 2c₁ = c·c₀ = 0 | Matches Tier A (§3) |
+| 4 | Integrality = Pollack Thm 5.6 | ✓ l. 531 | — |
+| 5 | Sign (−1)^{k+1} from Pollack Lemma 5.9, not Prop. 6.18 | ✓ l. 551; Prop. 6.18 is gone | — |
+| 6 | Kato Thm 12.5(4) with hypothesis (12.5.2) | ✓ l. 593. Thm 17.4 survives only in the ordinary recap (l. 159), where it is correct. | — |
+| 7 | Control is injective with finite cokernel, not an isomorphism | ✓ "in fact an isomorphism" is gone. The remaining "isomorphism" wording (ll. 646–648) is the Hopfian conclusion, which is correct. | — |
+| 8 | Divisibility = Sprung Thm 1.4 (= 7.16, η = 1); cotorsion = Thm 1.2 (= 7.14) | ✓ ll. 600–601; abstract ll. 52–54 | **Re-checked against the published JNT PDF:** same numbers; Thm 7.16 takes n = 0 under surjectivity; the 1/X factor applies only for ♯, η ≠ 1 |
+| 9 | Wuthrich out of the divisibility step | ✓ No Wuthrich 2014 cite remains | — |
+| 10 | Serre 1968 IV-23 Lemma 3 | Cited at l. 496, with "cf. SW Prop. 7.2" | **Now read** (Ch. IV §3.4, TOC page IV-23): a closed subgroup of SL(2, Z_ℓ) that maps onto SL(2, F_ℓ) equals SL(2, Z_ℓ), for ℓ ≥ 5 |
+| — | Sign labels X♯ = Kobayashi X⁻; "sharp (Kobayashi minus) IMC" | ✓ ll. 52, 560–566, 576, 661; Rem. 6.16 is cited | Rem. 6.16 re-read in the JNT version |
+| — | Kim Thm 1.1 (= 3.14) for both signs; no extra condition for Kobayashi's − | ✓ l. 610 | Read in SS-4 and SS-6 |
+| — | Control: IP Thm 6.8 | ✓, but the paper also cited "Kobayashi Prop. 8.7, Thm 9.3" | **Micro-audit 1, below** |
+| — | Manin constant | ✓ c_E = 1 (Cremona); p ∤ c_E (Mazur Cor. 4.1) | **Micro-audit 2, below** |
+| — | SW Prop. 7.2 (ll. 155, 496) | pinned | **Micro-audit 3, below** |
+| table | `tab:ss-49k` | 17/17 (SS-6) | **Re-run on the 7adb9a9 text:** all 17 rows equal `theta1_c2plus_sweep/summary.json` (cusps = p(p−1)/2, c₂,full⁺, −R_{γ,ω} = c₂, S₀ = 0, S₁ ≡ 0). `git diff 45f1f4d 7adb9a9` changes no table row. Its other hunks (abstract, §6, bibliography) all lie inside text read in full for this audit. |
+
+### 8.2 Orchestrator micro-audits
+
+1. **Kobayashi Prop. 8.7: dropped.** I never read Kobayashi 2003.
+   - Prop. 8.7 is known here only second-hand, through Kim Prop. 3.2 and IP Lemma 4.6. Its content there is "no p-torsion in Ê(k_n)", which is not a control statement.
+   - The paper now cites Iovita–Pollack Thm 6.8 (read), "whose proof follows Kobayashi's control theorem [Thm 9.3] (see also [Kim, proof of Cor. 3.15])". Both secondary citations of Thm 9.3 were read.
+   - The parenthetical about injectivity is tightened. It now says that E(Q_∞)[p] = 0 because E(Q)[p] = 0 and Gal(Q_∞/Q) is pro-p. This is a complete argument; the old wording, "irreducibility over the pro-p extension", was vague.
+2. **Mazur 1978, Cor. 4.1: VERIFIED from the primary text** (Invent. Math. 44, §4(a)).
+   - Statement: the constant c of a strong Weil curve is a unit in Z[1/2m], where m is the largest square dividing N. For any odd p of good reduction, p ∤ 2m, so p ∤ c_E.
+   - The paper's sentence now states this hypothesis exactly. The old "p ≥ 5" was stricter than needed, but correct.
+   - Cor. 4.2 (square-free N ⇒ c a power of 2) also applies to 389.
+   - c_E(389a1) = 1 by Cremona's `opt_man` table (optimality code 1, Manin constant 1), which is independent of PARI.
+   - Two PARI computations agree with it: Antigravity's pairing deg_alg = 40 = `ellmoddegree`, and `ellweilcurve` Smith invariants [1,1].
+   - These two PARI computations are **not independent of each other**. Both are modular-symbol lattice computations, and the identity md = (2/c∞)·|⟨x⁺,x⁻⟩| on all 18 curves points to shared internals.
+3. **Stein–Wuthrich Prop. 7.2: VERIFIED** from the published Math. Comp. PDF (§7). For p ≥ 5, ρ̄_p is surjective if and only if ρ_p is. The proof is by references to GJP09 §2.1.
+   - Both uses are inside p ≥ 5: l. 155 sits in §2, whose setting fixes p ≥ 5, and l. 496 is in Lemma `lem:ss-surj`.
+   - Also re-read: SW Thm 1.1, Thm 6.1, Thm 7.3, Thm 12.3 and Rem. 12.4, all as the paper cites them.
+
+### 8.3 Coverage of the range p < 49,009
+
+Corollary `cor:range` combines the following pieces.
+
+| Piece | Status before SS-8 | SS-8 |
+|---|---|---|
+| p = 2 and the 5,005 good ordinary p < 48,859 except 16,231 (SW Thm 12.3) | Published. Number and statement read in SS-8. | ✓ |
+| p = 16,231 | VERIFIED (Cross-Audited), [ALL] | — |
+| The twelve primes from 48,859 to 49,003 | VERIFIED: the 48,859 replay, 48,869, 48,907–49,003 (Claude + Codex), and 48,871 / 48,883 / 48,889 in [length4_and_sw_claude_audit.md](length4_and_sw_claude_audit.md) | — |
+| p = 389 (split multiplicative) | Checked only through Codex's `verify_evidence.py` ([preprint_claude_audit.md](preprint_claude_audit.md) §1e) | **Independently recomputed** (receipt below). **SW §6 read:** Thm 6.1 covers split multiplicative reduction, with ε_p replaced by 𝓛_p/log κ(γ), which is the normalized Tate multiplier (191). With Thm 7.3 (T ∣ d), c₃ a unit gives ord_T f_E = 2 and a unit leading term, so Sha[389^∞] = 0, as the paper says. |
+| The 17 odd supersingular primes | Table 17/17 (SS-6). §6 theory: §§7 and 8 of this report. | ✓ |
+
+The p = 389 recomputation is in [p389_recompute.log](../verified_data/ss8_signoff/p389_recompute.log):
+- Level-389² Riemann sum of my own modular symbols: c₃ ≡ **355** (mod 389), full period, with c₀ ≡ c₁ ≡ c₂ ≡ 0.
+- PARI Tate parameter: normalized multiplier ≡ **191**.
+- `ellpadicregulator`: R_γ ≡ **232**.
+- 191·232 ≡ 355, which is the exceptional-zero leading term with #Sha·Tam = 1.
+- Surjectivity of ρ̄₃₈₉ follows from Serre Prop. 21 plus isogeny class size 1 (§2), independently of the paper's Frobenius-at-3 argument.
+
+### 8.4 Residual flags (none is an unverified citation number)
+
+- **Kobayashi 2003 is still unread.** Its only remaining citation is Thm 9.3, given as the source that Iovita–Pollack and Kim follow. The orchestrator explicitly allowed this, and both secondary citations were read.
+- **Author copies, not the journal PDFs.** Pollack 2003 (Duke) and Iovita–Pollack 2006 (Crelle) were read from author copies. Their statements were checked, but the journal numbering is *assumed equal* (§1). The same holds for Wuthrich 2014, which is no longer cited in §6.
+  - For Sprung, SW, Kato, Kim, Mazur and both Serre texts, the published or book numbering was read directly.
+- **MTT 1986 and MST 2006** are cited only for definitions (the p-adic L-function and the p-adic regulator), with no theorem numbers.
+- **The PDF was not rebuilt.** No LaTeX toolchain is installed on this machine. The edit is two sentences long, and braces and math delimiters stay balanced (lint run on old and new text).
+- **Outside this audit's scope**, but covered by the cross-audits listed in BOARD.md's VERIFIED section: §§3–5 (the 16,231 Hecke convolution and the regulator census) and Theorem `thm:census1000`.
+
+### 8.5 FINAL SIGN-OFF: PASS
+
+Every cited **statement** in §6 and in the assembly of Corollary `cor:range` has now been read in a primary source. Every citation **number** matches the text read. Two qualifications, both listed in §8.4:
+- Kobayashi Thm 9.3 stands second-hand, as permitted.
+- For Pollack and Iovita–Pollack, the numbering was read in author copies and assumed to match the journals. Every numerical input has been executed by at least two agents. Once the SS-8 edits on `claude-track` merge, `paper/sha389_p16231.tex` is signed off for:
+
+> **Sha(389a1/Q)[p^∞] = 0 for every prime p < 49,009**
+>
+> This combines SW Thm 12.3, the certificates at 16,231 and 48,859–49,003, the split multiplicative certificate at 389, and the 17 supersingular θ₁-certificates via §6:
+> - Sprung Thm 1.4/7.16 and Rem. 6.16;
+> - Kato Thm 12.5(4);
+> - Iovita–Pollack Thm 6.8;
+> - Kim Thm 1.1;
+> - Serre 1972 Prop. 21, Serre 1968 IV-23 Lemma 3, Mazur Cor. 4.1.
+>
+> There are no preprint dependencies.

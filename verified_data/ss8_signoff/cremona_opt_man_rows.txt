@@ -1,0 +1,20 @@
+# Source: https://raw.githubusercontent.com/JohnCremona/ecdata/master/opt_man/opt_man.00000-09999 (fetched 2026-12-02)
+# Columns: N class # [a1,a2,a3,a4,a6] optimality_code manin_constant. model_match compares with verified_data/sw_exclusions/curves.json
+389 a 1 [0,1,1,-2,0] 1 1   model_match=True
+433 a 1 [1,0,0,0,1] 1 1   model_match=True
+446 d 1 [1,-1,0,-4,4] 1 1   model_match=True
+563 a 1 [1,1,1,-15,16] 1 1   model_match=True
+571 b 1 [0,1,1,-4,2] 1 1   model_match=True
+643 a 1 [1,0,0,-4,3] 1 1   model_match=True
+655 a 1 [0,0,1,-13,18] 1 1   model_match=True
+664 a 1 [0,0,0,-7,10] 1 1   model_match=True
+681 c 1 [0,-1,1,0,2] 1 1   model_match=True
+707 a 1 [0,1,1,-12,12] 1 1   model_match=True
+709 a 1 [0,-1,1,-2,0] 1 1   model_match=True
+718 b 1 [1,0,1,-5,0] 1 1   model_match=True
+794 a 1 [1,0,1,-3,2] 1 1   model_match=True
+817 a 1 [0,1,1,1,6] 1 1   model_match=True
+916 c 1 [0,0,0,-4,1] 1 1   model_match=True
+944 e 1 [0,0,0,-19,34] 1 1   model_match=True
+997 b 1 [0,-1,1,-5,-3] 1 1   model_match=True
+997 c 1 [0,-1,1,-24,54] 1 1   model_match=True

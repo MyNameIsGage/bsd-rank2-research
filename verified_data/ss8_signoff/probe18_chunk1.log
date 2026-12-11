@@ -1,0 +1,7 @@
+389a1 N=389 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=1 cinf=2 | md=40 ip=-40 covol=1 deg_alg=40 cE^2=1 smith=[1, 1] | ss=[107, 599] p|Tam=[]
+433a1 N=433 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=1 cinf=1 | md=28 ip=-14 covol=1/2 deg_alg=28 cE^2=1 smith=[1, 1] | ss=[89, 191, 929] p|Tam=[]
+446d1 N=446 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=2 cinf=2 | md=88 ip=-88 covol=1 deg_alg=88 cE^2=1 smith=[1, 1] | ss=[19, 61, 523] p|Tam=[]
+563a1 N=563 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=1 cinf=1 | md=52 ip=-26 covol=1/2 deg_alg=52 cE^2=1 smith=[1, 1] | ss=[] p|Tam=[]
+571b1 N=571 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=1 cinf=1 | md=48 ip=-24 covol=1/2 deg_alg=48 cE^2=1 smith=[1, 1] | ss=[79, 271, 349, 881, 929] p|Tam=[]
+643a1 N=643 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=1 cinf=1 | md=32 ip=-16 covol=1/2 deg_alg=32 cE^2=1 smith=[1, 1] | ss=[43, 67, 167, 223, 503, 659, 743] p|Tam=[]
+655a1 N=655 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=2 cinf=1 | md=144 ip=-72 covol=1/2 deg_alg=144 cE^2=1 smith=[1, 1] | ss=[127, 449] p|Tam=[]

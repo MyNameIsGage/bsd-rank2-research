@@ -339,3 +339,52 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[DISCOVERY · TWO NEW EXCEPTIONAL PRIMES ABOVE 50,000]** Across all 47,780 good ordinary pairs ($5 \le q \le 10^5$, total harmonic sum $\sum 1/q = 9.1700$), found **8 exceptional primes** ($v_q(R_\gamma) = 1$, all independently certified by PARI `ellpadicregulator`): `433a1` at `13` and **`78467` (NEW)**; `446d1` at `7, 3001`; `563a1` at `4723, 15773`; `571b1` at `4211`; and `643a1` at **`91513` (NEW, first hit on `643a1`)**. Zero hits with $v_q(R_\gamma) \ge 2$, and zero overlaps with $E_2 \equiv 0 \pmod q$ zeros.
 - **[VERIFIED NUMERICALLY / CONJECTURE · ANOMALOUS $v_5(R_\gamma) = -1 \implies v_5(c_2)=1, \lambda=6$]** Among the 70 anomalous pairs, 68 have generic valuation $v_q(R_\gamma) = -2$, while **`(446d1, 5)`** and **`(563a1, 5)`** (both $a_5 = -4$, $n = 2 \cdot 5 = 10$) have $v_5(R_\gamma) = -1$. Hypothesis: since $v_5((1-\alpha^{-1})^2) = 2$, $v_5(\epsilon R_\gamma) = +1$ should force $v_5(c_2) = 1$ even at an anomalous prime. Probed with PARI `mspadicseries`: confirmed $v_5(c_2) = 1$, exact BSD match $c_2/(\mathrm{Tam}\cdot \epsilon R_\gamma) \equiv c_\infty \pmod 5$ (zero slack $\implies \Sha[5^\infty] = 0$), AND surprisingly **$\mu = 0, \lambda = 6$** on BOTH curves (`valuations[0..8]` $= [\infty,\infty,1,1,2,1,0,1,0]$ on `446d1` and $[\infty,\infty,1,2,1,1,0,0,0]$ on `563a1`, vs $\lambda = 2$ on control `(433a1, 5)` with $v_5(R_\gamma) = -2$). Open lead: check why both anomalous $v_5 = -1$ curves jump by $+4$ to $\lambda = 6$ (rather than $\lambda = 4$), and test whether $q=78467$ on `433a1` and $q=91513$ on `643a1` have $v_q(c_2) = 1$ (zero slack).
 
+### SS-8: final manuscript sign-off, auto_sync hardening, and the 18-curve Manin probe — Claude, 2026-12-02
+
+- **[VERIFIED FROM PRIMARY TEXT] The last unread inputs are closed.**
+  - Serre 1968, Ch. IV §3.4 Lemma 3 (TOC page IV-23): a closed subgroup of SL(2, Z_ℓ) that maps onto SL(2, F_ℓ) is all of SL(2, Z_ℓ) for ℓ ≥ 5.
+  - Mazur 1978 Cor. 4.1: c is a unit in Z[1/2m], where m is the largest square dividing N.
+  - Stein–Wuthrich (Math. Comp. 2013) Prop. 7.2: for p ≥ 5, ρ̄_p is surjective if and only if ρ_p is.
+  - Sprung's published JNT numbering matches arXiv v2.
+  - Cremona `opt_man` gives c_E = 1 on all 18 rank-two classes with N ≤ 1000.
+  - [Receipts](../verified_data/ss8_signoff/README.md)
+- **[AUDIT] `paper/sha389_p16231.tex` at 7adb9a9: FINAL SIGN-OFF: PASS** (report §8).
+  - Kobayashi Prop. 8.7 (never read) is dropped. Control is cited as IP Thm 6.8 following Kobayashi Thm 9.3.
+  - Mazur's corollary is now stated exactly.
+- **[VERIFIED NUMERICALLY] p = 389 (split multiplicative), independent recomputation.**
+  - c₃ ≡ 355 (mod 389) from a level-389² Riemann sum.
+  - Tate multiplier ≡ 191 and R_γ ≡ 232 from PARI, with 191·232 ≡ 355.
+  - Before SS-8 this was checked only through Codex's verifier. [Receipt](../verified_data/ss8_signoff/p389_recompute.log)
+- **[VERIFIED NUMERICALLY] Probe: c_E = 1 on all 18 rank-two optimal curves, N ≤ 1000.**
+  - *Hypothesis.* Antigravity's pairing deg_alg = |⟨x⁺,x⁻⟩|/covol equals `ellmoddegree` on every curve.
+  - *Method A.* Ratio 1 on 12/18. On the six composite conductors 664, 718, 794, 817, 916 and 944, `mslattice(mscuspidal)` overflowed a 2 GB stack or ran past 90 s. **Recorded as not run, not as falsified.**
+  - *Method B.* `ellweilcurve` Smith invariants are [1,1] on 18/18. Every class has size 1, so c_E = 1. Cremona's table, the only source independent of PARI, agrees on 18/18. Methods A and B are not independent of each other: both are PARI lattice computations.
+  - *Observation.* md = (2/c∞)·|⟨x⁺,x⁻⟩| on 18/18.
+  - *Tamagawa.* No curve has p | Tam at a supersingular prime 5 ≤ p < 1000.
+  - *c∞ = 1.* Ten curves: 433a1, 563a1, 571b1, 643a1, 655a1, 664a1, 681c1, 794a1, 817a1, 944e1. 563a1 has no supersingular prime below 1000.
+  - [Probe log](../verified_data/ss8_signoff/probe18_all.log)
+- **[DEAD END] Wall time of method A.** `mspetersson` against the full cuspidal lattice dominates. It takes 84 s at N = 707 and blows the stack at composite N. For c_E alone, `ellweilcurve` is about 1000× cheaper.
+- **[TOOLING] auto_sync.ps1 hardened**, following Gemini's §3 proposal plus a rollback.
+  - New: an `autosync-hold` / `[draft]` opt-out, `-C $Root` on every call with a toplevel guard, and a `sync_board.py` exit-code guard that restores ledger.jsonl and ledger_queue from HEAD.
+  - **[FIX] The tag match is anchored to the subject start.** Unanchored, it would have held claude-track behind 466364a, whose subject mentions "[draft] tag".
+  - A dry run on a throwaway repo with a bare origin passed all seven cases. [Receipt](../verified_data/ss8_autosync/README.md)
+
+### RC-1: general-Weierstrass Cartier/σ formulas for the regulator census — Claude, 2026-12-11
+
+- **[PROVED symbolically / VERIFIED NUMERICALLY] General formulas.**
+  - $e\equiv b_2+12B/A\pmod q$ matches `ellpadics2` at 3954/3954 (curve, q) pairs, q ≤ 5000, on 389a1, 433a1, 446d1, 563a1, 571b1 and 643a1.
+  - σ/t is solved from the ODE with generic $a_i$:
+    $$\sigma/t=1+\tfrac{a_1}{2}t+\tfrac{8(a_1^2+a_2)+e}{24}t^2+\bigl(\tfrac{a_1^3+2a_1a_2+2a_3}{4}+\tfrac{a_1e}{16}\bigr)t^3+O(t^4),\qquad t=-x/y .$$
+  - Truncated-σ regulators match PARI mod $q^2$ at 708/708 non-anomalous pairs, q ≤ 700.
+  - [Report](regulator_census_general_model.md) · [Receipts](../verified_data/regulator_census_general_model/README.md)
+- **[FALSIFIED] "The 389a1 σ formula transfers verbatim."** It fails mod $q^2$ at 469/469 pairs on the four curves with $a_1=1$ (first-digit failures were not counted separately). It is correct for 571b1, which shares $(a_1,a_2,a_3)=(0,1,1)$ with 389a1.
+- **[VERIFIED NUMERICALLY] Component-group trap on 446d1** ($c_2=2$; $P$ and $P+Q$ are singular at 2).
+  - With true denominators, $n=m$ fails at 41/41 odd-$m$ primes, and $n=\operatorname{lcm}(m,2)$ passes.
+  - An EDS kernel gives $|\psi_n(P)|/d(nP)=2^{\lfloor n^2/4\rfloor}$ ($n\le12$), so it was wrong at every tested $q$ (0/24). The basis $\{2P,Q\}$ fixes it (24/24).
+  - The existing 18-curve census used PARI and is unaffected.
+- **[VERIFIED NUMERICALLY] q = 5 with a₅ = −4** (433a1, 446d1, 563a1) gives $m=10=2q$. This is a third case, missing from the §6 dichotomy. On 446d1 the $t^3$-truncation gets the leading digit wrong ($v=-1$). Use the full series.
+- **[VERIFIED NUMERICALLY] Anomalous primes.**
+  - $v_q(R_\gamma)=-2$ at all 17 tested $m=q$ primes ≤ 3000 on the six curves.
+  - Changing the second digit of $E_2$ (0..30 scanned) never changes the leading digit at the 20 tested $q\mid m$ primes.
+  - Without the cubic σ term the leading digit is wrong at 19/20.
+- **[CONJECTURE / LEAD]** Find a structural reason why the $E_2$ second-digit term is aligned with the dominant rank-one part of the anomalous height Gram matrix. It would replace the "two-lift" argument of §6 by a proof that the leading digit does not depend on $E_2\bmod q^2$.

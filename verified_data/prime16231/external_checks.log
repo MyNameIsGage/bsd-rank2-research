@@ -1,0 +1,5 @@
+PARI/GP [2, 15, 4]
+p=5: overconvergent c2 (full period) mod p^2 = 24, quadrature.py gives 24
+p=11: overconvergent c2 (full period) mod p^2 = 42, quadrature.py gives 42
+p=23: overconvergent c2 (full period) mod p^2 = 511, quadrature.py gives 511
+p=16231: v_p(R_gamma) = 1, (1-1/alpha)^2 R_gamma = 9534 p + O(p^2), quadrature.py gives 9534 p

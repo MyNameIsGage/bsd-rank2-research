@@ -1,0 +1,3 @@
+  ***   Warning: new maximum stack size = 2000000000 (1907.349 Mbytes).
+  *** msfromell: Warning: increasing stack size to 16000000.
+664a1 N=664 min=1 rk=[2, 2] w=1 tors=1 niso=1 Tam=4 cinf=1 | md=160 ip=-80 covol=NOT_RUN (2/cinf)*|ip|=160 smith=[1, 1] | ss=[23, 103, 179, 181, 233, 311] p|Tam=[]

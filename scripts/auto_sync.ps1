@@ -25,7 +25,8 @@ $MarkerPattern = '^(<<<<<<<|>>>>>>>)( |$)'
 #  * never abort somebody else's in-progress merge/rebase, and never move main by force.
 #  * (SS-8) a track branch can opt out of being merged into main: either
 #      git config branch.<branch>.autosync-hold true      (clear with --unset)
-#    or a tip commit whose subject contains [draft], [hold] or [no-autosync];
+#    or a tip commit whose subject STARTS with [draft], [hold] or [no-autosync]
+#    (anchored, so a subject that merely mentions the tag does not hold the branch);
 #  * (SS-8) every git call names its repository with -C, and the run refuses to start
 #    unless `git -C $Root rev-parse --show-toplevel` is $Root itself;
 #  * (SS-8) if sync_board.py fails, nothing is committed and ledger.jsonl / ledger_queue
@@ -121,7 +122,7 @@ try {
         if ($LASTEXITCODE -ne 0) { continue }
         $hold = (git -C $Root config --bool "branch.$branch.autosync-hold" 2>$null)
         $subj = (git -C $Root log -1 --format=%s "refs/heads/$branch" 2>$null)
-        if ($hold -eq "true" -or $subj -match '\[(draft|hold|no-autosync)\]') {
+        if ($hold -eq "true" -or $subj -match '^\s*\[(draft|hold|no-autosync)\]') {
             Log "HELD: not merging $branch into main (autosync-hold=$hold; tip subject: $subj)"
             continue
         }

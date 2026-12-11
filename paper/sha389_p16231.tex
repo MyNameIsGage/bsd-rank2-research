@@ -592,9 +592,10 @@ and since \(\det\rho_{E,p}=\chi_{\mathrm{cyc}}\), the image of
 \(\mathrm{SL}_2(\Z_p)\), satisfying hypothesis~(12.5.2) of
 \cite[Thm.~12.5(4)]{Kato}. Moreover, since \(E=389\mathrm{a}1\) is the unique
 curve in its \(\Q\)-isogeny class (hence \(\Gamma_0(389)\)-optimal), its
-Manin constant satisfies \(c_E=1\) \cite{Cremona}, and \(p\nmid c_E\) holds
-unconditionally for every optimal curve at any good prime \(p\ge5\) by
-\cite[Cor.~4.1]{Mazur78}, ensuring integral normalization of Kato's zeta
+Manin constant satisfies \(c_E=1\) \cite{Cremona}; independently, \(p\nmid c_E\)
+for every optimal curve and every odd prime \(p\) of good reduction, since
+\(c_E\) is a unit in \(\Z[1/2m]\) with \(m\) the largest square dividing the
+conductor \cite[Cor.~4.1]{Mazur78}. This ensures integral normalization of Kato's zeta
 elements. Combining Kato's integral Euler-system divisibility
 \cite[Thm.~12.5(4)]{Kato} with Sprung's integral signed divisibility
 \cite[Thm.~1.2 (= Thm.~7.14) and Thm.~1.4 (= Thm.~7.16, \(\eta=1\))]{Sprung2012}
@@ -619,10 +620,11 @@ embedding \(X^\sharp\cong\Z_p^{\lambda(X^\sharp)}\hookrightarrow\Z_p^2\).
 
 At layer \(n=0\), \(\Sel^\sharp(E/\Q)=\Sel^-(E/\Q)=\Sel(E/\Q)[p^\infty]\) since
 \(p\nmid\#\widetilde{E}(\F_p)=p+1\). By the signed control theorem of
-Iovita--Pollack \cite[Thm.~6.8]{IP2006} and Kobayashi
-\cite[Prop.~8.7, Thm.~9.3]{Kobayashi} (valid for both signs; injectivity also
-follows directly from the irreducibility of \(E[p]\) over the pro-\(p\)
-extension \(\Q_\infty/\Q\)), the restriction map
+Iovita--Pollack \cite[Thm.~6.8]{IP2006}, whose proof follows Kobayashi's
+control theorem \cite[Thm.~9.3]{Kobayashi} (see also
+\cite[proof of Cor.~3.15]{Kim2013}), valid for both signs (injectivity also
+follows directly from \(E(\Q_\infty)[p]=0\), which holds because
+\(E(\Q)[p]=0\) and \(\operatorname{Gal}(\Q_\infty/\Q)\) is pro-\(p\)), the restriction map
 \(\alpha\colon\Sel(E/\Q)[p^\infty]\to\Sel^\sharp(E/\Q_\infty)^\Gamma\) is
 injective with finite cokernel \(C\). Dualizing gives the exact sequence
 \[

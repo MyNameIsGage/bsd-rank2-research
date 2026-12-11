@@ -1,0 +1,5 @@
+c0..c4 (full period, mod 389) = [0, 0, 0, 355, 51]   bins wall_ms=265
+ord_p(q) = 1  normalized Tate multiplier mod 389 = 191
+ellpadicregulator(E,389,4,[P,Q]) = 232*389^2 + 160*389^3 + 132*389^4 + O(389^5)
+normalized Schneider regulator mod 389 = 232   multiplier*regulator mod 389 = 355
+191*232 mod 389 = 355
