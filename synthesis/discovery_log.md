@@ -390,5 +390,7 @@ The comparison tests the basis change of the residual determinant, a square-clas
   - Anomalous: 10/10 have $v=-2$. $q=5$ is the only split case; $v>-2$ never occurs, including at $q=5$.
 - **[FALSIFIED] An early kernel without the $u^2$ (= $t'^4$) σ term.** At anomalous primes it gets only the $q^{-2}$ digit, because $R\bmod\mathbf Z_q$ needs $H\bmod q^2$. Fixed with the term $-\tfrac{35}{12}u^2$.
 - **[VERIFIED NUMERICALLY] PARI height components.** $M_1$ is the height at $E_2=b_2$, $M_2=-\Lambda\Lambda^{\mathsf T}$, and `ellpadicregulator` $=\det(M_1-s_2M_2)$ (10/10, three curves). This is an independent check of RC-2 (1).
-- **[VERIFIED NUMERICALLY + PROOF] $E_2$-free test.** For $q\nmid m$, $R\bmod q$ equals the Fermat-quotient determinant (651/651, $q\le5000$).
+- **[VERIFIED NUMERICALLY + PROOF conditional on RC-2 (not yet cross-audited)] $E_2$-free test.** For $q\nmid m$, $R\bmod q$ equals the Fermat-quotient determinant (651/651, $q\le5000$).
+- **[FALSIFIED] "The unit digit at a $v=1$ prime is −1"**, which held at 661. The other two $v=1$ hits have digits 1 (433a1/13) and 2 (446d1/7).
+- **[CONSEQUENCE, conditional on RC-2]** The census implies $q$-saturation of the 5077a1 basis at all 9,550 ordinary primes $\le10^5$ (via $R(B)=[\mathrm{sat}:B]^2R(\mathrm{sat})$).
 - **[LEAD]** Arithmetic meaning of the 661 null vector.
