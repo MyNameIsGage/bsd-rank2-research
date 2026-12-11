@@ -1,0 +1,8 @@
+=== 16811a1  c = 1  c1(e) = 1/24*e  c2(e) = -5/12  delta-lcm of U = 36
+  q <= 300 good ordinary: agree 54  mismatch 0  kernel-skipped (q | delta or q | psi_2) 2  (anomalous among checked: 3)  1 s
+=== 18097b1  c = 1  c1(e) = 1/24*e + 5/12  c2(e) = 5/144*e - 2155/576  delta-lcm of U = 36
+  q <= 300 good ordinary: agree 53  mismatch 0  kernel-skipped (q | delta or q | psi_2) 3  (anomalous among checked: 1)  1 s
+=== 18562c1  c = 2  c1(e) = 1/24*e + 1/12  c2(e) = 1/144*e - 4675/576  delta-lcm of U = 112896
+  q <= 300 good ordinary: agree 56  mismatch 0  kernel-skipped (q | delta or q | psi_2) 3  (anomalous among checked: 1)  1 s
+=== 18745a1  c = 2  c1(e) = 1/24*e + 1/3  c2(e) = 1/36*e - 2185/36  delta-lcm of U = 1521
+  q <= 300 good ordinary: agree 51  mismatch 0  kernel-skipped (q | delta or q | psi_2) 5  (anomalous among checked: 1)  1 s

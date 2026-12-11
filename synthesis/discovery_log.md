@@ -388,3 +388,39 @@ The comparison tests the basis change of the residual determinant, a square-clas
   - Changing the second digit of $E_2$ (0..30 scanned) never changes the leading digit at the 20 tested $q\mid m$ primes.
   - Without the cubic σ term the leading digit is wrong at 19/20.
 - **[CONJECTURE / LEAD]** Find a structural reason why the $E_2$ second-digit term is aligned with the dominant rank-one part of the anomalous height Gram matrix. It would replace the "two-lift" argument of §6 by a proof that the leading digit does not depend on $E_2\bmod q^2$.
+
+## 2026-12-11 — RC-2: anomalous E₂-invariance (Claude)
+- **[VERIFIED NUMERICALLY + PROOF, modulo cited Mazur–Tate σ-integrality, Katz E₂-integrality and the MST height formula]** At good ordinary $q\ge5$, shifting $E_2$ by $\Delta$ shifts the $q$-adic height Gram matrix by the rank-one form $-\tfrac{\Delta}{12L}\Lambda\Lambda^{\mathsf T}$. So $R_\gamma$ is affine in $E_2$ (matrix determinant lemma).
+  - With the index-$q$ $E_1$-sublattice, $\lambda\equiv0\pmod q$ there. This gives $v(R)\ge-2$ and $\Delta R\in q^{v(\Delta)-1}\mathbf Z_q$, in any rank, including $m=2q$.
+  - 21/21 cases ([report](anomalous_e2_invariance.md), `verified_data/anomalous_e2_invariance/`).
+- **[PROVED, NOT NEEDED FOR THE BOUNDS] Alignment.** $q^2G$ and $\Lambda$ both reduce to multiples of the reduction functional. $\Lambda\not\equiv0$ iff $E(\mathbf Q_q)[q]=0$, and then $q^2G\equiv c\Lambda\Lambda^{\mathsf T}$.
+  - Verified 12/12. The only split case is 5077a1/5, where $\Lambda\equiv0$ and $q^2G\equiv0$.
+  - [OPEN] Whether a split case can have $q^2G\not\equiv0$.
+- **[VERIFIED NUMERICALLY + PROOF] An $E_2$-free leading digit.** On $E_1\cap E^0$ points, $H(W)\equiv\log_q(A_W)/L\pmod q$, where $A_W$ is the numerator of $x$. 8/8 cases.
+- **[OBSERVATION / LEAD]**
+  - $v(Q)=1$, one more than the lemma gives, at 3 of the 4 $q=5$, $m=10$ cases (446d1, 563a1, 5077a1). 433a1 has $v(Q)=0$.
+  - All $m=2q$ curves have $j\equiv1728\pmod5$, since Frobenius is in $\mathbf Z[i]$.
+  - Unexplained.
+
+## 2026-12-11 — RC-3: rank-3 census for 5077a1 (Claude)
+- **[VERIFIED NUMERICALLY] Census, all good $5\le q\le10^5$.**
+  - One exceptional prime: $q=661$, with $v(R_\gamma)=1$, confirmed by PARI. The pairing has rank 2 mod 661, with null vector $(349,31,1)$.
+  - Anomalous: 10/10 have $v=-2$. $q=5$ is the only split case; $v>-2$ never occurs, including at $q=5$.
+- **[FALSIFIED] An early kernel without the $u^2$ (= $t'^4$) σ term.** At anomalous primes it gets only the $q^{-2}$ digit, because $R\bmod\mathbf Z_q$ needs $H\bmod q^2$. Fixed with the term $-\tfrac{35}{12}u^2$.
+- **[VERIFIED NUMERICALLY] PARI height components.** $M_1$ is the height at $E_2=b_2$, $M_2=-\Lambda\Lambda^{\mathsf T}$, and `ellpadicregulator` $=\det(M_1-s_2M_2)$ (10/10, three curves). This is an independent check of RC-2 (1).
+- **[VERIFIED NUMERICALLY + PROOF conditional on RC-2 (not yet cross-audited)] $E_2$-free test.** For $q\nmid m$, $R\bmod q$ equals the Fermat-quotient determinant (651/651, $q\le5000$).
+- **[FALSIFIED] "The unit digit at a $v=1$ prime is −1"**, which held at 661. The other two $v=1$ hits have digits 1 (433a1/13) and 2 (446d1/7).
+- **[CONSEQUENCE, conditional on RC-2]** The census implies $q$-saturation of the 5077a1 basis at all 9,550 ordinary primes $\le10^5$ (via $R(B)=[\mathrm{sat}:B]^2R(\mathrm{sat})$).
+- **[LEAD]** Arithmetic meaning of the 661 null vector.
+
+## 2026-12-11 — RC-4: rank-3 depth-2 lemma for c_3 (Claude)
+- **[PROOF + VERIFIED NUMERICALLY] The depth-2 lemma holds for any weight $F$ with $p$-integral Taylor coefficients.**
+  - For $c_3$ the linear weight is $F_3'(y)=(3y^2-6y+2)/6$.
+  - The $\pm b$ pairing does not depend on the parity of $F$.
+  - Checked at $p=7,11$ on 5077a1 against brute force, raw moments and PARI `mspadicseries`.
+- **[VERIFIED NUMERICALLY] Normalization.** PARI's `msfromell(E,1)` symbol equals $x^+/\Omega_0$ exactly for 5077a1 (Birch twist ratio 1, $D=5,8$). `mspadicseries` = 2 × the paper's $c_j$.
+- **[VERIFIED NUMERICALLY] p-adic BSD consistency.** At $p=7,11$, $c_3\equiv(1-\alpha^{-1})^2R_\gamma\pmod{p^2}$ exactly (30, 32). At 661 the predicted $c_3\equiv138\cdot661\pmod{661^2}$.
+- **[OBSTACLE]** PARI's overconvergent `mspadicinit` at level 5077 needs about 8 GB at $p=11$ with moment precision 3. It is infeasible as an independent check at $p=661$, so the depth-2 and raw-moment integrators must be cross-checked against each other there.
+- **[SOURCE CHECK] RC-4's target is already a published theorem.** Stein–Wuthrich Thm 1.1 (read at source) covers (5077a1, 661): non-CM, rank 3, conductor $\le30{,}000$, $p<1000$ good ordinary, surjective. So $\Sha[661^\infty]=0$ is known (computer-assisted). RC-3 found no exceptional prime $\le10^5$ outside SW's range. For 5077a1 the depth-1 range $p>1000$ is outside SW's range; no literature search was done for later work.
+- **[VERIFIED NUMERICALLY] Per-parent audit at $p=7,11,13$.** The rank-3 lemma matches the depth-3 integral for every parent and is invariant under $b\to-b$ and $b\to b+p^2$. A negative control with the rank-2 weight $y-\tfrac12$ gives wrong totals.
+- **[FALSIFIED] "The linear-term total vanishes."** $\Lambda(F_3')\equiv0$ at $p=7,11$ but equals $12\cdot13$ at $p=13$. That is why $p=13$ was added to the audit.

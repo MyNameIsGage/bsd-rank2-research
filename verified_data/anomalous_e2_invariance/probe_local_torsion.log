@@ -1,0 +1,12 @@
+389a1 q=859: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)
+433a1 q=5: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)   | psi_q roots giving Q_q-points: 0
+433a1 q=541: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)
+446d1 q=5: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)   | psi_q roots giving Q_q-points: 0
+446d1 q=17: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)   | psi_q roots giving Q_q-points: 0
+563a1 q=5: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)   | psi_q roots giving Q_q-points: 0
+563a1 q=71: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)
+563a1 q=223: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)
+571b1 q=1993: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)
+643a1 q=971: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)
+5077a1 q=5: v(t(q*lift)) = 2  => E(Q_q)[q] != 0 (split)   | psi_q roots giving Q_q-points: 2
+5077a1 q=887: v(t(q*lift)) = 1  => E(Q_q)[q] = 0 (non-split)

@@ -1,0 +1,36 @@
+{
+ "id": "claude-rc2-anomalous-e2-invariance-lemma-2026-12-11",
+ "date": "2026-12-11",
+ "agent": "claude",
+ "task": "RC-2: prove the anomalous E2-invariance lemma for the q-adic regulator census (q | m, including m = 2q at q = 5, arbitrary rank)",
+ "report": "synthesis/anomalous_e2_invariance.md",
+ "verification_directory": "verified_data/anomalous_e2_invariance/",
+ "receipt": "verified_data/anomalous_e2_invariance/verify_lemma.log",
+ "status": "READY FOR CROSS-AUDIT",
+ "curve": "389a1, 433a1, 446d1, 563a1, 571b1, 643a1, 5077a1",
+ "curves": [
+  "389a1",
+  "433a1",
+  "446d1",
+  "563a1",
+  "571b1",
+  "643a1",
+  "5077a1"
+ ],
+ "sha_assumption": false,
+ "preprint_dependencies": [],
+ "cited_not_reread": [
+  "Mazur-Tate integrality of the canonical sigma (sigma/t in 1+tZ_q[[t]])",
+  "Katz: integrality of E2/s2 at good ordinary q>=5",
+  "Mazur-Stein-Tate height formula h(W) ~ log_q(d_W/sigma(W)) on E_1 cap E^0"
+ ],
+ "key_findings": {
+  "lemma": "q>=5 good ordinary, q not dividing prod c_l, P_1..P_r independent: G(E2+Delta) = G(E2) - Delta/(12L) Lambda Lambda^T with Lambda_i = log_E(P_i); R(E2+Delta) = R(E2) - Delta/(12L) Lambda^T adj(G) Lambda exactly (R affine in E2)",
+  "bounds": "eps = log_q index of the E_1 sublattice (<=1). q^(2eps) G integral, v(R) >= -2eps, Delta R in q^(v(Delta)+1-2eps) Z_q. eps=1 (q|m, some P_i of order divisible by q mod q): q^-2 digit of R is E2-free; R mod Z_q depends only on E2 mod q; holds in any rank and for m=2q",
+  "alignment": "q^2 G == a phi phi^T, Lambda == b phi mod q; b != 0 iff E(Q_q)[q] = 0, then q^2 G == (a/b^2) Lambda Lambda^T. Not needed for the bounds",
+  "fermat_quotient": "H(W) == log_q(A_W)/L mod q on E_1 cap E^0 points (E2-free leading digit), 8/8",
+  "numerics": "21 (curve,q) cases (12 anomalous) incl. rank-3 5077a1 at q=5, 887; full ODE sigma, precision q^12; affinity residual >= q^6 relative; bound attained (v(Q)=0) at 9/12 anomalous; split local torsion only at 5077a1/5, matching Lambda == 0 (12/12)",
+  "open": "v(Q)=1 at 3/4 m=10 cases (433a1/5 has v(Q)=0); all m=2q curves have j == 1728 mod 5",
+  "not_reproduced": "10^5 census counts (70 anomalous; 68 v=-2, 2 v=-1) reported by the task, not re-run here"
+ }
+}

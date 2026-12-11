@@ -1,0 +1,260 @@
+RC-2 verify_lemma.gp  [2, 19, 1]   K = 12  NS = 18
+
+=== 389a1  rank 2  N = 389  Tamagawa lcm = 1  torsion = 1
+  q=859 a_q=1 m=859 n=859  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=859: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=1718: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=5167744: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=737881: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=860: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=7 a_q=-5 m=13 n=13  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[1, 1]   v(Q)=2
+    Delta=7: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=14: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=364: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=49: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=8: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 10   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..6 of E2: 1 distinct value(s)   [v(R) = 0]
+
+=== 433a1  rank 2  N = 433  Tamagawa lcm = 1  torsion = 1
+  q=5 a_q=-4 m=10 n=10  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=5: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=10: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=190: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=25: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=6: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..4 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=541 a_q=1 m=541 n=541  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=541: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=1082: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=2050390: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=292681: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=542: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=13 a_q=-5 m=19 n=19  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=1   min v(G_ij)=0   v(lambda_i)=[1, 2]   v(Q)=2
+    Delta=13: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=26: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=1222: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=169: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=14: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..12 of E2: 1 distinct value(s)   [v(R) = 1]
+  q=11 a_q=-4 m=16 n=16  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[1, 1]   v(Q)=2
+    Delta=11: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=22: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=880: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=121: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=12: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 10   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..10 of E2: 1 distinct value(s)   [v(R) = 0]
+
+=== 446d1  rank 2  N = 446  Tamagawa lcm = 2  torsion = 1
+  q=5 a_q=-4 m=10 n=10  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-1   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=1
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=5: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=10: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=190: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=25: v(R(E2+Delta)-R(E2)) = 2   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = 0   bound -1
+    Delta=6: v(R(E2+Delta)-R(E2)) = 0   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 7   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..4 of E2: 1 distinct value(s)   [v(R) = -1]
+  q=17 a_q=1 m=17 n=34  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=17: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=34: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=2074: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=289: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=18: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..16 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=7 a_q=-4 m=12 n=12  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=1   min v(G_ij)=0   v(lambda_i)=[1, 1]   v(Q)=2
+    Delta=7: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=14: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=364: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=49: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=8: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 9   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..6 of E2: 1 distinct value(s)   [v(R) = 1]
+  q=11 a_q=-5 m=17 n=34  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[2, 1]   v(Q)=2
+    Delta=11: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=22: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=880: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=121: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=12: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 9   (2) affinity: v(residual R) - v(R) >= 9   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..10 of E2: 1 distinct value(s)   [v(R) = 0]
+
+=== 563a1  rank 2  N = 563  Tamagawa lcm = 1  torsion = 1
+  q=5 a_q=-4 m=10 n=10  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-1   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=1
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=5: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=10: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=190: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=25: v(R(E2+Delta)-R(E2)) = 2   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = 0   bound -1
+    Delta=6: v(R(E2+Delta)-R(E2)) = 0   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 6   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..4 of E2: 1 distinct value(s)   [v(R) = -1]
+  q=71 a_q=1 m=71 n=71  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=71: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=142: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=35500: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=5041: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=72: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=223 a_q=1 m=223 n=223  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=223: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=446: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=348772: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=49729: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=224: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=13 a_q=2 m=12 n=12  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[1, 1]   v(Q)=2
+    Delta=13: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=26: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=1222: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=169: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=14: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 10   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..12 of E2: 1 distinct value(s)   [v(R) = 0]
+
+=== 571b1  rank 2  N = 571  Tamagawa lcm = 1  torsion = 1
+  q=1993 a_q=1 m=1993 n=1993  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=1993: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=3986: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=27810322: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=3972049: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=1994: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=7 a_q=-4 m=12 n=12  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[1, 1]   v(Q)=2
+    Delta=7: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=14: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=364: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=49: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=8: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 10   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..6 of E2: 1 distinct value(s)   [v(R) = 0]
+
+=== 643a1  rank 2  N = 643  Tamagawa lcm = 1  torsion = 1
+  q=971 a_q=1 m=971 n=971  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=971: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=1942: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=6602800: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=942841: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=972: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 8   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=7 a_q=-3 m=11 n=11  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[1, 1]   v(Q)=2
+    Delta=7: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=14: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=364: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=49: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=8: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 10   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..6 of E2: 1 distinct value(s)   [v(R) = 0]
+
+=== 5077a1  rank 3  N = 5077  Tamagawa lcm = 1  torsion = 1
+  q=5 a_q=-4 m=10 n=10  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-1   v(lambda_i)=[1, 1, 1]   v(Q)=1
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 0   q^2 G == a*Lambda*Lambda^T mod q: n/a
+    Delta=5: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=10: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=190: v(R(E2+Delta)-R(E2)) = 1   bound 0
+    Delta=25: v(R(E2+Delta)-R(E2)) = 2   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = 0   bound -1
+    Delta=6: v(R(E2+Delta)-R(E2)) = 0   bound -1
+    (1) rank-one shift: v(residual H) >= 7   (2) affinity: v(residual R) - v(R) >= 6   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..4 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=887 a_q=1 m=887 n=887  [q | m]  index exponent of E_1-sublattice = 1
+    v(R)=-2   min v(G_ij)=-2   v(lambda_i)=[0, 0, 0]   v(Q)=0
+    (4) q^2 G integral: 1   rank(q^2 G mod q) = 1   q^2 G == a*Lambda*Lambda^T mod q: 1
+    Delta=887: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=1774: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=5510044: v(R(E2+Delta)-R(E2)) = 0   bound 0
+    Delta=786769: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=1: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    Delta=888: v(R(E2+Delta)-R(E2)) = -1   bound -1
+    (1) rank-one shift: v(residual H) >= 8   (2) affinity: v(residual R) - v(R) >= 7   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..40 of E2: 1 distinct value(s)   [v(R) = -2]
+  q=7 a_q=-4 m=12 n=12  [q does not divide m]  index exponent of E_1-sublattice = 0
+    v(R)=0   min v(G_ij)=0   v(lambda_i)=[1, 1, 2]   v(Q)=2
+    Delta=7: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=14: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=364: v(R(E2+Delta)-R(E2)) = 2   bound 2
+    Delta=49: v(R(E2+Delta)-R(E2)) = 3   bound 3
+    Delta=1: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    Delta=8: v(R(E2+Delta)-R(E2)) = 1   bound 1
+    (1) rank-one shift: v(residual H) >= 10   (2) affinity: v(residual R) - v(R) >= 9   (3)+(5) valuation bound holds for all Delta: 1
+    (5) R mod Z_q over second digits 0..6 of E2: 1 distinct value(s)   [v(R) = 0]
+
+TALLY [curve, q, q|m, v(R), index exp, v(Q), bound ok, affinity margin, #distinct R mod Z_q]:
+  ["389a1", 859, 1, -2, 1, 0, 1, 8, 1]
+  ["389a1", 7, 0, 0, 0, 2, 1, 10, 1]
+  ["433a1", 5, 1, -2, 1, 0, 1, 8, 1]
+  ["433a1", 541, 1, -2, 1, 0, 1, 8, 1]
+  ["433a1", 13, 0, 1, 0, 2, 1, 8, 1]
+  ["433a1", 11, 0, 0, 0, 2, 1, 10, 1]
+  ["446d1", 5, 1, -1, 1, 1, 1, 7, 1]
+  ["446d1", 17, 1, -2, 1, 0, 1, 8, 1]
+  ["446d1", 7, 0, 1, 0, 2, 1, 9, 1]
+  ["446d1", 11, 0, 0, 0, 2, 1, 9, 1]
+  ["563a1", 5, 1, -1, 1, 1, 1, 6, 1]
+  ["563a1", 71, 1, -2, 1, 0, 1, 8, 1]
+  ["563a1", 223, 1, -2, 1, 0, 1, 8, 1]
+  ["563a1", 13, 0, 0, 0, 2, 1, 10, 1]
+  ["571b1", 1993, 1, -2, 1, 0, 1, 8, 1]
+  ["571b1", 7, 0, 0, 0, 2, 1, 10, 1]
+  ["643a1", 971, 1, -2, 1, 0, 1, 8, 1]
+  ["643a1", 7, 0, 0, 0, 2, 1, 10, 1]
+  ["5077a1", 5, 1, -2, 1, 1, 1, 6, 1]
+  ["5077a1", 887, 1, -2, 1, 0, 1, 7, 1]
+  ["5077a1", 7, 0, 0, 0, 2, 1, 9, 1]

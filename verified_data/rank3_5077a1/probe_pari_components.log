@@ -1,0 +1,10 @@
+5077a1 q=11:  (H1) min v(M1_ii/L - H_{e=b2}) = 8   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 10
+5077a1 q=13:  (H1) min v(M1_ii/L - H_{e=b2}) = 8   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 10
+5077a1 q=17:  (H1) min v(M1_ii/L - H_{e=b2}) = 8   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 10
+5077a1 q=887:  (H1) min v(M1_ii/L - H_{e=b2}) = 6   (H2) min v(M2 + lambda lambda^T) = 9   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 8
+389a1 q=7:  (H1) min v(M1_ii/L - H_{e=b2}) = 8   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 10
+389a1 q=13:  (H1) min v(M1_ii/L - H_{e=b2}) = 8   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 10
+389a1 q=859:  (H1) min v(M1_ii/L - H_{e=b2}) = 6   (H2) min v(M2 + lambda lambda^T) = 9   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 8
+433a1 q=7:  (H1) min v(M1_ii/L - H_{e=b2}) = 8   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 10
+433a1 q=13:  (H1) min v(M1_ii/L - H_{e=b2}) = 7   (H2) min v(M2 + lambda lambda^T) = 11   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 9
+433a1 q=541:  (H1) min v(M1_ii/L - H_{e=b2}) = 6   (H2) min v(M2 + lambda lambda^T) = 9   (H3) v(ellpadicregulator - det(M1 - s2 M2)) - v(reg) = 8

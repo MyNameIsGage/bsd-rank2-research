@@ -1,0 +1,138 @@
+{
+ "curve": "5077a1",
+ "model": [
+  0,
+  0,
+  1,
+  -7,
+  6
+ ],
+ "basis": [
+  [
+   -2,
+   3
+  ],
+  [
+   -1,
+   3
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "range": [
+  5,
+  99991
+ ],
+ "excluded": [
+  5077
+ ],
+ "counts": {
+  "anomalous": 10,
+  "ordinary": 9540,
+  "supersingular": 39
+ },
+ "ordinary_non_anomalous_valuations": {
+  "0": 9539,
+  "1": 1
+ },
+ "anomalous": [
+  {
+   "q": "5",
+   "a_q": "-4",
+   "m": "10",
+   "v_R": "-2",
+   "digit": "1",
+   "method": "pari"
+  },
+  {
+   "q": "887",
+   "a_q": "1",
+   "m": "887",
+   "v_R": "-2",
+   "digit": "835",
+   "method": "kernel"
+  },
+  {
+   "q": "2381",
+   "a_q": "1",
+   "m": "2381",
+   "v_R": "-2",
+   "digit": "493",
+   "method": "kernel"
+  },
+  {
+   "q": "23539",
+   "a_q": "1",
+   "m": "23539",
+   "v_R": "-2",
+   "digit": "12061",
+   "method": "kernel"
+  },
+  {
+   "q": "26863",
+   "a_q": "1",
+   "m": "26863",
+   "v_R": "-2",
+   "digit": "3825",
+   "method": "kernel"
+  },
+  {
+   "q": "36241",
+   "a_q": "1",
+   "m": "36241",
+   "v_R": "-2",
+   "digit": "17336",
+   "method": "kernel"
+  },
+  {
+   "q": "63853",
+   "a_q": "1",
+   "m": "63853",
+   "v_R": "-2",
+   "digit": "58484",
+   "method": "kernel"
+  },
+  {
+   "q": "70351",
+   "a_q": "1",
+   "m": "70351",
+   "v_R": "-2",
+   "digit": "24716",
+   "method": "kernel"
+  },
+  {
+   "q": "70627",
+   "a_q": "1",
+   "m": "70627",
+   "v_R": "-2",
+   "digit": "21871",
+   "method": "kernel"
+  },
+  {
+   "q": "96697",
+   "a_q": "1",
+   "m": "96697",
+   "v_R": "-2",
+   "digit": "83413",
+   "method": "kernel"
+  }
+ ],
+ "exceptional_v_ge_1": [
+  {
+   "q": "661",
+   "a_q": "10",
+   "m": "652",
+   "class": "ordinary",
+   "v_R": "1",
+   "digit": "660",
+   "method": "kernel"
+  }
+ ],
+ "pari_fallbacks": [
+  5,
+  7,
+  71
+ ]
+}

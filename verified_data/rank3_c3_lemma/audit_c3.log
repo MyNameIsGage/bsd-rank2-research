@@ -1,0 +1,36 @@
+PARI/GP [2, 19, 1]   5077a1   Delta = 5077 > 0, Omega_E = 2*Omega_0, Omega_0 = 2.0758439915434665249420878417536431499
+(0) twist D = 5: L(E_D,1) = 14.853530482482207162626530590358284895   sum chi(a) s(a/D) = 16   ratio to sqrt(D) L(E_D,1)/Omega_0 = 1.0000000000000000000000000000000000000
+(0) twist D = 8: L(E_D,1) = 11.742746904845883149582855395407289726   sum chi(a) s(a/D) = 16   ratio to sqrt(D) L(E_D,1)/Omega_0 = 0.99999999999999999999999999999999999999
+
+=== p = 7  a_p = -4  alpha mod p^2 = 10  (ordinary, m = 12)
+(A) brute force (depth 3):  c_0, c_1, c_2, c_3 mod p^2 = [0, 0, 0, 30]
+(B) depth-2 lemma:          c_3 mod p^2 = 30    paired half-sum x 2 = 30
+    constant-term total = 30   linear-term total = 0 = 0 p   (linear term nonzero at 39/42 parents)
+    per parent: lemma == depth-3 integral over b + p^2 Z_p at 42/42;  term(b) == term(p^2-b) at 42/42;  RHS(b) == RHS(b+p^2) at 42/42
+    negative control: same sum with the rank-2 linear weight (y - 1/2) instead of F3'(y): 37  (differs, as it must)
+(C) raw moments:            M1, M2, M3 mod p^2 = [0, 0, 17]   (M3 - 3 M2 + 2 M1)/12 = 30
+(D) mspadicseries / 2:      c_0..c_4 mod p^2 = [0, 0, 0, 30, 32]
+    agreement c_3:  A==B 1   A==C 1   A==D 1   pairing B==2*half 1   c_0=c_1=c_2=0 (A and D): 1
+    p-adic BSD check: v(R_gamma) = 0   (1-1/alpha)^2 R_gamma mod p^2 = 30   c_3 / that = 1 (mod p)   8 s
+
+=== p = 11  a_p = -6  alpha mod p^2 = 16  (ordinary, m = 18)
+(A) brute force (depth 3):  c_0, c_1, c_2, c_3 mod p^2 = [0, 0, 0, 32]
+(B) depth-2 lemma:          c_3 mod p^2 = 32    paired half-sum x 2 = 32
+    constant-term total = 32   linear-term total = 0 = 0 p   (linear term nonzero at 86/110 parents)
+    per parent: lemma == depth-3 integral over b + p^2 Z_p at 110/110;  term(b) == term(p^2-b) at 110/110;  RHS(b) == RHS(b+p^2) at 110/110
+    negative control: same sum with the rank-2 linear weight (y - 1/2) instead of F3'(y): 120  (differs, as it must)
+(C) raw moments:            M1, M2, M3 mod p^2 = [0, 0, 21]   (M3 - 3 M2 + 2 M1)/12 = 32
+(D) mspadicseries / 2:      c_0..c_4 mod p^2 = [0, 0, 0, 32, 9]
+    agreement c_3:  A==B 1   A==C 1   A==D 1   pairing B==2*half 1   c_0=c_1=c_2=0 (A and D): 1
+    p-adic BSD check: v(R_gamma) = 0   (1-1/alpha)^2 R_gamma mod p^2 = 32   c_3 / that = 1 (mod p)   17 s
+
+=== p = 13  a_p = -4  alpha mod p^2 = 126  (ordinary, m = 18)
+(A) brute force (depth 3):  c_0, c_1, c_2, c_3 mod p^2 = [0, 0, 0, 47]
+(B) depth-2 lemma:          c_3 mod p^2 = 47    paired half-sum x 2 = 47
+    constant-term total = 60   linear-term total = 156 = 12 p   (linear term nonzero at 122/156 parents)
+    per parent: lemma == depth-3 integral over b + p^2 Z_p at 156/156;  term(b) == term(p^2-b) at 156/156;  RHS(b) == RHS(b+p^2) at 156/156
+    negative control: same sum with the rank-2 linear weight (y - 1/2) instead of F3'(y): 164  (differs, as it must)
+(C) raw moments:            M1, M2, M3 mod p^2 = [0, 0, 57]   (M3 - 3 M2 + 2 M1)/12 = 47
+(D) not attempted at p = 13 (PARI overconvergent symbols already needed ~8 GB at p = 11)
+    agreement c_3:  A==B 1   A==C 1   pairing B==2*half 1   c_0=c_1=c_2=0 (A): 1
+    p-adic BSD check: v(R_gamma) = 0   (1-1/alpha)^2 R_gamma mod p^2 = 47   c_3 / that = 1 (mod p)   0 s

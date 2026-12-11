@@ -156,6 +156,6 @@ In every tested row, changing the second digit of $e$ (values $0,\dots,30$ scann
 ## 6. Exploration (≈30%)
 
 - [VERIFIED NUMERICALLY] *Hypothesis: for integral $U$ on a minimal model, $|\psi_n(U)|=d(nU)$ iff $U\in E^0(\mathbf Q_\ell)$ for all $\ell$.* The ratio was 1 for all integral points in $E^0$ tested on 389a1, 446d1 and 643a1 ($n\le12$). On 446d1 the excess is exactly $2^{\lfloor n^2/4\rfloor}$ for both singular points ($n\le12$).
-- [VERIFIED NUMERICALLY] *Anomalous primes: the leading digit $q^2R_\gamma\bmod q$ does not depend on the second digit of $E_2$.* This holds at all 20 tested $q\mid m$ primes ≤ 3000 on the six curves. [INFERENCE, not separately measured] The $E_2$-dependence of the anomalous heights should be aligned with the dominant part of the Gram matrix.
-  - [CONJECTURE / LEAD] Find a proof of this alignment. It would remove the need for the "two-digit" argument in §6.
+- [VERIFIED NUMERICALLY] *Anomalous primes: the leading digit $q^2R_\gamma\bmod q$ does not depend on the second digit of $E_2$.* This holds at all 20 tested $q\mid m$ primes ≤ 3000 on the six curves.
+  - **Resolved in RC-2** ([anomalous_e2_invariance.md](anomalous_e2_invariance.md)). The shift is the rank-one form $-\tfrac{\Delta}{12L}\lambda\otimes\lambda$. Since $\lambda\equiv0\pmod q$ on the index-$q$ sublattice, $R\bmod\mathbf Z_q$ depends only on $E_2\bmod q$. No alignment with the leading Gram part is needed.
 - [OBSERVATION, read off the formula] 571b1 and 389a1 share $(a_1,a_2,a_3)=(0,1,1)$. Their σ expansions agree to $O(t^4)$, where $a_4$ first enters.

@@ -1,0 +1,6 @@
+[0, 0, 1, -7, 6] p=7:  Lambda(1), Lambda(y), Lambda(y^2) mod p^2 = [21, 42, 21]    Lambda(F_j') j=1..4 = [21, 7, 0, 7]
+[0, 0, 1, -7, 6] p=11:  Lambda(1), Lambda(y), Lambda(y^2) mod p^2 = [22, 99, 22]    Lambda(F_j') j=1..4 = [22, 88, 0, 11]
+[0, 0, 1, -7, 6] p=13:  Lambda(1), Lambda(y), Lambda(y^2) mod p^2 = [78, 143, 39]    Lambda(F_j') j=1..4 = [78, 104, 156, 130]
+[0, 1, 1, -2, 0] p=7:  Lambda(1), Lambda(y), Lambda(y^2) mod p^2 = [7, 14, 14]    Lambda(F_j') j=1..4 = [7, 35, 28, 28]
+[0, 1, 1, -2, 0] p=11:  Lambda(1), Lambda(y), Lambda(y^2) mod p^2 = [110, 22, 22]    Lambda(F_j') j=1..4 = [110, 88, 66, 33]
+[0, 1, 1, -2, 0] p=13:  Lambda(1), Lambda(y), Lambda(y^2) mod p^2 = [26, 0, 91]    Lambda(F_j') j=1..4 = [26, 156, 26, 0]

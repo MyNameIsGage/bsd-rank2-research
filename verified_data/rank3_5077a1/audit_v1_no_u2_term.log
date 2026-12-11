@@ -1,0 +1,66 @@
+(a) EDS vs exact ellmul mod 11^200: 354/354 agree
+
+(b) q | a_q | m | class | v(R_PARI) | v(R_ker) | v(R_ker - R_PARI) | needed | v(R_ker(e*) - R_PARI)
+5 | -4 | 10 | anomalous | -2 | kernel n/a (psi_2(U) == 0 mod q): PARI fallback
+7 | -4 | 12 | ordinary | 0 | kernel n/a (psi_2(U) == 0 mod q): PARI fallback
+11 | -6 | 18 | ordinary | 0 | 0 | 2 | >= 2 | 4
+13 | -4 | 18 | ordinary | 0 | 0 | 2 | >= 2 | 3
+17 | -4 | 22 | ordinary | 0 | 0 | 3 | >= 2 | 3
+19 | -7 | 27 | ordinary | 0 | 0 | 2 | >= 2 | 3
+23 | -6 | 30 | ordinary | 0 | 0 | 2 | >= 2 | 3
+29 | -6 | 36 | ordinary | 0 | 0 | 2 | >= 2 | 3
+31 | -2 | 34 | ordinary | 0 | 0 | 2 | >= 2 | 3
+37 | 0 | 38 | supersingular | skipped
+41 | 0 | 42 | supersingular | skipped
+43 | -8 | 52 | ordinary | 0 | 0 | 2 | >= 2 | 3
+47 | -9 | 57 | ordinary | 0 | 0 | 2 | >= 2 | 3
+53 | -9 | 63 | ordinary | 0 | 0 | 2 | >= 2 | 3
+59 | -11 | 71 | ordinary | 0 | 0 | 2 | >= 2 | 3
+61 | -2 | 64 | ordinary | 0 | 0 | 2 | >= 2 | 3
+67 | -12 | 80 | ordinary | 0 | 0 | 2 | >= 2 | 4
+71 | -8 | 80 | ordinary | 0 | kernel n/a (psi_2(U) == 0 mod q): PARI fallback
+73 | -14 | 88 | ordinary | 0 | 0 | 2 | >= 2 | 3
+79 | 9 | 71 | ordinary | 0 | 0 | 2 | >= 2 | 4
+83 | -2 | 86 | ordinary | 0 | 0 | 2 | >= 2 | 3
+89 | 11 | 79 | ordinary | 0 | 0 | 2 | >= 2 | 3
+97 | 6 | 92 | ordinary | 0 | 0 | 2 | >= 2 | 3
+101 | 4 | 98 | ordinary | 0 | 0 | 2 | >= 2 | 3
+103 | 0 | 104 | supersingular | skipped
+107 | 12 | 96 | ordinary | 0 | 0 | 2 | >= 2 | 3
+109 | 7 | 103 | ordinary | 0 | 0 | 2 | >= 2 | 3
+113 | -5 | 119 | ordinary | 0 | 0 | 2 | >= 2 | 3
+127 | 7 | 121 | ordinary | 0 | 0 | 2 | >= 2 | 3
+131 | -7 | 139 | ordinary | 0 | 0 | 2 | >= 2 | 3
+137 | -3 | 141 | ordinary | 0 | 0 | 2 | >= 2 | 3
+139 | 4 | 136 | ordinary | 0 | 0 | 2 | >= 2 | 3
+149 | 6 | 144 | ordinary | 0 | 0 | 2 | >= 2 | 3
+151 | 9 | 143 | ordinary | 0 | 0 | 2 | >= 2 | 3
+157 | 4 | 154 | ordinary | 0 | 0 | 2 | >= 2 | 3
+163 | -4 | 168 | ordinary | 0 | 0 | 2 | >= 2 | 4
+167 | -8 | 176 | ordinary | 0 | 0 | 2 | >= 2 | 3
+173 | -9 | 183 | ordinary | 0 | 0 | 2 | >= 2 | 3
+179 | 9 | 171 | ordinary | 0 | 0 | 2 | >= 2 | 3
+181 | 19 | 163 | ordinary | 0 | 0 | 2 | >= 2 | 3
+191 | -16 | 208 | ordinary | 0 | 0 | 2 | >= 2 | 3
+193 | -13 | 207 | ordinary | 0 | 0 | 2 | >= 2 | 3
+197 | -20 | 218 | ordinary | 0 | 0 | 2 | >= 2 | 3
+199 | -13 | 213 | ordinary | 0 | 0 | 2 | >= 2 | 3
+211 | -12 | 224 | ordinary | 0 | 0 | 2 | >= 2 | 3
+223 | 21 | 203 | ordinary | 0 | 0 | 2 | >= 2 | 3
+227 | -26 | 254 | ordinary | 0 | 0 | 2 | >= 2 | 3
+229 | -10 | 240 | ordinary | 0 | 0 | 2 | >= 2 | 3
+233 | 15 | 219 | ordinary | 0 | 0 | 2 | >= 2 | 3
+239 | -15 | 255 | ordinary | 0 | 0 | 2 | >= 2 | 3
+241 | -29 | 271 | ordinary | 0 | 0 | 2 | >= 2 | 3
+251 | 8 | 244 | ordinary | 0 | 0 | 2 | >= 2 | 3
+257 | -18 | 276 | ordinary | 0 | 0 | 2 | >= 2 | 3
+263 | 2 | 262 | ordinary | 0 | 0 | 2 | >= 2 | 3
+269 | -14 | 284 | ordinary | 0 | 0 | 2 | >= 2 | 3
+271 | 18 | 254 | ordinary | 0 | 0 | 2 | >= 2 | 3
+277 | -13 | 291 | ordinary | 0 | 0 | 2 | >= 2 | 3
+281 | 24 | 258 | ordinary | 0 | 0 | 2 | >= 2 | 3
+283 | -16 | 300 | ordinary | 0 | 0 | 2 | >= 2 | 3
+293 | 9 | 285 | ordinary | 0 | 0 | 2 | >= 2 | 3
+887 | 1 | 887 | anomalous | -2 | -2 | -1 | >= 0 | -1   <-- FAIL
+
+counts: ["anomalous", 1; "fallback", 3; "ordinary", 54; "supersingular", 3]   failures: [887]

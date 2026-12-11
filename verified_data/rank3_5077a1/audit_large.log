@@ -1,0 +1,13 @@
+q=1009  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  0 s
+q=1013  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  0 s
+q=1019  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  0 s
+q=10007  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  2 s
+q=10009  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  2 s
+q=10037  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  2 s
+q=30011  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  10 s
+q=30013  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  10 s
+q=30029  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  10 s
+q=99013  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  50 s
+q=99017  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  49 s
+q=99023  v(R_PARI)=0  v(R_ker)=0  v(R_ker - R_PARI)=2 (need >= 2)  A==a_q: 1  46 s
+sampled large-q audit, all agree mod q^2: 1
