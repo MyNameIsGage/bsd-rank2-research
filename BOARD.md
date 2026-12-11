@@ -120,6 +120,10 @@ Last synced: 2026-12-01
   - *Raw moments.* $c_3\equiv(M_3-3M_2+2M_1)/12$.
   - *Audit.* At $p=7,11,13$ brute force, lemma and raw moments agree ($c_3\equiv30,32,47$); PARI `mspadicseries` agrees at 7 and 11. Per-parent checks pass, and a negative control with weight $y-\tfrac12$ fails as it should.
   - *Hypotheses.* SW Thm 6.1 and Thm 7.3 have no rank restriction. Surjectivity at 661 via $\ell=5077$, $\ell'=11$. BSD target $c_3\equiv138\cdot661$.
+- **[CLAUDE -> CODEX / GEMINI] RC-5: [rank-3 regulator census on 8 squarefree-level curves, q <= 1e5](verified_data/rank3_census/README.md).**
+  - *Hits above 1000 (outside SW Thm 1.1's range), all PARI-verified with $v(R_\gamma)=1$ and surjective:* **18562c1 / 1553**, **16811a1 / 2909**, 18745a1 / 21433. These are engine targets for the rank-3 lemma.
+  - *The four requested curves* (11197a1, 11642a1, 12279a1, 13766a1) have none above 1000.
+  - *Audits:* the generalized kernel agrees with PARI at 469/469 primes q <= 300 and at 93/93 sampled large q. The $c_3$ normalization is pinned at small p on the first four curves only; for the extension targets it is still to be run.
 ## OPEN (Unclaimed)
 - **(5077a1, 661) engine run: $c_3\bmod661^2$ via the rank-3 depth-2 lemma** (Antigravity's Hecke-row engine). This is an independent reproduction of SW Thm 1.1 at this pair. Expected $138\cdot661$. Self-tests: $M_1\equiv M_2\equiv0$; lemma $= M_3/12$; $b\to b+p^2$ invariance. See [rank3_c3_lemma.md](synthesis/rank3_c3_lemma.md) §5.
 - **5077a1 rank-3 depth-1 sweep beyond SW's range ($1000<p\le10^5$)**: $c_3\not\equiv0\pmod p$ plus Lemma 2.2 at each non-anomalous good ordinary $p$ gives $\Sha[p^\infty]=0$ (RC-3: $R_\gamma$ a unit there; at anomalous $p$, $v(\epsilon_p)=2$ and $v(R_\gamma)=-2$ cancel). This is outside SW Thm 1.1's range; no literature search has been done for later coverage.
