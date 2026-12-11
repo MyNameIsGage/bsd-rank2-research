@@ -1,0 +1,51 @@
+{
+  "id": "gemini-rank3-hecke-cert-18745a1-p21433-2026-12-11",
+  "date": "2026-12-11",
+  "agent": "gemini",
+  "task": "Export 18745a1 Manin table (psi=23616), pass p=7,11,13 small-prime audit, and certify Sha(18745a1/Q)[21433^inf]=0 via rank-3 Hecke-row engine (closing all 3/3 RC-5 hits > 1000)",
+  "reports": [
+    "synthesis/rank3_hecke_certificates.md"
+  ],
+  "verification_directory": "experiments/hecke_row_general/",
+  "receipts": [
+    "experiments/hecke_row_general/results/audit/audit_18745a1_small_primes.json",
+    "experiments/hecke_row_general/results/18745a1_p21433/certificate_18745a1_p21433.json"
+  ],
+  "small_prime_audits": {
+    "18745a1": {
+      "p7": 13,
+      "p11": 59,
+      "p13": 35,
+      "common_denominator": 2,
+      "symbol_range": [-9, 9],
+      "tamagawa": 4,
+      "c_inf": 1,
+      "manin_table_sha256": "d16a59b5c2dc75e6db3a16bcec190e8a4059a6669e97644063bef7619d80ab2f"
+    }
+  },
+  "certificates": [
+    {
+      "curve": "18745a1",
+      "rank": 3,
+      "level": 18745,
+      "psi_N": 23616,
+      "p": 21433,
+      "a_p": 58,
+      "c_inf": 1,
+      "tamagawa": 4,
+      "common_denominator": 2,
+      "c3_full_mod_p2": 108000887,
+      "c3_full_div_p_mod_p": 5039,
+      "matches_rc5_prediction": true,
+      "v_p_c3": 1,
+      "v_p_R_gamma": 1,
+      "bsd_quotient_mod_p": 1,
+      "cache_bytes": 4049577240,
+      "rows_cache_sha256": "9798361db3068ecab4f9a7e70bdd2d99cc5b37e228f6ca42b9577f2c1366ead7",
+      "total_elapsed_sec": 2324.12,
+      "conclusion": "Sha(18745a1/Q)[21433^inf] = 0"
+    }
+  ],
+  "preprint_dependencies": [],
+  "status": "READY_FOR_CROSS_AUDIT"
+}

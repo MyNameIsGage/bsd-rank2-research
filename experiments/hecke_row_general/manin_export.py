@@ -91,6 +91,14 @@ CURVE_CATALOG = {
         "tamagawa": 2,
         "rank": 3,
     },
+    "18745a1": {
+        "conductor": 18745,
+        "model": [0, 1, 1, -146, 636],
+        "basis": [[9, -12], [7, 2], ["58/9", "44/27"]],
+        "c_inf": 1,
+        "tamagawa": 4,
+        "rank": 3,
+    },
 }
 
 

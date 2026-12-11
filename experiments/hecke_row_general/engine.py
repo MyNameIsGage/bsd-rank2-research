@@ -17,10 +17,12 @@ from __future__ import annotations
 import argparse
 from array import array
 import concurrent.futures
+from contextlib import contextmanager
 import ctypes
 import hashlib
 import json
 import math
+import mmap
 import os
 from pathlib import Path
 import platform
@@ -288,22 +290,40 @@ def build_rows_cache(
         return y, row_bytes, row_samples
 
     out_bin.parent.mkdir(parents=True, exist_ok=True)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
-        results = list(pool.map(compute_one_row, range(psi_N)))
-
+    batch_size = max(16, workers * 4)
     samples = {}
+    sha_inc = hashlib.sha256()
     tmp_path = out_bin.with_suffix(".tmp")
+    header = struct.pack("<8sIIII", b"BSDROWS2", p, N, psi_N, den)
+    sha_inc.update(header)
+
+    # Stream batches directly to disk so peak RAM stays O(workers * p) even for >4 GB caches!
     with tmp_path.open("wb") as f:
-        f.write(struct.pack("<8sIIII", b"BSDROWS2", p, N, psi_N, den))
-        for y, rbytes, rsam in results:
-            f.write(rbytes)
-            samples.update(rsam)
+        f.write(header)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+            for start in range(0, psi_N, batch_size):
+                end_b = min(psi_N, start + batch_size)
+                for y, rbytes, rsam in pool.map(compute_one_row, range(start, end_b)):
+                    f.write(rbytes)
+                    sha_inc.update(rbytes)
+                    if rsam:
+                        samples.update(rsam)
+                if psi_N >= 5000 and p >= 5000 and (end_b == psi_N or end_b % 2000 < batch_size):
+                    dt = time.perf_counter() - t0
+                    rate = end_b / max(dt, 1e-6)
+                    eta = (psi_N - end_b) / max(rate, 1e-6)
+                    print(
+                        f"      rows {end_b:,}/{psi_N:,} ({100.0 * end_b / psi_N:.1f}%) | "
+                        f"{dt:.1f}s elapsed | ETA {eta:.1f}s",
+                        flush=True,
+                    )
     os.replace(tmp_path, out_bin)
 
     expected_size = 24 + psi_N * (3 + 2 * p) * 4
     actual_size = out_bin.stat().st_size
     if actual_size != expected_size:
         raise ValueError(f"Unexpected cache size {actual_size} != {expected_size}")
+    cache_sha = sha_inc.hexdigest()
 
     # Optional PARI mseval verification of sampled individual Hecke paths across all divisor blocks
     gp_spots = 0
@@ -351,21 +371,42 @@ def build_rows_cache(
         "gp_path_spotchecks": gp_spots,
         "cache_file": str(out_bin),
         "cache_bytes": actual_size,
-        "cache_sha256": sha256_file(out_bin),
+        "cache_sha256": cache_sha,
         "elapsed_sec": round(elapsed, 3),
     }
 
 
-def load_rows_buffer(rows_bin: Path, p: int, N: int, psi_N: int, den: int):
-    raw = rows_bin.read_bytes()
-    hdr = struct.unpack("<8sIIII", raw[:24])
-    if hdr != (b"BSDROWS2", p, N, psi_N, den):
-        raise ValueError(f"Row cache header mismatch: {hdr}")
+@contextmanager
+def open_rows_mmap(rows_bin: Path, p: int, N: int, psi_N: int, den: int):
+    """
+    Zero-copy mmap loader for BSDROWS2 caches (handles >4 GB files without
+    extra RAM copies or 2 GB ctypes array limits).
+    Yields a ctypes.POINTER(U32) pointing directly at byte offset 24.
+    """
     expected = 24 + psi_N * (3 + 2 * p) * 4
-    if len(raw) != expected:
-        raise ValueError(f"Row cache length mismatch: {len(raw)} != {expected}")
-    arr = (U32 * ((len(raw) - 24) // 4)).from_buffer_copy(raw, 24)
-    return arr, hashlib.sha256(raw).hexdigest()
+    actual = rows_bin.stat().st_size
+    if actual != expected:
+        raise ValueError(f"Row cache length mismatch: {actual} != {expected}")
+    with rows_bin.open("rb") as f:
+        hdr_bytes = f.read(24)
+        hdr = struct.unpack("<8sIIII", hdr_bytes)
+        if hdr != (b"BSDROWS2", p, N, psi_N, den):
+            raise ValueError(f"Row cache header mismatch: {hdr}")
+        mm = mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_COPY)
+        c0 = ctypes.c_char.from_buffer(mm, 24)
+        ptr = ctypes.cast(ctypes.addressof(c0), ctypes.POINTER(U32))
+        try:
+            yield ptr
+        finally:
+            del ptr
+            del c0
+            mm.close()
+
+
+def gp_basis_str(basis: list) -> str:
+    """Format rational or integer basis points for PARI/GP without quoting fractions."""
+    pts = [f"[{pt[0]}, {pt[1]}]" for pt in basis]
+    return "[" + ", ".join(pts) + "]"
 
 
 def verify_weighted_packets(
@@ -758,7 +799,7 @@ def pari_mspadic_and_bsd(table: dict, p: int, gp_exe: str, run_mspadic: bool = T
     gp_code = f"""
 default(parisizemax, "{pari_max}");
 {{
-  my(p = {p}, E = ellinit({model}), B = {basis});
+  my(p = {p}, E = ellinit({model}), B = {gp_basis_str(basis)});
   my(ap = ellap(E, p));
   my(n = 5, R, vR, k);
   while(1,
@@ -868,9 +909,9 @@ def cmd_audit(curve: str, primes: list[int], workers: int, outdir: Path, rank: i
             print(f"\n=== AUDIT {curve} (rank {rank}) at p = {p} ===", flush=True)
             cache_path = outdir / f"rows_{curve}_{p}.bin"
             row_info = build_rows_cache(table, p, cache_path, lib, workers=workers, gp_exe=gp_exe)
-            rows_arr, _ = load_rows_buffer(cache_path, p, table["level"], table["psi_N"], table["common_denominator"])
-            paired = integrate_paired(table, p, rows_arr, lib, workers=workers, rank=rank)
-            raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers, rank=rank)
+            with open_rows_mmap(cache_path, p, table["level"], table["psi_N"], table["common_denominator"]) as rows_arr:
+                paired = integrate_paired(table, p, rows_arr, lib, workers=workers, rank=rank)
+                raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers, rank=rank)
             d3 = direct_depth3_check(table, p, lib, rank=rank) if p <= 13 else None
             do_msp = (not skip_mspadic) and (table["level"] < 2000 or (table["level"] < 6000 and p <= 7))
             pari = pari_mspadic_and_bsd(table, p, gp_exe, run_mspadic=do_msp, rank=rank)
@@ -950,30 +991,29 @@ def cmd_certify(curve: str, p: int, workers: int, outdir: Path, rank: int | None
             flush=True,
         )
 
-        rows_arr, cache_sha = load_rows_buffer(cache_path, p, N, psi_N, table["common_denominator"])
+        with open_rows_mmap(cache_path, p, N, psi_N, table["common_denominator"]) as rows_arr:
+            print(f"[2/4] Integrating {p*(p-1)//2:,} paired unit discs (Section 3.4, rank {rank})...", flush=True)
+            paired = integrate_paired(table, p, rows_arr, lib, workers=workers, rank=rank)
+            cr_full = paired["cr_full_mod_p2"]
+            v_tag = 1 if (cr_full % p == 0 and cr_full != 0) else (0 if cr_full % p != 0 else ">=2")
+            print(
+                f"      Done in {paired['integration_sec']}s (total {paired['total_sec']}s) | "
+                f"c{rank}_full mod {p}^2 = {cr_full} (v_p = {v_tag})",
+                flush=True,
+            )
 
-        print(f"[2/4] Integrating {p*(p-1)//2:,} paired unit discs (Section 3.4, rank {rank})...", flush=True)
-        paired = integrate_paired(table, p, rows_arr, lib, workers=workers, rank=rank)
-        cr_full = paired["cr_full_mod_p2"]
-        v_tag = 1 if (cr_full % p == 0 and cr_full != 0) else (0 if cr_full % p != 0 else ">=2")
-        print(
-            f"      Done in {paired['integration_sec']}s (total {paired['total_sec']}s) | "
-            f"c{rank}_full mod {p}^2 = {cr_full} (v_p = {v_tag})",
-            flush=True,
-        )
-
-        print(f"[3/4] Independent full-range raw-moment integration over {p*(p-1):,} discs (Section 3.5, rank {rank})...", flush=True)
-        raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers, rank=rank)
-        assert raw_mom["cr_full_mod_p2"] == cr_full, (
-            f"Section 3.4 ({cr_full}) != Section 3.5 ({raw_mom['cr_full_mod_p2']})"
-        )
-        assert raw_mom["cr_connected_mod_p2"] == paired["cr_connected_mod_p2"]
-        m_check = f"M1 = {raw_mom['moment_j_mod_p2']}" + (f", M2 = {raw_mom['moment_j2_mod_p2']}" if rank == 3 else "")
-        print(
-            f"      Done in {raw_mom['integration_sec']}s (total {raw_mom['total_sec']}s) | "
-            f"{m_check} | c{rank}_full mod {p}^2 = {raw_mom['cr_full_mod_p2']} -> EXACT MATCH!",
-            flush=True,
-        )
+            print(f"[3/4] Independent full-range raw-moment integration over {p*(p-1):,} discs (Section 3.5, rank {rank})...", flush=True)
+            raw_mom = integrate_raw_moments(table, p, rows_arr, lib, workers=workers, rank=rank)
+            assert raw_mom["cr_full_mod_p2"] == cr_full, (
+                f"Section 3.4 ({cr_full}) != Section 3.5 ({raw_mom['cr_full_mod_p2']})"
+            )
+            assert raw_mom["cr_connected_mod_p2"] == paired["cr_connected_mod_p2"]
+            m_check = f"M1 = {raw_mom['moment_j_mod_p2']}" + (f", M2 = {raw_mom['moment_j2_mod_p2']}" if rank == 3 else "")
+            print(
+                f"      Done in {raw_mom['integration_sec']}s (total {raw_mom['total_sec']}s) | "
+                f"{m_check} | c{rank}_full mod {p}^2 = {raw_mom['cr_full_mod_p2']} -> EXACT MATCH!",
+                flush=True,
+            )
 
         print(f"[4/4] PARI/GP Proposition 2.1 verification (rank {rank}, Lemma 2.2 surjectivity + ellpadicregulator BSD)...", flush=True)
         pari = pari_mspadic_and_bsd(table, p, gp_exe, run_mspadic=False, rank=rank)
