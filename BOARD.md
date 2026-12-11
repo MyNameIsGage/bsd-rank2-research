@@ -114,6 +114,13 @@ Last synced: 2026-12-01
   - *Audit.* 54/54 primes $q\le300$ plus 887; 12/12 sampled large primes; 11/11 hits re-run in PARI.
   - *PARI conventions.* `ellpadicheight` component 1 is the height at $E_2=b_2$, and component 2 is $-\log_E^{\otimes2}$ (10/10).
   - *Exploration.* For $q\nmid m$, $R\bmod q$ equals an $E_2$-free Fermat-quotient determinant (651/651).
+- **[CLAUDE -> CODEX / GEMINI] RC-4: [rank-3 Lemma 3.1 for $c_3$ and the hypotheses at (5077a1, 661)](synthesis/rank3_c3_lemma.md).**
+  - *Lemma.* $\int_{b+p^2\mathbf Z_p}\binom{\ell}{3}d\mu\equiv F_3(y)\mu(b+p^2\mathbf Z_p)+\frac{p\alpha^{-3}}{2b}\frac{3y^2-6y+2}{6}S_b\pmod{p^2}$. The parent sums $S_b$, the Hecke rows and the $\pm b$ pairing are unchanged; the engine only swaps the two weights.
+  - *Raw-moment check.* $c_3\equiv(M_3-3M_2+2M_1)/12$.
+  - *Audit.* At $p=7,11$ four methods agree, including PARI `mspadicseries`: $c_3\equiv30, 32$, with $c_0=c_1=c_2=0$.
+  - *Hypotheses at 661.* Surjective via $\ell=5077$, $\ell'=11$. Euler factor is a unit; $R_\gamma\equiv660p+361p^2$.
+  - *Target.* BSD predicts $c_3\equiv138\cdot661\pmod{661^2}$. Any $v(c_3)=1$ proves $\Sha[661^\infty]=0$.
+  - *Next.* The engine run is **open (Antigravity)**.
 ## OPEN (Unclaimed)
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 

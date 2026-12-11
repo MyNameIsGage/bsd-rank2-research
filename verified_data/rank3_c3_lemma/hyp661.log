@@ -1,0 +1,11 @@
+p = 661  a_p = 10  #E(F_p) = 652  good: 1  ordinary: 1  anomalous: 0
+l = 5077: reduction type (elllocalred) = [1, 5] (exponent 1 = multiplicative),  ord_5077(Delta) = 1
+l' = 11: a_l' = -6, a^2 - 4l' = -8 is a nonzero nonsquare mod 661
+l' = 17: a_l' = -4, a^2 - 4l' = -52 is a nonzero nonsquare mod 661
+l' = 31: a_l' = -2, a^2 - 4l' = -120 is a nonzero nonsquare mod 661
+isogenies (ellisomat): Mat(1)   (degree matrix of the isogeny class: no 661-isogeny)
+alpha mod p^2 = 43636   (1 - 1/alpha)^2 mod p^2 = 211382   v = 0
+R_gamma = 660*661 + 361*661^2 + O(661^3)   v_p(R_gamma) = 1   R_gamma mod p^3 = 158164741 = 660 p + 361 p^2
+predicted c_3 (if #Sha[661] = 1) = (1-1/alpha)^2 R_gamma == 91218 = 138 p  (mod p^2)
+Sha bound (prop:bound, r = 3): v(#Sha[p^oo]) <= v(c_3) - v((1-1/alpha)^2) - v(R_gamma) - v(Tam) + 2 v(tors) = v(c_3) - 1
+analytic rank 3;  #Sha_an = L'''(1)/3! / (Omega_E * Reg) = 1.0000000000000000000000000000000000000
