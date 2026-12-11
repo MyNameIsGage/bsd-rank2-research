@@ -1,0 +1,213 @@
+{
+  "numpy": "2.5.5",
+  "numba": "0.68.1",
+  "threads": 8,
+  "cases": [
+    {
+      "N": 1613,
+      "p": 5,
+      "warmup_ms": 989.754,
+      "hecke_setup_ms": 4.809,
+      "rows": 1614,
+      "checked_poles": 8070,
+      "layers": [
+        {
+          "n": 1,
+          "denominator": 25,
+          "sign": "+",
+          "units": 20,
+          "direct_ms": 0.534,
+          "direct_mod": [
+            0,
+            0,
+            0
+          ],
+          "modulus": 5,
+          "connected": 0,
+          "full": 0
+        },
+        {
+          "n": 2,
+          "denominator": 125,
+          "sign": "-",
+          "units": 100,
+          "direct_ms": 0.268,
+          "direct_mod": [
+            0,
+            0,
+            20
+          ],
+          "packets_checked": 8,
+          "parent_ms": 0.006,
+          "compressed_ms": 0.068,
+          "paths": 10,
+          "coarse2_mod": 0,
+          "weighted2_mod_p": 4,
+          "carry2_mod_p": 0,
+          "compressed_mod": [
+            0,
+            0,
+            20
+          ],
+          "modulus": 5,
+          "connected": 4,
+          "full": 2
+        },
+        {
+          "n": 3,
+          "denominator": 625,
+          "sign": "+",
+          "units": 500,
+          "direct_ms": 0.092,
+          "direct_mod": [
+            0,
+            0,
+            100
+          ],
+          "packets_checked": 27,
+          "parent_ms": 0.003,
+          "compressed_ms": 0.057,
+          "paths": 50,
+          "coarse2_mod": 0,
+          "weighted2_mod_p": 0,
+          "carry2_mod_p": 4,
+          "compressed_mod": [
+            0,
+            0,
+            100
+          ],
+          "modulus": 25,
+          "connected": 20,
+          "full": 10
+        },
+        {
+          "n": 4,
+          "denominator": 3125,
+          "sign": "-",
+          "units": 2500,
+          "direct_ms": 0.093,
+          "direct_mod": [
+            0,
+            0,
+            400
+          ],
+          "packets_checked": 46,
+          "parent_ms": 0.006,
+          "compressed_ms": 0.072,
+          "paths": 250,
+          "coarse2_mod": 525,
+          "weighted2_mod_p": 1,
+          "carry2_mod_p": 3,
+          "compressed_mod": [
+            0,
+            0,
+            400
+          ],
+          "modulus": 25,
+          "connected": 9,
+          "full": 17
+        }
+      ]
+    },
+    {
+      "N": 389,
+      "p": 107,
+      "warmup_ms": 10.264,
+      "hecke_setup_ms": 9.994,
+      "rows": 390,
+      "checked_poles": 41730,
+      "layers": [
+        {
+          "n": 1,
+          "denominator": 11449,
+          "sign": "+",
+          "units": 11342,
+          "direct_ms": 1.974,
+          "direct_mod": [
+            0,
+            0,
+            86
+          ],
+          "modulus": 107,
+          "connected": 21,
+          "full": 64
+        },
+        {
+          "n": 2,
+          "denominator": 1225043,
+          "sign": "-",
+          "units": 1213594,
+          "direct_ms": 8.157,
+          "direct_mod": [
+            0,
+            0,
+            8132
+          ],
+          "packets_checked": 59,
+          "parent_ms": 0.006,
+          "compressed_ms": 0.972,
+          "paths": 5671,
+          "coarse2_mod": 0,
+          "weighted2_mod_p": 3,
+          "carry2_mod_p": 73,
+          "compressed_mod": [
+            0,
+            0,
+            8132
+          ],
+          "modulus": 107,
+          "connected": 76,
+          "full": 38
+        },
+        {
+          "n": 3,
+          "denominator": 131079601,
+          "sign": "+",
+          "units": 129854558,
+          "direct_ms": 1064.526,
+          "direct_mod": [
+            0,
+            0,
+            357166
+          ],
+          "packets_checked": 62,
+          "parent_ms": 0.351,
+          "compressed_ms": 23.288,
+          "paths": 606797,
+          "coarse2_mod": 1067004,
+          "weighted2_mod_p": 94,
+          "carry2_mod_p": 58,
+          "compressed_mod": [
+            0,
+            0,
+            357166
+          ],
+          "modulus": 11449,
+          "connected": 3338,
+          "full": 1669
+        },
+        {
+          "n": 4,
+          "denominator": 14025517307,
+          "sign": "-",
+          "units": 13894437706,
+          "packets_checked": 62,
+          "parent_ms": 49.961,
+          "compressed_ms": 2852.871,
+          "paths": 64927279,
+          "coarse2_mod": 65282198,
+          "weighted2_mod_p": 64,
+          "carry2_mod_p": 45,
+          "compressed_mod": [
+            0,
+            0,
+            67732284
+          ],
+          "modulus": 11449,
+          "connected": 5533,
+          "full": 8491
+        }
+      ]
+    }
+  ]
+}

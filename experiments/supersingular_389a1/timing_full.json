@@ -1,0 +1,43 @@
+{
+  "python": "3.13.16",
+  "system": "Windows",
+  "arch": "AMD64",
+  "jobs": [
+    {
+      "job": "-fq -s 128M layers.gp",
+      "seconds": 6.8357
+    },
+    {
+      "job": "-fq -s 128M oms107.gp",
+      "seconds": 2.6858
+    },
+    {
+      "job": "-fq -s 128M audit.gp",
+      "seconds": 0.0539
+    },
+    {
+      "job": "-B rows.py",
+      "seconds": 5.7605
+    },
+    {
+      "job": "-B exhaustive.py 1 15",
+      "seconds": 19.3167
+    },
+    {
+      "job": "-B exhaustive.py 15 29",
+      "seconds": 19.1423
+    },
+    {
+      "job": "-B exhaustive.py 29 43",
+      "seconds": 19.2364
+    },
+    {
+      "job": "-B exhaustive.py 43 54",
+      "seconds": 17.6507
+    },
+    {
+      "job": "-B exhaustive.py merge",
+      "seconds": 0.6783
+    }
+  ]
+}

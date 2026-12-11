@@ -1,0 +1,56 @@
+{
+  "id": "codex-supersingular-389a1-107-two-digits-2026-12-11",
+  "date": "2026-12-11",
+  "agent": "codex",
+  "task": "Signed Mazur-Tate depth reduction and exhaustive replay on 389a1 at 107",
+  "reports": [
+    "experiments/supersingular_389a1/README.md",
+    "experiments/supersingular_389a1/proofs.md",
+    "experiments/supersingular_389a1/reduction.md"
+  ],
+  "verification_directory": "experiments/supersingular_389a1/",
+  "receipts": [
+    "experiments/supersingular_389a1/layers.txt",
+    "experiments/supersingular_389a1/oms107.txt",
+    "experiments/supersingular_389a1/rows.json",
+    "experiments/supersingular_389a1/exhaustive.json",
+    "experiments/supersingular_389a1/audit.txt",
+    "experiments/supersingular_389a1/timing_full.json"
+  ],
+  "curve": "389a1",
+  "coefficient_prime": 107,
+  "sha_assumption": false,
+  "normalization": "Pollack full real period, gamma=108, trivial Teichmuller branch",
+  "exact_checks": {
+    "signed_c2_full_mod_11449": [
+      1669,
+      8491
+    ],
+    "signed_c2_connected_mod_11449": [
+      3338,
+      5533
+    ],
+    "last_moments_mod_107_fourth": [
+      0,
+      0,
+      67732284
+    ],
+    "exhaustive_paired_paths": 6947218853,
+    "oms_controls": [
+      [
+        32,
+        7
+      ],
+      [
+        11,
+        19
+      ]
+    ],
+    "secondary_rank_two": [
+      1613,
+      5
+    ]
+  },
+  "conclusion": "Both signed quadratic coefficients are units. The existing Sha[107^infinity] certificate is reproduced. Second minus digit verified by full p^5 walk.",
+  "status": "Ready for cross-audit. Direct OMS at the target overflowed the capped 1.5 GB GP stack. Height comparison is diagnostic only."
+}

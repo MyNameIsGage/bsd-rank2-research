@@ -424,3 +424,15 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[SOURCE CHECK] RC-4's target is already a published theorem.** Stein–Wuthrich Thm 1.1 (read at source) covers (5077a1, 661): non-CM, rank 3, conductor $\le30{,}000$, $p<1000$ good ordinary, surjective. So $\Sha[661^\infty]=0$ is known (computer-assisted). RC-3 found no exceptional prime $\le10^5$ outside SW's range. For 5077a1 the depth-1 range $p>1000$ is outside SW's range; no literature search was done for later work.
 - **[VERIFIED NUMERICALLY] Per-parent audit at $p=7,11,13$.** The rank-3 lemma matches the depth-3 integral for every parent and is invariant under $b\to-b$ and $b\to b+p^2$. A negative control with the rank-2 weight $y-\tfrac12$ gives wrong totals.
 - **[FALSIFIED] "The linear-term total vanishes."** $\Lambda(F_3')\equiv0$ at $p=7,11$ but equals $12\cdot13$ at $p=13$. That is why $p=13$ was added to the audit.
+
+## 2026-12-11 [CODEX] Signed quadratic replay on 389a1
+
+[Plan](../experiments/supersingular_389a1/PLAN.md) | [Report](../experiments/supersingular_389a1/README.md) | [Hecke proof](../experiments/supersingular_389a1/reduction.md)
+
+- **[VERIFIED NUMERICALLY]** For conductor 32 at 7 and 11a1 at 19, the two PARI components recover all three signed coefficients through two digits. Direct GP on 389a1 confirms 107 is the first supersingular prime from 5. [Layers](../experiments/supersingular_389a1/layers.txt)
+- **[FALSIFIED]** At 107, mspadicinit(precision 3, flag 1) did not fit a 1.5 GB stack. No target OMS coefficients were obtained. [Failure](../experiments/supersingular_389a1/oms107.txt)
+- **[VERIFIED NUMERICALLY] H1/H2.** The weighted path identity and all moments through degree two agree with direct evaluation for 389a1 through p^4 and for the rank-two model [0,1,1,-3,0] of conductor 1613 at 5 through p^5. At 5 the connected plus coefficient is 20 mod 25, while minus is 9. [Rows](../experiments/supersingular_389a1/rows.json)
+- **[FALSIFIED]** Omitting the lift carry changes the connected minus digit from 76 to 3 at 107. At (1613,5) it also changes the plus lift from 20 to 0 mod 25.
+- **[VERIFIED NUMERICALLY] H3/H5.** The two-digit height prediction assuming Sha order one is (1669,8491) mod 11449, in agreement with modular symbols. T2 alone leaves a two-dimensional eigenspace. The star equation cuts it to one, the symbol is primitive and the twist at 5 has positive central value. [Audit](../experiments/supersingular_389a1/audit.txt)
+- **[VERIFIED NUMERICALLY] H4.** At 107^5 the independent nearest-quotient walk over 6,947,218,853 paired paths reproduces the connected raw residue 67732284 modulo 107^4. [Class sums](../experiments/supersingular_389a1/exhaustive.json)
+- **[CONJECTURE / LEAD]** Test whether the one-digit minus calculation can cover the remaining 14 large supersingular primes in the 49,009 range with blocked row storage. Current bounds are restricted to the two cases above.

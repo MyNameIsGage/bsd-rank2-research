@@ -1,0 +1,5 @@
+dim=65 rank(T2+2)=63 joint rank=64 primitive content=1
+twist N=9725 root=1 L(E_5,1) > 8696/1000 twist symbol=8
+diagnostic only: assuming BSD scaling and Sha order 1, full signed mod p^2
+PREDICT [1669, 8491]
+PASS audit

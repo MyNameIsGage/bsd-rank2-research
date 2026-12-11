@@ -1,0 +1,8 @@
+***   Warning: new maximum stack size = 1500000000 (1430.511 Mbytes).
+PARI [2, 19, 1] N=389 p=107 n=3 flag=1 max=1500000000
+  *** mspadicinit: Warning: increasing stack size to 256000000.
+  *** mspadicinit: Warning: increasing stack size to 512000000.
+  *** mspadicinit: Warning: increasing stack size to 1024000000.
+  *** mspadicinit: Warning: increasing stack size to 1500000000.
+OMS_STOP error("the PARI stack overflows !\n  current stack size: 1500000000 (1430.511 Mbytes)\n  [hint] you can increase 'parisizemax' using default()\n")
+elapsed_ms=2477
