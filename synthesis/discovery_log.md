@@ -394,3 +394,12 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[FALSIFIED] "The unit digit at a $v=1$ prime is −1"**, which held at 661. The other two $v=1$ hits have digits 1 (433a1/13) and 2 (446d1/7).
 - **[CONSEQUENCE, conditional on RC-2]** The census implies $q$-saturation of the 5077a1 basis at all 9,550 ordinary primes $\le10^5$ (via $R(B)=[\mathrm{sat}:B]^2R(\mathrm{sat})$).
 - **[LEAD]** Arithmetic meaning of the 661 null vector.
+
+## 2026-12-11 — RC-4: rank-3 depth-2 lemma for c_3 (Claude)
+- **[PROOF + VERIFIED NUMERICALLY] The depth-2 lemma holds for any weight $F$ with $p$-integral Taylor coefficients.**
+  - For $c_3$ the linear weight is $F_3'(y)=(3y^2-6y+2)/6$.
+  - The $\pm b$ pairing does not depend on the parity of $F$.
+  - Checked at $p=7,11$ on 5077a1 against brute force, raw moments and PARI `mspadicseries`.
+- **[VERIFIED NUMERICALLY] Normalization.** PARI's `msfromell(E,1)` symbol equals $x^+/\Omega_0$ exactly for 5077a1 (Birch twist ratio 1, $D=5,8$). `mspadicseries` = 2 × the paper's $c_j$.
+- **[VERIFIED NUMERICALLY] p-adic BSD consistency.** At $p=7,11$, $c_3\equiv(1-\alpha^{-1})^2R_\gamma\pmod{p^2}$ exactly (30, 32). At 661 the predicted $c_3\equiv138\cdot661\pmod{661^2}$.
+- **[OBSTACLE]** PARI's overconvergent `mspadicinit` at level 5077 needs about 8 GB at $p=11$ with moment precision 3. It is infeasible as an independent check at $p=661$, so the depth-2 and raw-moment integrators must be cross-checked against each other there.

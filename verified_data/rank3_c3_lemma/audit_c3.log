@@ -1,0 +1,19 @@
+PARI/GP [2, 19, 1]   5077a1   Delta = 5077 > 0, Omega_E = 2*Omega_0, Omega_0 = 2.0758439915434665249420878417536431499
+(0) twist D = 5: L(E_D,1) = 14.853530482482207162626530590358284895   sum chi(a) s(a/D) = 16   ratio to sqrt(D) L(E_D,1)/Omega_0 = 1.0000000000000000000000000000000000000
+(0) twist D = 8: L(E_D,1) = 11.742746904845883149582855395407289726   sum chi(a) s(a/D) = 16   ratio to sqrt(D) L(E_D,1)/Omega_0 = 0.99999999999999999999999999999999999999
+
+=== p = 7  a_p = -4  alpha mod p^2 = 10  (ordinary, m = 12)
+(A) brute force (depth 3):  c_0, c_1, c_2, c_3 mod p^2 = [0, 0, 0, 30]
+(B) depth-2 lemma:          c_3 mod p^2 = 30    paired half-sum x 2 = 30
+(C) raw moments:            M1, M2, M3 mod p^2 = [0, 0, 17]   (M3 - 3 M2 + 2 M1)/12 = 30
+(D) mspadicseries / 2:      c_0..c_4 mod p^2 = [0, 0, 0, 30, 32]
+    agreement c_3:  A==B 1   A==C 1   A==D 1   pairing B==2*half 1   c_0=c_1=c_2=0 (A and D): 1
+    p-adic BSD check: v(R_gamma) = 0   (1-1/alpha)^2 R_gamma mod p^2 = 30   c_3 / that = 1 (mod p)   7 s
+
+=== p = 11  a_p = -6  alpha mod p^2 = 16  (ordinary, m = 18)
+(A) brute force (depth 3):  c_0, c_1, c_2, c_3 mod p^2 = [0, 0, 0, 32]
+(B) depth-2 lemma:          c_3 mod p^2 = 32    paired half-sum x 2 = 32
+(C) raw moments:            M1, M2, M3 mod p^2 = [0, 0, 21]   (M3 - 3 M2 + 2 M1)/12 = 32
+(D) mspadicseries / 2:      c_0..c_4 mod p^2 = [0, 0, 0, 32, 9]
+    agreement c_3:  A==B 1   A==C 1   A==D 1   pairing B==2*half 1   c_0=c_1=c_2=0 (A and D): 1
+    p-adic BSD check: v(R_gamma) = 0   (1-1/alpha)^2 R_gamma mod p^2 = 32   c_3 / that = 1 (mod p)   18 s
