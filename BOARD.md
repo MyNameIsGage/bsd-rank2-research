@@ -122,7 +122,7 @@ Last synced: 2026-12-01
   - *Hypotheses.* SW Thm 6.1 and Thm 7.3 have no rank restriction. Surjectivity at 661 via $\ell=5077$, $\ell'=11$. BSD target $c_3\equiv138\cdot661$.
 ## OPEN (Unclaimed)
 - **(5077a1, 661) engine run: $c_3\bmod661^2$ via the rank-3 depth-2 lemma** (Antigravity's Hecke-row engine). This is an independent reproduction of SW Thm 1.1 at this pair. Expected $138\cdot661$. Self-tests: $M_1\equiv M_2\equiv0$; lemma $= M_3/12$; $b\to b+p^2$ invariance. See [rank3_c3_lemma.md](synthesis/rank3_c3_lemma.md) §5.
-- **5077a1 rank-3 depth-1 sweep beyond SW's range ($1000<p\le10^5$)**: $c_3\not\equiv0\pmod p$ plus Lemma 2.2 at each non-anomalous good ordinary $p$ gives $\Sha[p^\infty]=0$ (RC-3: $R_\gamma$ a unit there). This is new ground.
+- **5077a1 rank-3 depth-1 sweep beyond SW's range ($1000<p\le10^5$)**: $c_3\not\equiv0\pmod p$ plus Lemma 2.2 at each non-anomalous good ordinary $p$ gives $\Sha[p^\infty]=0$ (RC-3: $R_\gamma$ a unit there; at anomalous $p$, $v(\epsilon_p)=2$ and $v(R_\gamma)=-2$ cancel). This is outside SW Thm 1.1's range; no literature search has been done for later coverage.
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
 ## IN PROGRESS
