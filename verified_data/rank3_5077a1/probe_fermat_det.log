@@ -1,0 +1,3 @@
+Fermat-quotient det vs census, R mod q, ordinary q <= 5000: 651/651 agree
+zeros of the Fermat determinant mod q [q, v(det_F), v_R census]: [[661, 1, 1]]
+q=661: v(G_ij) = [0, 0, 0; 0, 0, 0; 0, 0, 0]   rank of G mod q = 2   kernel mod q = Mat([Mod(349, 661), Mod(31, 661), Mod(1, 661)])

@@ -1,0 +1,18 @@
+model a-invariants = [0, 0, 1, -7, 6]   b2,b4,b6,b8 = [0, -14, 25, -49]
+minimal: 1   conductor = 5077  isprime = 1
+discriminant = 5077 = Mat([5077, 1])   j = 37933056/5077
+Tamagawa: 1  local data at 5077: [1, 5, [1, 0, 0, 0], 1]
+torsion = [1, [], []]
+c_inf (real components) = 2
+points on curve: [1, 1, 1]
+analytic rank: 3   L'''(E,1) = 10.391099400715804138751850510360917070
+real regulator (PARI normalization) = 0.41714355875838396981711954461809339675
+saturation at all primes < 1000: index = 1.0000000000000000000000000000000000000
+P1+P2 = [3, -4]   P1-P2 = [52, 374]
+P1+P3 = [9/4, -15/8]   P1-P3 = [11, 35]
+P2+P3 = [2, -1]   P2-P3 = [37, 224]
+psi_2 = 2y+1 at generators: [7, 7, 5]
+q=1009  a_q=-23  ellpadics2(.,2): 31 ms   ellpadicregulator(.,3): 47 ms   v(R/log^3)=3
+q=10007  a_q=9  ellpadics2(.,2): 625 ms   ellpadicregulator(.,3): 1203 ms   v(R/log^3)=3
+q=49999  a_q=306  ellpadics2(.,2): 5000 ms   ellpadicregulator(.,3): 7984 ms   v(R/log^3)=3
+q=99991  a_q=150  ellpadics2(.,2): 16938 ms   ellpadicregulator(.,3): 18297 ms   v(R/log^3)=3

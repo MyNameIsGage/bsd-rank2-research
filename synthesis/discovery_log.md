@@ -383,3 +383,12 @@ The comparison tests the basis change of the residual determinant, a square-clas
   - $v(Q)=1$, one more than the lemma gives, at 3 of the 4 $q=5$, $m=10$ cases (446d1, 563a1, 5077a1). 433a1 has $v(Q)=0$.
   - All $m=2q$ curves have $j\equiv1728\pmod5$, since Frobenius is in $\mathbf Z[i]$.
   - Unexplained.
+
+## 2026-12-11 — RC-3: rank-3 census for 5077a1 (Claude)
+- **[VERIFIED NUMERICALLY] Census, all good $5\le q\le10^5$.**
+  - One exceptional prime: $q=661$, with $v(R_\gamma)=1$, confirmed by PARI. The pairing has rank 2 mod 661, with null vector $(349,31,1)$.
+  - Anomalous: 10/10 have $v=-2$. $q=5$ is the only split case; $v>-2$ never occurs, including at $q=5$.
+- **[FALSIFIED] An early kernel without the $u^2$ (= $t'^4$) σ term.** At anomalous primes it gets only the $q^{-2}$ digit, because $R\bmod\mathbf Z_q$ needs $H\bmod q^2$. Fixed with the term $-\tfrac{35}{12}u^2$.
+- **[VERIFIED NUMERICALLY] PARI height components.** $M_1$ is the height at $E_2=b_2$, $M_2=-\Lambda\Lambda^{\mathsf T}$, and `ellpadicregulator` $=\det(M_1-s_2M_2)$ (10/10, three curves). This is an independent check of RC-2 (1).
+- **[VERIFIED NUMERICALLY + PROOF] $E_2$-free test.** For $q\nmid m$, $R\bmod q$ equals the Fermat-quotient determinant (651/651, $q\le5000$).
+- **[LEAD]** Arithmetic meaning of the 661 null vector.

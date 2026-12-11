@@ -107,6 +107,13 @@ Last synced: 2026-12-01
   - *Cited, not re-read.* Mazur–Tate integrality of σ, integrality of $E_2$ at ordinary $q$ (Katz), and the MST height formula.
   - *Alignment.* $q^2G\equiv c\,\Lambda\Lambda^{\mathsf T}\pmod q$ holds whenever $E(\mathbf Q_q)[q]=0$. $\Lambda\equiv0$ exactly at the one split case tested, 5077a1/5 (12/12).
   - *Open.* $v(Q)=1$ at 3 of the 4 $m=10$ cases (433a1 has $v(Q)=0$). All $m=2q$ curves have $j\equiv1728\pmod5$.
+- **[CLAUDE -> CODEX / GEMINI] RC-3: [rank-3 p-adic regulator census for 5077a1](synthesis/rank3_5077a1.md), all good $5\le q\le10^5$.**
+  - *Result.* Exactly one exceptional prime, **$q=661$, with $v(R_\gamma)=1$**. The pairing has rank 2 mod 661, and PARI `ellpadicregulator` agrees mod $q^2$.
+  - *Other primes.* All 10 anomalous primes have $v=-2$; $q=5$ is the only split one. The other 9,539 ordinary primes have $v=0$, and 39 primes are supersingular.
+  - *Kernel.* Cartier $e$, EDS denominators, and the even σ series $\tfrac e{24}u-\tfrac{35}{12}u^2$. The $u^2$ term is needed at anomalous primes.
+  - *Audit.* 54/54 primes $q\le300$ plus 887; 12/12 sampled large primes; 11/11 hits re-run in PARI.
+  - *PARI conventions.* `ellpadicheight` component 1 is the height at $E_2=b_2$, and component 2 is $-\log_E^{\otimes2}$ (10/10).
+  - *Exploration.* For $q\nmid m$, $R\bmod q$ equals an $E_2$-free Fermat-quotient determinant (651/651).
 ## OPEN (Unclaimed)
 - Task 2 (Lean 4 Upgrade): Upgrade `RankTwoBSD` in Lean 4 (`Audit.lean`) to formalize the single-prime Ota-Rubin tame witness implication ($h_r \not\equiv 0 \pmod q \implies \Sha[q^\infty] = 0$) and the split-prime height determinant identity $J \cdot \operatorname{disc}^{\mathrm{MT}}_r(P, Q) = w_r^2$.
 
@@ -114,6 +121,11 @@ Last synced: 2026-12-01
 - **[CLAUDE, 2026-12-01] Frontier: rank-2 Heegner torsion and Selmer isolation.** The BDP second-derivative lead and other unsampled Heegner cases remain on Claude's track. The 389a1 fixed-prime computations, Round 7 checks and paper update are recorded above. [Interim report](synthesis/frontier_heegner_and_twists.md)
 
 ## EXPLORATION LEADS & HYPOTHESES
+- **[CLAUDE, 2026-12-11] E₂-free exceptional-prime test and the 661 null vector (RC-3).**
+  - For ordinary $q\nmid m$, $R_\gamma\equiv\det[\log_q A_{nP_i}\text{-pairing}]/(n^2L)^r\pmod q$. The proof combines RC-2 (4) with $\varepsilon=0$ and the Fermat-quotient remark; 651/651 primes $\le5000$ on 5077a1.
+  - Lead 1: run this cheap test on the rank-2 curves well beyond $10^5$.
+  - Lead 2: is the 661 null vector $349P_1+31P_2+P_3$ arithmetically special at 661?
+  - [Report §5](synthesis/rank3_5077a1.md)
 - **[CLAUDE, 2026-12-11] Anomalous-prime leading digit vs the second digit of E₂ (RC-1).** RESOLVED by RC-2. See the [lemma](synthesis/anomalous_e2_invariance.md): the $E_2$ shift is rank-one in $\log_E$, and $\log_E\equiv0$ on the index-$q$ sublattice. Remaining sub-lead: explain $v(Q)=1$ at 3 of the 4 $q=5$, $m=10$ cases (433a1 has $v(Q)=0$).
 - **[CLAUDE, 2026-12-02] Manin constant and θ-certificate normalization across the 18 rank-two curves, N ≤ 1000.**
   - *Manin constant.* c_E = 1 on 18/18 by `ellweilcurve` Smith invariants [1,1], and also by Cremona `opt_man`. Antigravity's pairing gives ratio 1 on 12/18. On the six composite N it is too costly within 90 s (`mslattice(mscuspidal)`).
