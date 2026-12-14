@@ -1,0 +1,273 @@
+{
+  "curve": "234446a1",
+  "base": "b5f581caae3910a8f2873854c408a3f94b3926b1",
+  "gamma": 158,
+  "modulus": 24649,
+  "components": 2,
+  "normalization": "connected M_j, full-period c4, R_gamma = Reg_p / log_p(gamma)^4",
+  "symbols": {
+    "classes": 351672,
+    "bound": 342,
+    "w2_lifts": 71347,
+    "cusp_count": 28519,
+    "max_denominator": 682,
+    "max_terms_used": 701778,
+    "ellan_terms": 3493455,
+    "ellan_sha256": "6ab1e3502d26d588ef1301b3ba034e7e199a1ff0ea66b520b995564b0f79fc67",
+    "manin_sha256": "54d94ef4d8600bae856093c77d3bd22bcf6ab264970854eb722f37c3fb551011",
+    "max_residual_trillionths": 7861,
+    "min_edge": -15,
+    "max_edge": 15,
+    "old_cusps_reproduced": 6244
+  },
+  "coefficient": {
+    "p": 157,
+    "ap": 9,
+    "alpha_mod_p2": 19163,
+    "depth3_units": 3845244,
+    "parents": 24492,
+    "pairs": 12246,
+    "rows": 111274,
+    "affine_edges": 111108,
+    "nonaffine_edges": 4917,
+    "row_sha256": "ac3028e8dcd968cb16fbc5a19d413775d5f984e902e51dfa454f530438c9a08f",
+    "direct_sha256": "e103352ae42e672e9653e7eae97b386c8c5f9f189b6376b1ae94b88d1f242cb2",
+    "M_mod_p2": [
+      0,
+      0,
+      0,
+      0,
+      9734
+    ],
+    "constant": 10990,
+    "correction": 18997,
+    "paired": 5338,
+    "raw": 5338,
+    "direct": 5338,
+    "cubic_control": 14444,
+    "pairs_failing_constant": 12093,
+    "pairs_failing_cubic": 12093,
+    "roots_quartic_and_difference": [
+      [
+        80
+      ],
+      [
+        27
+      ]
+    ],
+    "zero_S_pairs": 75,
+    "control_symmetric_difference": 156
+  },
+  "arithmetic": {
+    "model": [
+      1,
+      -1,
+      0,
+      -79,
+      289
+    ],
+    "basis": [
+      [
+        6,
+        -1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        -2
+      ],
+      [
+        8,
+        7
+      ]
+    ],
+    "conductor": 234446,
+    "minimal_discriminant": 468892,
+    "tamagawa": [
+      2,
+      1
+    ],
+    "torsion": 1,
+    "ordinary": true,
+    "nonanomalous": true,
+    "cardinality": 149,
+    "reduction_det_mod_p": 92,
+    "frobenius": [
+      11,
+      -6,
+      -8
+    ],
+    "multiplicative_prime": 117223,
+    "v_discriminant_at_117223": 1,
+    "surjective_mod_p": true,
+    "epsilon_mod_p2": 19525,
+    "R_gamma_mod_p2": 19939,
+    "v_R_gamma": 1,
+    "v_c4": 1,
+    "product_mod_p2": 5338,
+    "c4_over_p_mod_p": 34,
+    "product_over_p_mod_p": 34,
+    "ratio_mod_p": 1,
+    "rank": 4,
+    "analytic_T_order": 4,
+    "algebraic_T_order": 4,
+    "sha_primary_order_upper_bound": 1
+  },
+  "controls": [
+    {
+      "p": 5,
+      "ap": -4,
+      "alpha_mod_p2": 16,
+      "depth3_units": 100,
+      "parents": 20,
+      "pairs": 10,
+      "rows": 46,
+      "affine_edges": 35,
+      "nonaffine_edges": 0,
+      "row_sha256": "fb54b6e1c9446ba99b7db915882a88c3061fd3793962683ec17e90736f58dc4c",
+      "direct_sha256": "1a69deec353431e01d63f688540aa963f818539e12f0b0b20bf378c6748f6d85",
+      "M_mod_p2": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "constant": 11,
+      "correction": 0,
+      "paired": 11,
+      "raw": 11,
+      "direct": 11,
+      "cubic_control": 11,
+      "pairs_failing_constant": 5,
+      "pairs_failing_cubic": 5,
+      "roots_quartic_and_difference": [
+        [
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "zero_S_pairs": 4,
+      "control_symmetric_difference": 2
+    },
+    {
+      "p": 7,
+      "ap": -5,
+      "alpha_mod_p2": 16,
+      "depth3_units": 294,
+      "parents": 42,
+      "pairs": 21,
+      "rows": 108,
+      "affine_edges": 86,
+      "nonaffine_edges": 0,
+      "row_sha256": "f1b7902cf7f89bb03c936aebb164db6999bebb0e14a33ab90ca4a8e2445b7358",
+      "direct_sha256": "f4b51a29c0c9cba8141479950f9f93708bf0271d7bde602a6fad85c9e132a28a",
+      "M_mod_p2": [
+        0,
+        0,
+        0,
+        0,
+        28
+      ],
+      "constant": 14,
+      "correction": 7,
+      "paired": 21,
+      "raw": 21,
+      "direct": 21,
+      "cubic_control": 35,
+      "pairs_failing_constant": 14,
+      "pairs_failing_cubic": 15,
+      "roots_quartic_and_difference": [
+        [
+          5
+        ],
+        [
+          0
+        ]
+      ],
+      "zero_S_pairs": 4,
+      "control_symmetric_difference": 5
+    },
+    {
+      "p": 11,
+      "ap": -6,
+      "alpha_mod_p2": 16,
+      "depth3_units": 1210,
+      "parents": 110,
+      "pairs": 55,
+      "rows": 322,
+      "affine_edges": 266,
+      "nonaffine_edges": 0,
+      "row_sha256": "533333c83a041e1fca4c79ab4a052d2b8729d962c34ba5e99275b8910e54ed64",
+      "direct_sha256": "6780a59169ca829de12805d863bf94252fd4fbce5b843801bc94534a10ae74e3",
+      "M_mod_p2": [
+        0,
+        0,
+        0,
+        0,
+        63
+      ],
+      "constant": 57,
+      "correction": 88,
+      "paired": 24,
+      "raw": 24,
+      "direct": 24,
+      "cubic_control": 24,
+      "pairs_failing_constant": 37,
+      "pairs_failing_cubic": 50,
+      "roots_quartic_and_difference": [
+        [
+          5,
+          7,
+          9
+        ],
+        []
+      ],
+      "zero_S_pairs": 5,
+      "control_symmetric_difference": 13
+    },
+    {
+      "p": 13,
+      "ap": -6,
+      "alpha_mod_p2": 137,
+      "depth3_units": 2028,
+      "parents": 156,
+      "pairs": 78,
+      "rows": 484,
+      "affine_edges": 405,
+      "nonaffine_edges": 0,
+      "row_sha256": "40473cd4851af5e40e5c9d2ecbe48ad8f645e7e72630c9af152da2a33464aacf",
+      "direct_sha256": "011fdedb1c52c72d7cd9b87695c32fe53db08da6f0e1a692725c358d270a53a5",
+      "M_mod_p2": [
+        0,
+        0,
+        0,
+        0,
+        21
+      ],
+      "constant": 37,
+      "correction": 143,
+      "paired": 11,
+      "raw": 11,
+      "direct": 11,
+      "cubic_control": 37,
+      "pairs_failing_constant": 67,
+      "pairs_failing_cubic": 73,
+      "roots_quartic_and_difference": [
+        [
+          8
+        ],
+        []
+      ],
+      "zero_S_pairs": 5,
+      "control_symmetric_difference": 6
+    }
+  ],
+  "conclusion": "Sha(234446a1/Q)[157^infinity] = 0 by the ordinary upper bound",
+  "justification": "See README.md and hypotheses.md"
+}
