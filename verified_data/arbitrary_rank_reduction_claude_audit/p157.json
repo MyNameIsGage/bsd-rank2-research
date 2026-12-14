@@ -1,0 +1,77 @@
+{
+ "cf_vs_fourier": {
+  "125": {
+   "cusps": 100,
+   "mismatches": 0,
+   "residual": 7.318590178329032e-12,
+   "seconds": 0.3
+  },
+  "343": {
+   "cusps": 294,
+   "mismatches": 0,
+   "residual": 6.789013795582832e-12,
+   "seconds": 0.0
+  },
+  "1331": {
+   "cusps": 1210,
+   "mismatches": 0,
+   "residual": 6.660449969331239e-12,
+   "seconds": 0.0
+  },
+  "2197": {
+   "cusps": 2028,
+   "mismatches": 0,
+   "residual": 6.8189898172477115e-12,
+   "seconds": 0.1
+  },
+  "157": {
+   "cusps": 156,
+   "mismatches": 0,
+   "residual": 5.824229987183571e-12,
+   "seconds": 0.0
+  },
+  "24649": {
+   "cusps": 24492,
+   "mismatches": 0,
+   "residual": 8.86490880702695e-12,
+   "seconds": 0.6
+  }
+ },
+ "depth3_seconds": 5.1,
+ "distribution_failures_depth3": 0,
+ "distribution_failures_depth2": 0,
+ "p": 157,
+ "ap": 9,
+ "alpha_mod_p2": 19163,
+ "M_mod_p2": [
+  0,
+  0,
+  0,
+  0,
+  9734
+ ],
+ "c_mod_p2": [
+  0,
+  0,
+  0,
+  0,
+  5338
+ ],
+ "c4_stirling": 5338,
+ "c4_over_p": 34,
+ "paired": {
+  "pairs": 12246,
+  "constant": 10990,
+  "correction": 18997,
+  "total": 5338
+ },
+ "codex_parents_compare": {
+  "rows": 12246,
+  "mismatches": {
+   "s2": 0,
+   "s1": 0,
+   "S": 0,
+   "eta": 0
+  }
+ }
+}

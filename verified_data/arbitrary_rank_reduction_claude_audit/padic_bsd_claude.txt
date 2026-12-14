@@ -1,0 +1,5 @@
+p=5 a_p=-4  v(eps)=2  R_gamma=2*5^-2 + 5^-1 + O(5^0)  2*eps*R_gamma=1 + 2*5 + O(5^2)
+p=7 a_p=-5  v(eps)=0  R_gamma=6*7 + 2*7^2 + O(7^3)  2*eps*R_gamma=3*7 + O(7^3)
+p=11 a_p=-6  v(eps)=0  R_gamma=5 + 9*11 + O(11^2)  2*eps*R_gamma=2 + 2*11 + O(11^2)
+p=13 a_p=-6  v(eps)=0  R_gamma=12 + O(13^2)  2*eps*R_gamma=11 + O(13^2)
+p=157 a_p=9  v(eps)=0  R_gamma=127*157 + 110*157^2 + O(157^3)  2*eps*R_gamma=34*157 + 11*157^2 + O(157^3)
