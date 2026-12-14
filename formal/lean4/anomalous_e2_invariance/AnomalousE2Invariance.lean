@@ -3,4 +3,5 @@ module
 public import AnomalousE2Invariance.MatrixDetLemma
 public import AnomalousE2Invariance.PadicValuations
 public import AnomalousE2Invariance.Theorem41
+public import AnomalousE2Invariance.KappaCriterion
 public import AnomalousE2Invariance.Examples
