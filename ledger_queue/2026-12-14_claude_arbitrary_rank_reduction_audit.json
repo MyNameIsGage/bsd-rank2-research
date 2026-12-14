@@ -69,7 +69,27 @@
       "computed_1_27_plus": 0,
       "computed_1_7_minus": 1,
       "computed_1_7_plus": 0,
-      "computed_1_21_plus": 1
+      "computed_1_21_plus": 1,
+      "noncircular_T5_from_denominator_135_nonzero_rhs": 0
+    },
+    "split_point_max_deviation": 2.4e-13,
+    "hecke_complex_max_error_over_Omega": 2e-11,
+    "ellrank_bounds": [
+      4,
+      4
+    ],
+    "regulator_scan_below_500": {
+      "good_ordinary_primes": 90,
+      "positive_v_R_gamma": [
+        [
+          7,
+          1
+        ],
+        [
+          157,
+          1
+        ]
+      ]
     }
   },
   "preprint_dependencies": [],
@@ -84,5 +104,20 @@
     "exp3B_mathematics_and_numerics": "PASS",
     "exp3B_bundle_hygiene": "NEEDS FIX: uncommitted (11 files), README.md and SHA256SUMS missing so verify.py fails; reweight() passes"
   },
-  "conclusion": "Exp 3 PASS; Exp 3B certificate Sha(234446a1/Q)[157^inf] = 0 independently reproduced (PASS), pending a clean commit of Codex's bundle."
+  "conclusion": "Exp 3 PASS; Exp 3B certificate Sha(234446a1/Q)[157^inf] = 0 independently reproduced (PASS), pending a clean commit of Codex's bundle.",
+  "reports": [
+    "synthesis/arbitrary_rank_reduction_claude_audit.md"
+  ],
+  "receipts": [
+    "verified_data/arbitrary_rank_reduction_claude_audit/small_primes.json",
+    "verified_data/arbitrary_rank_reduction_claude_audit/p157.json",
+    "verified_data/arbitrary_rank_reduction_claude_audit/arithmetic_claude.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/padic_bsd_claude.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/freezing_depth.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/selftests.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/rank_and_scan.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/wuthrich_s9_probe.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/lead_prime_power_zeros.txt",
+    "verified_data/arbitrary_rank_reduction_claude_audit/msinit_probe.log"
+  ]
 }

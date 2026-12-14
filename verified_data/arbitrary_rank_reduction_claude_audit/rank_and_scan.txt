@@ -1,0 +1,2 @@
+ellrank: [4, 4]
+good ordinary primes < 500 (excluding 2): 90   positive v(R_gamma): [[7, 1], [157, 1]]

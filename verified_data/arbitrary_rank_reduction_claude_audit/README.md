@@ -21,13 +21,15 @@ Nothing here imports or copies Codex's `symbols.py`, `kernel.c`, `audit.py`, `ma
 | `wuthrich_s9_probe.py` | All plus symbols with denominator ≤ 40; the Wuthrich §9 check. → `wuthrich_s9_probe.txt` |
 | `lead_prime_power_zeros.py` | Exploration: plus symbols vanish at 3, 9, 27 but **not** at 81 (falsified). → `lead_prime_power_zeros.txt` |
 | `msinit_probe.gp/.log` | Dead end: `msinit(234446,2,1)` overflows a 28 GB PARI stack. |
+| `selftests.py` | Split-point independence, Hecke on complex λ, [1/7]^±, and the non-circular T₅ proof that [a/27]⁺ = 0 from denominator-135 symbols. → `selftests.txt` |
+| `rank_and_scan.gp` | `ellrank` bounds and the v(R_γ) scan over good ordinary p < 500. → `rank_and_scan.txt` |
 | `fill_probe.py` | Coverage probe for the relation fill (cost caps 3e5 to 2.5e6). |
 | `convert_an.py` | Converts the `an.txt` text export to `an.npy`. |
 
 ## Replay (PARI/GP 2.19.1, Python 3.13, NumPy; no C compiler needed)
 
 ~~~sh
-gp -q -f export_an.gp              # ~10 min; writes the scratchpad an.txt
+gp -q -f export_an.gp              # several minutes (not timed); writes the scratchpad an.txt
 python -B convert_an.py
 python -B small_primes.py 5 7 11 13
 python -B manin_table.py           # ~40 s
@@ -35,6 +37,8 @@ python -B p157.py <path to Codex parents.csv>   # optional argument
 gp -q -f -s 512M arithmetic_claude.gp
 gp -q -f padic_bsd_claude.gp
 python -B freezing_depth.py
+python -B selftests.py
+gp -q -f -s 512M rank_and_scan.gp
 ~~~
 
 Scratchpad paths are hard-coded in `fourier.py` and `manin_table.py` (`SP`). Edit them to replay elsewhere.

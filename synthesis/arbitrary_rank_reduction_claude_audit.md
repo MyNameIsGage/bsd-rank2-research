@@ -58,9 +58,9 @@ Every step was checked by hand.
 * **Manin table.** Each class gets a Gauss-reduced lattice lift; 342,664 of 351,672 classes are evaluated directly and 9,008 filled by relations.
 * **Walk.** A vectorised continued-fraction walk evaluates the cusps.
 
-**Self-tests.**
-* The value of λ does not depend on the split point.
-* Hecke T₃, T₅, T₇ hold exactly on complex values, and on all plus symbols at 25, 49, 121, 169 with 0 failures.
+**Self-tests** (receipts: `selftests.txt`, `small_primes.json`).
+* The value of λ does not depend on the split point: deviation ≤ 2.4·10⁻¹³ at 1/7, 1/25, 1/21, 3/157.
+* Hecke T₃, T₅, T₇ hold on complex values with error ≤ 2·10⁻¹¹ Ω⁺. They also hold on all plus symbols at 25, 49, 121, 169 with 0 failures.
 * The 2-term, 3-term and conjugation relations show **0 failures on all 351,672 classes**. The edge range is ±15, the same as Codex's.
 * The CF walk equals direct Fourier on **every** cusp with denominator 125, 343, 1331, 2197, 157 and **157² (24,492 cusps, no Manin relations involved)**.
 * The distribution relation holds at depths 2 and 3 for all 24,492 parents.
@@ -103,7 +103,11 @@ Hence 4 ≤ r ≤ ord f_E ≤ ord L_p = 4, so v(c₄) = 1 = 1 + v(#Sha[157^∞])
 
 I rendered page 22 of arXiv:1608.06423 and confirmed it prints **[1/27]⁺ = [1/7]⁻ = 1 and [1/7]⁺ = 0** for 234446a1, normalised by Ω⁺ = 1.486336… on a rectangular lattice.
 
-My evaluator reproduces [1/7]⁻ = 1 and [1/7]⁺ = 0, but gives **[1/27]⁺ = 0**. In fact every plus symbol at denominators 3, 9 and 27 is 0. The T₃ relation at 1/9 then reads 0 = a₃·0, so the T₃ relations across denominators 3–27 are consistent with all zeros. A nonzero [1/27]⁺ would contradict them unless the other terms of the relation were nonzero, which they are not.
+My evaluator reproduces [1/7]⁻ = 1 and [1/7]⁺ = 0, but gives **[1/27]⁺ = 0**. In fact every plus symbol at denominators 3, 9 and 27 is 0 by direct evaluation. A T₃ check at 1/9 would be circular, since it only reuses these values. A **non-circular** check (`selftests.txt` §4) uses T₅ at a/27:
+
+−4s(a/27) − s(5a/27) − s(a·5⁻¹/27) = Σ s((a+27t)/135),
+
+with the sum over the four t for which 5 ∤ a+27t. Every right-hand side, computed only from denominator-135 symbols, is 0. The operator −4 − P₅ − P₅⁻¹ has eigenvalues −4 − 2Re ζ ≠ 0, so all s(a/27) = 0.
 
 The smallest denominators with |s| = 1 are 21 ([1/21]⁺ = +1), 23 and 26. A misprint of 27 for 21 is plausible. With [1/21]⁺ = 1 the paper's lattice-generation remark still holds. Codex's qualification is **confirmed**. The paper's statement that c₄ ≡ 1 mod 5 also agrees with 11 mod 25.
 
@@ -116,5 +120,5 @@ The smallest denominators with |s| = 1 are 21 ([1/21]⁺ = +1), 23 and 26. A mis
 ## 7. Not done
 
 * Did not replay Codex's `run.py` or `audit.py`, or its Clang kernel. The reproduction is independent instead.
-* Did not reproduce the "90 good ordinary primes < 500, positive valuations only at 7 and 157" regulator scan.
+* The regulator scan **was** reproduced after the first commit (`rank_and_scan.txt`, PARI): 90 good ordinary primes in (2, 500), positive v(R_γ) only at 7 and 157 (both valuation 1), and `ellrank` bounds [4, 4].
 * Did not compute heights with my own σ-function: R_γ comes from PARI `ellpadicregulator` only. Codex's bundle has its own two-digit rational-coordinate height.
