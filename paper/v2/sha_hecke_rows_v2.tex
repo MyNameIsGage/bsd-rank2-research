@@ -32,6 +32,8 @@
 \allowdisplaybreaks[1]
 \setlength{\emergencystretch}{2em}
 \input{tables/macros.tex}
+% Expandable include, so that \bottomrule can follow a generated table body.
+\makeatletter\newcommand{\tablerows}[1]{\@@input #1 }\makeatother
 
 \begin{document}
 
@@ -285,20 +287,6 @@ It is the branch of the trivial power of \(\omega\). We also use the
 \emph{connected-period} measure \(\mu_0=c_\infty\mu_E\), whose values involve
 only \(s\).
 
-\begin{remark}[conventions and invariance]\label{rem:conventions}
-Replacing \(s\) by \(-s\), or \(\Omega_E\) by \(\Omega^+\), multiplies each
-\(c_j\) by \(\pm1\) or \(c_\infty^{\pm1}\). Replacing \(\gamma\) by another
-topological generator \(\gamma'\) multiplies \(c_r\) by the unit
-\((\log_p\gamma/\log_p\gamma')^r\) when \(c_0=\dots=c_{r-1}=0\), and
-\(R_\gamma\) by the same unit. None of these choices changes the valuations
-used in Proposition~\ref{prop:bound}. With the conventions above, the
-\(p\)-adic Birch and Swinnerton-Dyer quotient
-\(c_r/(\varepsilon_pR_\gamma\Tam(E))\) is \(1\) modulo \(p\) at every
-certificate of Engine~B (Section~\ref{sec:verification}), at \(16\,231\) and at
-the twelve primes of Table~\ref{tab:twelve}; this checks that the analytic
-and algebraic normalizations agree, but it is not used in any proof.
-\end{remark}
-
 The Manin constant \(c_E\) enters because Kato's zeta elements are attached
 to the optimal curve. By Cremona's computations \(c_E=1\) for all curves
 here \cite{Cremona}, and independently \(p\nmid c_E\) for every odd prime
@@ -375,6 +363,20 @@ character, which is surjective.
 The lemma also applies with \(\ell=p\) at a prime of multiplicative
 reduction, since the Tate parametrization then gives a transvection in the
 image of inertia at \(p\) when \(p\nmid\ord_p(q_E)\).
+
+\begin{remark}[conventions and invariance]\label{rem:conventions}
+Replacing \(s\) by \(-s\), or \(\Omega_E\) by \(\Omega^+\), multiplies each
+\(c_j\) by \(\pm1\) or \(c_\infty^{\pm1}\). Replacing \(\gamma\) by another
+topological generator \(\gamma'\) multiplies \(c_r\) by the unit
+\((\log_p\gamma/\log_p\gamma')^r\) when \(c_0=\dots=c_{r-1}=0\), and
+\(R_\gamma\) by the same unit. None of these choices changes the valuations
+used in Proposition~\ref{prop:bound}. With the conventions above, the
+\(p\)-adic Birch and Swinnerton-Dyer quotient
+\(c_r/(\varepsilon_pR_\gamma\Tam(E))\) is \(1\) modulo \(p\) at every
+certificate of Engine~B (Section~\ref{sec:verification}), at \(16\,231\) and at
+the twelve primes of Table~\ref{tab:twelve}; this checks that the analytic
+and algebraic normalizations agree, but it is not used in any proof.
+\end{remark}
 
 \section{Hecke-row convolution and depth reduction for ranks two and three}\label{sec:hecke}
 
@@ -608,7 +610,7 @@ prime with nonsquare Frobenius discriminant modulo \(p\); in each case
 \(p\) & \(a_p\) & \(c_2\) & \(R_\gamma\) & \(\varepsilon_p\) &
 \(c_2/(\varepsilon_pR_\gamma)\) & \(\ell'\)\\
 \midrule
-\input{tables/twelve.tex}
+\tablerows{tables/twelve.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1214,6 +1216,10 @@ Appendix~\ref{app:repro}.
 
 \section{Tables of certificates}\label{sec:tables}
 
+This section collects the certificates and censuses used in
+Sections~\ref{sec:hecke}--\ref{sec:ss}. Every table body was generated from
+the receipts by the script described in Appendix~\ref{app:repro}.
+
 \begin{table}[htbp]
 \centering
 \caption{Exceptional pairs on rank-two curves: all pairs with \(N\le1000\),
@@ -1229,14 +1235,14 @@ Frobenius discriminant modulo \(p\). The last column names the evaluator(s);
 \toprule
 Curve & \(p\) & \(a_p\) & \(v\) & \(u\) & \(\ell\) & \(\ell'\) & Eval.\\
 \midrule
-\input{tables/rank2_exceptional.tex}
+\tablerows{tables/rank2_exceptional.tex}
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{table}[htbp]
 \centering
-\caption{Rank-three certificates. Here \(d\) is the denominator of the
+\caption{Rank-three certificates. Here \(d_E\) is the denominator of the
 symbol \(s\) on Manin symbols, \(u=c_3/p\bmod p\), \(R_\gamma/p\) is taken modulo
 \(p\), and the BSD quotient is \(c_3/(\Tam(E)\varepsilon_pR_\gamma)\bmod p\).}
 \label{tab:rank3}
@@ -1244,17 +1250,17 @@ symbol \(s\) on Manin symbols, \(u=c_3/p\bmod p\), \(R_\gamma/p\) is taken modul
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrrrrrrrrr}
 \toprule
-Curve & \(N\) & \(p\) & \(a_p\) & \(c_\infty\) & \(\Tam\) & \(d\) & \(u\) &
+Curve & \(N\) & \(p\) & \(a_p\) & \(c_\infty\) & \(\Tam\) & \(d_E\) & \(u\) &
 \(R_\gamma/p\) & BSD & \(\ell\) & \(\ell'\)\\
 \midrule
-\input{tables/rank3.tex}
+\tablerows{tables/rank3.tex}
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{table}[htbp]
 \centering
-\caption{The 28 supersingular primes \(p\le10^5\) of \(389\mathrm a1\), with the
+\caption{The 28 odd supersingular primes \(p\le10^5\) of \(389\mathrm a1\), with the
 full-period residues \(c_2^\pm\bmod p\) and the prime \(\ell'\) of
 Lemma~\ref{lem:ss-surj}. Primes marked \(^\dagger\) also have second digits,
 given in the proof of Theorem~\ref{thm:D}. The first 17 lie below \(49\,009\).}
@@ -1264,7 +1270,7 @@ given in the proof of Theorem~\ref{thm:D}. The first 17 lie below \(49\,009\).}
 \toprule
 \(p\) & \(c_2^+\) & \(c_2^-\) & \(\ell'\) & \(p\) & \(c_2^+\) & \(c_2^-\) & \(\ell'\)\\
 \midrule
-\input{tables/supersingular.tex}
+\tablerows{tables/supersingular.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1280,7 +1286,7 @@ and, in parentheses, how many have \(v_p(R_\gamma)=-2\) and \(-1\).}
 \toprule
 Curve & Ordinary & Supersingular & Anomalous & Exceptional primes\\
 \midrule
-\input{tables/rank2_census.tex}
+\tablerows{tables/rank2_census.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1296,7 +1302,7 @@ supersingular primes, and the exceptional primes.}
 \toprule
 Curve & Ordinary & Anomalous & Supersingular & Exceptional primes\\
 \midrule
-\input{tables/rank3_census.tex}
+\tablerows{tables/rank3_census.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1312,7 +1318,7 @@ Section~\ref{sec:verification}.}
 \toprule
 Curve & \(r\) & \(p\) & \(c_r\bmod p^2\)\\
 \midrule
-\input{tables/audits.tex}
+\tablerows{tables/audits.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1329,11 +1335,12 @@ rows are the rank-three certificates.}
 \toprule
 Curve & \(p\) & Table (bytes) & Digest & Time (s)\\
 \midrule
-\input{tables/hashes.tex}
+\tablerows{tables/hashes.tex}
 \bottomrule
 \end{tabular}
 \end{table}
 
+\clearpage
 \appendix
 
 \section{Reproducibility}\label{app:repro}
@@ -1341,16 +1348,17 @@ Curve & \(p\) & Table (bytes) & Digest & Time (s)\\
 Code, data and receipts are in the repository
 \begin{center}\url{https://github.com/MyNameIsGage/bsd-rank2-research}\end{center}
 The receipts cited here are those of the data revision
-\texttt{\repocommit}; the sources of this paper and the scripts that check
-it against the receipts were added in a later commit. The relevant
-directories are:
-\begin{itemize}
+\begin{center}\texttt{\repocommit};\end{center}
+the sources of this paper and the scripts that check it against the
+receipts were added in a later commit. The relevant directories are:
+\begin{itemize}\raggedright
 \item \arch{verified_data/prime16231/} and \arch{verified_data/sw_exclusions/}:
 the computation at \(16\,231\) and Evaluator~A with the 24 pairs of
 Table~\ref{tab:rank2};
-\item \arch{verified_data/selmer_determinant_and_sw49k/} and
-\arch{verified_data/kurihara_length2_codex_audit/large_q/}: the twelve primes of
-Table~\ref{tab:twelve};
+\item \arch{verified_data/determinant_and_sw_claude_audit/},
+\arch{verified_data/length4_and_sw_claude_audit/} and
+\arch{verified_data/frontier_heegner_and_twists/}: the receipts
+\arch{c2_mod_q.json} for the twelve primes of Table~\ref{tab:twelve};
 \item \arch{experiments/hecke_row_general/}: Engine~B, the Manin tables, the
 certificates of Tables~\ref{tab:rank2}--\ref{tab:rank3} and the audits of
 Table~\ref{tab:audits};

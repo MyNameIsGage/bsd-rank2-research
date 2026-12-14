@@ -5,7 +5,7 @@ Date: 2026-12-14 · Agent: Claude · Branch: `claude-track` (fast-forwarded to `
 **Manuscript:** [`paper/v2/sha_hecke_rows_v2.tex`](../paper/v2/sha_hecke_rows_v2.tex). The tables are in [`paper/v2/tables/`](../paper/v2/tables/), generated from receipts.
 **Checks:** [`verified_data/manuscript_v2/`](../verified_data/manuscript_v2/).
 
-**Status: drafted and checked, but no PDF yet.** This host has no TeX engine (no pdflatex, tectonic, MiKTeX or WSL TeX). The PDF has not been compiled, so overfull boxes and LaTeX warnings are unchecked.
+**Status: drafted, checked and compiled.** [`paper/v2/sha_hecke_rows_v2.pdf`](../paper/v2/sha_hecke_rows_v2.pdf) has 19 pages and was built with Tectonic 0.17.0 (XeTeX). The build reports no LaTeX warnings, undefined references, or overfull or underfull boxes. The pages have **not** been inspected visually, because this host has no PDF rasterizer and the in-app browser cannot screenshot a local PDF.
 
 ## Structure (as requested)
 
@@ -42,7 +42,7 @@ The appendix covers reproducibility (repository, data revision, directories, too
 - **Prop 2.1.** Now states the regulator hypothesis precisely: points of index prime to p in E(Q)/tors, rather than "r independent points". Rank-2 certificates use Cremona's allgens bases. The three rank-3 pairs are saturated at p because v_p(R_γ) = 1 < 2. The v = 2 row (709a1, 7) uses a Cremona basis.
 - **Supersingular section.** Rewritten from the long v1 §6.
   - Both signs now use the unit argument (no finite submodules, plus control).
-  - The Auslander–Buchsbaum mod-p² lemma is reduced to Remark 5.8.
+  - The Auslander–Buchsbaum mod-p² lemma is reduced to Remark 5.6.
   - The finite-layer proof now derives the vanishing of the second term from symmetrizing over α and β = −α. The surviving power is (−p)^{−⌊n/2⌋−1}.
 - **Censuses.** v1 had only the 389a1 census to 10⁶. v2 adds the five-curve rank-2 census and the eight-curve rank-3 census to 10⁵. The E₂ theorem replaces v1's two-lift consistency check.
 - **Bibliography.** Added Katz 1976 and Mazur–Tate 1991; dropped Kobayashi and Serre 1968, which are no longer cited.
@@ -74,13 +74,13 @@ The appendix covers reproducibility (repository, data revision, directories, too
 
 ## Evidence levels the paper keeps distinct
 
-- c₂⁺ for p < 49 009 is supported by three implementations plus engine S. c₂⁻ at 107 is supported by two implementations plus direct PARI evaluation. From 2957 up, and for both signs above 49 009, there is a single engine plus the BSD regulator diagnostic. Remark 5.9 says this explicitly.
+- c₂⁺ for p < 49 009 is supported by three implementations plus engine S. c₂⁻ at 107 is supported by two implementations plus direct PARI evaluation. From 2957 up, and for both signs above 49 009, there is a single engine plus the BSD regulator diagnostic. Remark 5.7 says this explicitly.
 - Hashes and run times are quoted as recorded in the receipts.
 - The supersingular `summary_sha256` field (86a9e7f8…) is **not** the SHA-256 of the file. That file's hash depends on the checkout's line endings: a45684c0… in this CRLF working tree, 295a2df8… for the committed LF blob. So the paper quotes no text-file hash, only the Manin-table digest recorded in the receipts.
 
 ## Open items and caveats (must be resolved before Zenodo v2 or journal use)
 
-1. **Compile.** Install a TeX engine (for example Tectonic, which needs the user's permission to download), or compile elsewhere. Then fix overfull boxes, especially the 12-column rank-3 table and Table 7.1. Also check amsart's uppercased title and running head, and the `\nolinkurl` paths that contain underscores.
+1. **Visual check of the PDF.** Done by script: 9 table includes now use an expandable `\tablerows` macro, so `\bottomrule` can follow a generated table body. The appendix was fixed for overfull and underfull boxes. Floats are flushed before the appendix with `\clearpage`. The conventions remark moved so the v1 numbering is kept (Prop 2.1, Lemma 2.2, Lemma 3.1). Still needed by eye: amsart's uppercased title and running head, the 12-column rank-3 table (Table 3), and the two-block supersingular table (Table 4).
 2. **Cross-audit status.** RC-2 (Theorem C), the rank-3 certificates, the >50k certificates and the 28-prime supersingular result are still READY FOR CROSS-AUDIT on the board, not VERIFIED. The paper states each theorem with proof, but the board status should be settled first.
 3. **Sources read.** Katz 1976 and Mazur–Tate 1991 are cited, not re-read, for σ-integrality and E₂-integrality. Sprung Thm 1.4 was read at source in the SS-6 audit. No literature search was done for later treatments of the pairs above 1000.
 4. **Zenodo and submission.** Zenodo is already at v3 (concept DOI 10.5281/zenodo.24754589), and the focused v1 note is under submission at Math. Comp. v2 should be a new Zenodo version only after a decision on how it relates to that submission. The bibitem `v1` cites the concept DOI.

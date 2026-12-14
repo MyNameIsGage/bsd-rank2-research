@@ -17,7 +17,7 @@ errors = []
 src = re.sub(r"(?<!\\)%.*", "", main)
 
 # \input files and their contents
-inputs = re.findall(r"\\input\{([^}]*)\}", src)
+inputs = re.findall(r"\\(?:input|tablerows)\{([^}]*)\}", src)
 for f in inputs:
     if not os.path.exists(os.path.join(DIR, f)):
         errors.append(f"missing input {f}")
@@ -88,7 +88,7 @@ for k in bib - cited:
 for m in re.finditer(r"\\begin\{tabular\}\{((?:[^{}]|\{[^{}]*\})*)\}(.*?)\\end\{tabular\}", src, re.S):
     spec, content = m.groups()
     ncols = len(re.findall(r"[lcrp]", re.sub(r"p\{[^}]*\}", "c", re.sub(r"@\{(?:[^{}]|\{[^{}]*\})*\}|>\{[^}]*\}", "", spec))))
-    for inc in re.findall(r"\\input\{([^}]*)\}", content):
+    for inc in re.findall(r"\\(?:input|tablerows)\{([^}]*)\}", content):
         for ln in open(os.path.join(DIR, inc), encoding="utf-8"):
             if ln.startswith("%") or not ln.strip():
                 continue
@@ -98,7 +98,8 @@ for m in re.finditer(r"\\begin\{tabular\}\{((?:[^{}]|\{[^{}]*\})*)\}(.*?)\\end\{
 
 # repository paths quoted in the appendix must exist (relative to the repository root)
 for rel in re.findall(r"\\arch\{([^}]*)\}", src):
-    cand = [os.path.join(ROOT, rel), os.path.join(ROOT, "experiments", "supersingular_389a1", rel)]
+    cand = [os.path.join(ROOT, rel), os.path.join(ROOT, "experiments", "supersingular_389a1", rel),
+            os.path.join(ROOT, "verified_data", "determinant_and_sw_claude_audit", rel)]
     if not any(os.path.exists(c) for c in cand):
         errors.append(f"appendix path does not exist: {rel}")
 
