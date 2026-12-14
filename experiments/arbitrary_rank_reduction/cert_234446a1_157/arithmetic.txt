@@ -1,0 +1,30 @@
+PARI [2, 19, 1], E = [1, -1, 0, -79, 289], points = [[6, -1], [4, 3], [5, -2], [8, 7]]
+minimal discriminant = 468892, ellglobalred = [234446, [1, 0, 0, 0], 2, [2, 1; 117223, 1], [[1, 6, 0, 2], [1, 5, 0, 1]]]
+bad traces at 2,117223 = [-1, 1], torsion order = 1, ellrank bounds = [4, 4]
+irreducible [r,q,a_q,a_q^2-4q] = [2, 3, -3, -3]
+irreducible [r,q,a_q,a_q^2-4q] = [3, 5, -4, -4]
+irreducible [r,q,a_q,a_q^2-4q] = [5, 3, -3, -3]
+irreducible [r,q,a_q,a_q^2-4q] = [7, 5, -4, -4]
+irreducible [r,q,a_q,a_q^2-4q] = [157, 11, -6, -8]
+reduction [q,m,T,row] = [1429, 1413, [1365, 688], [1, 144, 5, 139]]
+reduction [q,m,T,row] = [1867, 1884, [1419, 161], [1, 24, 153, 37]]
+reduction [q,m,T,row] = [1901, 1884, [1473, 1280], [1, 51, 53, 72]]
+reduction [q,m,T,row] = [2467, 2512, [389, 1640], [1, 7, 14, 77]]
+det(reductions) mod 157 = 92
+p = 157, [a_p,m,M,A,B,s] = [9, 149, 298, 9, 22, 15]
+normalized Gram matrix mod p^2 = [8757, 2020, 5809, 12439; 2020, 22325, 15775, 11273; 5809, 15775, 2044, 19620; 12439, 11273, 19620, 10492]
+[alpha,epsilon,R_gamma,2*epsilon*R_gamma] mod p^2 = [19163, 19525, 19939, 5338]
+R_gamma/p and 2*epsilon*R_gamma/p mod p = [127, 34]
+PARI n = 9, slope and Gram matrix agree, R_gamma mod p^4 = 153657156
+PARI n = 14, slope and Gram matrix agree, R_gamma mod p^4 = 153657156
+p = 7, [a_p,m,M,A,B,s] = [-5, 13, 26, 2, 4, 5]
+normalized Gram matrix mod p^2 = [11, 25, 10, 4; 25, 47, 32, 7; 10, 32, 40, 48; 4, 7, 48, 11]
+[alpha,epsilon,R_gamma,2*epsilon*R_gamma] mod p^2 = [16, 16, 42, 21]
+PARI n = 9, slope and Gram matrix agree, R_gamma mod p^4 = 483
+PARI n = 14, slope and Gram matrix agree, R_gamma mod p^4 = 483
+p = 11, [a_p,m,M,A,B,s] = [-6, 18, 18, 5, 2, 4]
+normalized Gram matrix mod p^2 = [42, 105, 9, 54; 105, 97, 101, 9; 9, 101, 49, 0; 54, 9, 0, 49]
+[alpha,epsilon,R_gamma,2*epsilon*R_gamma] mod p^2 = [16, 42, 104, 24]
+PARI n = 9, slope and Gram matrix agree, R_gamma mod p^4 = 1072
+PARI n = 14, slope and Gram matrix agree, R_gamma mod p^4 = 1072
+PASS

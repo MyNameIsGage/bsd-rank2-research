@@ -1,0 +1,14 @@
+PARI [2, 19, 1]
+234446a1 model [1, -1, 0, -79, 289]
+Cremona points [[6, -1], [4, 3], [5, -2], [8, 7]]
+Minimal discriminant 468892, conductor and local data [234446, [1, 0, 0, 0], 2, [2, 1; 117223, 1], [[1, 6, 0, 2], [1, 5, 0, 1]]]
+Traces at 2 and 117223 [-1, 1]
+Global root number 1, torsion [1, [], []]
+ellrank bounds [4, 4], ellsaturation(B,14) unchanged 1
+Connected real period 1.48633592363166776800088865040018355187273273925806408365293
+Full real period 2.97267184726333553600177730080036710374546547851612816730586
+Archimedean regulator on Cremona points 1.50434488827528397409527125228283467251858551448529731731001
+Numerical analytic rank and derivative [4, 214.652337501621337114022200403239934693140782897436211077406]
+Numerical BSD quotient 1.00000000000000000000000000000000000000000000000000000000000
+All ordinary primes from 5 through 500 compared at n=10 and 14.
+Additional projected height determinant at 5, 7, 11, 13 and all nonunit R.

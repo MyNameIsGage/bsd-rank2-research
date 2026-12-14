@@ -1,0 +1,102 @@
+{
+  "id": "codex-arbitrary-rank-reduction-2026-12-14",
+  "date": "2026-12-14",
+  "agent": "codex",
+  "task": "Season 2 experiment 3. Arbitrary-rank ordinary Hecke-row reduction and a rank-four benchmark",
+  "curve": "234446a1",
+  "report": "experiments/arbitrary_rank_reduction/README.md",
+  "verification_directory": "experiments/arbitrary_rank_reduction/",
+  "receipts": [
+    "experiments/arbitrary_rank_reduction/proof.md",
+    "experiments/arbitrary_rank_reduction/audit.json",
+    "experiments/arbitrary_rank_reduction/parents.csv",
+    "experiments/arbitrary_rank_reduction/rows.csv",
+    "experiments/arbitrary_rank_reduction/symbols.csv",
+    "experiments/arbitrary_rank_reduction/symbols.md",
+    "experiments/arbitrary_rank_reduction/rounding.csv",
+    "experiments/arbitrary_rank_reduction/controls.txt",
+    "experiments/arbitrary_rank_reduction/boundary.json",
+    "experiments/arbitrary_rank_reduction/regulator.csv",
+    "experiments/arbitrary_rank_reduction/regulator_curve.txt",
+    "experiments/arbitrary_rank_reduction/regulator_saturation.csv"
+  ],
+  "sha_assumption": false,
+  "normalization": "gamma=1+p, full period = 2 Omega+, connected M_j, c4=(M4-6M3+11M2-6M1)/48. Compare 2 epsilon_p R_gamma.",
+  "exact_checks": {
+    "base": "cca8ef9",
+    "pari": "2.19.1",
+    "curve_model": [
+      1,
+      -1,
+      0,
+      -79,
+      289
+    ],
+    "basis": [
+      [
+        6,
+        -1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        -2
+      ],
+      [
+        8,
+        7
+      ]
+    ],
+    "p": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "c4_mod_p2": [
+      11,
+      21,
+      24,
+      11
+    ],
+    "M4_mod_p2": [
+      3,
+      28,
+      63,
+      21
+    ],
+    "vR": [
+      -2,
+      1,
+      0,
+      0
+    ],
+    "M0_to_M3_zero": true,
+    "paired_raw_direct_BSD_agree": true,
+    "depth3_units": 3632,
+    "parents": 328,
+    "rows": 960,
+    "parent_degree_checks": 3304,
+    "shifted_parent_checks": 1182,
+    "finite_measure_tests": 41,
+    "regulator_scan_inclusive": [
+      5,
+      500
+    ],
+    "ordinary": 90,
+    "exceptional": [
+      7,
+      157
+    ],
+    "first_exceptional": 7,
+    "local_index_witnesses": 24
+  },
+  "conclusion": "Depths 3 and 2 suffice for r<p. The sharp pointwise freezing depth for general r is 3+floor(log_p r), with a shifted linear parent formula. A corrected quotient with additional mass precision also recovers the leading coefficient. At 7 the measured c4 is 21 mod 49. At 157 only the regulator was scanned.",
+  "preprint_dependencies": [
+    "The modular symbol method follows Wuthrich arXiv:1608.06423, sections 2-4. The printed section 9 symbol at 1/27 disagrees with both evaluations and the T3 check. That value is not used as input."
+  ],
+  "status": "Ready for cross-audit. No manuscript changes or claim of full BSD."
+}
