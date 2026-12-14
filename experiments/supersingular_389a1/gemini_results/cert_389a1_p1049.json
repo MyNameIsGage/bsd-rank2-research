@@ -1,0 +1,106 @@
+{
+  "curve": "389a1",
+  "p": 1049,
+  "workers": 8,
+  "manin_sha256": "7818fa8bae6a12bb9dd6dfc26bb193d6eb3b374dcdf95e4006fe0094dad0fc00",
+  "surjectivity_witness": {
+    "q": 7,
+    "a_q": -5,
+    "disc": -3,
+    "legendre": -1,
+    "tate_prime": 389,
+    "v_389_j": -1,
+    "method": "I_389 full Tate transvection + Frob_q conjugation -> SL_2(Z_p) / GL_2(Z_p)"
+  },
+  "c2_plus_mod_p": 948,
+  "c2_minus_mod_p": 963,
+  "c2_plus_mod_p2": 380686,
+  "c2_minus_mod_p2": null,
+  "mu_plus": 0,
+  "lambda_plus": 2,
+  "mu_minus": 0,
+  "lambda_minus": 2,
+  "sha_p_inf_trivial": true,
+  "hecke_rows": {
+    "p": 1049,
+    "ntt_L": 4096,
+    "rows": 390,
+    "spot_poles_per_row": 16,
+    "total_poles_checked": 6240,
+    "bh_bytes": 3272880,
+    "bh_sha256": "174ea1830956a2935237f789160a6aa503798d2a0f2f2493978ec9679f448a87",
+    "elapsed_ms": 32.388
+  },
+  "layers": {
+    "n1": {
+      "n": 1,
+      "sign": "+",
+      "denominator": 1100401,
+      "modulus": 1049,
+      "paths": 549676,
+      "S0_exact": 0,
+      "S1_mod_p": 0,
+      "S2_mod_p": 202,
+      "connected": 847,
+      "full": 948,
+      "elapsed_ms": 7.082
+    },
+    "n2": {
+      "n": 2,
+      "sign": "-",
+      "denominator": 1154320649,
+      "modulus": 1049,
+      "paths": 549676,
+      "parent_ms": 0.078,
+      "walk_ms": 16.559,
+      "coarse2_mod": 0,
+      "weighted2_mod_p": 351,
+      "carry2_mod_p": 526,
+      "compressed_mod": [
+        0,
+        0,
+        919973
+      ],
+      "connected": 877,
+      "full": 963
+    },
+    "n3": {
+      "n": 3,
+      "sign": "+",
+      "denominator": 1210882360801,
+      "modulus": 1100401,
+      "paths": 576610124,
+      "parent_ms": 5.728,
+      "walk_ms": 23822.406,
+      "coarse2_mod": 746960381,
+      "weighted2_mod_p": 68,
+      "carry2_mod_p": 1028,
+      "compressed_mod": [
+        0,
+        0,
+        798679228
+      ],
+      "connected": 761372,
+      "full": 380686
+    },
+    "n4": null
+  },
+  "packets": {
+    "n2": {
+      "packets_checked": 16,
+      "elapsed_ms": 1.162
+    },
+    "n3": {
+      "packets_checked": 16,
+      "elapsed_ms": 1.29
+    },
+    "n4": null
+  },
+  "bsd_diagnostic_check": {
+    "c2p_mod_p_match": true,
+    "c2m_mod_p_match": true,
+    "c2p_mod_p2_match": true
+  },
+  "total_wall_sec": 23.8893,
+  "receipt_sha256": "e1f1e96d74569cc9bf25f3c0cce500e375e78fbaecdcca41903fb8571dbb038b"
+}

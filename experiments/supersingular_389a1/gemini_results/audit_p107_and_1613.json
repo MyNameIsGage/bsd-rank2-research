@@ -1,0 +1,188 @@
+{
+  "curve": "389a1",
+  "p": 107,
+  "workers": 8,
+  "manin_sha256": "7818fa8bae6a12bb9dd6dfc26bb193d6eb3b374dcdf95e4006fe0094dad0fc00",
+  "hecke_rows": {
+    "p": 107,
+    "ntt_L": 256,
+    "rows": 390,
+    "spot_poles_per_row": 107,
+    "total_poles_checked": 41730,
+    "bh_bytes": 333840,
+    "bh_sha256": "3d94c579dd554c265b7debbbbc67d47805fcacf58dddc037fe2c01ecc5ab209b",
+    "elapsed_ms": 5.265
+  },
+  "packets": {
+    "n2": {
+      "packets_checked": 62,
+      "elapsed_ms": 0.322
+    },
+    "n3": {
+      "packets_checked": 62,
+      "elapsed_ms": 0.414
+    },
+    "n4": {
+      "packets_checked": 62,
+      "elapsed_ms": 0.843
+    }
+  },
+  "layers": {
+    "n1": {
+      "n": 1,
+      "sign": "+",
+      "denominator": 11449,
+      "modulus": 107,
+      "paths": 5671,
+      "S0_exact": 0,
+      "S1_mod_p": 0,
+      "S2_mod_p": 86,
+      "connected": 21,
+      "full": 64,
+      "elapsed_ms": 2.687
+    },
+    "n1_direct_general": {
+      "n": 1,
+      "sign": "+",
+      "denominator": 11449,
+      "modulus": 107,
+      "paths": 5671,
+      "direct_mod": [
+        0,
+        0,
+        86
+      ],
+      "connected": 21,
+      "full": 64,
+      "elapsed_ms": 2.237
+    },
+    "n2_compressed_fast": {
+      "n": 2,
+      "sign": "-",
+      "denominator": 1225043,
+      "modulus": 107,
+      "paths": 5671,
+      "parent_ms": 0.016,
+      "walk_ms": 3.08,
+      "coarse2_mod": 0,
+      "weighted2_mod_p": 3,
+      "carry2_mod_p": 73,
+      "compressed_mod": [
+        0,
+        0,
+        8132
+      ],
+      "connected": 76,
+      "full": 38
+    },
+    "n2_compressed_general": {
+      "n": 2,
+      "sign": "-",
+      "denominator": 1225043,
+      "modulus": 107,
+      "paths": 5671,
+      "parent_ms": 0.023,
+      "walk_ms": 3.034,
+      "coarse2_mod": 0,
+      "weighted2_mod_p": 3,
+      "carry2_mod_p": 73,
+      "compressed_mod": [
+        0,
+        0,
+        8132
+      ],
+      "connected": 76,
+      "full": 38
+    },
+    "n2_direct": {
+      "n": 2,
+      "sign": "-",
+      "denominator": 1225043,
+      "modulus": 107,
+      "paths": 606797,
+      "direct_mod": [
+        0,
+        0,
+        8132
+      ],
+      "connected": 76,
+      "full": 38,
+      "elapsed_ms": 6.227
+    },
+    "n3_compressed": {
+      "n": 3,
+      "sign": "+",
+      "denominator": 131079601,
+      "modulus": 11449,
+      "paths": 606797,
+      "parent_ms": 1.753,
+      "walk_ms": 15.513,
+      "coarse2_mod": 1067004,
+      "weighted2_mod_p": 94,
+      "carry2_mod_p": 58,
+      "compressed_mod": [
+        0,
+        0,
+        357166
+      ],
+      "connected": 3338,
+      "full": 1669
+    },
+    "n3_direct": {
+      "n": 3,
+      "sign": "+",
+      "denominator": 131079601,
+      "modulus": 11449,
+      "paths": 64927279,
+      "direct_mod": [
+        0,
+        0,
+        357166
+      ],
+      "connected": 3338,
+      "full": 1669,
+      "elapsed_ms": 612.228
+    },
+    "n4_compressed": {
+      "n": 4,
+      "sign": "-",
+      "denominator": 14025517307,
+      "modulus": 11449,
+      "paths": 64927279,
+      "parent_ms": 5.62,
+      "walk_ms": 1830.824,
+      "coarse2_mod": 65282198,
+      "weighted2_mod_p": 64,
+      "carry2_mod_p": 45,
+      "compressed_mod": [
+        0,
+        0,
+        67732284
+      ],
+      "connected": 5533,
+      "full": 8491
+    }
+  },
+  "surjectivity_witness": {
+    "q": 2,
+    "a_q": -2,
+    "disc": -4,
+    "legendre": -1,
+    "tate_prime": 389,
+    "v_389_j": -1,
+    "method": "I_389 full Tate transvection + Frob_q conjugation -> SL_2(Z_p) / GL_2(Z_p)"
+  },
+  "astra_262d338_comparison": {
+    "matched_all_4_layers_bit_for_bit": true,
+    "astra_hecke_setup_ms": 9.994,
+    "c_hecke_setup_ms": 5.265,
+    "speedup_n3_compressed": 1.5,
+    "speedup_n4_compressed": 1.56,
+    "astra_n4_compressed_ms": 2852.871,
+    "c_n4_compressed_ms": 1830.824,
+    "astra_n4_parent_ms": 49.961,
+    "c_n4_parent_ms": 5.62,
+    "secondary_1613_p5_matched_all_4_layers": true
+  },
+  "status": "PASS"
+}
