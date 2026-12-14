@@ -1,6 +1,7 @@
 module
 
 public import AnomalousE2Invariance.Theorem41
+public import AnomalousE2Invariance.KappaCriterion
 
 /-!
 # Concrete Non-Vacuity Witnesses (`p = 5`, `r = 2`, `ι = 1`)
@@ -140,6 +141,36 @@ theorem modelRank2Anomalous_leading_digit (e : ℤ_[5]) :
     PadicInt.toZMod (modelRank2Anomalous.scaledReg e) = 1 := by
   rw [modelRank2Anomalous.anomalous_leading_digit_invariant rfl 0 e]
   simp [AnomalousE2Data.scaledReg, modelRank2Anomalous]
+
+/-- Concrete `AnomalousKappaData 5 2` witness on `modelRank2Anomalous` at `e* = 0`,
+`c = 1 ∈ (ZMod 5)ˣ`, nonsplit (`hasLocalPTorsion := False`), verifying non-vacuity
+of `AnomalousKappaData` and checking `v₅(κ) = 0`. -/
+def modelRank2Kappa : AnomalousKappaData 5 2 where
+  data := modelRank2Anomalous
+  hiota := rfl
+  eStar := 0
+  hG1_symm := by
+    simp [modelRank2Anomalous, Matrix.IsSymm]
+  c := 1
+  hFirstCol := by
+    ext i
+    fin_cases i <;> simp [modelRank2Anomalous, Matrix.mulVec, dotProduct]
+  hasLocalPTorsion := False
+  hSplit_iff := by
+    simp [modelRank2Anomalous]
+
+/-- In `modelRank2Kappa` (nonsplit, `v₅(R(0)) = -2`), `κ(0)` is a `5`-adic unit
+(so `¬ (1 ≤ v₅(κ(0)))`), confirming sharpness of `anomalous_kappa_criterion`. -/
+theorem modelRank2Kappa_not_dvd_five :
+    ¬ (((1 : ℤ) : WithTop ℤ) ≤ Padic.addValuation (modelRank2Kappa.data.kappa 0)) := by
+  rw [modelRank2Kappa.anomalous_kappa_criterion 0]
+  rintro (hR | hF)
+  · rw [modelRank2Kappa.addValuation_reg_ge_neg_one_iff 0] at hR
+    have h1 := modelRank2Anomalous_leading_digit 0
+    change PadicInt.toZMod (modelRank2Anomalous.scaledReg 0) = 0 at hR
+    rw [h1] at hR
+    exact absurd hR (by decide)
+  · exact hF
 
 end
 

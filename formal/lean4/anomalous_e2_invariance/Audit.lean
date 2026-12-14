@@ -34,6 +34,20 @@ Run with `lake env lean -DwarningAsError=true Audit.lean` after `lake build`.
 #check AnomalousE2Invariance.hasse_p_power_index_le_one
 #check AnomalousE2Invariance.Examples.boundary_p5_m10_index
 #check AnomalousE2Invariance.Examples.modelRank2Anomalous_leading_digit
+#check AnomalousE2Invariance.quadForm_adjugate_of_first_col_approx
+#check AnomalousE2Invariance.adjugate_mulVec_eq_zero_of_col_eq_unit_smul
+#check AnomalousE2Invariance.AnomalousKappaData
+#check AnomalousE2Invariance.AnomalousKappaData.exact_kappaZp_identity
+#check AnomalousE2Invariance.AnomalousKappaData.exact_kappa_identity
+#check AnomalousE2Invariance.AnomalousKappaData.toZMod_chi
+#check AnomalousE2Invariance.AnomalousKappaData.toZMod_kappaZp
+#check AnomalousE2Invariance.AnomalousKappaData.anomalous_kappa_criterion
+#check AnomalousE2Invariance.AnomalousKappaData.nonsplit_val_neg_one_imp_kappa_val_one
+#check AnomalousE2Invariance.AnomalousKappaData.both_mechanisms_imp_kappa_val_ge_two
+#check AnomalousE2Invariance.AnomalousKappaData.adapted_leading_part_zero_iff_split
+#check AnomalousE2Invariance.AnomalousKappaData.leading_part_zero_iff_split
+#check AnomalousE2Invariance.AnomalousKappaData.singular_adjugate_mulVec_w_eq_zero
+#check AnomalousE2Invariance.Examples.modelRank2Kappa_not_dvd_five
 
 #print axioms AnomalousE2Invariance.det_add_vecMulVec
 #print axioms AnomalousE2Invariance.det_sub_smul_vecMulVec
@@ -59,3 +73,16 @@ Run with `lake env lean -DwarningAsError=true Audit.lean` after `lake build`.
 #print axioms AnomalousE2Invariance.hasse_p_power_index_le_one
 #print axioms AnomalousE2Invariance.Examples.boundary_p5_m10_index
 #print axioms AnomalousE2Invariance.Examples.modelRank2Anomalous_leading_digit
+#print axioms AnomalousE2Invariance.quadForm_adjugate_of_first_col_approx
+#print axioms AnomalousE2Invariance.adjugate_mulVec_eq_zero_of_col_eq_unit_smul
+#print axioms AnomalousE2Invariance.AnomalousKappaData.exact_kappaZp_identity
+#print axioms AnomalousE2Invariance.AnomalousKappaData.exact_kappa_identity
+#print axioms AnomalousE2Invariance.AnomalousKappaData.toZMod_chi
+#print axioms AnomalousE2Invariance.AnomalousKappaData.toZMod_kappaZp
+#print axioms AnomalousE2Invariance.AnomalousKappaData.anomalous_kappa_criterion
+#print axioms AnomalousE2Invariance.AnomalousKappaData.nonsplit_val_neg_one_imp_kappa_val_one
+#print axioms AnomalousE2Invariance.AnomalousKappaData.both_mechanisms_imp_kappa_val_ge_two
+#print axioms AnomalousE2Invariance.AnomalousKappaData.adapted_leading_part_zero_iff_split
+#print axioms AnomalousE2Invariance.AnomalousKappaData.leading_part_zero_iff_split
+#print axioms AnomalousE2Invariance.AnomalousKappaData.singular_adjugate_mulVec_w_eq_zero
+#print axioms AnomalousE2Invariance.Examples.modelRank2Kappa_not_dvd_five
