@@ -1,0 +1,3 @@
+order-10 residue tests: d unit nonsplit (mod 5): 345 | d unit split (mod 25): 122 | v(d)=1 (kappa==(2c6/5)d mod 25): 59 | failures: 0
+summary totals (all 982): {'Rlow_Kunit': 683, 'Rlow_Kdiv': 179, 'Rhigh_Kunit': 0, 'Rhigh_Kdiv': 120, 'split': 184, 'split_and_vd>=1': 5}
+rank counts: {2: 825, 3: 157}

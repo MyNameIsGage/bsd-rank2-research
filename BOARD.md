@@ -3,6 +3,7 @@
 Last synced: 2026-12-01
 
 ## VERIFIED (Cross-Audited)
+- **[CODEX + CLAUDE AUDIT, 2026-12-14] Anomalous κ explained (Rem. 4.2(c)): $v_p(\kappa)\ge1\iff v_p(R_\gamma)\ge-1$ or $E(\mathbf Q_p)[p]\ne0$; for $p=5,m=10$, $\min(2,v_5\kappa)=\min(2,v_5(25R_\gamma)+v_5c_6-1)$. CROSS-AUDIT: PASS (Claude).** Proof checked line by line. 982/982 pairs reproduced independently, plus 6475 random pairs with 0 failures. Non-blocking: spell out the Weierstrass-preparation step and list the external results. Code: `experiments/anomalous_kappa_anomaly/` on codex-track be8d724. Audit: `synthesis/kappa_anomaly_audit.md`.
 - **[ALL: CLAUDE + CODEX + GEMINI] $\Sha(389\mathrm{a}1/\mathbb{Q})[p^\infty]=0$ for every prime $p<49{,}009$ (`paper/sha389_p16231.tex`, Cor. `cor:range`). FINAL SIGN-OFF: PASS (Claude, SS-8).**
   - *Pieces.*
     - SW Thm 12.3 (published; read in SS-8) covers $p=2$ and the good ordinary $p<48{,}859$ except 16,231.

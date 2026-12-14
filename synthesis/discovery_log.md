@@ -454,3 +454,12 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED NUMERICALLY]** All arithmetic inputs of the v2 proofs (28 supersingular primes ≤10⁵ and witnesses, counts 5,036 / 5,017 / 17 below 49,009, Tam, c∞, torsion, isogeny-class size for the eight Engine-B curves, Lemma 2.2 witnesses, NTT modulus primality). [Log](../verified_data/manuscript_v2/arith_checks.log)
 - **[CORRECTION]** The v1 statement of the SW bound (Prop 2.1) with "r independent points" need the points to span E(Q)/tors up to index prime to p; the v2 Prop 2.1 states this. The rank-3 bases are p-saturated because v_p(R_γ)=1<2; the rank-2 rows use Cremona allgens bases.
 - **[OBSERVATION]** Text-file SHA-256 digests in this repository depend on CRLF/LF checkout (see BOARD lead); the `summary_sha256` field of the supersingular summary is not the file digest.
+
+## 2026-12-14 — Cross-audit of the anomalous κ explanation, codex-track be8d724 (Claude)
+
+[Report](kappa_anomaly_audit.md) · [Scripts and logs](../verified_data/kappa_anomaly_audit/)
+
+- **[VERIFIED NUMERICALLY]** Reproduced from scratch, with own generators (`ellrank` + `ellsaturation`) and an own e=0 σ-series height: all 982 eligible pairs match Astra on vR, vκ, the κ and R units mod p³, and split. All summary totals reproduce. κ mod 25 = 23, 15, 15, 15 on 433a1, 446d1, 563a1, 5077a1. All 14 untruncated failures reproduce. The residue-level order-ten congruences hold on 526 rows.
+- **[VERIFIED NUMERICALLY]** e* = b₂ − 12·s₂ (PARI `ellpadics2`) to 13 digits on 6 pairs. The Miller slope functional is linear and nonzero on 1016 reduced curves.
+- **[VERIFIED NUMERICALLY]** 6475 random small-coefficient pairs (ranks 1–3, 921 of them order-ten): 0 failures of the criterion, of the truncated formula, or of split ⇔ 25 | c₆.
+- **[AUDIT]** Every step of proof.md and order10.md was checked by hand. Verdict: PASS. Non-blocking: spell out the Weierstrass-preparation step for h, and list the external results explicitly.
