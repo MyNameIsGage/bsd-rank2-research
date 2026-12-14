@@ -5,7 +5,7 @@
   "total_ss_primes_le_1m": 72,
   "count_below_49009": 17,
   "count_49009_to_100k": 11,
-  "count_certified_in_this_run": 18,
+  "count_certified_in_this_run": 28,
   "calibration_8workers": {
     "n1_paths_per_sec_at_58631": 108166787.5,
     "n2_compressed_paths_per_sec_at_58631": 7203553.1,
@@ -303,7 +303,7 @@
     {
       "p": 61751,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -319,7 +319,7 @@
     {
       "p": 62801,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 5,
         "a_q": -3,
@@ -335,7 +335,7 @@
     {
       "p": 65003,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -351,7 +351,7 @@
     {
       "p": 66571,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -367,7 +367,7 @@
     {
       "p": 66851,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -383,7 +383,7 @@
     {
       "p": 75431,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -399,7 +399,7 @@
     {
       "p": 79979,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -415,7 +415,7 @@
     {
       "p": 88651,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -431,7 +431,7 @@
     {
       "p": 90227,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -447,7 +447,7 @@
     {
       "p": 94343,
       "below_49009": false,
-      "certified_here": false,
+      "certified_here": true,
       "surjectivity_witness": {
         "q": 2,
         "a_q": -2,
@@ -1164,5 +1164,6 @@
       "bsd_pred_c2p_mod_p": 920141,
       "bsd_pred_c2m_mod_p": 629363
     }
-  ]
+  ],
+  "all_28_up_to_100k_certified_both_signs": true
 }

@@ -1,0 +1,40 @@
+{
+  "id": "gemini-supersingular-389a1-100k-complete-2026-12-14",
+  "date": "2026-12-14",
+  "agent": "gemini",
+  "task": "Complete dual-sign (theta_1 + theta_2) certification of the remaining 10 supersingular primes of 389a1 in (58631, 100000], closing all 28/28 supersingular primes up to 10^5",
+  "reports": [
+    "experiments/supersingular_389a1/CROSS_AUDIT_GEMINI.md"
+  ],
+  "verification_directory": "experiments/supersingular_389a1/",
+  "receipts": [
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p61751.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p62801.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p65003.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p66571.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p66851.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p75431.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p79979.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p88651.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p90227.json",
+    "experiments/supersingular_389a1/gemini_results/cert_389a1_p94343.json",
+    "experiments/supersingular_389a1/gemini_results/summary_certificates.json",
+    "experiments/supersingular_389a1/gemini_results/census_ss_primes_389a1.json"
+  ],
+  "curve": "389a1",
+  "new_primes_certified": [
+    61751, 62801, 65003, 66571, 66851, 75431, 79979, 88651, 90227, 94343
+  ],
+  "total_supersingular_primes_certified_le_100k": 28,
+  "batch_wall_sec": 6012.697,
+  "total_28_primes_wall_sec": 7093.23,
+  "exact_checks": {
+    "all_28_primes_both_signs_units": true,
+    "all_28_primes_bsd_diagnostic_match": true,
+    "all_28_primes_sha_p_inf_trivial": true,
+    "summary_sha256": "86a9e7f88e14256923727405b7e175d7728bae87409d45fee33efd37f8e0e73b"
+  },
+  "preprint_dependencies": [],
+  "conclusion": "All 28/28 good supersingular primes p <= 10^5 of 389a1 (107 through 94,343) are now unconditionally certified for both c_2^+ mod p and c_2^- mod p via parallel freestanding C Hecke-row engine, proving Sha(389a1/Q)[p^inf]=0, mu^pm=0, lambda^pm=2, and both signed Iwasawa main conjectures for every supersingular prime up to 10^5.",
+  "status": "READY_FOR_CROSS_AUDIT"
+}

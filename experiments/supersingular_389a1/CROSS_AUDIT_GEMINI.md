@@ -10,11 +10,11 @@
 - **Mathematical proofs in `gpt-track` (`262d338`):** **PASS (SOUND), with explicit scope/boundary caveats documented below.** Both `reduction.md` (the signed Hecke-row depth-reduction lemma) and `proofs.md` (the unipotent-conjugation Galois image proof, rational $D=5$ sign proof, finite-layer precision lemma, and Auslander–Buchsbaum / Smith-form Determinant Lemma proving that a single nonzero $c_2^\pm \bmod p^2$ suffices for $\mathrm{Sha}(389\mathrm{a}1/\mathbf{Q})[p^\infty] = 0$) withstand adversarial line-by-line verification.
 - **Independent clean-room verification of `p = 107` and `(1613, 5)`:** **PASS (BIT-FOR-BIT MATCH).** Independently re-derived the `389a1` Manin table in PARI/GP 2.19.1, directly recomputed layers $n = 0, 1, 2$ in GP, and cross-checked all 4 layers ($n = 1, 2, 3, 4$) on both `389a1/107` and `(1613, 5)` in a fresh freestanding C engine (`ss_hecke_engine.c`), matching `rows.json` bit-for-bit across `coarse2_mod`, `weighted2_mod_p`, `carry2_mod_p`, `compressed_mod`, `connected`, and `full` (`c_2^+ ≡ 64 mod 107 / 1,669 mod 107^2`, `c_2^- ≡ 38 mod 107 / 8,491 mod 107^2`, $\mu^\pm = 0$, $\lambda^\pm = 2$).
 - **Scaling via Parallel C (`--workers 8`):** Replaced Astra's 32-bit Kronecker packing (which hits carry overflow at $p \ge 1{,}626$) with a **62-bit exact Number Theoretic Transform** ($M = 29 \cdot 2^{57} + 1$), Barrett modular reduction, interleaved `(B, H)` cache layout, 32-bit Euclidean inner loop, and `__uint128_t` + freestanding `divq` overflow-free stepping (1.56× faster than Numba at `n=4` on `p=107`, and scaling past $p > 55{,}108$ where $p^4 > 2^{63}$).
-- **New Certificates Achieved (18 primes, `107` through `58,631`, total compute `18m 01s`):**
+- **New Certificates Achieved (28/28 supersingular primes up to $10^5$, `107` through `94,343`, total compute `1h 58m 13s`):**
   1. **Closed ALL 17/17 supersingular primes of `389a1` below the paper's bound `49,009`** for **BOTH** $c_2^+ \bmod p$ ($\theta_1$) **AND** $c_2^- \bmod p$ ($\theta_2$ compressed), certifying $\mathrm{Sha}(389\mathrm{a}1/\mathbf{Q})[p^\infty] = 0$, $\mu^\pm = 0$, $\lambda^\pm = 2$, and **both** signed Iwasawa main conjectures (sharp / Kobayashi-minus AND flat / Kobayashi-plus) at all 17 primes, and closing Astra's open lead on the 14+ remaining minus digits.
   2. **Added mod-$p^2$ ($\theta_3$) certificates** at `p = 599` ($c_2^+ \equiv 303{,}721 \pmod{599^2}$) and `p = 1,049` ($c_2^+ \equiv 380{,}686 \pmod{1049^2}$), in addition to reproducing both $c_2^+ \bmod 107^2 = 1{,}669$ and $c_2^- \bmod 107^2 = 8{,}491$.
-  3. **Certified the 18th supersingular prime `p = 58,631`** (the **first supersingular prime above `49,009`**, and past the $p^4 > 2^{63}$ `int64` overflow threshold) for **both** signs ($c_2^+ \equiv 53{,}123$, $c_2^- \equiv 58{,}469 \pmod{58631}$), unconditionally proving $\mathrm{Sha}(389\mathrm{a}1/\mathbf{Q})[58631^\infty] = 0$ and both signed IMCs.
-  4. **100% Diagnostic BSD Agreement:** Every single computed residue (**36/36** mod-$p$ signed coefficients + **4/4** mod-$p^2$ signed coefficients) matched the independent PARI/Cartier $p$-adic regulator BSD prediction to the exact digit.
+  3. **Closed ALL 11/11 open supersingular primes in `[49,009, 100,000]`** (`58,631` through `94,343`, past both the $p^4 > 2^{63}$ and $p^2 > 2^{32}$ thresholds) for **both** signs, unconditionally proving $\mathrm{Sha}(389\mathrm{a}1/\mathbf{Q})[p^\infty] = 0$, $\mu^\pm = 0$, $\lambda^\pm = 2$, and both signed IMCs for **every single supersingular prime $p \le 10^5$ of `389a1`**.
+  4. **100% Diagnostic BSD Agreement:** Every single computed residue (**56/56** mod-$p$ signed coefficients + **4/4** mod-$p^2$ signed coefficients) matched the independent PARI/Cartier $p$-adic regulator BSD prediction to the exact digit.
 
 ---
 
@@ -106,9 +106,9 @@ Calibrated from measured throughput at `p = 58,631` (`n=1`: `108.2M` paths/s; co
 
 ---
 
-## 3. Certified Supersingular Primes of `389a1` (`107` through `58,631`, 18/18 Both Signs)
+## 3. Certified Supersingular Primes of `389a1` (`107` through `94,343`, 28/28 Both Signs — Complete $\le 10^5$)
 
-All 18 primes below passed: (i) exact 390/390 $T_p$ ($a_p = 0$) integer row-sum zero checks, (ii) 6,240 direct $\mathbf{F}_p$ Cauchy pole spot-checks (41,730 at `107`), (iii) 16 exact packet-mass, first-moment, and reflection checks (62 at `107`), (iv) exact $S_0 = 0$ and $S_1 \equiv 0 \pmod{p^n}$, (v) explicit Galois surjectivity witness $\rho_{E,p}(G_\mathbf{Q}) = \mathrm{GL}_2(\mathbf{Z}_p)$, and (vi) **100% exact match** to the independent PARI/Cartier $p$-adic regulator BSD diagnostic.
+All 28 primes below passed: (i) exact 390/390 $T_p$ ($a_p = 0$) integer row-sum zero checks, (ii) 6,240 direct $\mathbf{F}_p$ Cauchy pole spot-checks (41,730 at `107`), (iii) 16 exact packet-mass, first-moment, and reflection checks (62 at `107`), (iv) exact $S_0 = 0$ and $S_1 \equiv 0 \pmod{p^n}$, (v) explicit Galois surjectivity witness $\rho_{E,p}(G_\mathbf{Q}) = \mathrm{GL}_2(\mathbf{Z}_p)$, and (vi) **100% exact match** to the independent PARI/Cartier $p$-adic regulator BSD diagnostic.
 
 Every prime certifies **$\mathrm{Sha}(389\mathrm{a}1/\mathbf{Q})[p^\infty] = 0$**, **$\mu^+ = \mu^- = 0$**, **$\lambda^+ = \lambda^- = 2$**, and **both signed Iwasawa main conjectures** ($\mathrm{char}_\Lambda(X^\sharp) = (T^2) = (L_p^+)$ and $\mathrm{char}_\Lambda(X^\flat) = (T^2) = (L_p^-)$):
 
@@ -132,15 +132,25 @@ Every prime certifies **$\mathrm{Sha}(389\mathrm{a}1/\mathbf{Q})[p^\infty] = 0$*
 | `36,263` | **25,798** | — | **5,429** | — | $q=2$ ($-4$) | `2.49 s` | `13.87 s` | `131.95 s` | `148.52 s` | `65ff055a8f894886` |
 | `45,161` | **1,457** | — | **30,461** | — | $q=5$ ($-11$) | `2.60 s` | `21.77 s` | `162.01 s` | `186.63 s` | `9ba7c013931bfad5` |
 | **`58,631`** *(new, $>49{,}009$)* | **53,123** | — | **58,469** | — | $q=2$ ($-4$) | `1.24 s` | `15.89 s` | `238.60 s` | `255.89 s` | `806a3d5dc1e30d53` |
+| **`61,751`** *(new, $>49{,}009$)* | **54,151** | — | **18,738** | — | $q=2$ ($-4$) | `2.93 s` | `41.08 s` | `423.44 s` | `467.81 s` | `5c0db7e0d62a15bb` |
+| **`62,801`** *(new, $>49{,}009$)* | **11,242** | — | **16,768** | — | $q=5$ ($-11$) | `2.97 s` | `42.18 s` | `444.94 s` | `490.46 s` | `5aa6ad83312f55d4` |
+| **`65,003`** *(new, $>49{,}009$)* | **12,703** | — | **26,735** | — | $q=2$ ($-4$) | `2.88 s` | `45.37 s` | `479.01 s` | `527.64 s` | `c8a6832f84a79071` |
+| **`66,571`** *(new, $>49{,}009$)* | **64,187** | — | **15,007** | — | $q=2$ ($-4$) | `5.32 s` | `45.57 s` | `510.53 s` | `561.77 s` | `2711cb0b5b6f4534` |
+| **`66,851`** *(new, $>49{,}009$)* | **52,040** | — | **37,148** | — | $q=2$ ($-4$) | `5.23 s` | `47.07 s` | `456.45 s` | `509.15 s` | `6703019ae7ec5a39` |
+| **`75,431`** *(new, $>49{,}009$)* | **19,944** | — | **36,184** | — | $q=2$ ($-4$) | `2.86 s` | `32.26 s` | `659.60 s` | `694.94 s` | `32dcfc4450d04706` |
+| **`79,979`** *(new, $>49{,}009$)* | **46,422** | — | **34,217** | — | $q=2$ ($-4$) | `2.84 s` | `32.59 s` | `547.18 s` | `582.84 s` | `32bb073098ded7cb` |
+| **`88,651`** *(new, $>49{,}009$)* | **20,850** | — | **56,427** | — | $q=2$ ($-4$) | `2.38 s` | `37.88 s` | `593.33 s` | `633.85 s` | `ea19c33d36b99248` |
+| **`90,227`** *(new, $>49{,}009$)* | **62,841** | — | **8,259** | — | $q=2$ ($-4$) | `2.36 s` | `39.60 s` | `676.73 s` | `718.95 s` | `732196507ee9d402` |
+| **`94,343`** *(new, $>49{,}009$)* | **18,278** | — | **74,224** | — | $q=2$ ($-4$) | `2.35 s` | `43.43 s` | `779.26 s` | `825.30 s` | `7919935ccc32859f` |
 
-- **Master summary SHA-256:** `e387d12d43c76475b579d4962587b7cb2345907ecacc28cdc069cd9c0c5861ab` ([`summary_certificates.json`](gemini_results/summary_certificates.json))
+- **Master 28-prime summary SHA-256:** `86a9e7f88e14256923727405b7e175d7728bae87409d45fee33efd37f8e0e73b` ([`summary_certificates.json`](gemini_results/summary_certificates.json))
 - **Manin table SHA-256:** `7818fa8bae6a12bb9dd6dfc26bb193d6eb3b374dcdf95e4006fe0094dad0fc00`
-- **Total compute time across all 18 primes:** `1,080.53 s` (`18m 01s`).
+- **Total compute time:** `6,012.70 s` (`1h 40m 13s`) for the 10-prime `(58,631, 100,000]` completion batch; `7,093.23 s` (`1h 58m 13s`) across all 28/28 supersingular primes $\le 10^5$.
 
 ---
 
 ## 4. Exploratory Observations (70/30 Rule)
 
-1. **Universal necessity of the lift-carry term (`b * v`) at layer $n = 2$:** Across all **18/18** supersingular primes (`107`–`58,631`), both `weighted2_mod_p` and `carry2_mod_p` are nonzero and appear uniformly distributed in $\mathbf{F}_p^\times$ (for instance at `p = 58,631`, `weighted2 = 49,211`, `carry2 = 9,096`, sum `58,307` connected $\mapsto 58,469$ full). This confirms Astra's $p=107$ finding is structural at every prime.
-2. **Cache-regime transition in compressed `n=2`:** While `BH` fits in L3 cache ($p \le 9{,}551$, `BH <= 28.4 MB`), the 8-thread C engine sustains `20–35M` weighted paths/s (`n=3` at `1049`: `24.2M` paths/s; `n=4` at `107`: `35.5M` paths/s). Once `BH` exceeds L3 (`p >= 28,591`, `BH = 85–174 MB`), throughput stabilizes cleanly at `6.3–7.2M` weighted paths/s (DRAM latency bound) while the 62-bit NTT setup remains negligible (`1.2–2.6 s`, < 1% of runtime).
-3. **Next frontier (`61,751`–`94,343`):** Closing the remaining 10 supersingular primes below `100,000` requires only ~`4.5 min` for $\theta_1$ alone (certifying $\mathrm{Sha}[p^\infty]=0$ + sharp IMC for all 28/28 supersingular primes $\le 10^5$) or ~`67 min` for full dual-sign $\theta_1 + \theta_2$.
+1. **Universal necessity of the lift-carry term (`b * v`) at layer $n = 2$:** Across all **28/28** supersingular primes (`107`–`94,343`), both `weighted2_mod_p` and `carry2_mod_p` are nonzero and appear uniformly distributed in $\mathbf{F}_p^\times$ (for instance at `p = 94,343`, `weighted2 = 86,881`, `carry2 = 61,567`, sum `54,105` connected $\mapsto 74,224$ full). This confirms Astra's $p=107$ finding is structural at every prime.
+2. **Cache-regime transition & 64→32-bit transition:** While `BH` fits in L3 cache ($p \le 9{,}551$, `BH <= 28.4 MB`), the 8-thread C engine sustains `20–35M` weighted paths/s (`n=3` at `1049`: `24.2M` paths/s; `n=4` at `107`: `35.5M` paths/s). Once `BH` exceeds L3 (`p >= 28,591`, `BH = 85–281 MB`), compressed `n=2` stabilizes at `5.7–7.2M` weighted paths/s (DRAM latency bound) while the 62-bit NTT setup remains `2.3–5.3 s` (< 1% of runtime), and the $p^2 > 2^{32}$ boundary (`p = 66,571` onward) transitions seamlessly.
+3. **Next frontier (`> 10^5`):** The next 12 supersingular primes of `389a1` lie in `(100,000, 200,000]` starting at `p = 100,333` (`313 MB` `BH` table, ~`46 s` for `n=1`, ~`12–15 min` for `n=2`).
