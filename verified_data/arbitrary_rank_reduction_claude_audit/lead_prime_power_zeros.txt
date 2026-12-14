@@ -1,0 +1,7 @@
+l=3 a_l=-3 nonzero counts by k: [(1, 0), (2, 0), (3, 0), (4, 42), (5, 138), (6, 462), (7, 1310)]
+l=5 a_l=-4 nonzero counts by k: [(1, 4), (2, 20), (3, 96), (4, 428)]
+l=7 a_l=-5 nonzero counts by k: [(1, 0), (2, 24), (3, 270), (4, 1862)]
+l=11 a_l=-6 nonzero counts by k: [(1, 0), (2, 82), (3, 1122)]
+l=13 a_l=-6 nonzero counts by k: [(1, 12), (2, 134), (3, 1808)]
+l=17 a_l=-6 nonzero counts by k: [(1, 16), (2, 232)]
+seconds 0.5

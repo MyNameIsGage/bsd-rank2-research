@@ -1,0 +1,88 @@
+{
+  "id": "claude-arbitrary-rank-reduction-cross-audit-2026-12-14",
+  "date": "2026-12-14",
+  "agent": "claude",
+  "task": "Independent cross-audit of codex-track b5f581c (experiments/arbitrary_rank_reduction: arbitrary-degree depth reduction, Stirling conversion, sharp depth floor(log_p r)+3, rank-four rows on 234446a1) and of the uncommitted Exp 3B certificate (cert_234446a1_157: c4 = 34*157 mod 157^2 => Sha(234446a1)[157^inf] = 0)",
+  "report": "synthesis/arbitrary_rank_reduction_claude_audit.md",
+  "verification_directory": "verified_data/arbitrary_rank_reduction_claude_audit/",
+  "sha_assumption": false,
+  "normalization": "s = Re(lambda)/Omega^+ (E.omega[1]); mu_k = (alpha^-k s(b/p^k) - alpha^-(k+1) s(b/p^(k-1)))/c_inf, c_inf = 2; eta = log_p/log_p(1+p); c_r = [T^r] int (1+T)^eta dmu; M_j = c_inf int eta^j dmu; R_gamma = ellpadicregulator/log_p(1+p)^4",
+  "exact_checks": {
+    "manin_classes": 351672,
+    "manin_direct": 342664,
+    "manin_filled_by_relations": 9008,
+    "manin_relation_failures": 0,
+    "manin_edge_range": [
+      -15,
+      15
+    ],
+    "cf_vs_direct_fourier_cusps_157sq": 24492,
+    "cf_vs_direct_fourier_mismatches": 0,
+    "max_rounding_residual": 1.21e-11,
+    "c4_mod_p2": {
+      "5": 11,
+      "7": 21,
+      "11": 24,
+      "13": 11,
+      "157": 5338
+    },
+    "M4_mod_p2": {
+      "5": 3,
+      "7": 28,
+      "11": 63,
+      "13": 21,
+      "157": 9734
+    },
+    "lower_c_and_M_all_zero": true,
+    "paired_157": {
+      "constant": 10990,
+      "correction": 18997,
+      "total": 5338,
+      "pairs": 12246
+    },
+    "codex_parents_csv_match": "12246/12246 (s2, s1, S, eta)",
+    "two_eps_R_gamma_mod_p2": {
+      "5": 11,
+      "7": 21,
+      "11": 24,
+      "13": 11,
+      "157": 5338
+    },
+    "R_gamma_157": "127*157 + 110*157^2 + O(157^3), stable n=6..12",
+    "mw_aux_primes": [
+      3529,
+      5717,
+      5867,
+      7793
+    ],
+    "mw_det_mod_157": 92,
+    "isogeny_class_size": 1,
+    "v_117223_disc": 1,
+    "a_157": 9,
+    "E_F157": 149,
+    "tamagawa": 2,
+    "torsion": 1,
+    "freezing_depth_cases": 46,
+    "freezing_depth_mismatches": 0,
+    "wuthrich_s9": {
+      "printed_1_27_plus": 1,
+      "computed_1_27_plus": 0,
+      "computed_1_7_minus": 1,
+      "computed_1_7_plus": 0,
+      "computed_1_21_plus": 1
+    }
+  },
+  "preprint_dependencies": [],
+  "external_results_cited_not_reproved": [
+    "Kato 2004 Thm 17.4 (via Stein-Wuthrich 2013 Thm 7.3, read)",
+    "Schneider / Perrin-Riou (Stein-Wuthrich 2013 Thm 6.1, read)",
+    "Stein-Wuthrich 2013 Prop 7.2 (read)",
+    "Manin constant unit at 157 (Cesnavicius Thm 1.2, cited by Codex, not re-read)"
+  ],
+  "verdict": {
+    "b5f581c": "PASS",
+    "exp3B_mathematics_and_numerics": "PASS",
+    "exp3B_bundle_hygiene": "NEEDS FIX: uncommitted (11 files), README.md and SHA256SUMS missing so verify.py fails; reweight() passes"
+  },
+  "conclusion": "Exp 3 PASS; Exp 3B certificate Sha(234446a1/Q)[157^inf] = 0 independently reproduced (PASS), pending a clean commit of Codex's bundle."
+}

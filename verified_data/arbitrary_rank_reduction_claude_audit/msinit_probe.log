@@ -1,0 +1,25 @@
+  ***   Warning: new maximum stack size = 30000000000 (28610.229 Mbytes).
+  *** msinit: Warning: increasing stack size to 16000000.
+  *** msinit: Warning: increasing stack size to 32000000.
+  *** msinit: Warning: increasing stack size to 64000000.
+  *** msinit: Warning: increasing stack size to 128000000.
+  *** msinit: Warning: increasing stack size to 256000000.
+  *** msinit: Warning: increasing stack size to 512000000.
+  *** msinit: Warning: increasing stack size to 1024000000.
+  *** msinit: Warning: increasing stack size to 2048000000.
+  *** msinit: Warning: increasing stack size to 4096000000.
+  *** msinit: Warning: increasing stack size to 8192000000.
+  *** msinit: Warning: increasing stack size to 16384000000.
+  *** msinit: Warning: increasing stack size to 30000000000.
+  ***   at top-level: M=msinit(234446,2,1)
+  ***                   ^------------------
+  *** msinit: the PARI stack overflows !
+  current stack size: 30000000000 (28610.229 Mbytes)
+  [hint] you can increase 'parisizemax' using default()
+
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+
+? 
+... skipping file 'msinit_probe.gp'
+exit=0

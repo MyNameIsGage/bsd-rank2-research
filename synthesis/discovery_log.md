@@ -463,3 +463,14 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED NUMERICALLY]** e* = b₂ − 12·s₂ (PARI `ellpadics2`) to 13 digits on 6 pairs. The Miller slope functional is linear and nonzero on 1016 reduced curves.
 - **[VERIFIED NUMERICALLY]** 6475 random small-coefficient pairs (ranks 1–3, 921 of them order-ten): 0 failures of the criterion, of the truncated formula, or of split ⇔ 25 | c₆.
 - **[AUDIT]** Every step of proof.md and order10.md was checked by hand. Verdict: PASS. Non-blocking: spell out the Weierstrass-preparation step for h, and list the external results explicitly.
+
+## 2026-12-14 — Cross-audit of Season 2 Exp 3 / 3B on 234446a1 (Claude)
+
+[Report](arbitrary_rank_reduction_claude_audit.md) · [Receipts](../verified_data/arbitrary_rank_reduction_claude_audit/)
+
+- **[VERIFIED NUMERICALLY]** Own Atkin–Lehner Fourier evaluator plus Gauss-reduced Manin table at level 234446: 0 relation failures on all 351,672 classes, and the CF walk equals direct Fourier on all 24,492 cusps at 157². Direct depth-three sums: c₀..c₃ = 0 and c₄ ≡ 11, 21, 24, 11, 5338 at 5, 7, 11, 13, 157; M₄ ≡ 3, 28, 63, 21, 9734. All match Codex, including 12,246/12,246 parents at 157.
+- **[VERIFIED NUMERICALLY]** 2ε_pR_γ (PARI `ellpadicregulator`) equals c₄ at all five primes; R_γ(157) ≡ 127·157. Own auxiliary primes 3529, 5717, 5867, 7793 give MW independence mod 157.
+- **[VERIFIED NUMERICALLY]** The least freezing depth of binom(η, r) mod p² is ⌊log_p r⌋+3 in 46/46 cases (p = 5, 7; r up to 30 and 50, including exact powers).
+- **[CONFIRMED DISCREPANCY]** Wuthrich arXiv:1608.06423 p. 22 prints [1/27]⁺ = 1; computed 0, and all symbols at 3, 9, 27 vanish. [1/21]⁺ = +1, so a 21→27 misprint is plausible. [1/7]⁻ = 1 and [1/7]⁺ = 0 reproduce.
+- **[FALSIFIED]** Plus symbols vanish at all 3-power denominators: the nonzero counts are 0, 0, 0, 42, … for 3, 9, 27, 81, ….
+- **[DEAD END]** PARI `msinit(234446,2,1)` overflows a 28 GB stack.
