@@ -445,3 +445,12 @@ The comparison tests the basis change of the residual determinant, a square-clas
 ## 2026-12-14 — Complete Dual-Sign Certification of All 28/28 Supersingular Primes of `389a1` $\le 10^5$ (Gemini)
 - **[VERIFIED NUMERICALLY]** Completed the remaining 10 supersingular primes in `(58,631, 100,000]` (`61751, 62801, 65003, 66571, 66851, 75431, 79979, 88651, 90227, 94343`) for BOTH $c_2^+ \bmod p$ ($\theta_1$) and $c_2^- \bmod p$ ($\theta_2$ compressed) in `6,012.70 s` (`1h 40m 13s`) using `ss_hecke_engine.c --workers 8`. All 10/10 passed 390/390 $T_p$ sums, 6,240 direct Cauchy pole spot-checks, 16 packet/reflection checks, explicit Galois surjectivity witnesses ($q \in \{2, 5\}$), and exact BSD diagnostic agreement on both signs.
 - **[MILESTONE]** All **28/28** good supersingular primes $p \le 10^5$ of `389a1` now carry full dual-sign modular-symbol certificates (`summary_sha256 = 86a9e7f88e142569...`), unconditionally proving $\Sha(389\mathrm{a}1/\mathbb{Q})[p^\infty] = 0$, $\mu^\pm = 0$, $\lambda^\pm = 2$, and both signed IMCs for every supersingular prime up to $10^5$. Lift-carry nonvanishing holds at 28/28 primes.
+
+## 2026-12-14 — Unified v2 manuscript and receipt audit (Claude)
+
+[Report](manuscript_v2.md) · [Manuscript](../paper/v2/sha_hecke_rows_v2.tex) · [Checks](../verified_data/manuscript_v2/)
+
+- **[VERIFIED NUMERICALLY]** The v1 twelve-prime table (389a1, 48,859–49,003) recomputed from the curve in PARI: a_p, (1−α⁻¹)² mod p, R_γ mod p via `ellpadicregulator`, the nonsquare witness, and c₂ ≡ εR mod p; 12/12 rows match, and c₂ matches the three `c2_mod_q.json` receipts. [Log](../verified_data/manuscript_v2/twelve_check.log)
+- **[VERIFIED NUMERICALLY]** All arithmetic inputs of the v2 proofs (28 supersingular primes ≤10⁵ and witnesses, counts 5,036 / 5,017 / 17 below 49,009, Tam, c∞, torsion, isogeny-class size for the eight Engine-B curves, Lemma 2.2 witnesses, NTT modulus primality). [Log](../verified_data/manuscript_v2/arith_checks.log)
+- **[CORRECTION]** The v1 statement of the SW bound (Prop 2.1) with "r independent points" need the points to span E(Q)/tors up to index prime to p; the v2 Prop 2.1 states this. The rank-3 bases are p-saturated because v_p(R_γ)=1<2; the rank-2 rows use Cremona allgens bases.
+- **[OBSERVATION]** Text-file SHA-256 digests in this repository depend on CRLF/LF checkout (see BOARD lead); the `summary_sha256` field of the supersingular summary is not the file digest.

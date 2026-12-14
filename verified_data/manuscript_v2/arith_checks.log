@@ -1,0 +1,69 @@
+OK   389a1 has 28 supersingular primes 3 <= p <= 1e5: [107, 599, 1049, 2957, 6661, 8263, 9397, 9551, 14633, 15101, 28591, 30671, 30869, 31799, 34781, 36263, 45161, 58631, 61751, 62801, 65003, 66571, 66851, 75431, 79979, 88651, 90227, 94343]
+OK   17 of them lie below 49009
+OK   11 of them lie in (49009, 1e5]
+OK   range 107 .. 94343
+OK   28/28 supersingular witnesses: a_l^2 - 4l is a nonsquare mod p, and the list matches
+OK   389a1: Delta = N = 389, trivial torsion
+OK   389a1: root number +1, isogeny class of size 1
+OK   389a1 at 16231: a_p = 128, #E(F_p) = 16104
+OK   389a1 at 16231: Frobenius-at-2 discriminant -4 is a nonsquare
+OK   odd primes < 49009: 5035, ordinary 5017, ss 17
+OK   433a1: N = 433, Tam = 1, c_inf = 1, torsion 1
+OK   433a1: squarefree conductor
+     433a1: isogeny class size 1
+OK   446d1: N = 446, Tam = 2, c_inf = 2, torsion 1
+OK   446d1: squarefree conductor
+     446d1: isogeny class size 1
+OK   563a1: N = 563, Tam = 1, c_inf = 1, torsion 1
+OK   563a1: squarefree conductor
+     563a1: isogeny class size 1
+OK   571b1: N = 571, Tam = 1, c_inf = 1, torsion 1
+OK   571b1: squarefree conductor
+     571b1: isogeny class size 1
+OK   643a1: N = 643, Tam = 1, c_inf = 1, torsion 1
+OK   643a1: squarefree conductor
+     643a1: isogeny class size 1
+OK   16811a1: N = 16811, Tam = 1, c_inf = 1, torsion 1
+OK   16811a1: squarefree conductor
+     16811a1: isogeny class size 1
+OK   18562c1: N = 18562, Tam = 2, c_inf = 2, torsion 1
+OK   18562c1: squarefree conductor
+     18562c1: isogeny class size 1
+OK   18745a1: N = 18745, Tam = 4, c_inf = 1, torsion 1
+OK   18745a1: squarefree conductor
+     18745a1: isogeny class size 1
+OK   433a1 at 78467: a_p = -424, good ordinary, nonanomalous
+OK   433a1 at 78467: multiplicative at 433 with p not dividing ord_l(Delta)
+OK   433a1 at 78467: a_5^2 - 4*5 = -4 nonsquare mod p
+OK   643a1 at 91513: a_p = 226, good ordinary, nonanomalous
+OK   643a1 at 91513: multiplicative at 643 with p not dividing ord_l(Delta)
+OK   643a1 at 91513: a_17^2 - 4*17 = -52 nonsquare mod p
+OK   446d1 at 3001: a_p = 38, good ordinary, nonanomalous
+OK   446d1 at 3001: multiplicative at 223 with p not dividing ord_l(Delta)
+OK   446d1 at 3001: a_11^2 - 4*11 = -19 nonsquare mod p
+OK   563a1 at 4723: a_p = 70, good ordinary, nonanomalous
+OK   563a1 at 4723: multiplicative at 563 with p not dividing ord_l(Delta)
+OK   563a1 at 4723: a_2^2 - 4*2 = -7 nonsquare mod p
+OK   563a1 at 15773: a_p = -113, good ordinary, nonanomalous
+OK   563a1 at 15773: multiplicative at 563 with p not dividing ord_l(Delta)
+OK   563a1 at 15773: a_3^2 - 4*3 = -11 nonsquare mod p
+OK   571b1 at 4211: a_p = -105, good ordinary, nonanomalous
+OK   571b1 at 4211: multiplicative at 571 with p not dividing ord_l(Delta)
+OK   571b1 at 4211: a_2^2 - 4*2 = -4 nonsquare mod p
+OK   18562c1 at 1553: a_p = 26, good ordinary, nonanomalous
+OK   18562c1 at 1553: multiplicative at 9281 with p not dividing ord_l(Delta)
+OK   18562c1 at 1553: a_5^2 - 4*5 = -11 nonsquare mod p
+OK   16811a1 at 2909: a_p = -16, good ordinary, nonanomalous
+OK   16811a1 at 2909: multiplicative at 16811 with p not dividing ord_l(Delta)
+OK   16811a1 at 2909: a_3^2 - 4*3 = -3 nonsquare mod p
+OK   18745a1 at 21433: a_p = 58, good ordinary, nonanomalous
+OK   18745a1 at 21433: multiplicative at 163 with p not dividing ord_l(Delta)
+OK   18745a1 at 21433: a_19^2 - 4*19 = -40 nonsquare mod p
+OK   62204 * 78467 = 4880961268
+OK   13534 * 91513 = 1238536942
+OK   9534 * 16231 = 154746354
+OK   rank-3 products
+OK   rank-2 products below 50000
+OK   supersingular second digits reduce to the first digits
+OK   NTT modulus 29*2^57+1 = 4179340454199820289 is a prime below 2^62
+SUMMARY: all checks passed

@@ -1,0 +1,1460 @@
+\documentclass[11pt]{amsart}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage{amssymb,booktabs,array,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+\newcommand{\Sha}{\mathop{\mathrm{Sha}}\nolimits}
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\Reg}{\operatorname{Reg}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Tam}{\operatorname{Tam}}
+\newcommand{\charL}{\operatorname{char}_\Lambda}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\arch}[1]{\nolinkurl{#1}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{2em}
+\input{tables/macros.tex}
+
+\begin{document}
+
+\title[Hecke rows, \(p\)-adic \(L\)-functions and \(\Sha\) in ranks two and three]
+{Hecke-row evaluation of \(p\)-adic \(L\)-functions and the \(p\)-primary
+Tate--Shafarevich groups of elliptic curves of rank two and three}
+
+\author{Gage Selmes}
+\address{North Vancouver, British Columbia, Canada}
+
+\subjclass[2020]{Primary 11G40; Secondary 11R23, 11F67, 11Y40}
+\keywords{Tate--Shafarevich group, Birch and Swinnerton-Dyer conjecture,
+\(p\)-adic \(L\)-function, \(p\)-adic regulator, modular symbols,
+supersingular primes, signed Iwasawa main conjectures}
+
+\begin{abstract}
+Stein and Wuthrich bound the \(p\)-primary part of the Tate--Shafarevich
+group of an elliptic curve \(E/\Q\) of rank \(r\) by the \(p\)-adic valuation
+of the coefficient \(c_r\) of \(T^r\) in the cyclotomic \(p\)-adic
+\(L\)-function. When the \(p\)-adic regulator is divisible by \(p\), the
+bound needs \(c_r\) modulo \(p^2\), a Riemann sum over about \(p^3\) modular
+symbols. We reduce this sum, for \(r=2\) and \(r=3\), to one continued-fraction walk per unit class modulo \(p^2\) and a
+precomputed table of Hecke rows of Manin symbols, and check every result with
+an independent raw-moment integrator. This proves
+\(\Sha(E/\Q)[p^\infty]=0\) at every exceptional pair \((E,p)\) found by
+\(p\)-adic regulator censuses: the \(24\) pairs on rank-two curves of
+conductor at most \(1000\) with \(p<50\,000\), two further pairs found by
+extending the census to \(p\le10^5\) on five of these curves, and three pairs
+on rank-three curves with \(p>1000\).
+We prove that at a good ordinary prime \(p\ge5\) dividing \(\#E(\F_p)\) the
+\(p^{-2}\)-digit of the \(p\)-adic regulator does not depend on the
+\(p\)-adic Eisenstein series \(E_2\), in every rank. For the rank-two curve
+\(389\mathrm{a}1\) we treat all \(28\) odd supersingular primes \(p\le10^5\):
+reducing the first two Mazur--Tate layers to Hecke rows, we find that both
+signed quadratic coefficients \(c_2^\pm\) are \(p\)-adic units, which gives
+\(\Sha(E/\Q)[p^\infty]=0\) and both signed Iwasawa main conjectures at these
+primes. Together with earlier work this shows
+\(\Sha(389\mathrm{a}1/\Q)[p^\infty]=0\) for every prime \(p<49\,009\).
+\end{abstract}
+
+\maketitle
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Background}
+Let \(E/\Q\) be an elliptic curve of rank \(r\ge2\). No case of the
+Birch and Swinnerton-Dyer conjecture is known in rank at least two, and the
+finiteness of \(\Sha(E/\Q)\) is open for every such curve. The
+\(p\)-adic methods built on Kato's Euler system \cite{Kato} nevertheless
+exclude individual primes from the support of \(\Sha(E/\Q)\), one prime at a
+time. Stein and Wuthrich \cite{SW} made this effective: if \(p\ge5\) is a
+prime of good ordinary or multiplicative reduction at which the mod-\(p\)
+Galois representation is surjective, then
+\[
+ v_p\bigl(\#\Sha(E/\Q)[p^\infty]\bigr)\le v_p(c_r)-v_p\bigl(\varepsilon_p R_\gamma\Tam(E)\bigr)
+ +2v_p\bigl(\#E(\Q)_{\rm tors}\bigr),
+\]
+where \(c_r\) is the coefficient of \(T^r\) in the \(p\)-adic \(L\)-function,
+\(\varepsilon_p\) is the Euler factor and \(R_\gamma\) the normalized
+\(p\)-adic regulator (Proposition~\ref{prop:bound}). They proved
+\(\Sha(E/\Q)[p]=0\) at all good ordinary \(p<1000\) with surjective
+residual image for every non-CM curve of rank at least two and conductor at
+most \(30\,000\) \cite[Thm.~1.1]{SW}, and for the rank-two curve
+\(389\mathrm{a}1\) at \(p=2\) and at every good ordinary \(p<48\,859\) except
+\(p=16\,231\) \cite[Thm.~12.3]{SW}.
+
+At a prime where \(v_p(R_\gamma)\ge1\), which we call \emph{exceptional}, the
+bound needs \(c_r\) modulo \(p^2\) rather than modulo \(p\). Evaluated
+directly this is a Riemann sum over \((\Z/p^3\Z)^\times\), about \(p^3\)
+modular symbols, and \cite[Rem.~12.4]{SW} estimated the case
+\((389\mathrm{a}1,16\,231)\) at several CPU-years. The first version of this
+paper \cite{v1} treated that prime by a reduction to Hecke rows of Manin
+symbols, finding \(c_2\equiv9\,534\cdot16\,231\pmod{16\,231^2}\).
+
+\subsection{Results}
+This version develops the reduction into a general method for ranks two
+and three, proves an invariance property of the
+\(p\)-adic regulator that the censuses of exceptional primes use, and adapts
+the method to supersingular primes. Section~\ref{sec:prelim} fixes
+notation; in particular \(\Tam(E)=\prod_\ell\Tam_\ell(E)\) denotes the
+product of the Tamagawa numbers and \(c_\infty\in\{1,2\}\) the number of
+connected components of \(E(\R)\).
+
+\begin{mainthm}[ordinary primes, rank two]\label{thm:A}
+Let \((E,p)\) be one of the following:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item one of the \(26\) pairs in Table~\ref{tab:rank2}, namely every pair
+consisting of a rank-two optimal curve \(E\) of conductor at most \(1000\)
+and a good ordinary prime \(5\le p<50\,000\) with \(v_p(R_\gamma)\ge1\), together
+with \((433\mathrm{a}1,78\,467)\) and \((643\mathrm{a}1,91\,513)\);
+\item \(E=389\mathrm{a}1\) and one of the twelve primes
+\(48\,859\le p\le49\,003\) of Table~\ref{tab:twelve};
+\item \(E=389\mathrm{a}1\) and \(p=389\).
+\end{enumerate}
+Then \(\Sha(E/\Q)[p^\infty]=0\).
+\end{mainthm}
+
+On the five curves \(433\mathrm{a}1\), \(446\mathrm{d}1\),
+\(563\mathrm{a}1\), \(571\mathrm{b}1\) and \(643\mathrm{a}1\), a census of
+all good ordinary primes \(5\le p\le10^5\) (Section~\ref{sec:census}) finds
+exactly eight exceptional primes, and Theorem~\ref{thm:A} covers all eight.
+The theorem says nothing about the non-exceptional primes of these curves
+above \(1000\): there the bound needs \(c_2\not\equiv0\pmod p\), which we
+have not computed.
+
+\begin{mainthm}[ordinary primes, rank three]\label{thm:B}
+For each of the pairs
+\[
+ (18562\mathrm{c}1,\ 1553),\qquad(16811\mathrm{a}1,\ 2909),\qquad(18745\mathrm{a}1,\ 21\,433),
+\]
+we have \(v_p(c_3)=v_p(R_\gamma)=1\) and \(\Sha(E/\Q)[p^\infty]=0\).
+\end{mainthm}
+
+These are the three exceptional primes above \(1000\) found by a regulator
+census of eight rank-three curves of squarefree conductor below
+\(20\,000\), over all good ordinary \(5\le p\le10^5\). They lie outside the
+range \(p<1000\) of \cite[Thm.~1.1]{SW}.
+
+\begin{mainthm}[anomalous \(E_2\)-invariance]\label{thm:C}
+Let \(E/\Q\) be an elliptic curve, let \(P_1,\dots,P_r\in E(\Q)\) be
+independent points, and let \(p\ge5\) be a good ordinary prime with
+\(p\nmid\Tam(E)\). Then the regulator of the \(p\)-adic height pairing on
+\(P_1,\dots,P_r\) is an affine function of the value \(e\) of the \(p\)-adic
+Eisenstein series \(E_2\) used to normalize the height. If
+\(p\mid\#E(\F_p)\), then \(v_p(R_\gamma)\ge-2\), the coefficient of
+\(p^{-2}\) in \(R_\gamma\) does not depend on \(e\in\Z_p\), and
+\(R_\gamma\bmod\Z_p\) depends only on \(e\bmod p\).
+\end{mainthm}
+
+The precise statement is Theorem~\ref{thm:e2}.
+
+\begin{mainthm}[supersingular primes of \(389\mathrm{a}1\)]\label{thm:D}
+Let \(E=389\mathrm{a}1\) and let \(p\le10^5\) be one of the \(28\) odd primes at
+which \(E\) has supersingular reduction (Table~\ref{tab:ss}). Then both of
+Pollack's signed \(p\)-adic \(L\)-functions have the form
+\(L_p^\pm(E,T)=T^2u^\pm(T)\) with \(u^\pm\in\Z_p[[T]]^\times\). Consequently
+\(\Sha(E/\Q)[p^\infty]=0\), both signed Selmer groups have
+\(X^\pm\cong(\Z_p[[T]]/(T))^2\), and both signed Iwasawa main conjectures
+\(\charL(X^\pm)=(L_p^\pm(E,T))\) hold.
+\end{mainthm}
+
+The proof uses only published theorems of Pollack \cite{Pollack}, Sprung
+\cite{Sprung}, Kim \cite{Kim} and Iovita--Pollack \cite{IP}, together with
+Kato's divisibility. Combining Theorems~\ref{thm:A} and~\ref{thm:D} with
+\cite[Thm.~12.3]{SW} gives the following.
+
+\begin{corollary}\label{cor:range}
+\(\Sha(389\mathrm{a}1/\Q)[p^\infty]=0\) for every prime \(p<49\,009\) and for
+each of the \(11\) supersingular primes of \(389\mathrm{a}1\) in
+\((49\,009,10^5]\).
+\end{corollary}
+
+\begin{proof}
+The \(5\,036\) primes below \(49\,009\) are \(p=2\), the split
+multiplicative prime \(389\), the \(17\) supersingular primes listed in
+Table~\ref{tab:ss}, and \(5\,017\) good ordinary primes. An exhaustive
+computation of \(a_p\) confirms these counts. Of the good ordinary primes,
+\(5\,005\) lie below \(48\,859\) (including \(p=3\) and \(p=16\,231\)) and
+twelve lie in \([48\,859,49\,003]\). The case \(p=2\) and the good ordinary
+primes below \(48\,859\) other than \(16\,231\) are \cite[Thm.~12.3]{SW}.
+Theorem~\ref{thm:A} covers \(16\,231\), the twelve primes and \(389\), and
+Theorem~\ref{thm:D} covers the supersingular primes. Finally
+\(\Sha(E/\Q)[p]=0\) is equivalent to \(\Sha(E/\Q)[p^\infty]=0\).
+\end{proof}
+
+\subsection{Method}
+Write \(c_r=\int_{\Z_p^\times}\binom{\eta(x)}{r}\,d\mu_E(x)\), where
+\(\mu_E\) is the Mazur--Tate--Teitelbaum measure and \(\eta\) is the
+normalized logarithm (Section~\ref{sec:prelim}). The integrand is constant
+modulo \(p^2\) on discs of depth three. Expanding it to first order on each
+disc of depth two leaves, for each of the \(p(p-1)/2\) pairs \(\pm b\) of
+units modulo \(p^2\), one correction term
+\(S_b=\sum_{t}t\,s\bigl((b/p^2+t)/p\bigr)\) that is needed only modulo \(p\)
+(Lemma~\ref{lem:parent}). The rank enters only through two polynomial
+weights. Each \(S_b\) is then read from a table of Hecke rows indexed by
+\(\Gamma_0(N)\backslash\SL_2(\Z)\times\mathbf P^1(\F_p)\), following the
+continued fraction of \(b/p^2\) (Section~\ref{sec:hecke}). For supersingular
+primes the same rows evaluate the Mazur--Tate elements \(\theta_1\) and
+\(\theta_2\), from which Pollack's decomposition recovers the first digits of
+both signed coefficients; at layer two a carry term appears that has no
+ordinary analogue (Lemma~\ref{lem:ss-reduction}).
+
+\subsection{Relation to the first version}
+Section~\ref{sec:prelim} and the material on \(389\mathrm{a}1\) at
+\(16\,231\), at the twelve primes from \(48\,859\) and at \(389\) are taken
+from \cite{v1}, with the notation of the present paper. New in this version
+are the general depth reduction (Lemma~\ref{lem:parent}) and its rank-three
+case, Theorems~\ref{thm:B}--\ref{thm:D}, the rank-two
+certificates other than \((389\mathrm{a}1,16\,231)\), and the censuses of
+Section~\ref{sec:census}. We have not made a systematic search of the
+literature for later treatments of the pairs above \(p=1000\).
+
+\section{Preliminaries and the \texorpdfstring{\(p\)}{p}-adic bound}\label{sec:prelim}
+
+\subsection{Notation}
+Throughout, \(E/\Q\) is given by a minimal Weierstrass model, \(N\) is its
+conductor and \(\Delta_E\) its minimal discriminant. Curves are named by
+their labels in Cremona's tables \cite{Cremona}; all are the
+\(\Gamma_0(N)\)-optimal curves in their isogeny classes, and their ranks,
+proved by descent, are as recorded there. We write
+\begin{itemize}
+\item \(\Tam_\ell(E)\) for the Tamagawa number at \(\ell\) and
+\(\Tam(E)=\prod_\ell\Tam_\ell(E)\);
+\item \(c_\infty\in\{1,2\}\) for the number of connected components of
+\(E(\R)\), so that \(c_\infty=2\) exactly when \(\Delta_E>0\);
+\item \(\Omega^+\) for the least positive real period of the N\'eron lattice
+and \(\Omega_E=\int_{E(\R)}|\omega_E|=c_\infty\Omega^+\);
+\item \(p\) for an odd prime of good reduction, \(\alpha\in\Z_p^\times\) for
+the unit root of \(X^2-a_pX+p\) when \(p\) is ordinary, and
+\(\varepsilon_p=(1-\alpha^{-1})^2\);
+\item \(\omega\) for the Teichm\"uller character, \(\langle x\rangle=x/\omega(x)\),
+\(\gamma=1+p\), \(\Lambda=\Z_p[[T]]\) with \(T=[\gamma]-1\), and
+\[
+ \eta(x)=\frac{\log_p\langle x\rangle}{\log_p\gamma}\qquad(x\in\Z_p^\times);
+\]
+\item \(\Reg_p(E)\) for the cyclotomic \(p\)-adic regulator of
+\cite{MST} and \(R_\gamma=\Reg_p(E)/(\log_p\gamma)^r\) for the normalized
+regulator, where \(r\) is the number of generators used.
+\end{itemize}
+The letter \(c\) with a numerical subscript always denotes a coefficient
+of a \(p\)-adic \(L\)-function, never a Tamagawa number.
+
+\subsection{Modular symbols and the measure}\label{sec:normalization}
+For \(x\in\Q\) let \(s(x)\) be the value on the path \(\infty\to x\) of the
+plus modular symbol attached to \(E\), divided by \(\Omega^+\). For a path
+\(\{a\to b\}\) between cusps we write \(s(\{a\to b\})=s(b)-s(a)\); in
+particular \(D_0=\{\infty\to0\}\) and \(s(gD_0)=s(g0)-s(g\infty)\) for
+\(g\in\SL_2(\Z)\). We compute it
+with PARI's \texttt{msfromell(E,1)} and \texttt{mseval} \cite{PARI}. The
+normalization is pinned independently of PARI's \(p\)-adic code by Birch's
+twist formula \(\sum_{a\bmod D}\chi_D(a)s(a/D)=\sqrt D\,L(E_D,1)/\Omega^+\),
+evaluated for small positive fundamental discriminants \(D\). On every curve
+for which this paper computes \(c_r\bmod p^2\), \(s\) takes values in
+\(d_E^{-1}\Z\) on all Manin symbols of level \(N\), with \(d_E\in\{1,2\}\)
+recorded in Table~\ref{tab:rank3} and the receipts. For a good ordinary \(p\) put
+\[
+ \mu_E(b+p^k\Z_p)=\frac{\alpha^{-k}s(b/p^k)-\alpha^{-k-1}s(b/p^{k-1})}{c_\infty}
+ \qquad(p\nmid b,\ k\ge1).
+\]
+This is the measure of Mazur, Tate and Teitelbaum \cite{MTT} normalized by
+\(\Omega_E\), as in \cite[\S3]{SW}. Since \(d_E\), \(c_\infty\) and \(\alpha\) are
+prime to \(p\), \(\mu_E\) is \(\Z_p\)-valued. We set
+\[
+ L_p(E,T)=\int_{\Z_p^\times}(1+T)^{\eta(x)}\,d\mu_E(x)=\sum_{j\ge0}c_jT^j,\qquad
+ c_j=\int_{\Z_p^\times}\binom{\eta(x)}{j}\,d\mu_E(x).
+\]
+It is the branch of the trivial power of \(\omega\). We also use the
+\emph{connected-period} measure \(\mu_0=c_\infty\mu_E\), whose values involve
+only \(s\).
+
+\begin{remark}[conventions and invariance]\label{rem:conventions}
+Replacing \(s\) by \(-s\), or \(\Omega_E\) by \(\Omega^+\), multiplies each
+\(c_j\) by \(\pm1\) or \(c_\infty^{\pm1}\). Replacing \(\gamma\) by another
+topological generator \(\gamma'\) multiplies \(c_r\) by the unit
+\((\log_p\gamma/\log_p\gamma')^r\) when \(c_0=\dots=c_{r-1}=0\), and
+\(R_\gamma\) by the same unit. None of these choices changes the valuations
+used in Proposition~\ref{prop:bound}. With the conventions above, the
+\(p\)-adic Birch and Swinnerton-Dyer quotient
+\(c_r/(\varepsilon_pR_\gamma\Tam(E))\) is \(1\) modulo \(p\) at every
+certificate of Engine~B (Section~\ref{sec:verification}), at \(16\,231\) and at
+the twelve primes of Table~\ref{tab:twelve}; this checks that the analytic
+and algebraic normalizations agree, but it is not used in any proof.
+\end{remark}
+
+The Manin constant \(c_E\) enters because Kato's zeta elements are attached
+to the optimal curve. By Cremona's computations \(c_E=1\) for all curves
+here \cite{Cremona}, and independently \(p\nmid c_E\) for every odd prime
+\(p\nmid N\), because \(c_E\) is a unit in \(\Z[1/2m]\), where \(m^2\) is the
+largest square dividing \(N\) \cite[Cor.~4.1]{Mazur78}.
+
+\subsection{The bound}
+Let \(f_E(T)\in\Lambda\) be a characteristic series of the Pontryagin dual of
+the \(p\)-primary Selmer group of \(E\) over the cyclotomic
+\(\Z_p\)-extension of \(\Q\). We use three results.
+\begin{itemize}
+\item If \(p\ge5\) and \(\bar\rho_{E,p}\) is surjective, then so is
+\(\rho_{E,p}\) \cite[Prop.~7.2]{SW}.
+\item If moreover \(E\) is semistable at \(p\), then
+\(L_p(E,T)=f_E(T)\,g(T)\) with \(g\in\Lambda\), and \(T\mid g\) when \(E\) has
+split multiplicative reduction at \(p\) \cite[Thm.~17.4]{Kato},
+\cite[Thm.~7.3]{SW}.
+\item If \(E(\Q)\) has rank \(r\) and \(R_\gamma\) is the normalized regulator
+of a basis of \(E(\Q)/E(\Q)_{\rm tors}\), then \(\ord_Tf_E\ge r\),
+with equality if and only if the \(p\)-adic height pairing is
+nondegenerate and \(\Sha(E/\Q)[p^\infty]\) is finite, and in that case the
+leading coefficient of \(f_E\) has valuation
+\(v_p\bigl(\varepsilon_pR_\gamma\#\Sha(E/\Q)[p^\infty]\Tam(E)/\#E(\Q)_{\rm tors}^2\bigr)\)
+\cite[Thm.~6.1]{SW}.
+\end{itemize}
+None of these results restricts the rank.
+
+\begin{proposition}\label{prop:bound}
+Let \(p\ge5\), let \(E\) be semistable at \(p\) with \(\bar\rho_{E,p}\)
+surjective, let \(r\) be the rank of \(E(\Q)\), and let \(R_\gamma\) be the
+normalized regulator of points \(P_1,\dots,P_r\) that generate a subgroup of
+\(E(\Q)/E(\Q)_{\rm tors}\) of finite index prime to \(p\). If \(c_r\ne0\), then
+\(\Sha(E/\Q)[p^\infty]\) is finite and
+\[
+ 0\le v_p\bigl(\#\Sha(E/\Q)[p^\infty]\bigr)\le
+ v_p(c_r)-v_p(\varepsilon_p)-v_p(R_\gamma)-v_p\bigl(\Tam(E)\bigr)
+ +2v_p\bigl(\#E(\Q)_{\rm tors}\bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+Since \(L_p=f_Eg\) and \(\ord_Tf_E\ge r\), we have \(\ord_TL_p\ge r\), and
+\(c_r\ne0\) gives \(\ord_TL_p=r\). Hence \(r\le\ord_Tf_E\le\ord_TL_p=r\), so
+\(\ord_Tf_E=r\) and \(g(0)\ne0\), which gives finiteness and
+nondegeneracy. Comparing the coefficients of \(T^r\) in \(L_p=f_Eg\), with
+\(g(0)\in\Z_p\), gives the inequality. Replacing a basis of
+\(E(\Q)/E(\Q)_{\rm tors}\) by \(P_1,\dots,P_r\) multiplies the regulator by the
+square of the index, a \(p\)-adic unit.
+\end{proof}
+
+In particular, when \(E(\Q)_{\rm tors}\), \(\Tam(E)\) and \(\varepsilon_p\)
+are prime to \(p\) and \(v_p(R_\gamma)=1\), the conclusion
+\(\Sha(E/\Q)[p^\infty]=0\) follows from \(c_r\not\equiv0\pmod{p^2}\). We call
+such a computation a \emph{zero-slack certificate}: the bound is attained
+with \(v_p(c_r)=v_p(R_\gamma)\).
+
+\begin{lemma}\label{lem:image}
+Let \(p\ge5\). Suppose \(E\) has multiplicative reduction at a prime \(\ell\)
+with \(p\nmid\ord_\ell(\Delta_E)\), and that for some prime
+\(\ell'\ne p\) of good reduction the discriminant \(a_{\ell'}^2-4\ell'\) is a
+nonsquare modulo \(p\). Then \(\bar\rho_{E,p}\) is surjective.
+\end{lemma}
+
+\begin{proof}
+The Tate parametrization at \(\ell\) shows that the image of inertia at
+\(\ell\) contains a transvection, since \(p\nmid\ord_\ell(q_E)\). The
+characteristic polynomial of Frobenius at \(\ell'\) is irreducible modulo
+\(p\), so the image acts irreducibly. A subgroup of \(\GL_2(\F_p)\) that acts
+irreducibly and contains a transvection contains \(\SL_2(\F_p)\)
+\cite[\S2.4, Prop.~15]{Serre}. The determinant is the mod-\(p\) cyclotomic
+character, which is surjective.
+\end{proof}
+
+The lemma also applies with \(\ell=p\) at a prime of multiplicative
+reduction, since the Tate parametrization then gives a transvection in the
+image of inertia at \(p\) when \(p\nmid\ord_p(q_E)\).
+
+\section{Hecke-row convolution and depth reduction for ranks two and three}\label{sec:hecke}
+
+Fix a good ordinary prime \(p\ge5\) and an integer \(1\le r<p\). This
+section computes \(c_r\bmod p^2\).
+
+\subsection{The Riemann sum}
+Put \(F_r(y)=\binom yr\). Since \(\eta(b+p^3t)\equiv\eta(b)\pmod{p^2}\) and
+\(F_r\) has \(p\)-integral Taylor coefficients, the integrand of \(c_r\) is
+constant modulo \(p^2\) on discs of depth three, so
+\[
+ c_r\equiv\sum_{b\in(\Z/p^3\Z)^\times}F_r\bigl(\eta(b)\bigr)\,\mu_E(b+p^3\Z_p)\pmod{p^2}.
+\]
+This is a finite sum over about \(p^3\) classes, with no truncation error.
+The value \(\eta(b)\bmod p^2\) is determined by \(b^{p-1}\bmod p^3\), since
+\(v_p(\log_p\gamma)=1\).
+
+\subsection{Reduction to depth two}
+
+\begin{lemma}\label{lem:parent}
+Let \(F\in\Q[y]\) be a polynomial whose Taylor coefficients
+\(F^{(k)}(y)/k!\), \(k\ge1\), lie in \(\Z_p[y]\). Let \(b\in\Z\) with
+\(p\nmid b\), put \(y=\eta(b)\), and
+\[
+ S_b=\sum_{t=0}^{p-1}t\,s\!\left(\frac{b/p^2+t}{p}\right).
+\]
+Then
+\[
+ \int_{b+p^2\Z_p}F\bigl(\eta(x)\bigr)\,d\mu_E(x)\equiv
+ F(y)\,\mu_E(b+p^2\Z_p)+\frac{p\,\alpha^{-3}}{c_\infty b}\,F'(y)\,S_b
+ \pmod{p^2}.
+\]
+In particular only \(S_b\bmod p\), \(F'(y)\bmod p\) and \(\alpha\bmod p\) enter
+the second term.
+\end{lemma}
+
+\begin{proof}
+Write \(x=b+p^2t+p^3z\). Since \(\omega(b+p^2t)=\omega(b)\),
+\(\log_p(1+p^2t/b)\equiv p^2t/b\pmod{p^4}\) and
+\(\log_p\gamma=p(1-p/2+\cdots)\), we have
+\(\eta(b+p^2t)\equiv y+\delta_t\pmod{p^2}\) with \(\delta_t=pt/b\). Taylor
+expansion gives \(F(y+\delta_t)\equiv F(y)+\delta_tF'(y)\pmod{p^2}\), because
+\(\delta_t^k\in p^k\Z_p\) and the coefficients \(F^{(k)}(y)/k!\) are
+\(p\)-integral. Summing over \(t\) and using additivity of the
+\(\Z_p\)-valued measure gives \(F(y)\mu_E(b+p^2\Z_p)\) plus
+\[
+ \frac pbF'(y)\sum_{t=0}^{p-1}t\,\mu_E(b+p^2t+p^3\Z_p).
+\]
+In \(\mu_E(b+p^2t+p^3\Z_p)\) the second term involves
+\(s((b+p^2t)/p^2)=s(b/p^2)\), which does not depend on \(t\); since
+\(\sum_tt\equiv0\pmod p\), its contribution vanishes modulo \(p^2\). The first
+term is \(\alpha^{-3}s((b/p^2+t)/p)/c_\infty\), which gives the stated formula.
+\end{proof}
+
+The hypothesis holds for \(F=F_r\) with \(r<p\). The two cases used here are
+\[
+ F_2(y)=\frac{y(y-1)}2,\quad F_2'(y)=y-\frac12;\qquad
+ F_3(y)=\frac{y(y-1)(y-2)}6,\quad F_3'(y)=\frac{3y^2-6y+2}6 .
+\]
+For \(r=2\) and \(c_\infty=2\) this is the lemma of \cite{v1}. Passing from
+rank two to rank three changes only the two weights \(F(y)\) and \(F'(y)\);
+the correction terms \(S_b\) and their evaluation below are the same.
+
+\emph{Pairing.} The parents \(b\) and \(-b\) contribute equally for every
+\(F\): \(s\) is even and \(1\)-periodic, \(\eta(-b)=\eta(b)\), and the
+substitution \(t\mapsto p-t\) gives \(S_{-b}\equiv-S_b\pmod p\), so the two
+sign changes in the second term cancel. We therefore sum over the
+\(p(p-1)/2\) pairs \(\pm b\) of units modulo \(p^2\) and double.
+
+\emph{Representatives.} The proof applies to every integer representative
+\(b\) of the class modulo \(p^2\), provided the same \(b\) is used in
+\(y=\eta(b)\), in \(1/b\) and in \(S_b\). Both sides of the congruence therefore
+do not depend on the representative; for the rank-three weights this was also
+checked numerically, class by class, for \(5077\mathrm a1\) at \(p=7,11,13\).
+
+\subsection{Hecke rows}\label{sec:rows}
+It remains to evaluate \(S_b\bmod p\). The cosets
+\(\Gamma_0(N)\backslash\SL_2(\Z)\) correspond to the points \((c:d)\) of
+\(\mathbf P^1(\Z/N\Z)\) through the bottom row, and there are
+\(\psi(N)=N\prod_{\ell\mid N}(1+\ell^{-1})\) of them. We fix a representative
+\(v\in\SL_2(\Z)\) of each coset. For arbitrary \(N\), Evaluator~A of
+Section~\ref{sec:verification} enumerates the orbits of
+\((\Z/N\Z)^\times\) on primitive pairs \((c,d)\) and lifts each to
+\(\SL_2(\Z)\). Engine~B, which treats squarefree \(N\), uses for each divisor
+\(g\mid N\) and each residue \(r\) modulo \(N/g\) the matrix
+\(\bigl(\begin{smallmatrix}1&k\\g&1+kg\end{smallmatrix}\bigr)\) with
+\(1+kg\equiv r\pmod{N/g}\), together with
+\(\bigl(\begin{smallmatrix}0&-1\\1&r\end{smallmatrix}\bigr)\) and
+\(\bigl(\begin{smallmatrix}1&0\\0&1\end{smallmatrix}\bigr)\) for \(g=1\) and
+\(g=N\). For
+\(u\in\mathbf P^1(\F_p)\) put
+\[
+ \gamma_u=\begin{pmatrix}1&u\\0&p\end{pmatrix}\ (u\in\F_p),\qquad
+ \gamma_\infty=\begin{pmatrix}p&0\\0&1\end{pmatrix},\qquad
+ B_u(v)=s(\gamma_u vD_0).
+\]
+These \emph{Hecke rows} satisfy the identity of integers (after clearing the
+denominator \(d_E\))
+\[
+ \sum_{u\in\mathbf P^1(\F_p)}B_u(v)=a_p\,s(vD_0),
+\]
+which we check for every \(v\). For each \(v\) we also precompute
+\[
+ H_x(v)=\sum_{u\in\F_p,\ u\ne x}\frac{B_u(v)}{u-x}\in\F_p\qquad(x\in\F_p),
+\]
+the cyclic convolution of the finite part of the row with the kernel
+\(K(j)=-1/j\), \(K(0)=0\). This gives a table of \(2\psi(N)p\) residues.
+
+Write the path \(\infty\to b/p^2\) as a sum of Farey edges \(gD_0\),
+\(g\in\SL_2(\Z)\), using the continued fraction of \(b/p^2\). Since
+\((x+t)/p=\gamma_tx\),
+\[
+ S_b=\sum_{\text{edges }gD_0}\ \sum_{t=0}^{p-1}t\,s(\gamma_tgD_0).
+\]
+Fix an edge and let \(v\) be the representative of its coset, so that
+\(gv^{-1}=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in\Gamma_0(N)\).
+A direct check shows that \(\gamma_tgv^{-1}\gamma_u^{-1}\) is integral, of
+determinant one and lower-left entry divisible by \(N\), for
+\[
+ u=\frac{B+tD}{A+tC}\in\mathbf P^1(\F_p),
+\]
+using only \(p\nmid N\), so the argument does not depend on the level. Hence \(s(\gamma_tgD_0)=B_u(v)\). If \(C\not\equiv0\pmod p\),
+this M\"obius map has inverse \(t=-A/C-1/(C^2(u-D/C))\) for \(u\ne D/C,\infty\),
+the label \(u=\infty\) corresponds to \(t=-A/C\), and \(u=D/C\) does not
+occur. Therefore
+\[
+ \sum_tt\,s(\gamma_tgD_0)\equiv
+ -\frac AC\Bigl(\sum_{u\in\mathbf P^1(\F_p)}B_u(v)-B_{D/C}(v)\Bigr)
+ -\frac1{C^2}H_{D/C}(v)\pmod p .
+\]
+If \(C\equiv0\pmod p\), the inverse is affine in \(u\) and the sum is a
+combination of the row sum and the first moment \(\sum_uuB_u(v)\). Each edge
+costs a bounded number of table lookups, and the coset of an edge is found
+in constant time from its bottom row by precomputed tables modulo \(N\).
+
+\subsection{The paired integrator}\label{sec:paired}
+Combining Lemma~\ref{lem:parent} with Section~\ref{sec:rows}, the
+\emph{paired integrator} computes, for each of the \(p(p-1)/2\) pairs, the
+constant term \(F_r(y)\mu_E(b+p^2\Z_p)\bmod p^2\) and the correction term
+\(\frac{p\alpha^{-3}}{c_\infty b}F_r'(y)S_b\bmod p^2\). Its cost is one
+continued-fraction walk per pair plus the table of Hecke rows; the
+\(p^3\)-term Riemann sum is never formed.
+
+\subsection{The raw-moment integrator}\label{sec:raw}
+An independent check uses raw moments. Put
+\(M_k=\int_{\Z_p^\times}\eta(x)^k\,d\mu_0(x)\bmod p^2\), computed over all
+\(p(p-1)\) unit classes modulo \(p^2\) (not paired), each with its own
+first-order correction. Since
+\(\binom y2=(y^2-y)/2\) and \(\binom y3=(y^3-3y^2+2y)/6\),
+\[
+ c_2\equiv\frac{M_2-M_1}{2c_\infty},\qquad
+ c_3\equiv\frac{M_3-3M_2+2M_1}{6c_\infty}\pmod{p^2}.
+\]
+Under the hypotheses of Proposition~\ref{prop:bound}, \(\ord_TL_p\ge r\), so
+\(c_0=\dots=c_{r-1}=0\), which forces \(M_0\equiv M_1\equiv0\) in rank two
+and \(M_0\equiv M_1\equiv M_2\equiv0\) in rank three. These vanishings are
+not inputs of the computation; they are observed in every run and serve as
+self-tests. The two integrators share the modular symbol \(s\) and the Hecke
+rows, but use different moment formulas, different groupings of classes and
+separately written accumulation code.
+
+\subsection{Precision}
+The depth-three Riemann sum gives \(c_r\bmod p^2\) exactly. In
+Lemma~\ref{lem:parent} the correction term carries a factor \(p\), so \(S_b\),
+\(F'(y)\) and \(\alpha^{-3}\) are needed only modulo \(p\), and \(y\) is needed
+modulo \(p^2\) only in the constant term. The table of Hecke rows is therefore
+exact as a table of residues modulo \(p\) together with integer row sums.
+
+\subsection{The prime \texorpdfstring{\(16\,231\)}{16231} for \texorpdfstring{\(389\mathrm{a}1\)}{389a1}}\label{sec:16231}
+Let \(E=389\mathrm{a}1\colon y^2+y=x^3+x^2-2x\). It has conductor and minimal
+discriminant 389, split multiplicative reduction of type \(I_1\) at 389,
+trivial rational torsion, \(\Tam(E)=1\), \(c_\infty=2\), and \(E(\Q)\) is free
+of rank two with basis \(P_1=(0,0)\), \(P_2=(1,0)\) \cite{LMFDB}. Fix
+\(p=16\,231\). Then \(a_p=128\), \(\#E(\F_p)=16\,104\), and
+\(\alpha\equiv179\,060\,520\pmod{p^2}\). The table of Hecke rows has
+\(390p=6\,330\,090\) entries in each of \(B\) and \(H\), and the paired sum
+runs over \(p(p-1)/2=131\,714\,565\) pairs.
+
+\begin{proposition}[\cite{v1}]\label{prop:c2}
+For \(p=16\,231\), \(c_2\equiv154\,746\,354=9\,534\,p\pmod{p^2}\).
+\end{proposition}
+
+The constant terms contribute \(34\,442\,182\) and the correction terms
+\(7\,412\,p\) modulo \(p^2\). The raw-moment integrator gives \(M_1\equiv0\)
+and \(M_2\equiv92\,094\,694\), and \((92\,094\,694-0)/4\equiv9\,534\,p\). The
+row table was rebuilt from the curve under a second operating system and is
+byte-identical. At \(p=5,11,23\) the method agrees modulo \(p^2\) with a direct
+depth-three sum, with PARI's overconvergent modular symbols
+(\texttt{mspadicseries}) and with Sage's \texttt{padic\_lseries}. A separate
+computation gives \(c_0,\dots,c_4\equiv0,0,0,0,12\,954\pmod p\), so the analytic
+Iwasawa invariants of \(E\) at \(p\) are \(\mu=0\) and \(\lambda=4\).
+
+\emph{Proof of Theorem~\ref{thm:A} at \(16\,231\).} Frobenius at 2 has
+\(a_2=-2\) and discriminant \(-4\), a nonsquare modulo \(p\) since
+\(p\equiv3\pmod4\), so \(\bar\rho_{E,p}\) is surjective by
+Lemma~\ref{lem:image} with \(\ell=389\). PARI's \texttt{ellpadicregulator}
+and the census of Section~\ref{sec:census} both give
+\(R_\gamma\equiv1\,930\,p+3\,981\,p^2\pmod{p^3}\), so \(v_p(R_\gamma)=1\),
+consistent with \(v_p(\Reg_p)=3\) in \cite[Rem.~12.4]{SW}. The Euler factor
+\(\varepsilon_p\equiv83\,178\,464\pmod{p^2}\) is a unit. Proposition~\ref{prop:bound}
+gives \(v_p(\#\Sha(E/\Q)[p^\infty])\le1-1=0\). The \(p\)-adic BSD quotient is
+\(9\,534/(83\,178\,464\cdot1\,930)\equiv1\pmod p\). \qed
+
+\subsection{The twelve primes from \texorpdfstring{\(48\,859\)}{48859} to \texorpdfstring{\(49\,003\)}{49003}}\label{sec:twelve}
+Theorem~12.3 of \cite{SW} covers the good ordinary primes of
+\(389\mathrm{a}1\) below \(48\,859\). Table~\ref{tab:twelve} lists every prime
+from \(48\,859\) through \(49\,003\). All twelve are good ordinary and
+nonanomalous, and every regulator is a unit, so only \(c_2\bmod p\) is
+needed. It was computed in two ways: by summing \(\mu_E\) over all
+\(p(p-1)\) unit discs modulo \(p^2\) (at \(p=48\,859\) this is
+\(2\,387\,153\,022\) discs), and by the reduction
+\[
+ c_2\equiv\tfrac12\,\alpha^{-2}\sum_{b\in(\Z/p^2\Z)^\times}
+ \binom{\eta(b)}{2}\,s(b/p^2)\pmod p ,
+\]
+which uses \(\sum_{y\in\F_p}\binom y2=0\). As a control, the second method
+gives \(0\) at \(p=16\,231\), as Proposition~\ref{prop:c2} requires. The
+regulator residues agree with PARI's \texttt{ellpadicregulator} at all twelve
+primes.
+
+\begin{table}[htbp]
+\centering
+\caption{The twelve primes \(48\,859\le p\le49\,003\) for \(389\mathrm{a}1\).
+Columns three to six are residues modulo \(p\). The column \(\ell'\) gives a
+prime with nonsquare Frobenius discriminant modulo \(p\); in each case
+\(\ell=389\) supplies the transvection.}
+\label{tab:twelve}
+\small
+\begin{tabular}{rrrrrrr}
+\toprule
+\(p\) & \(a_p\) & \(c_2\) & \(R_\gamma\) & \(\varepsilon_p\) &
+\(c_2/(\varepsilon_pR_\gamma)\) & \(\ell'\)\\
+\midrule
+\input{tables/twelve.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Proof of Theorem~\ref{thm:A}\textup{(ii)}.} Lemma~\ref{lem:image}
+applies with \(\ell=389\) and the prime \(\ell'\) of Table~\ref{tab:twelve}.
+The Euler factor and \(R_\gamma\) are units, the torsion and Tamagawa product
+are trivial, and \(c_2\) is a unit, so Proposition~\ref{prop:bound} gives
+\(v_p(\#\Sha(E/\Q)[p^\infty])\le0\). \qed
+
+\subsection{The split multiplicative prime 389}\label{sec:389}
+At \(p=389\) the curve has split multiplicative reduction, the divisibility
+of \cite[Thm.~7.3]{SW} has an extra factor \(T\), and the relevant analytic
+coefficient is \(c_3\). Summing over the \(389\cdot388=150\,932\) units modulo
+\(389^2\) gives \(c_3\equiv355\pmod{389}\) in the full-period normalization.
+The normalized Tate multiplier and the Schneider regulator have residues
+\(191\) and \(232\) modulo 389, both units, and \(355\equiv191\cdot232\).
+The residual representation is surjective by Lemma~\ref{lem:image}, using
+the transvection at 389 and Frobenius at 3, whose discriminant \(-8\) is a
+nonsquare modulo 389. The multiplicative case of the bound
+\cite[\S6 and Thm.~7.3]{SW} gives \(\Sha(E/\Q)[389^\infty]=0\), which is
+Theorem~\ref{thm:A}\textup{(iii)}. \qed
+
+\subsection{Rank-two curves of conductor at most 1000}\label{sec:rank2}
+The pinned Cremona tables contain 18 isogeny classes of rank two with
+conductor at most 1000. A regulator census over all \(5\,133\) primes
+\(p<50\,000\) for each class (\(92\,394\) pairs, of which \(91\,918\) are good
+ordinary) finds exactly 24 pairs with \(v_p(R_\gamma)\ge1\), all listed in
+Table~\ref{tab:rank2}. For every such pair \(c_2\) was computed by a
+parent-disc evaluator (``A'' in the table) to absolute precision \(p^2\). For
+\(709\mathrm a1\) at 7, where \(v_7(R_\gamma)=2\), that precision gives zero,
+and a direct integral over the \(6\cdot7^3=2\,058\) unit classes modulo \(7^4\)
+gives \(c_2\equiv98=2\cdot7^2\pmod{7^3}\). The generalized engine of
+Section~\ref{sec:hecke} (``B'') reproduces the value of~A modulo \(p^2\) at the
+four pairs \((446\mathrm d1,3001)\), \((563\mathrm a1,4723)\),
+\((563\mathrm a1,15\,773)\) and \((571\mathrm b1,4211)\), with both of its
+integrators.
+
+The census of Section~\ref{sec:census} extends the search to \(p\le10^5\) on
+the five curves \(433\mathrm a1\), \(446\mathrm d1\), \(563\mathrm a1\),
+\(571\mathrm b1\) and \(643\mathrm a1\) and finds two further exceptional
+primes, both above \(50\,000\).
+
+\begin{proposition}\label{prop:large}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item For \(E=433\mathrm a1\) and \(p=78\,467\), \(a_p=-424\) and
+\(c_2\equiv4\,880\,961\,268=62\,204\cdot p\pmod{p^2}\).
+\item For \(E=643\mathrm a1\) and \(p=91\,513\), \(a_p=226\) and
+\(c_2\equiv1\,238\,536\,942=13\,534\cdot p\pmod{p^2}\).
+\end{enumerate}
+In both cases the paired and raw-moment integrators agree, \(M_1\equiv0\),
+\(v_p(R_\gamma)=1\), and the \(p\)-adic BSD quotient is \(1\) modulo \(p\).
+\end{proposition}
+
+The paired integrator ran over \(3\,078\,495\,811\) and \(4\,187\,268\,828\)
+pairs, and the raw-moment integrator over twice as many classes. All
+\(434\) and \(644\) Hecke identities held, and 30 randomly chosen edge values
+in each table were recomputed directly with PARI.
+
+\emph{Proof of Theorem~\ref{thm:A}\textup{(i)}.} For every row of
+Table~\ref{tab:rank2}, the multiplicative prime \(\ell\) has
+\(p\nmid\ord_\ell(\Delta_E)\), and \(a_{\ell'}^2-4\ell'\) is a nonsquare
+modulo \(p\), so \(\bar\rho_{E,p}\) is surjective by Lemma~\ref{lem:image}.
+The rational torsion is trivial, \(p\nmid\Tam(E)\), \(p\) is nonanomalous so
+\(\varepsilon_p\) is a unit, and \(v_p(c_2)=v_p(R_\gamma)=v\). Proposition~\ref{prop:bound}
+gives \(v_p(\#\Sha(E/\Q)[p^\infty])\le0\). \qed
+
+Fourteen rows, those with \(p<1000\), are also covered by \cite[Thm.~1.1]{SW}.
+
+\subsection{Rank three}\label{sec:rank3}
+For the three pairs of Theorem~\ref{thm:B} the paired integrator uses the
+weights \(F_3\), \(F_3'\) of Lemma~\ref{lem:parent}. Table~\ref{tab:rank3}
+lists the results.
+
+\begin{proposition}\label{prop:rank3}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item For \(E=18562\mathrm c1\) and \(p=1553\), \(c_3\equiv863\,468=556\cdot p\pmod{p^2}\).
+\item For \(E=16811\mathrm a1\) and \(p=2909\), \(c_3\equiv6\,079\,810=2\,090\cdot p\pmod{p^2}\).
+\item For \(E=18745\mathrm a1\) and \(p=21\,433\), \(c_3\equiv108\,000\,887=5\,039\cdot p\pmod{p^2}\).
+\end{enumerate}
+In each case the two integrators agree, \(M_1\equiv M_2\equiv0\), all
+\(\psi(N)\) Hecke identities hold, and \(v_p(R_\gamma)=1\).
+\end{proposition}
+
+\emph{Proof of Theorem~\ref{thm:B}.} The curves have rank three, trivial
+torsion, squarefree conductor and isogeny classes of size one; \(\Tam(E)\) is
+\(2\), \(1\) and \(4\) respectively, prime to \(p\). Each \(p\) is good ordinary
+and nonanomalous, and Lemma~\ref{lem:image} applies with the primes \(\ell\)
+and \(\ell'\) of Table~\ref{tab:rank3}. Proposition~\ref{prop:bound} with
+\(r=3\) and Proposition~\ref{prop:rank3} give
+\(v_p(\#\Sha(E/\Q)[p^\infty])\le1-1=0\). \qed
+
+The regulators were computed with PARI's \texttt{ellpadicregulator} on the
+Mordell--Weil bases recorded in the receipts. Since \(v_p(R_\gamma)=1<2\), and
+the Gram matrix is \(p\)-integral at a nonanomalous prime, the basis is
+saturated at \(p\). The rank-three engine was first checked on
+\(5077\mathrm a1\) at \(p=7,11,13\), where a brute-force depth-three sum, the
+paired and raw-moment integrators, PARI's \texttt{mspadicseries} (at 7 and 11)
+and \(\Tam(E)\varepsilon_pR_\gamma\) all give \(c_3\equiv30,32,47\pmod{p^2}\).
+The correction terms sum to zero modulo \(p^2\) at 7 and 11 but not at 13, so
+the check at 13 is sensitive to the new weight \(F_3'\); replacing \(F_3'\) by
+the rank-two weight \(y-\frac12\) gives different, wrong totals.
+
+The exceptional prime \(661\) of \(5077\mathrm a1\) lies in the range of
+\cite[Thm.~1.1]{SW}, and we have not run the engine there.
+
+\section{Anomalous \texorpdfstring{\(E_2\)}{E2}-invariance of the \texorpdfstring{\(p\)}{p}-adic regulator}\label{sec:e2}
+
+At an anomalous prime, \(p\mid\#E(\F_p)\), the regulator \(R_\gamma\) can have
+negative valuation, and its computation from the Mazur--Tate \(\sigma\)-function
+needs the \(p\)-adic Eisenstein series \(E_2\) to higher precision than at
+other primes. This section shows that the leading digits do not depend on
+the unknown digits of \(E_2\).
+
+\subsection{Setting}
+Let \(p\ge5\) be a good ordinary prime for \(E\) and put \(m=\#E(\F_p)\),
+\(L=\log_p\gamma\). Let \(e^\ast\in\Z_p\) be the value of Katz's \(p\)-adic
+\(E_2(E,\omega_E)\) \cite{Katz76}, and \(\sigma_{e^\ast}\) the canonical
+\(p\)-adic sigma function of Mazur and Tate \cite{MT91}. For \(e\in\Q_p\) put
+\[
+ \sigma_e(z)=\sigma_{e^\ast}(z)\exp\Bigl(\frac{(e-e^\ast)z^2}{24}\Bigr),
+\]
+the odd solution of \(-(d/dz)^2\log\sigma=x+(b_2-e)/12\). Let
+\(P_1,\dots,P_r\in E(\Q)\) be independent, let \(\mathcal L=\bigoplus_i\Z_pP_i\),
+and let \(\Gamma_1\) be the subgroup of \(\bigoplus_i\Z P_i\) of points that
+reduce to the origin modulo \(p\) and lie in \(E^0(\Q_\ell)\) for every
+bad \(\ell\); write \(\mathcal L_1\) for its closure in \(\mathcal L\). For
+\(W\in\Gamma_1\) write \(x(W)=A_W/d_W^2\) and \(y(W)=B_W/d_W^3\) in lowest terms,
+\(t_W=-x(W)/y(W)\), and put
+\[
+ H_e(W)=\frac2L\log_p\frac{d_W}{\sigma_e(t_W)},
+\]
+extend by \(H_e(U)=H_e(nU)/n^2\), and let \(G_e\) be the Gram matrix of the
+associated bilinear form on \(P_1,\dots,P_r\) and \(R(e)=\det G_e\). At
+\(e=e^\ast\) this is the normalized regulator \(R_\gamma\) of
+Section~\ref{sec:prelim} \cite{MST}. Write
+\(\lambda_E\colon\mathcal L\to\Q_p\) for the \(\Z_p\)-linear extension of the
+formal logarithm, \(\mathbf z_P=(\lambda_E(P_i))_i\), and define
+\(\iota\in\{0,1\}\) by \([\mathcal L:\mathcal L_1]=p^\iota\).
+
+\begin{theorem}\label{thm:e2}
+Assume \(p\ge5\) is good ordinary for \(E\) and \(p\nmid\Tam(E)\). For
+\(e,\delta\in\Z_p\):
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \(G_{e+\delta}=G_e-\dfrac{\delta}{12L}\mathbf z_P\mathbf z_P^{\mathsf T}\).
+Hence \(R(e+\delta)=R(e)-\dfrac{\delta}{12L}\,\kappa\) with
+\(\kappa=\mathbf z_P^{\mathsf T}\operatorname{adj}(G_e)\mathbf z_P\), and \(\kappa\)
+does not depend on \(e\).
+\item \(p^{2\iota}G_e\) has entries in \(\Z_p\), and \(v_p(R(e))\ge-2\iota\).
+\item \(\kappa\in p^{2-2\iota}\Z_p\); hence
+\(R(e+\delta)-R(e)\in p^{v_p(\delta)+1-2\iota}\Z_p\).
+\item \(\iota=1\) if and only if \(p\mid m\) and some \(P_i\) reduces to a
+point of order divisible by \(p\).
+\end{enumerate}
+Consequently, if \(\iota=1\) then \(v_p(R_\gamma)\ge-2\), the coefficient of
+\(p^{-2}\) in \(R(e)\) is the same for all \(e\in\Z_p\), and \(R(e)\bmod\Z_p\)
+depends only on \(e\bmod p\); if \(\iota=0\) then \(v_p(R_\gamma)\ge0\) and
+\(R(e)\bmod p^2\) depends only on \(e\bmod p\).
+\end{theorem}
+
+\begin{proof}
+\emph{Formal group.} For \(W\in E_1(\Q_p)\), \(v(t_W)\ge1\) and
+\(\lambda_E(W)=t_W+\sum_{k\ge2}a_kt_W^k/k\) with \(a_k\in\Z_p\), so
+\(v(\lambda_E(W))\ge1\). Hence \(\lambda_E(\mathcal L_1)\subset p\Z_p\).
+
+(1) Replacing \(e\) by \(e+\delta\) multiplies \(\sigma\) by
+\(\exp(\delta z^2/24)\) with \(z=\lambda_E\), so
+\(H_{e+\delta}(W)=H_e(W)-\frac{\delta}{12L}\lambda_E(W)^2\) on \(\Gamma_1\), and by
+homogeneity on \(\mathcal L\). Polarizing gives the formula for \(G\). The
+matrix determinant lemma \(\det(G+c\Lambda\Lambda^{\mathsf T})=\det G+
+c\,\Lambda^{\mathsf T}\operatorname{adj}(G)\Lambda\) is a polynomial identity,
+and since \(c\mapsto\det(G+c\Lambda\Lambda^{\mathsf T})\) is affine its
+derivative \(\kappa\) is constant.
+
+(4) and the index. The kernel of
+\(\bigoplus\Z P_i\to E(\F_p)\times\prod_\ell E(\Q_\ell)/E^0(\Q_\ell)\) is
+\(\Gamma_1\). Since \(p\nmid\Tam(E)\), after tensoring with \(\Z_p\) the
+quotient \(\mathcal L/\mathcal L_1\) embeds in \(E(\F_p)[p^\infty]\). By the
+Hasse bound \(m<p^2\), so this group is \(0\) or \(\Z/p\Z\), and it is nonzero
+exactly when \(p\mid m\) and some \(P_i\) has reduction of order divisible
+by \(p\).
+
+(2) For \(W\in\Gamma_1\) we have \(d_W/t_W=-B_W/A_W\), a \(p\)-adic unit, so
+\(\log_p(d_W/t_W)\in p\Z_p\). By Mazur and Tate \cite{MT91},
+\(\sigma_{e^\ast}(t)/t\in1+t\Z_p[[t]]\); this uses \(e^\ast\in\Z_p\)
+\cite{Katz76}. For \(e\in\Z_p\) and \(v(z)\ge1\),
+\(\exp((e-e^\ast)z^2/24)\in1+p^2\Z_p\). Hence \(H_e(W)\in\frac2Lp\Z_p=\Z_p\),
+and since \(p\) is odd the bilinear form is \(\Z_p\)-valued on
+\(\mathcal L_1\). Choose a basis \(f_1,\dots,f_r\) of \(\mathcal L\) such that
+\(p^\iota f_1,f_2,\dots,f_r\) is a basis of \(\mathcal L_1\); with
+\(D=\operatorname{diag}(p^\iota,1,\dots,1)\) and \(G_1\in M_r(\Z_p)\) the Gram
+matrix of the latter basis, the Gram matrix of \(f\) is \(D^{-1}G_1D^{-1}\).
+Changing basis by \(S\in\GL_r(\Z_p)\) multiplies determinants by the unit
+\((\det S)^2\), which gives (2).
+
+(3) With \(\operatorname{adj}(D^{-1}G_1D^{-1})=p^{-2\iota}D\operatorname{adj}(G_1)D\)
+we get \(\kappa=p^{-2\iota}(D\mathbf z_f)^{\mathsf T}\operatorname{adj}(G_1)(D\mathbf z_f)\)
+up to a unit. Every entry of \(D\mathbf z_f=(p^\iota\lambda_E(f_1),\lambda_E(f_2),\dots)\)
+is the logarithm of a point of \(\mathcal L_1\), hence lies in \(p\Z_p\), so
+\(\kappa\in p^{2-2\iota}\Z_p\). With (1) and \(v_p(\delta/12L)=v_p(\delta)-1\)
+this gives (3). The consequences follow from (2) and (3) with \(\delta\) a unit
+or \(\delta\in p\Z_p\).
+\end{proof}
+
+\begin{remark}\label{rem:e2}
+(a) The bound \(v_p(R_\gamma)\ge-2\) holds in every rank, not only
+\(-2(r-1)\): the quotient \(\mathcal L/\mathcal L_1\) is cyclic of order at
+most \(p\) whatever \(r\) is. The case \(m=2p\) occurs only for \(p=5\),
+\(a_5=-4\), and is included.
+
+(b) If \(\iota=1\) and \(E(\Q_p)[p]=0\), the leading part of \(G_e\) is
+aligned with \(\mathbf z_P\): \(p^2G_e\equiv c\,\mathbf z_P\mathbf z_P^{\mathsf T}
+\pmod p\) for some \(c\in\F_p\). This is not used.
+
+(c) The theorem was checked numerically at 21 pairs \((E,p)\), 12 of them
+anomalous, on \(389\mathrm a1\), \(433\mathrm a1\), \(446\mathrm d1\),
+\(563\mathrm a1\), \(571\mathrm b1\), \(643\mathrm a1\) and the rank-three
+curve \(5077\mathrm a1\), using the full \(\sigma\)-series at precision
+\(p^{12}\). The bound in (3) is attained (\(v_p(\kappa)=0\)) at 9 of the 12
+anomalous pairs. At the other three, \((446\mathrm d1,5)\),
+\((563\mathrm a1,5)\) and \((5077\mathrm a1,5)\), all with \(m=10\), one
+observes \(v_p(\kappa)=1\); we have no explanation for this.
+
+(d) In the censuses of Section~\ref{sec:census}, every anomalous prime has
+\(v_p(R_\gamma)\in\{-2,-1\}\), as the theorem permits. The theorem replaces
+the two-lift consistency check of the unit-root digit used in \cite{v1}.
+\end{remark}
+
+\subsection{Regulator censuses}\label{sec:census}
+
+The certificates above are targeted at exceptional primes, which are found by
+computing \(R_\gamma\) at every good ordinary prime in a range. We compute
+\(R_\gamma\bmod p^2\) from the \(\sigma\)-function formula for the heights of
+multiples of the generators in \(E_1\cap E^0\), with Katz's \(E_2\) obtained
+modulo \(p\) from the Cartier operator: if \(g\) is the cubic of the
+completed-square model and \(A=[x^{p-1}]g^{(p-1)/2}\),
+\(B=[x^{p-2}]g^{(p-1)/2}\), then \(a_p\equiv A\) and
+\(e^\ast\equiv b_2+12B/A\pmod p\). By Theorem~\ref{thm:e2}, \(e^\ast\bmod p\)
+determines \(R_\gamma\bmod p^2\) at nonanomalous primes and \(R_\gamma\bmod\Z_p\) at
+anomalous ones, so this suffices for the valuation.
+
+\begin{proposition}\label{prop:census389}
+For \(389\mathrm a1\), among the \(78\,496\) primes \(5\le p\le10^6\), 72 are
+supersingular and \(389\) is bad. Of the remaining \(78\,423\) good ordinary
+primes, \(v_p(R_\gamma)=0\) at \(78\,396\), \(v_p(R_\gamma)=-2\) at the 26 anomalous
+primes, and \(v_p(R_\gamma)=1\) at exactly one prime, \(p=16\,231\).
+\end{proposition}
+
+This is the census of \cite{v1}; a separate audit with PARI's
+\texttt{ellpadicregulator} completed 517 of 546 selected primes, matching every
+valuation.
+
+\begin{proposition}\label{prop:census-r2}
+On the five rank-two curves of Table~\ref{tab:census2}, over all good ordinary
+\(5\le p\le10^5\), the exceptional primes are exactly those listed, each with
+\(v_p(R_\gamma)=1\). Every anomalous prime has \(v_p(R_\gamma)=-2\), except
+\(p=5\) on \(446\mathrm d1\) and \(563\mathrm a1\), where \(v_5(R_\gamma)=-1\).
+\end{proposition}
+
+\begin{proposition}\label{prop:census-r3}
+On the eight rank-three curves of Table~\ref{tab:census3}, over all good
+ordinary \(5\le p\le10^5\), the exceptional primes are exactly those listed,
+each with \(v_p(R_\gamma)=1\). On \(5077\mathrm a1\) the only exceptional prime in
+this range is \(661\).
+\end{proposition}
+
+The census kernels were compared with PARI's \texttt{ellpadicregulator}: on the
+rank-two curves at all \(255\) good ordinary pairs with \(p\le200\) (including
+\(389\mathrm a1\)) and at every exceptional prime; on the rank-three curves at
+all \(469\) checked primes \(p\le300\), at 93 larger primes (sampled ordinary
+primes and all anomalous primes up to \(10^5\) on four of the curves) and at
+every exceptional prime. The traces \(a_p\) were compared with PARI at every prime.
+At \(p=5\) on \(446\mathrm d1\) and \(563\mathrm a1\), PARI's
+\texttt{mspadicseries} gives \(v_5(c_2)=1\) and analytic \(\lambda=6\); the
+bound of Proposition~\ref{prop:bound} is again attained there, so
+\(\Sha(E/\Q)[5^\infty]=0\), a case already covered by \cite[Thm.~1.1]{SW}.
+
+\section{Supersingular primes of \texorpdfstring{\(389\mathrm{a}1\)}{389a1}}\label{sec:ss}
+
+Let \(E=389\mathrm a1\) and let \(p\ge5\) be a prime of good supersingular
+reduction, so \(a_p=0\) by the Hasse bound. An exhaustive computation of
+\(a_p\) shows that there are exactly 28 such primes \(p\le10^5\), the first
+\(17\) below \(49\,009\) (Table~\ref{tab:ss}).
+
+\subsection{Signed \texorpdfstring{\(p\)}{p}-adic \texorpdfstring{\(L\)}{L}-functions}
+Put \(\phi(x)=s(x)/c_\infty=s(x)/2\), the full-period symbol, which matches
+Pollack's normalization \(\Omega_E^+=2\Omega^+\) \cite[\S5.2.1]{Pollack}. Let
+\(\alpha=\sqrt{-p}\) and \(\beta=-\alpha\) be the roots of \(X^2+p\), let
+\(L_\alpha,L_\beta\) be the associated unbounded \(p\)-adic \(L\)-functions,
+and write \(P_i(T)=\Phi_{p^i}(1+T)\) and
+\[
+ \log_p^+(T)=\frac1p\prod_{i\ge1}\frac{P_{2i}(T)}p,\qquad
+ \log_p^-(T)=\frac1p\prod_{i\ge1}\frac{P_{2i-1}(T)}p .
+\]
+Pollack \cite[Thm.~5.1, Lem.~4.1]{Pollack} shows that
+\[
+ L_\alpha(E,T)=L_p^+(E,T)\log_p^+(T)+\alpha\,L_p^-(E,T)\log_p^-(T)
+\]
+with \(L_p^\pm(E,T)\in\Lambda\) \cite[Thm.~5.6]{Pollack}. Write
+\(L_p^\pm(E,T)=\sum_jc_j^\pm T^j\).
+
+\begin{lemma}\label{lem:ss-low}
+\(c_0^\pm=c_1^\pm=0\) exactly in \(\Z_p\).
+\end{lemma}
+
+\begin{proof}
+Since \(s(0)=0\), \(L(E,1)=0\), and the interpolation property gives
+\(c_0^\pm=0\). The global root number is \(+1\), and Pollack's functional
+equation \cite[\S5.2.3, Thm.~5.13]{Pollack} has the form
+\(L_p^\pm(E,T)=(1+T)^{b}L_p^\pm(E,(1+T)^{-1}-1)\). Comparing coefficients of
+\(T\) gives \(2c_1^\pm=b\,c_0^\pm=0\).
+\end{proof}
+
+\subsection{Finite layers}
+Let \(\varpi_n(T)=(1+T)^{p^n}-1\), let \(j_n(a)\in[0,p^n)\) be defined by
+\(\langle a\rangle\equiv\gamma^{j_n(a)}\pmod{p^{n+1}}\), and let
+\[
+ \theta_n(T)=\sum_{a\in(\Z/p^{n+1}\Z)^\times}\phi\Bigl(\frac a{p^{n+1}}\Bigr)(1+T)^{j_n(a)}
+\]
+be the Mazur--Tate element of layer \(n\). Let \(D_n^+\) (respectively
+\(D_n^-\)) be the product of the \(P_i\) with \(1\le i\le n\) and \(i\) even
+(respectively odd), and put \(S_{n,k}=[T^k]\,2\theta_n(T)\), a moment of the
+connected-period symbol \(s\).
+
+\begin{lemma}\label{lem:layers}
+For \(k\ge0\),
+\[
+ \theta_{2k+1}\equiv(-1)^{k+1}D_{2k+1}^+\,L_p^+\pmod{\varpi_{2k+1}},\qquad
+ \theta_{2k+2}\equiv(-1)^{k}D_{2k+2}^-\,L_p^-\pmod{\varpi_{2k+2}}
+\]
+in \(\Lambda\). Consequently, for \(n\ge1\) and with the sign \(+\) for odd \(n\)
+and \(-\) for even \(n\),
+\[
+ c_2^{\pm}\equiv\frac{(-1)^{1+\lfloor n/2\rfloor}\,S_{n,2}}{2\,p^{\lfloor n/2\rfloor}}
+ \pmod{p^{\lceil n/2\rceil}} .
+\]
+\end{lemma}
+
+\begin{proof}
+At \(T=\zeta-1\) with \(\zeta^{p^n}=1\), summing the distribution
+\(\mu_\alpha(a+p^k\Z_p)=\alpha^{-k}\phi(a/p^k)-\alpha^{-k-1}\phi(a/p^{k-1})\) over
+\((\Z/p^{n+1}\Z)^\times\) gives
+\(L_\alpha(\zeta-1)=\alpha^{-n-1}\theta_n(\zeta-1)-\alpha^{-n-2}P_n(\zeta-1)\theta_{n-1}(\zeta-1)\),
+and the same identity with \(\beta=-\alpha\) in place of \(\alpha\) gives
+\(L_\beta(\zeta-1)\). The values \(\theta_n(\zeta-1)\), \(\theta_{n-1}(\zeta-1)\) and
+\(P_n(\zeta-1)\) do not involve \(\alpha\). Hence
+\(\tfrac12(L_\alpha+L_\beta)=L_p^+\log_p^+\) at \(\zeta-1\) retains only the terms
+with an even power of \(\alpha\), and
+\(\tfrac1{2\alpha}(L_\alpha-L_\beta)=L_p^-\log_p^-\) only those with an odd power.
+For odd \(n\) the first case keeps \(\alpha^{-n-1}\theta_n\) and drops the second
+term, and for even \(n\) the second case does the same. Using \(\alpha^2=-p\), the
+surviving scalar is \((-p)^{-\lfloor n/2\rfloor-1}\) in both cases, and at these points
+\(\log_p^\pm(\zeta-1)=p^{-\lfloor n/2\rfloor-1}D_n^\pm(\zeta-1)\) for the sign of the
+congruence, since the factors \(P_i(\zeta-1)/p\) with \(i>n\) equal \(1\). This gives the
+congruences at all \(p^n\) roots of \(\varpi_n\), and Weierstrass division by
+the distinguished polynomial \(\varpi_n\) gives them in \(\Lambda\). Through
+degree two the coefficients of \(\varpi_n\) are divisible by \(p^n\), and
+\(D_n^\pm(0)=p^{\lfloor n/2\rfloor}\) for the relevant sign. Since
+\(c_0^\pm=c_1^\pm=0\) by Lemma~\ref{lem:ss-low}, comparing coefficients of
+\(T^2\) gives the last formula.
+\end{proof}
+
+Thus \(\theta_1\) gives \(c_2^+\bmod p\), \(\theta_2\) gives \(c_2^-\bmod p\) from
+\(S_{2,2}\bmod p^2\), and \(\theta_3,\theta_4\) give \(c_2^\pm\bmod p^2\). At
+\(n=1\), using \(j_1(r+kp)\equiv-q_p(r)+kr^{-1}\pmod p\) with \(q_p\) the Fermat
+quotient, \(\theta_1\) is a sum over the \(p(p-1)/2\) paired paths to
+\(b/p^2\).
+
+\subsection{Hecke-row reduction of a layer}
+For \(n\ge2\) the direct sum has \(p^n(p-1)/2\) paired paths. The following
+lemma reduces it by a factor \(p\), using the relation \(T_p=a_p=0\).
+
+\begin{lemma}\label{lem:ss-reduction}
+Let \(n\ge2\), \(d=p^n\), \(h=p^{n-1}\) and \(F(j)=\binom j2\). For
+\(1\le r\le(p-1)/2\) and \(0\le j<h\) write
+\([r](1+p)^j\bmod pd=a+bd\) with \(0<a<d\), \(0\le b<p\), where \([r]\) is the
+Teichm\"uller lift, and put \(v=s(a/h)\), \(V_t=s((a+td)/(pd))\) and
+\(W(a)=\sum_{t=0}^{p-1}tV_t\bmod p\). Then
+\[
+ S_{n,2}\equiv2\sum_{r,j}\Bigl[-F(j)\,v+h\Bigl(j-\frac12\Bigr)a^{-1}\bigl(W(a)+b\,v\bigr)\Bigr]
+ \pmod{d}.
+\]
+\end{lemma}
+
+\begin{proof}
+The relation \(T_p=0\) on the path \(\infty\to a/d\) reads
+\(\sum_tV_t+s(pa/d)=0\), that is, \(\sum_tV_t=-v\) exactly. Since \(p\) is odd and
+\(n\ge2\), \((1+p)^h\equiv1+d\pmod{pd}\). Dividing \(a+td\) by
+\(x=[r](1+p)^j\) shows that the layer-\(n\) exponent of \(a+td\) is
+\(j+hm_t\) with \(m_t\equiv(t-b)a^{-1}\pmod p\), without wraparound. Taylor
+expansion \(F(j+hm_t)=F(j)+hm_t(j-\frac12)+\frac12m_t^2h^2\) is exact
+modulo \(d\), because \(d\mid h^2\). Summing over \(t\), with
+\(\sum_t(t-b)V_t=W(a)+bv\) modulo \(p\) by the mass relation, gives the bracket;
+the pairing \(r\leftrightarrow p-r\) accounts for the factor 2, since
+\(j_n(-x)=j_n(x)\) and \(s\) is even.
+\end{proof}
+
+The term \(b\,v\) is a carry from lifting the representative one \(p\)-adic
+digit higher; it has no analogue in Lemma~\ref{lem:parent}. It is never
+negligible: at \(p=107\) and \(n=2\) the weighted part of the bracket
+contributes \(3\) and the carry \(73\) modulo 107, and at all 28 primes both
+parts are nonzero. The sums \(W(a)\) are evaluated with the Hecke rows \(B_u(v)\) and
+\(H_x(v)\) of Section~\ref{sec:rows}, whose row sums now vanish because
+\(a_p=0\). Writing the path \(\infty\to a/d\) as a sum of Farey edges
+\(gD_0\), an edge with
+\(gv^{-1}=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in\Gamma_0(N)\)
+contributes \((AM_1(v)-BM_0(v))/D\) to \(W(a)\) if \(C\equiv0\pmod p\), where
+\(M_i(v)=\sum_{u\in\F_p}u^iB_u(v)\), and \((A/C)B_z(v)-C^{-2}H_z(v)\) with
+\(z=D/C\) otherwise; this is the computation of Section~\ref{sec:rows} with
+\(\sum_uB_u(v)=0\). The reflection identity \(W(d-a)=-W(a)+v\) serves as a
+further check.
+
+\subsection{Galois image}
+
+\begin{lemma}\label{lem:ss-surj}
+For every supersingular \(p\ge5\) of \(E\), \(\rho_{E,p}\) is surjective onto
+\(\GL_2(\Z_p)\), and \(\rho_{E,p}\bigl(\mathrm{Gal}(\overline\Q/\Q(\mu_{p^\infty}))\bigr)=\SL_2(\Z_p)\).
+\end{lemma}
+
+\begin{proof}
+For the 28 primes of Table~\ref{tab:ss}, Lemma~\ref{lem:image} applies with
+\(\ell=389\), where \(\ord_{389}(\Delta_E)=1\), and with the prime \(\ell'\) of the
+table, whose Frobenius discriminant is a nonsquare modulo \(p\). Hence
+\(\bar\rho_{E,p}\) is surjective, and so is \(\rho_{E,p}\) by
+\cite[Prop.~7.2]{SW}. (For an arbitrary supersingular \(p\ge5\), surjectivity of
+\(\bar\rho_{E,p}\) also follows from \cite[\S5.4, Prop.~21]{Serre}, since
+\(E\) is semistable and alone in its isogeny class.) The determinant is the
+cyclotomic character, which gives the second statement.
+\end{proof}
+
+\subsection{The signed certificate}
+In Sprung's notation \cite[Rem.~6.16]{Sprung}, Pollack's \(L_p^+\) and
+\(L_p^-\) are the functions \(L_p^\sharp\) and \(L_p^\flat\), and they equal
+Kobayashi's \(L_p^-\) and \(L_p^+\) respectively. Let
+\(X^\pm\) be the Pontryagin dual of the corresponding signed Selmer group of
+\(E\) over the cyclotomic \(\Z_p\)-extension \(\Q_\infty\), so that
+\(X^+=X^\sharp\) and \(X^-=X^\flat\) in Sprung's notation.
+
+\begin{proposition}\label{prop:ss-cert}
+Fix a sign \(\bullet\in\{+,-\}\) and a supersingular \(p\ge5\) of
+\(E=389\mathrm a1\). If \(c_2^\bullet\not\equiv0\pmod p\), then
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \(\Sha(E/\Q)[p^\infty]=0\) and \(\Sel_{p^\infty}(E/\Q)\cong(\Q_p/\Z_p)^2\);
+\item \(X^\bullet\cong(\Lambda/(T))^2\);
+\item \(L_p^\bullet=T^2u\) with \(u\in\Lambda^\times\), so \(\mu(L_p^\bullet)=0\)
+and \(\lambda(L_p^\bullet)=2\), and
+\(\charL(X^\bullet)=(T^2)=(L_p^\bullet)\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:ss-low} and the hypothesis, \(L_p^\bullet=T^2u\) with
+\(u(0)=c_2^\bullet\in\Z_p^\times\), so \(u\in\Lambda^\times\).
+
+\emph{Divisibility.} By Lemma~\ref{lem:ss-surj} the hypotheses of Kato's
+theorem \cite[Thm.~12.5(4)]{Kato} hold, and \(c_E=1\) (Section~\ref{sec:prelim}).
+Sprung's theorem \cite[Thm.~1.4 = Thm.~7.16]{Sprung}, for \(E\) without
+complex multiplication, \(L_p^\bullet\ne0\) and surjective \(\rho_{E,p}\),
+gives that \(X^\bullet\) is \(\Lambda\)-torsion and
+\((L_p^\bullet)\subseteq\charL(X^\bullet)\). (The extra factor in Sprung's
+theorem for the sharp function concerns nontrivial tame characters only.)
+Hence \(\charL(X^\bullet)\) divides \(T^2\), so \(\mu(X^\bullet)=0\) and
+\(\lambda(X^\bullet)\le2\).
+
+\emph{No finite submodules.} By Kim's theorem \cite[Thm.~1.1]{Kim}, the
+\(\Lambda\)-torsion module \(X^\bullet\) has no nonzero finite
+\(\Lambda\)-submodule; for Kobayashi's plus sign (Pollack's minus) Kim's
+additional hypothesis, that \(p\) splits completely in the base field and the
+\(\Z_p\)-extension is totally ramified above \(p\), holds trivially over \(\Q\).
+Since \(\mu(X^\bullet)=0\), the \(\Z_p\)-torsion of \(X^\bullet\) is finite,
+hence zero, and \(X^\bullet\cong\Z_p^{\lambda}\) with \(\lambda=\lambda(X^\bullet)\le2\).
+
+\emph{Control.} At level zero the signed local conditions agree with the
+usual ones, because \(\#\widetilde E(\F_p)=p+1\) is prime to \(p\); so the signed
+Selmer group of \(E/\Q\) is \(\Sel_{p^\infty}(E/\Q)\). By the control theorem
+of Iovita and Pollack \cite[Thm.~6.8]{IP}, restriction
+\(\Sel_{p^\infty}(E/\Q)\to\Sel^\bullet(E/\Q_\infty)^{\Gamma}\) is injective with
+finite cokernel \(C\). Dually there is an exact sequence
+\(0\to C^\vee\to X^\bullet/TX^\bullet\to\Sel_{p^\infty}(E/\Q)^\vee\to0\).
+Composing with the dual of the Kummer map
+\(E(\Q)\otimes\Q_p/\Z_p\hookrightarrow\Sel_{p^\infty}(E/\Q)\), and using
+\(\operatorname{rank}E(\Q)=2\) and \(E(\Q)_{\rm tors}=0\), we obtain surjections
+\[
+ \Z_p^{\lambda}\cong X^\bullet\twoheadrightarrow X^\bullet/TX^\bullet
+ \twoheadrightarrow\Sel_{p^\infty}(E/\Q)^\vee\twoheadrightarrow\Z_p^2,
+\]
+whose last kernel is \(\Sha(E/\Q)[p^\infty]^\vee\). Hence \(\lambda=2\), and the
+composite \(\Z_p^2\to\Z_p^2\) is a surjection, hence an isomorphism. So each
+map is an isomorphism: \(TX^\bullet=0\), \(C^\vee=0\) and
+\(\Sha(E/\Q)[p^\infty]^\vee=0\). This proves (1) and (2), and
+\(\charL(X^\bullet)=(T^2)=(L_p^\bullet)\) proves (3).
+\end{proof}
+
+\begin{remark}\label{rem:ss-mod-p2}
+A variant of the argument, using that a finitely generated torsion
+\(\Lambda\)-module without finite submodules has projective dimension one,
+shows that \(v_p(\#\Sha(E/\Q)[p^\infty])\le v_p(c_2^\bullet)\) whenever
+\(c_2^\bullet\ne0\), so that a single nonzero residue modulo \(p^2\) would
+suffice. We do not need this, since every residue in Table~\ref{tab:ss} is a
+unit.
+\end{remark}
+
+\subsection{Proof of Theorem~\ref{thm:D}}
+Table~\ref{tab:ss} gives \(c_2^+\bmod p\) (from \(\theta_1\)) and
+\(c_2^-\bmod p\) (from \(\theta_2\) via Lemma~\ref{lem:ss-reduction}) at all 28
+primes. All 56 residues are nonzero, so Proposition~\ref{prop:ss-cert}
+applies to both signs at every prime. At \(p=107\) the layers \(\theta_3\) and
+\(\theta_4\) give the second digits
+\[
+ L_{107}^+(E,T)\equiv1\,669\,T^2,\qquad L_{107}^-(E,T)\equiv8\,491\,T^2
+ \pmod{(107^2,T^3)},
+\]
+and \(\theta_3\) gives \(c_2^+\equiv303\,721\pmod{599^2}\) and
+\(c_2^+\equiv380\,686\pmod{1049^2}\). \qed
+
+\begin{remark}\label{rem:ss-evidence}
+The residues have the following independent support, none of it used in the
+proof. (a) For the 17 primes below \(49\,009\), \(c_2^+\bmod p\) was computed by
+three separately written implementations, which agree on the SHA-256 digest of
+the full vector of \(p\) bin sums of \(2\theta_1\); direct PARI \texttt{mseval}
+evaluation reproduces the bin vectors at the ten primes \(p\le15\,101\). (b) At
+107, \(c_2^-\) and both second digits were computed by two implementations
+and by direct PARI evaluation of \(\theta_1\) and \(\theta_2\); an exhaustive
+walk over all \(107^5\) classes agrees. At 599 and 1049, \(c_2^-\bmod p\) agrees
+with a separate computation of \(\theta_2\). (c) For each sign, the residue
+agrees with the value that the supersingular \(p\)-adic Birch and
+Swinnerton-Dyer formula predicts from PARI's \texttt{ellpadicregulator} when
+\(\#\Sha(E/\Q)[p^\infty]=1\). For \(c_2^-\) at \(p\ge2957\) and for both signs
+above \(49\,009\), this prediction is the only check external to the Hecke-row
+engine.
+\end{remark}
+
+\section{Computational architecture and independent verification}\label{sec:verification}
+
+\subsection{Engines}
+Three programs produced the certificates.
+\begin{itemize}
+\item \emph{Evaluator A} (Section~\ref{sec:rank2}) builds the Hecke rows with
+PARI and sums the parent discs of Lemma~\ref{lem:parent} for \(r=2\) in compiled
+code.
+\item \emph{Engine B} implements Sections~\ref{sec:rows}--\ref{sec:raw} for
+squarefree \(N\) and \(r\in\{2,3\}\). Manin symbols are exported once from PARI;
+the coset of an edge is found from its bottom row by precomputed tables
+modulo \(N\). The convolutions \(H_x(v)\) are computed by multiplying each
+row, packed as 64-bit digits of a single large integer, by the packed
+kernel, with a digit bound that excludes carries between digits. Products
+of two residues modulo \(p^2\) exceed 64 bits once \(p>2^{16}\); all such
+products use 128-bit intermediates and the hardware 128-by-64-bit division.
+The row table is written to a binary file with a fixed header, hashed with
+SHA-256 as it is streamed to disk, and memory-mapped without copying; at
+\((18745\mathrm a1,21\,433)\) it has \(4\,049\,577\,240\) bytes.
+\item \emph{Engine S} evaluates \(\theta_1\) and the reduced \(\theta_2\) of
+Lemma~\ref{lem:ss-reduction} for \(389\mathrm a1\). Its convolutions use an
+exact number-theoretic transform modulo the prime
+\(M=29\cdot2^{57}+1<2^{62}\), applied to the signed integer rows; the
+condition \((p-1)\sum_u|B_y(u)|<M/2\) is checked at run time, so the
+transform returns the exact integer convolution, which is then reduced
+modulo \(p\). Reductions modulo \(p\) and \(N\) inside the continued-fraction
+loop use Barrett reduction.
+\end{itemize}
+
+\subsection{Checks built into each run}
+Every run of Engine~B checks the integer Hecke identity of
+Section~\ref{sec:rows} on all \(\psi(N)\) rows, recomputes 30 or 50 edge values
+directly with PARI's \texttt{mseval}, validates 13 weighted packets against
+direct child sums, runs both integrators, and records \(M_1\) (and \(M_2\)) and
+the BSD diagnostic. Every run of Engine~S checks the vanishing row sums on all
+390 rows, 6\,240 convolution entries against direct sums (all \(41\,730\) at
+107), the packet masses, first moments and reflections, the exact vanishing
+\(S_{n,0}=0\) and \(S_{n,1}\equiv0\pmod{p^n}\), and the Galois witness.
+
+\subsection{Small-prime audits}
+Before each large run the engine was compared at small primes with
+computations that share none of its code. Table~\ref{tab:audits} lists the
+values; at every entry the paired integrator, the raw-moment integrator, a
+direct depth-three sum, the \(p\)-adic BSD product
+\(\Tam(E)\varepsilon_pR_\gamma\), and, where it fits in memory, PARI's
+overconvergent \texttt{mspadicseries} agree modulo \(p^2\). For the
+supersingular engine, the analogous check at \(p=107\) and at the rank-two
+curve of conductor 1613 at \(p=5\) reproduces all four layers of an earlier
+independent implementation; on the CM curve of conductor 32 at 7 and on
+\(11\mathrm a1\) at 19, direct layers and PARI's overconvergent symbols agree
+in all twelve entries through two digits.
+
+\subsection{Independence and its limits}
+The strongest checks are those against PARI's overconvergent modular symbols,
+which use a different algorithm, and the BSD diagnostics, which use heights and
+no \(L\)-values. The diagnostics assume \(\#\Sha=1\) and are therefore evidence,
+not part of any proof. The internal implementations share PARI's modular
+symbol and, within one engine, the Hecke identity. The overconvergent method
+cannot reach the primes of the certificates: at level \(Np\) it needs a dense
+matrix far beyond available memory (at \(p=107\) it already exhausts an
+11\,GB stack).
+
+\subsection{Receipts}
+Each certificate is a JSON file recording the curve, the Manin table and its
+SHA-256 digest, the row table and its digest, both integrators with their
+partial sums, the PARI regulator and Euler factor, the Galois witnesses, and
+the verdict. Table~\ref{tab:hashes} lists the digests of the row tables used
+for the new ordinary certificates. The values in every table of this paper
+were extracted from these files by a script and checked against them; see
+Appendix~\ref{app:repro}.
+
+\section{Tables of certificates}\label{sec:tables}
+
+\begin{table}[htbp]
+\centering
+\caption{Exceptional pairs on rank-two curves: all pairs with \(N\le1000\),
+\(p<50\,000\) and \(v_p(R_\gamma)\ge1\), and the two exceptional primes in
+\((50\,000,10^5]\) on the five curves of Table~\ref{tab:census2}. Here
+\(v=v_p(R_\gamma)=v_p(c_2)\), \(u=c_2/p^v\bmod p\), \(\ell\) is a multiplicative
+prime with \(p\nmid\ord_\ell(\Delta_E)\), and \(\ell'\) a prime with nonsquare
+Frobenius discriminant modulo \(p\). The last column names the evaluator(s);
+\(^\ast\) marks pairs also covered by \cite[Thm.~1.1]{SW}.}
+\label{tab:rank2}
+\small
+\begin{tabular}{lrrrrrrl}
+\toprule
+Curve & \(p\) & \(a_p\) & \(v\) & \(u\) & \(\ell\) & \(\ell'\) & Eval.\\
+\midrule
+\input{tables/rank2_exceptional.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Rank-three certificates. Here \(d\) is the denominator of the
+symbol \(s\) on Manin symbols, \(u=c_3/p\bmod p\), \(R_\gamma/p\) is taken modulo
+\(p\), and the BSD quotient is \(c_3/(\Tam(E)\varepsilon_pR_\gamma)\bmod p\).}
+\label{tab:rank3}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Curve & \(N\) & \(p\) & \(a_p\) & \(c_\infty\) & \(\Tam\) & \(d\) & \(u\) &
+\(R_\gamma/p\) & BSD & \(\ell\) & \(\ell'\)\\
+\midrule
+\input{tables/rank3.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{The 28 supersingular primes \(p\le10^5\) of \(389\mathrm a1\), with the
+full-period residues \(c_2^\pm\bmod p\) and the prime \(\ell'\) of
+Lemma~\ref{lem:ss-surj}. Primes marked \(^\dagger\) also have second digits,
+given in the proof of Theorem~\ref{thm:D}. The first 17 lie below \(49\,009\).}
+\label{tab:ss}
+\small
+\begin{tabular}{rrrr@{\qquad}rrrr}
+\toprule
+\(p\) & \(c_2^+\) & \(c_2^-\) & \(\ell'\) & \(p\) & \(c_2^+\) & \(c_2^-\) & \(\ell'\)\\
+\midrule
+\input{tables/supersingular.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Regulator census of five rank-two curves over good ordinary
+\(5\le p\le10^5\). The anomalous column gives the number of anomalous primes
+and, in parentheses, how many have \(v_p(R_\gamma)=-2\) and \(-1\).}
+\label{tab:census2}
+\small
+\begin{tabular}{lrrll}
+\toprule
+Curve & Ordinary & Supersingular & Anomalous & Exceptional primes\\
+\midrule
+\input{tables/rank2_census.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Regulator census of eight rank-three curves of squarefree conductor
+over good \(5\le p\le10^5\): numbers of nonanomalous ordinary, anomalous and
+supersingular primes, and the exceptional primes.}
+\label{tab:census3}
+\small
+\begin{tabular}{lrrrl}
+\toprule
+Curve & Ordinary & Anomalous & Supersingular & Exceptional primes\\
+\midrule
+\input{tables/rank3_census.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Small-prime audits of Engine~B: \(c_r\bmod p^2\) in the full-period
+normalization. Each value was obtained by every applicable method listed in
+Section~\ref{sec:verification}.}
+\label{tab:audits}
+\small
+\begin{tabular}{lcll}
+\toprule
+Curve & \(r\) & \(p\) & \(c_r\bmod p^2\)\\
+\midrule
+\input{tables/audits.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{SHA-256 digests (first 16 hexadecimal digits) of the row tables of
+Engine~B, with the total wall-clock time of each run as recorded in its
+receipt, including table construction and both integrators. The last three
+rows are the rank-three certificates.}
+\label{tab:hashes}
+\small
+\begin{tabular}{lrrlr}
+\toprule
+Curve & \(p\) & Table (bytes) & Digest & Time (s)\\
+\midrule
+\input{tables/hashes.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\appendix
+
+\section{Reproducibility}\label{app:repro}
+
+Code, data and receipts are in the repository
+\begin{center}\url{https://github.com/MyNameIsGage/bsd-rank2-research}\end{center}
+The receipts cited here are those of the data revision
+\texttt{\repocommit}; the sources of this paper and the scripts that check
+it against the receipts were added in a later commit. The relevant
+directories are:
+\begin{itemize}
+\item \arch{verified_data/prime16231/} and \arch{verified_data/sw_exclusions/}:
+the computation at \(16\,231\) and Evaluator~A with the 24 pairs of
+Table~\ref{tab:rank2};
+\item \arch{verified_data/selmer_determinant_and_sw49k/} and
+\arch{verified_data/kurihara_length2_codex_audit/large_q/}: the twelve primes of
+Table~\ref{tab:twelve};
+\item \arch{experiments/hecke_row_general/}: Engine~B, the Manin tables, the
+certificates of Tables~\ref{tab:rank2}--\ref{tab:rank3} and the audits of
+Table~\ref{tab:audits};
+\item \arch{experiments/supersingular_389a1/}: Engine~S, the layer lemmas and
+the 28 receipts of Table~\ref{tab:ss} and their summary
+\arch{gemini_results/summary_certificates.json};
+\item \arch{experiments/rank2_census/}, \arch{verified_data/rank3_census/},
+\arch{verified_data/rank3_5077a1/} and \arch{verified_data/uniformity_lemma/census/}:
+the censuses;
+\item \arch{verified_data/anomalous_e2_invariance/}: the numerical checks of
+Remark~\ref{rem:e2};
+\item \arch{verified_data/manuscript_v2/}: the script that extracts every table
+of this paper from the receipts and checks it against them, and PARI/GP checks
+of the arithmetic facts used in the proofs.
+\end{itemize}
+The Manin table of \(389\mathrm a1\) used by Engine~S has SHA-256
+\texttt{\ssmanin} as recorded in the receipts. Software: PARI/GP 2.19.1 \cite{PARI}, Python 3.13, and
+Clang 23 for the compiled kernels. The archived preprint is at
+\url{https://doi.org/10.5281/zenodo.24754589}.
+
+\section*{Acknowledgements and use of AI tools}
+
+The author is an independent researcher, not a professional mathematician.
+The computer code, the computations and drafts of this paper were produced
+with the assistance of AI systems (OpenAI Codex, Anthropic Claude and Google
+Gemini). The checks that do not rely on code written for this project are
+those against PARI's and Sage's built-in \(p\)-adic \(L\)-series at small
+primes and the \(p\)-adic Birch and Swinnerton-Dyer diagnostics computed from
+PARI's \texttt{ellpadicregulator}. The arguments have not yet been reviewed by a
+specialist, and corrections are welcome. The author takes full responsibility
+for the content.
+
+\begin{thebibliography}{99}
+
+\bibitem{Cremona}
+J.~E.~Cremona, \emph{Algorithms for modular elliptic curves}, 2nd ed.,
+Cambridge University Press, 1997; and the elliptic curve tables,
+\url{https://github.com/JohnCremona/ecdata}.
+
+\bibitem{IP}
+A.~Iovita and R.~Pollack, \emph{Iwasawa theory of elliptic curves at
+supersingular primes over \(\Z_p\)-extensions of number fields},
+J.~Reine Angew. Math. \textbf{598} (2006), 71--103.
+
+\bibitem{Kato}
+K.~Kato, \emph{\(p\)-adic Hodge theory and values of zeta functions of
+modular forms}, Ast\'erisque \textbf{295} (2004), 117--290.
+
+\bibitem{Katz76}
+N.~M.~Katz, \emph{\(p\)-adic interpolation of real analytic Eisenstein
+series}, Ann. of Math. (2) \textbf{104} (1976), 459--571.
+
+\bibitem{Kim}
+B.~D.~Kim, \emph{The plus/minus Selmer groups for supersingular primes},
+J.~Aust. Math. Soc. \textbf{95} (2013), 189--200.
+
+\bibitem{LMFDB}
+The LMFDB Collaboration, \emph{The L-functions and modular forms database},
+\url{https://www.lmfdb.org}.
+
+\bibitem{Mazur78}
+B.~Mazur, \emph{Rational isogenies of prime degree}, Invent. Math.
+\textbf{44} (1978), 129--162.
+
+\bibitem{MST}
+B.~Mazur, W.~Stein and J.~Tate, \emph{Computation of \(p\)-adic heights and
+log convergence}, Doc. Math., Extra Volume: John H. Coates' Sixtieth
+Birthday (2006), 577--614.
+
+\bibitem{MT91}
+B.~Mazur and J.~Tate, \emph{The \(p\)-adic sigma function}, Duke Math. J.
+\textbf{62} (1991), 663--688.
+
+\bibitem{MTT}
+B.~Mazur, J.~Tate and J.~Teitelbaum, \emph{On \(p\)-adic analogues of the
+conjectures of Birch and Swinnerton-Dyer}, Invent. Math. \textbf{84}
+(1986), 1--48.
+
+\bibitem{PARI}
+The PARI Group, \emph{PARI/GP version 2.19.1}, Univ. Bordeaux,
+\url{https://pari.math.u-bordeaux.fr/}.
+
+\bibitem{Pollack}
+R.~Pollack, \emph{On the \(p\)-adic \(L\)-function of a modular form at a
+supersingular prime}, Duke Math. J. \textbf{118} (2003), 523--558.
+
+\bibitem{v1}
+G.~Selmes, \emph{The exceptional prime \(16\,231\) for the rank-two elliptic
+curve of conductor 389}, preprint (first version of the present paper),
+\url{https://doi.org/10.5281/zenodo.24754589}.
+
+\bibitem{Serre}
+J.-P.~Serre, \emph{Propri\'et\'es galoisiennes des points d'ordre fini des
+courbes elliptiques}, Invent. Math. \textbf{15} (1972), 259--331.
+
+\bibitem{Sprung}
+F.~Sprung, \emph{Iwasawa theory for elliptic curves at supersingular primes:
+a pair of main conjectures}, J.~Number Theory \textbf{132} (2012),
+1483--1506.
+
+\bibitem{SW}
+W.~Stein and C.~Wuthrich, \emph{Algorithms for the arithmetic of elliptic
+curves using Iwasawa theory}, Math. Comp. \textbf{82} (2013), 1757--1792.
+
+\end{thebibliography}
+
+\end{document}
