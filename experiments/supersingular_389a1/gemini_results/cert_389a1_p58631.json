@@ -1,0 +1,84 @@
+{
+  "curve": "389a1",
+  "p": 58631,
+  "workers": 8,
+  "manin_sha256": "7818fa8bae6a12bb9dd6dfc26bb193d6eb3b374dcdf95e4006fe0094dad0fc00",
+  "surjectivity_witness": {
+    "q": 2,
+    "a_q": -2,
+    "disc": -4,
+    "legendre": -1,
+    "tate_prime": 389,
+    "v_389_j": -1,
+    "method": "I_389 full Tate transvection + Frob_q conjugation -> SL_2(Z_p) / GL_2(Z_p)"
+  },
+  "c2_plus_mod_p": 53123,
+  "c2_minus_mod_p": 58469,
+  "c2_plus_mod_p2": null,
+  "c2_minus_mod_p2": null,
+  "mu_plus": 0,
+  "lambda_plus": 2,
+  "mu_minus": 0,
+  "lambda_minus": 2,
+  "sha_p_inf_trivial": true,
+  "hecke_rows": {
+    "p": 58631,
+    "ntt_L": 131072,
+    "rows": 390,
+    "spot_poles_per_row": 16,
+    "total_poles_checked": 6240,
+    "bh_bytes": 182928720,
+    "bh_sha256": "e309092a667d0222b3afcbf87530cfcde43c1bcd1849e6030054d634c09b41c7",
+    "elapsed_ms": 1239.516
+  },
+  "layers": {
+    "n1": {
+      "n": 1,
+      "sign": "+",
+      "denominator": 3437594161,
+      "modulus": 58631,
+      "paths": 1718767765,
+      "S0_exact": 0,
+      "S1_mod_p": 0,
+      "S2_mod_p": 11016,
+      "connected": 47615,
+      "full": 53123,
+      "elapsed_ms": 15889.977
+    },
+    "n2": {
+      "n": 2,
+      "sign": "-",
+      "denominator": 201549583253591,
+      "modulus": 58631,
+      "paths": 1718767765,
+      "parent_ms": 2.942,
+      "walk_ms": 238600.0,
+      "coarse2_mod": 0,
+      "weighted2_mod_p": 49211,
+      "carry2_mod_p": 9096,
+      "compressed_mod": [
+        0,
+        0,
+        3418597717
+      ],
+      "connected": 58307,
+      "full": 58469
+    },
+    "n3": null,
+    "n4": null
+  },
+  "packets": {
+    "n2": {
+      "packets_checked": 16,
+      "elapsed_ms": 87.559
+    },
+    "n3": null,
+    "n4": null
+  },
+  "bsd_diagnostic_check": {
+    "c2p_mod_p_match": true,
+    "c2m_mod_p_match": true
+  },
+  "total_wall_sec": 255.8937,
+  "receipt_sha256": "806a3d5dc1e30d531764866c2866d2cbb2ab3036add7d8adf3f02017676c1bed"
+}
