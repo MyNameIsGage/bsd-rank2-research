@@ -1,0 +1,13 @@
+# Questions before the sweep · 2026-12-14
+
+* **Replication.** Do the three named pairs give the reported valuations on Cremona bases, and is 433a1 at 5 really a fourth order-ten pair with a unit? Use the same normalization as v2, §4, at main commit 5a251c4. Check the Gram projection against PARI's regulator and the second height component against the outer product of formal logs.
+* **Selection.** Among first curves in Cremona classes, can we find at least 20 pairs **per rank** (2, 3) and stratum (5 with m=10, 5 with m=5, 7, 11, 13)? Look for both directions of failure of the proposed equivalence and for a unit at m=10. Select by conductor, reduction and theorem hypotheses, never by heights.
+* **First row.** For an integral adapted basis with determinant ±1, write A=G₁ and w=D z_f/p. Does A e₁=c w modulo p, with c nonzero even for local p-torsion? Predict c independently by a sum of slopes on the reduced curve. Check whether κ vanishes modulo p exactly when det A or w₁ does, whether p²G vanishes precisely for w₁=0, and whether the radical condition follows in all singular cases.
+* **One digit deeper.** If w₁ is a unit and v(det A)=1, is v(κ)=1 forced? More generally, test κ = det(A) (2w₁/c − A₁₁/c²) modulo p². For a split unit-determinant example, does the second digit explain exact divisibility, or is the result always at least two? Look for a failure of extrapolating the first-digit law to exact valuations.
+* **Independent check.** Can the adapted mod-p Gram matrix and log column be recovered by numerator Fermat quotients and formal parameters alone, without computing p-adic heights?
+
+Exploratory GP/Python jobs have a timeout of 80 seconds each. The two-precision main sweep can be divided into batches. Preserve exceptional or excluded rows separately. No assertion of independence of samples or of an asymptotic distribution.
+
+* **Order-ten refinement before the expanded run.** In the m=10 family, does the reduction to a short model predict local splitting exactly for 25 dividing c6, and κ ≡ (2 c6/5) det A mod 5, even mod 25 if that product vanishes mod 5? Test the truncated valuation identity and explicitly verify the division polynomial algebra and split examples, including 5077a1. Bound each probe at 80 seconds.
+
+* **Holdout after the primary run.** The 102 eligible order-ten rows also fit the untruncated equality v₅(κ) = v₅(25 Rγ) + v₅(c6) − 1. Does it survive the next 500 rank-two candidates in the same source order? Keep the original sample fixed. Recheck all additional eligible rows by the same two GP precisions and the truncated prediction. Bound the exploratory GP run to 80 seconds. Also check the sign and normalization on the four original rows, including the original 5077a1 basis.
