@@ -1,0 +1,6 @@
+(I) classes mod 25: 25  failures: 0
+(II) classes mod 125 with v(t(5U))>=3: 25, of which B=0 mod 25: 25  failures: 0
+(III) psi5 own formula == PARI elldivpol at B=7: 1
+(III) [psi5, dX, dB] at (1,0): [1525, 5060, -3844]
+(IV) order of (1,2) on Y^2=X^3-2X mod 5: 5, #E(F5)=10
+? 

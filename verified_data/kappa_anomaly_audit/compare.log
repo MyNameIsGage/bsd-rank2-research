@@ -1,0 +1,10 @@
+eligible rows: 982 | skipped: 78 | skip reasons: {'p | Tam': 78}
+conductor != label prefix: 0 []
+own-vs-PARI kappa digits min: 10 | H=-zz^T all: True | G0-Gc || zz^T all: True | regulator rel. digits min: 9
+first-column lemma Ae1=cw fails: 0 | c==0: 0
+criterion failures: 0
+order-10 rows: 545 | unit kappa: 345 | truncated-formula failures: 0 | split<=>25|c6 failures: 0 | untruncated failures: ['13128b1', '14112ch1', '15104f1', '16562t1', '17336b1', '17391k1', '19428d1', '20244c1', '20478c1', '21416b1', '5678d1', '7566c1', '8048f1', '9248g1']
+residue tests: d unit nonsplit mod 5: 345 | d unit split mod 25: 122 | v(d)=1 mod 25: 59 | failures: 0
+totals: {'Rhigh_Kdiv': 120, 'Rlow_Kdiv': 179, 'Rlow_Kunit': 683} | local torsion: 184 | torsion & v(d)>=1: 5 | ranks: {2: 825, 3: 157}
+Astra rows: 982 | invariant match: 982 | mismatch: 0
+c_mine/c_astra mod p distribution: {1: 792, 4: 147, 6: 9, 10: 10, 12: 24}

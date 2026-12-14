@@ -1,0 +1,9 @@
+Probe A [label,p, v(e*-(b2-12s2)), v(e*-12s2), v(e*+12s2)]:
+["433a1", 5, 13, 0, 0]
+["446d1", 5, 13, 0, 0]
+["5077a1", 7, 13, 2, 13]
+["4255a1", 7, 13, 0, 13]
+["4858b1", 11, 13, 0, 0]
+["389a1", 13, 13, 0, 0]
+Probe B: curves with p|#E(F_p): 1016  multiples tested: 9584  linearity failures: 0
+? 
