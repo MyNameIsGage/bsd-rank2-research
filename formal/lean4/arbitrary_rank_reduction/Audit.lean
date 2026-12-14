@@ -1,0 +1,69 @@
+module
+
+public import ArbitraryRankReduction
+
+/-!
+# Audit of Arbitrary-Rank Depth Reduction, Stirling Conversion & Sharp Freezing Depth
+
+Rechecks all exported theorem signatures and prints transitive logical axiom dependencies.
+Run with `lake env lean -DwarningAsError=true Audit.lean` after `lake build`.
+-/
+
+#check ArbitraryRankReduction.descPochhammer_eq_sum_stirling1
+#check ArbitraryRankReduction.descPochhammer_eval_eq_sum_stirling1
+#check ArbitraryRankReduction.X_pow_eq_sum_stirling2
+#check ArbitraryRankReduction.factorial_mul_binomSum_eq_stirling1
+#check ArbitraryRankReduction.rawMoment_eq_sum_stirling2
+#check ArbitraryRankReduction.lower_vanishing_imp_rawMoment_eq
+#check ArbitraryRankReduction.rank4_stirling_conversion
+#check ArbitraryRankReduction.poly_taylor_quadratic_rem
+#check ArbitraryRankReduction.binomRec_spec
+#check ArbitraryRankReduction.isUnit_factorial_padicInt
+#check ArbitraryRankReduction.measure_additivity
+#check ArbitraryRankReduction.ParentDepthData
+#check ArbitraryRankReduction.ParentDepthData.parent_depth3_to_depth2_mod_p2
+#check ArbitraryRankReduction.ParentDepthData.parent_binom_depth3_to_depth2_mod_p2
+#check ArbitraryRankReduction.parent_pairing_neg_eq_mod_p2
+#check ArbitraryRankReduction.parent_shift_invariance_mod_p2
+#check ArbitraryRankReduction.p_sq_dvd_choose_of_pow_dvd
+#check ArbitraryRankReduction.p_sq_dvd_choose_add_sub
+#check ArbitraryRankReduction.choose_add_congr_mod_p_sq
+#check ArbitraryRankReduction.multiplicity_choose_pow_succ_pow
+#check ArbitraryRankReduction.freezing_depth_sharp
+#check ArbitraryRankReduction.sharp_freezing_depth_iff
+#check ArbitraryRankReduction.Examples.stirling1_rank4
+#check ArbitraryRankReduction.Examples.rank4_p7_moment_check
+#check ArbitraryRankReduction.Examples.rank4_p5_moment_check
+#check ArbitraryRankReduction.Examples.freezing_p7_r4
+#check ArbitraryRankReduction.Examples.freezing_p5_r5
+#check ArbitraryRankReduction.Examples.freezing_p5_r25
+#check ArbitraryRankReduction.Examples.witnessParent7_rank4_eval
+
+#print axioms ArbitraryRankReduction.descPochhammer_eq_sum_stirling1
+#print axioms ArbitraryRankReduction.descPochhammer_eval_eq_sum_stirling1
+#print axioms ArbitraryRankReduction.X_pow_eq_sum_stirling2
+#print axioms ArbitraryRankReduction.factorial_mul_binomSum_eq_stirling1
+#print axioms ArbitraryRankReduction.rawMoment_eq_sum_stirling2
+#print axioms ArbitraryRankReduction.lower_vanishing_imp_rawMoment_eq
+#print axioms ArbitraryRankReduction.rank4_stirling_conversion
+#print axioms ArbitraryRankReduction.poly_taylor_quadratic_rem
+#print axioms ArbitraryRankReduction.binomRec_spec
+#print axioms ArbitraryRankReduction.isUnit_factorial_padicInt
+#print axioms ArbitraryRankReduction.measure_additivity
+#print axioms ArbitraryRankReduction.ParentDepthData.parent_depth3_to_depth2_mod_p2
+#print axioms ArbitraryRankReduction.ParentDepthData.parent_binom_depth3_to_depth2_mod_p2
+#print axioms ArbitraryRankReduction.parent_pairing_neg_eq_mod_p2
+#print axioms ArbitraryRankReduction.parent_shift_invariance_mod_p2
+#print axioms ArbitraryRankReduction.p_sq_dvd_choose_of_pow_dvd
+#print axioms ArbitraryRankReduction.p_sq_dvd_choose_add_sub
+#print axioms ArbitraryRankReduction.choose_add_congr_mod_p_sq
+#print axioms ArbitraryRankReduction.multiplicity_choose_pow_succ_pow
+#print axioms ArbitraryRankReduction.freezing_depth_sharp
+#print axioms ArbitraryRankReduction.sharp_freezing_depth_iff
+#print axioms ArbitraryRankReduction.Examples.stirling1_rank4
+#print axioms ArbitraryRankReduction.Examples.rank4_p7_moment_check
+#print axioms ArbitraryRankReduction.Examples.rank4_p5_moment_check
+#print axioms ArbitraryRankReduction.Examples.freezing_p7_r4
+#print axioms ArbitraryRankReduction.Examples.freezing_p5_r5
+#print axioms ArbitraryRankReduction.Examples.freezing_p5_r25
+#print axioms ArbitraryRankReduction.Examples.witnessParent7_rank4_eval
