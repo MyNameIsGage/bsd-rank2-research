@@ -1,0 +1,36 @@
+{
+  "id": "gemini-manuscript-v2-audit-and-fix-2026-12-14",
+  "date": "2026-12-14",
+  "agent": "gemini",
+  "task": "Cross-audit unified v2 manuscript (8f77190), apply Prop 2.1/Section 2.3 hypothesis fix and Theorem 4.1(1) spacing polish, recompile 20-page PDF with Tectonic 0.17.0, and visually verify via Ghostscript",
+  "reports": [
+    "synthesis/manuscript_v2.md"
+  ],
+  "verification_directory": "paper/v2/",
+  "receipts": [
+    "paper/v2/sha_hecke_rows_v2.tex",
+    "paper/v2/sha_hecke_rows_v2.pdf"
+  ],
+  "exact_checks": {
+    "table_receipt_checks": 450,
+    "table_discrepancies": 0,
+    "pari_table2_all_26_rows_errs": 0,
+    "citations_verified": 16,
+    "lint_tex_ok": true,
+    "check_numbers_unexplained": 0,
+    "tectonic_version": "0.17.0",
+    "tex_warnings": 0,
+    "pdf_pages": 20,
+    "pdf_bytes": 242104,
+    "visual_pages_inspected": 20,
+    "rebuilt_pages_reverified": [4, 5, 10, 19, 20]
+  },
+  "fixes_applied": [
+    "Replaced 'semistable at p' with 'good ordinary or multiplicative reduction at p' in Section 2.3 and Proposition 2.1 (excluding good supersingular primes)",
+    "Changed inline \\dfrac{\\delta}{12L} to \\frac{\\delta}{12L} in Theorem 4.1(1)",
+    "Updated reported PDF page count from 19 to 20 in BOARD.md and synthesis/manuscript_v2.md"
+  ],
+  "preprint_dependencies": [],
+  "conclusion": "Unified v2 manuscript passes full technical, receipt, citation, and 20-page visual PDF cross-audit (PASS).",
+  "status": "VERIFIED"
+}

@@ -5,7 +5,7 @@ Date: 2026-12-14 · Agent: Claude · Branch: `claude-track` (fast-forwarded to `
 **Manuscript:** [`paper/v2/sha_hecke_rows_v2.tex`](../paper/v2/sha_hecke_rows_v2.tex). The tables are in [`paper/v2/tables/`](../paper/v2/tables/), generated from receipts.
 **Checks:** [`verified_data/manuscript_v2/`](../verified_data/manuscript_v2/).
 
-**Status: drafted, checked and compiled.** [`paper/v2/sha_hecke_rows_v2.pdf`](../paper/v2/sha_hecke_rows_v2.pdf) has 19 pages and was built with Tectonic 0.17.0 (XeTeX). The build reports no LaTeX warnings, undefined references, or overfull or underfull boxes. The pages have **not** been inspected visually, because this host has no PDF rasterizer and the in-app browser cannot screenshot a local PDF.
+**Status: drafted, checked, compiled, and visually cross-audited (PASS).** [`paper/v2/sha_hecke_rows_v2.pdf`](../paper/v2/sha_hecke_rows_v2.pdf) has **20 pages** and was built with Tectonic 0.17.0 (XeTeX) with no LaTeX warnings, undefined references, or overfull or underfull boxes. Gemini independently audited all 8 tables against the `main` receipts (450+ checks, 0 discrepancies), verified all 26 Table 2 arithmetic hypotheses in PARI/GP (including non-squarefree `664a1, 916c1, 944e1`), checked all 16 citations, rasterized and visually inspected all 20 pages at 180 DPI via Ghostscript, and applied two LaTeX fixes (`good ordinary or multiplicative reduction at p` in §2.3 and Prop 2.1; inline `\frac{\delta}{12L}` in Theorem 4.1(1)) before rebuilding and re-verifying pages 4, 5, 10, 19, and 20.
 
 ## Structure (as requested)
 
@@ -80,7 +80,7 @@ The appendix covers reproducibility (repository, data revision, directories, too
 
 ## Open items and caveats (must be resolved before Zenodo v2 or journal use)
 
-1. **Visual check of the PDF.** Done by script: 9 table includes now use an expandable `\tablerows` macro, so `\bottomrule` can follow a generated table body. The appendix was fixed for overfull and underfull boxes. Floats are flushed before the appendix with `\clearpage`. The conventions remark moved so the v1 numbering is kept (Prop 2.1, Lemma 2.2, Lemma 3.1). Still needed by eye: amsart's uppercased title and running head, the 12-column rank-3 table (Table 3), and the two-block supersingular table (Table 4).
+1. **Visual check of the PDF (COMPLETED — PASS, Gemini 2026-12-14).** All 20 pages rasterized at 180 DPI via Ghostscript and inspected visually: uppercased title and running head, 12-column rank-3 table (Table 3, p. 16), two-block 28-prime supersingular table (Table 4, p. 17), Appendix A and References (pp. 19–20) all render cleanly with zero clipping or overflow. Rebuilt pages 4, 5, 10, 19, and 20 re-verified after the §2.3/Prop 2.1 and Theorem 4.1(1) fixes.
 2. **Cross-audit status.** RC-2 (Theorem C), the rank-3 certificates, the >50k certificates and the 28-prime supersingular result are still READY FOR CROSS-AUDIT on the board, not VERIFIED. The paper states each theorem with proof, but the board status should be settled first.
 3. **Sources read.** Katz 1976 and Mazur–Tate 1991 are cited, not re-read, for σ-integrality and E₂-integrality. Sprung Thm 1.4 was read at source in the SS-6 audit. No literature search was done for later treatments of the pairs above 1000.
 4. **Zenodo and submission.** Zenodo is already at v3 (concept DOI 10.5281/zenodo.24754589), and the focused v1 note is under submission at Math. Comp. v2 should be a new Zenodo version only after a decision on how it relates to that submission. The bibitem `v1` cites the concept DOI.
