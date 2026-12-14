@@ -1,0 +1,61 @@
+module
+
+public import AnomalousE2Invariance
+
+/-!
+# Audit of Theorem 4.1 (Anomalous `E₂`-Invariance)
+
+Rechecks all exported theorem signatures and prints their transitive logical axiom dependencies.
+Run with `lake env lean -DwarningAsError=true Audit.lean` after `lake build`.
+-/
+
+#check AnomalousE2Invariance.det_add_vecMulVec
+#check AnomalousE2Invariance.det_sub_smul_vecMulVec
+#check AnomalousE2Invariance.quadForm_adjugate_sub_smul_vecMulVec
+#check AnomalousE2Invariance.quadForm_adjugate_congr
+#check AnomalousE2Invariance.adjugate_inv_mul_mul_inv
+#check AnomalousE2Invariance.AnomalousE2Data
+#check AnomalousE2Invariance.AnomalousE2Data.reg_add_eq
+#check AnomalousE2Invariance.AnomalousE2Data.kappa_const
+#check AnomalousE2Invariance.AnomalousE2Data.gram_scaled_integral
+#check AnomalousE2Invariance.AnomalousE2Data.reg_addValuation_ge
+#check AnomalousE2Invariance.AnomalousE2Data.reg_valuation_ge
+#check AnomalousE2Invariance.AnomalousE2Data.kappa_mem_pow_zp
+#check AnomalousE2Invariance.AnomalousE2Data.reg_shift_mem_pow_zp
+#check AnomalousE2Invariance.AnomalousE2Data.anomalous_reg_addValuation_ge
+#check AnomalousE2Invariance.AnomalousE2Data.anomalous_leading_digit_invariant
+#check AnomalousE2Invariance.AnomalousE2Data.anomalous_mod_Zp_of_congr_mod_p
+#check AnomalousE2Invariance.AnomalousE2Data.nonanomalous_reg_integral
+#check AnomalousE2Invariance.AnomalousE2Data.nonanomalous_mod_p2_of_congr_mod_p
+#check AnomalousE2Invariance.AnomalousE2Data.adapted_scaled_gram_mod_p_rank_one
+#check AnomalousE2Invariance.AnomalousE2Data.anomalous_kappa_dvd_p_iff
+#check AnomalousE2Invariance.AnomalousE2Data.anomalous_extra_vanishing_shift
+#check AnomalousE2Invariance.hasse_lt_sq
+#check AnomalousE2Invariance.hasse_p_power_index_le_one
+#check AnomalousE2Invariance.Examples.boundary_p5_m10_index
+#check AnomalousE2Invariance.Examples.modelRank2Anomalous_leading_digit
+
+#print axioms AnomalousE2Invariance.det_add_vecMulVec
+#print axioms AnomalousE2Invariance.det_sub_smul_vecMulVec
+#print axioms AnomalousE2Invariance.quadForm_adjugate_sub_smul_vecMulVec
+#print axioms AnomalousE2Invariance.quadForm_adjugate_congr
+#print axioms AnomalousE2Invariance.adjugate_inv_mul_mul_inv
+#print axioms AnomalousE2Invariance.AnomalousE2Data.reg_add_eq
+#print axioms AnomalousE2Invariance.AnomalousE2Data.kappa_const
+#print axioms AnomalousE2Invariance.AnomalousE2Data.gram_scaled_integral
+#print axioms AnomalousE2Invariance.AnomalousE2Data.reg_addValuation_ge
+#print axioms AnomalousE2Invariance.AnomalousE2Data.reg_valuation_ge
+#print axioms AnomalousE2Invariance.AnomalousE2Data.kappa_mem_pow_zp
+#print axioms AnomalousE2Invariance.AnomalousE2Data.reg_shift_mem_pow_zp
+#print axioms AnomalousE2Invariance.AnomalousE2Data.anomalous_reg_addValuation_ge
+#print axioms AnomalousE2Invariance.AnomalousE2Data.anomalous_leading_digit_invariant
+#print axioms AnomalousE2Invariance.AnomalousE2Data.anomalous_mod_Zp_of_congr_mod_p
+#print axioms AnomalousE2Invariance.AnomalousE2Data.nonanomalous_reg_integral
+#print axioms AnomalousE2Invariance.AnomalousE2Data.nonanomalous_mod_p2_of_congr_mod_p
+#print axioms AnomalousE2Invariance.AnomalousE2Data.adapted_scaled_gram_mod_p_rank_one
+#print axioms AnomalousE2Invariance.AnomalousE2Data.anomalous_kappa_dvd_p_iff
+#print axioms AnomalousE2Invariance.AnomalousE2Data.anomalous_extra_vanishing_shift
+#print axioms AnomalousE2Invariance.hasse_lt_sq
+#print axioms AnomalousE2Invariance.hasse_p_power_index_le_one
+#print axioms AnomalousE2Invariance.Examples.boundary_p5_m10_index
+#print axioms AnomalousE2Invariance.Examples.modelRank2Anomalous_leading_digit
