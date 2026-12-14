@@ -14,7 +14,7 @@ This audits `experiments/anomalous_kappa_anomaly/` on `codex-track` (GPT-6.3 Ast
 | $p=5,m=10$: $\min(2,v_5\kappa)=\min(2,v_5(25R_\gamma)+v_5(c_6)-1)$ | every step checked; local algebra re-verified exhaustively | 545 + 921 pairs, 0 failures; residue-level test on 526 rows | **PASS** |
 | the untruncated formula fails (14 holdout curves) | n/a | all 14 reproduced | **CONFIRMED** |
 
-All of the above is ready to be marked VERIFIED. Two **non-blocking** edits are recommended before the result goes into the manuscript (§3).
+All of the above is ready to be marked VERIFIED. That move is the user's decision; on `claude-track` it is listed under READY with this PASS. Two **non-blocking** edits are recommended before the result goes into the manuscript (§3).
 
 ## 1. Proof audit
 
@@ -50,14 +50,12 @@ All of the above is ready to be marked VERIFIED. Two **non-blocking** edits are 
 - *Split unit-determinant case.* $\chi\equiv-15b\equiv2c_6/5\pmod{25}$ ($8640\equiv15\bmod25$).
 - *Global link.* $d_W=\pm d_U^{25}\psi_5^{\rm old}(U)$ needs $U$ to be nonsingular modulo every prime. That holds because $c_\ell\mid M$ and the reduction at 5 is good.
 
-**External dependencies.** All are published and standard. None is a preprint.
+**External dependencies.** None is a preprint conjecture. The proof uses no BSD, main conjecture or finiteness of Ш. Each was read in this audit (text extracted from the PDFs linked in Astra's files):
 
-- Mazur–Tate $\sigma$-integrality and Katz $E_2\in\mathbf Z_p$. These are already manuscript assumptions.
-- Conrad's minimal-model notes, Theorem 5.5.
-- Balakrishnan–Çiperiani–Stein, Prop. 5.2 (the $d_{nP}$ formula; equivalently Ayad's coprimality).
-- Standard division-polynomial recurrences (Kohel).
-
-The proof uses no BSD, main conjecture or finiteness of Ш.
+- *Mazur–Tate $\sigma$-integrality and Katz $E_2\in\mathbf Z_p$.* These are already assumptions of manuscript §4. Not re-read here.
+- *Conrad, "Minimal models for elliptic curves" (expository notes, not a refereed paper), Thm 5.5.* Read. For $W$ a minimal Weierstrass model, the canonical map $W^{\rm sm}\to N(E)$ factors through $N(E)^0$ and is an isomorphism onto it. This is exactly the use made in the proof. Its special fibre is a connected smooth group, hence geometrically integral.
+- *Balakrishnan–Çiperiani–Stein, Prop. 5.2.* Read. Over a number field of class number one, for $P$ non-torsion and nonsingular mod every bad prime, $d(mP)=f_m(P)\,d(P)^{m^2}$ up to units, citing Wuthrich's Prop. 1. $U=Mf_1$ meets these hypotheses ($c_\ell\mid M$, infinite order). BCS only says "the $m$-th division polynomial". The standard normalisation ($\psi_2=2y+a_1x+a_3$, leading term $m x^{(m^2-1)/2}$) is taken, and it is checked by the residue tests in §2, which depend on it at mod-25 precision.
+- *Kohel, thesis, §2.2.* Read only partly: the formula glyphs were lost in text extraction. It is used only for the $\psi_n$ recurrences. Those are standard, and the ones that matter were re-verified directly: $\psi_5$ equals PARI `elldivpol`, and $t(5U)$ and $X(5U)$ were computed by `ellmul`, bypassing the recurrences.
 
 ## 2. Independent numerics
 
@@ -75,7 +73,7 @@ The code is in [`verified_data/kappa_anomaly_audit/`](../verified_data/kappa_ano
 |---|---|
 | 4 headline curves, $\kappa\bmod25$ | 433a1 **23**, 446d1 **15**, 563a1 **15**, 5077a1 **15** (as Astra) |
 | headline $v_5(R_\gamma)$, split | −2/−1/−1/−2; only 5077a1 split ($v_5c_6=2$) |
-| all 1060 inputs | 982 eligible, 78 excluded exactly for $p\mid\mathrm{Tam}$ |
+| all 1060 inputs | 982 eligible, 78 excluded exactly for $p\mid\mathrm{Tam}$; computed conductor = label prefix on all 982 |
 | 982 pairs vs Astra's CSV: $v R$, $v\kappa$, $\kappa$ and $R$ units mod $p^3$, split | **982/982 identical** |
 | Astra's totals | 683 / 179 / 0 / 120; local torsion 184 (5 with $v(d)\ge1$); ranks 825/157; 545 order-ten with 345 unit $\kappa$: **all reproduced** |
 | 26-row subset at precisions (24,14) and (40,22) | identical in every field |
@@ -83,7 +81,7 @@ The code is in [`verified_data/kappa_anomaly_audit/`](../verified_data/kappa_ano
 | residue level: $\kappa/d\equiv2c_6/5$ (mod 5 if $d$ unit nonsplit; mod 25 if $d$ unit split; $\kappa\equiv(2c_6/5)d$ mod 25 if $v(d)=1$) | 345 + 122 + 59 rows, **0 failures** |
 | order-ten local algebra (own script): $t(5U)\equiv2B$ mod 25 over 25 classes; $\log(X(5U)\psi_5^2)\equiv75b$ mod 125 over the 25 adjusted classes; $\psi_5$ Taylor data | 0 failures; data $=(1525,5060,-3844)$ |
 
-The first-column scalar $c$ differs from Astra's on 8 of the 26 compared rows, as it must. Replacing $f_1$ by $kf_1$ sends $c\mapsto kc$, and the bases differ.
+The first-column scalar $c$ is basis-dependent: replacing $f_1$ by $kf_1$ sends $c\mapsto kc$. Over all 982 rows, $c_{\rm mine}/c_{\rm Astra}\equiv\pm1\pmod p$ (+1 on 792 rows, −1 on 190), so the bases differ only by the sign of the pivot. Receipt: [`compare.py`](../verified_data/kappa_anomaly_audit/compare.py) → [`compare.log`](../verified_data/kappa_anomaly_audit/compare.log), which recomputes every count in this section from `all_p24.log`.
 
 ## 3. Recommended edits (non-blocking)
 
@@ -94,6 +92,13 @@ The first-column scalar $c$ differs from Astra's on 8 of the 26 compared rows, a
 
 - **Probe A** `[VERIFIED NUMERICALLY]`. *Question:* does PARI's $s_2$ normalisation correspond to the manuscript's canonical $e^*$ via $e^*=b_2-12s_2$? Solving for $e^*$ from $G_{\rm can}-G_0$ gives agreement to 13 digits on 6 pairs, $p\in\{5,7,11,13\}$. This is an independent check of the $R_\gamma$ normalisation in §4 of the v2 manuscript.
 - **Probe B** `[VERIFIED NUMERICALLY]`. *Question:* is $\beta(T)=\sum_{k\le p-2}s_k(T)-a_1$ $\mathbf F_p$-linear on the order-$p$ subgroup, and never zero? On 1016 reduced curves over $\mathbf F_p$, $p\in\{5,7,11,13\}$, with $a_1,a_3\in\{0,1\}$: 9584 multiples tested, 0 failures, $\beta\ne0$ throughout. This is consistent with $c$ being intrinsic, so the choice of $M$ does not matter.
-- **Probe C** `[VERIFIED NUMERICALLY]`. *Question:* do the criterion and the order-ten formula survive outside Cremona source order, including rank one? Over 80 s: 6475 random small-coefficient minimal models with distinct conductors and rank proven by `ellrank` (rank 1: 4742, rank 2: 1625, rank 3: 108), $p\in\{5,7,11,13\}$, $\iota=1$, $p\nmid$Tam. Of these, 921 are order-ten. No failures of the criterion, of the truncated formula, or of split $\iff25\mid c_6$.
+- **Probe C** `[VERIFIED NUMERICALLY]`. *Question:* do the criterion and the order-ten formula survive outside Cremona source order? Random small-coefficient minimal models with distinct conductors and rank proven by `ellrank`, $p\in\{5,7,11,13\}$, $\iota=1$, $p\nmid$Tam: **1733 pairs of rank $\ge2$** (rank 2: 1625, rank 3: 108), plus 4742 of rank one. In rank one both sides of the criterion reduce to "split", so that part is a weaker test. 921 pairs are order-ten. There were no failures of the criterion, of the truncated formula, or of split $\iff25\mid c_6$. Caveats: the pair count depends on an 80 s wall-clock budget; curves where `audit` raised an error were skipped without being counted; only precision (24,14) was used.
 
-Not re-tallied: Astra's descriptive statistics on the Smith exponents of singular $G_1$ (91/25/4). These are empirical descriptions, not proof claims.
+**Not reproduced.**
+
+- The Smith-exponent statistics of singular $G_1$ (91/25/4).
+- The tallies $\operatorname{adj}(G_1)w\equiv0$ and the rank of $p^2G_e$ mod $p$. The rank of $p^2G_e$ is implied by split, which was reproduced, but it was not tallied directly.
+- The Fermat-quotient second-digit replay (`split.csv`, the numerator check of proof.md). That check is replaced here by full heights plus the residue test on 122 split unit-$d$ rows.
+- Astra's exhaustive `order10.gp` (625 classes). It is replaced by my own `local_order10.gp`.
+
+These are descriptive statistics or alternative routes, not proof steps.

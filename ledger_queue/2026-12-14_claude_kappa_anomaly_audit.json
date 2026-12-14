@@ -8,30 +8,76 @@
   "task": "Independent cross-audit of codex-track be8d724 (experiments/anomalous_kappa_anomaly): the general criterion v_p(kappa)>=1 <=> v_p(R_gamma)>=-1 or E(Q_p)[p]!=0, and the p=5, m=10 two-digit valuation formula",
   "normalization": "G_e Gram of H_e=(2/L)log_p(d_W/sigma_e(t_W)), L=log_p(1+p); own height at e=0 (classical sigma via wp recursion in formal-log z); canonical G=(F-s2*H)/L from ellpadicheight; R_gamma=ellpadicregulator/L^r; e*=b2-12*s2",
   "exact_checks": {
-    "headline_kappa_mod_25": {"433a1": 23, "446d1": 15, "563a1": 15, "5077a1": 15},
-    "headline_vR": {"433a1": -2, "446d1": -1, "563a1": -1, "5077a1": -2},
+    "headline_kappa_mod_25": {
+      "433a1": 23,
+      "446d1": 15,
+      "563a1": 15,
+      "5077a1": 15
+    },
+    "headline_vR": {
+      "433a1": -2,
+      "446d1": -1,
+      "563a1": -1,
+      "5077a1": -2
+    },
     "eligible_pairs_reproduced": 982,
     "excluded_p_divides_tam": 78,
     "match_vs_codex_csv_vR_vK_units_split": "982/982",
-    "summary_totals": {"Rlow_Kunit": 683, "Rlow_Kdiv": 179, "Rhigh_Kunit": 0, "Rhigh_Kdiv": 120, "local_torsion": 184, "rank2": 825, "rank3": 157, "order10": 545, "order10_unit_kappa": 345},
+    "summary_totals": {
+      "Rlow_Kunit": 683,
+      "Rlow_Kdiv": 179,
+      "Rhigh_Kunit": 0,
+      "Rhigh_Kdiv": 120,
+      "local_torsion": 184,
+      "rank2": 825,
+      "rank3": 157,
+      "order10": 545,
+      "order10_unit_kappa": 345
+    },
     "criterion_failures": 0,
     "order10_truncated_failures": 0,
     "split_iff_25_divides_c6_failures": 0,
-    "order10_residue_tests": {"d_unit_nonsplit_mod5": 345, "d_unit_split_mod25": 122, "vd1_mod25": 59, "failures": 0},
+    "order10_residue_tests": {
+      "d_unit_nonsplit_mod5": 345,
+      "d_unit_split_mod25": 122,
+      "vd1_mod25": 59,
+      "failures": 0
+    },
     "first_column_lemma_rows": 982,
     "first_column_lemma_failures": 0,
     "untruncated_failures_reproduced": 14,
     "two_precision_subset_rows": 26,
     "min_digits_kappa_own_vs_pari": 10,
-    "order10_local_algebra": {"mod25_classes": 25, "adjusted_split_mod125_classes": 25, "failures": 0, "psi5_taylor": [1525, 5060, -3844]},
+    "order10_local_algebra": {
+      "mod25_classes": 25,
+      "adjusted_split_mod125_classes": 25,
+      "failures": 0,
+      "psi5_taylor": [
+        1525,
+        5060,
+        -3844
+      ]
+    },
     "probe_e_star_equals_b2_minus_12s2_digits": 13,
     "probe_slope_linearity_curves": 1016,
     "probe_random_pairs": 6475,
-    "probe_random_by_rank": {"1": 4742, "2": 1625, "3": 108},
+    "probe_random_by_rank": {
+      "1": 4742,
+      "2": 1625,
+      "3": 108
+    },
     "probe_random_order10": 921,
-    "probe_random_failures": 0
+    "probe_random_failures": 0,
+    "conductor_label_mismatches": 0,
+    "c_ratio_mine_over_codex": "+-1 mod p on all 982 rows (792 +1, 190 -1)",
+    "probe_random_rank_ge2": 1733
   },
   "conclusion": "PASS: both proofs are correct as written (every step checked by hand) and all numerics reproduce independently; ready to mark VERIFIED.",
-  "status": "Cross-audit PASS. Non-blocking edits: expand the Weierstrass-preparation justification that h is a unit series; list external results (Mazur-Tate sigma integrality, Katz E2, Conrad Thm 5.5, BCS Prop 5.2) explicitly. No preprint dependency.",
-  "receipt": "verified_data/kappa_anomaly_audit/tally.log"
+  "status": "Cross-audit PASS; VERIFIED move left to the user. Non-blocking edits: expand the Weierstrass-preparation justification that h is a unit series; list external results (Mazur-Tate sigma integrality, Katz E2, Conrad Thm 5.5, BCS Prop 5.2) explicitly. No preprint dependency.",
+  "receipt": "verified_data/kappa_anomaly_audit/compare.log",
+  "external_sources_read": [
+    "Conrad, Minimal models for elliptic curves, Thm 5.5 (read)",
+    "Balakrishnan-Ciperiani-Stein Prop 5.2 (read; standard psi_m normalization assumed, checked numerically)",
+    "Kohel thesis sec 2.2 (formulas illegible in extraction; psi_5 and 5U verified directly in PARI)"
+  ]
 }
