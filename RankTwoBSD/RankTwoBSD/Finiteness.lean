@@ -86,7 +86,12 @@ attribute [local instance] PrimeTest.fieldK PrimeTest.numberK PrimeTest.fieldM P
   PrimeTest.algebraKM PrimeTest.tower PrimeTest.finiteKM PrimeTest.galoisKM
 
 /-- The input does not contain `Sha[q] = 0`. It is deduced from the two
-ordinary Chebotarev limits, the local comparison, and the witness density. -/
+ordinary Chebotarev limits, the local comparison, and the witness density.
+Note: given the other fields, the `enough` field is *equivalent* to
+`Sha[q] = 0`: the surjective primes are exactly the primes split in `M`, of
+relative density `q^(-2 dim Sha[q])` (synthesis/obligation1_uniformity.md,
+Theorem A; formal core `enough_iff_auxiliaryKernel_trivial` in EnoughIff.lean,
+not yet compiled as of 15 Dec 2026). -/
 theorem PrimeTest.killsTorsion {E : WeierstrassCurve ℚ} [E.IsElliptic]
     {D : FullPointLocalization E} {q : ℕ} [Fact q.Prime] (b : PrimeTest D q) :
     Subsingleton (PrimeTorsion D.sha q) := by

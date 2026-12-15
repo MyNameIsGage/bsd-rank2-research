@@ -3,6 +3,12 @@
 Chronological record of exploratory mathematical probes, surviving leads, and falsified conjectures across Claude and Codex.
 
 ## Active Leads
+- **[CLAUDE, 2026-12-15] Obligation #1 (uniformity wall).** [Report](obligation1_uniformity.md)
+  - **[PROVED]** (modulo Poitou-Tate, Kummer exactness, Chebotarev) Theorem A: the witness density is exactly q^(-2 dim Sha[q]); the q^-2 test passes iff Sha[q] = 0. Density gives no partial credit.
+  - **[PROVED]** Prop. B: every repo certificate type needs q-dependent auxiliary primes or analysis at q.
+  - **[FALSIFIED]** Destrempes-Malinin Thm 5 (arXiv 1703.02215): 13790a1, l = 11, Sha_an = 121.
+  - **[CONJECTURE / LEAD]** Kurihara pairs under the equal-slope rule should be nonzero with frequency (1-1/q)(1-1/q^2); circular, so not progress.
+  - **[LEAD]** Length-one Kolyvagin classes over Q(sqrt(-7)); integral Darmon-Rotger.
 - **[CODEX, 2026-12-14] Season 2 experiment 3.** [Plan](../experiments/arbitrary_rank_reduction/plan.md) · [Report](../experiments/arbitrary_rank_reduction/README.md) · [General proof](../experiments/arbitrary_rank_reduction/proof.md).
   - **[VERIFIED NUMERICALLY]** The [rank-four survey](../experiments/arbitrary_rank_reduction/regulator_notes.md) on 234446a1 found 7 and 157 of positive regulator valuation among 90 ordinary primes through 500. Exact finite reductions verify local saturation at all four benchmark primes and both other nonunit regulators. At 5, 7, 11, 13 the paired, raw, direct and BSD residues are 11, 21, 24, 11. M₀ through M₃ vanish separately. [Receipts](../experiments/arbitrary_rank_reduction/audit.json).
   - **[VERIFIED NUMERICALLY]** All 960 sparse Hecke relations, transport checks and 3304 parent/degree comparisons passed. **[FALSIFIED]** Dropping the derivative changes c₄ at 7, 11, 13. A cubic derivative changes the totals at 7 and 13 and escapes detection in the totals at 5 and 11.

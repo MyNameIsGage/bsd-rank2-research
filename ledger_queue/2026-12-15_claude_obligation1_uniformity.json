@@ -1,0 +1,27 @@
+{
+  "id": "claude-obligation1-uniformity-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "claude",
+  "task": "Obligation #1 (uniformity wall), Parts 1-2: literature anchor and circularity check",
+  "curve": "389a1 (also 13790a1 as a counterexample to arXiv 1703.02215 Thm 5)",
+  "report": "synthesis/obligation1_uniformity.md",
+  "verification_directory": "verified_data/obligation1_uniformity/",
+  "receipts": [
+    "verified_data/obligation1_uniformity/check_13790a1.log",
+    "verified_data/obligation1_uniformity/zhang_setup_389a1.log"
+  ],
+  "sha_assumption": false,
+  "results": {
+    "theorem_A": "[PROVED modulo Poitou-Tate comparison, Kummer exactness, Chebotarev] The set of eligible primes with surjective boundary has relative natural density exactly q^(-2 dim Sha[q]); hence the PrimeTest density condition (> q^-2) holds iff Sha[q] = 0. Obligation #1 is a restatement of Sha[q]=0 for almost all q, not a reduction.",
+    "proposition_B": "[PROVED] Every certificate type used in the repo needs auxiliary primes with q dividing l-1, l+1, l+1-a_l or l+1+a_l, or analysis at q itself; a fixed finite set of auxiliary primes serves only finitely many q.",
+    "proposition_C": "[PROVED from Zhang 2014 Thm 1.2, needs verbatim re-read] For 389a1, K=Q(sqrt(-7)), good ordinary p>=5, p not 7 or 389: Sha(E/Q)[p^inf] finite iff nu_inf(p) = 1.",
+    "falsified": "[FALSIFIED] Destrempes-Malinin arXiv 1703.02215v2 Thm 5: 13790a1 at l=11 meets all hypotheses, analytic Sha = 121, Skinner-Urban Thm 2(a) gives #Sha[11^inf] = 121.",
+    "literature_status": "[CITED] No elliptic curve over Q of rank >= 2 is known to have finite Sha (Coates-Liang-Sujatha arXiv 0901.3832; Chang-Xiao arXiv 2611.38422, Nov 2026)."
+  },
+  "next": [
+    "Lean lemma: PrimeTest fields except enough imply (enough <-> Sha[q]=0); prove translations from absolute irreducibility",
+    "Length-one Kolyvagin data on 389a1 over Q(sqrt(-7)) after auditing Prop C and Cor C' against Zhang and Kolyvagin 1991",
+    "Literature: integral or mod-p form of Darmon-Rotger Conj 3.12 / Castella-Hsieh with p-independent constants"
+  ],
+  "status": "READY FOR CROSS-AUDIT"
+}

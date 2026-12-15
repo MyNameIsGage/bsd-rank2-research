@@ -1,0 +1,13 @@
+conductor 13790 [2, 1; 5, 1; 7, 1; 197, 1]
+Tamagawa product 2
+torsion 1
+disc factored [-1, 1; 2, 13; 5, 6; 7, 17; 197, 1]
+short model A,B integral; 4A^3+27B^2 = -2^2*3^9*1728*disc ? True
+11 | 4A^3+27B^2 ? False
+a_11 = -1  (ordinary iff a_11 mod 11 != 0)
+analytic rank, L^(r)(1) = [0, 2.14368701654384887342282424361890835674]
+analytic Sha = L(E,1)/ellbsd(E) = 121.000000000000000000000000000000000000
+isogeny matrix (degrees): Mat(1)
+LMFDB short model isomorphic to minimal model: True
+LMFDB short model: 4A^3+27B^2 factored: [2, 21; 3, 12; 5, 6; 7, 17; 197, 1]  11 divides? False
+ord_q(Delta_min) for q | N: [(2, 13), (5, 6), (7, 17), (197, 1)] (none divisible by 11 => mod-11 rep ramified at each q || N)
