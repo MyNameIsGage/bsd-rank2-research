@@ -54,10 +54,21 @@
     "probe3_intrinsic_sha9_counterexample": "46462a1 (iso_size=1, p=3, m=3, sha_an=9, iota=1, vR=-2, local_tor=0, vK=0)",
     "probe4_rank2_p3_10k_20k_rows": 511,
     "probe4_rank2_p3_both_iota1_hits": 14,
+    "primary_tamagawa_exclusions": 13,
+    "proved_range_p_ge_5_pairs": 265,
+    "proved_range_rank3_p_ge_5_pairs": 60,
+    "numerical_only_rank3_p3_pairs": 15,
     "precision_dual_check": [18, 26],
-    "kappa_adj_vs_s2_shift_agree": true
+    "precision_dual_check_scope": "1168 distinct rank-2/rank-3 pairs via census_eval.gp (1165 iota_gen=1)",
+    "precision_probe3_rank1_single": 22,
+    "kappa_adj_vs_s2_shift_agree": true,
+    "corank2_error_dominated_p3": [
+      "15040bk1/3 (smith=[1,6], triple=(8,3,3))",
+      "19844d1/3 (smith=[1,3], triple=(5,3,3))"
+    ],
+    "codex_audit_ref": "fcf4a26"
   },
   "preprint_dependencies": [],
-  "conclusion": "Independent PARI/GP 2.19.1 census across 225 smallest-conductor Cremona pairs (150 rank-2, 75 rank-3, p in {3, 5, 7, 11, 13}) plus 953 distinct exploratory probe pairs (1,178 distinct pairs total, including 913 at p = 3) verifies v_p(kappa) >= 1 <=> v_p(R_gamma) >= -1 or E(Q_p)[p] != 0 with 0 exceptions (1,178/1,178), confirming the criterion holds universally in rank 3 (75/75) and extends cleanly to p = 3 in Katz s_2-coordinates (913/913). Every v_p(kappa) >= 2 case is driven exhaustively by v_p(R_gamma) >= 0 (with d*chi vs p^2*u^T*adj(A)*u cancellation lifting v_p(kappa) up to 4), second-digit chi-vanishing under pure local torsion, both mechanisms firing simultaneously, or iota = 0 (including étale p-isogeny induced iota = 0 on non-optimal curves); intrinsic #Sha[p^infty] is directly falsified as a driver on optimal 46462a1 (#Sha = 9, p = 3, v_3(kappa) = 0).",
-  "status": "READY_FOR_CROSS_AUDIT"
+  "conclusion": "Independent PARI/GP 2.19.1 census across 225 smallest-conductor Cremona pairs (150 rank-2, 75 rank-3, p in {3, 5, 7, 11, 13}; skipping 13 smaller-conductor p | Tam(E) exclusions logged in candidates.json) plus 953 distinct exploratory probe pairs (1,178 distinct pairs total: 265 in the proved p >= 5 range [incl. 60 rank-3] and 913 at p = 3 as numerical evidence in Katz s_2-coordinates [incl. 15 rank-3]; dual-precision n=18, 26 via census_eval.gp on all 1,168 rank-2/rank-3 pairs and a separate single-precision n=22 rank-1 GP routine in run_probes.py:233 on the 10 Probe 3 pairs) verifies v_p(kappa) >= 1 <=> v_p(R_gamma) >= -1 or E(Q_p)[p] != 0 with 0 exceptions (1,178/1,178). Observed v_p(kappa) >= 2 cases fall into four algebraic Mordell-Weil/local-height mechanisms (distinguishing true d*chi/error cancellation from corank-1 individual term divisibility and corank-2 error-term dominance on 15040bk1/3 (8,3,3) and 19844d1/3 (5,3,3), plus subgroup/generator-lift iota_gen(B) on the three rational 3-torsion curves and canonical etale p-isogeny iota=0 on non-optimal torsion-free curves). Optimal 46462a1/3 (#Sha_an = 9, v_3(kappa) = 0) refutes sufficiency of the analytic marker #Sha_an = p^2 without establishing actual algebraic Sha orders or statistical independence. All Codex fcf4a26 NEEDS FIX prose findings resolved with zero numerical CSV/JSON changes; ready for quick sign-off.",
+  "status": "READY_FOR_AUDIT_SIGNOFF"
 }
