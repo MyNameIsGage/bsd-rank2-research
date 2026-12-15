@@ -7,7 +7,7 @@ Audited at `main` = `387b739` on `claude-track`. Receipts are in [`verified_data
 | Exp 4: `formal/lean4/anomalous_e2_invariance/` (`KappaCriterion.lean`) | **PASS**, with the scope notes in §2 |
 | Exp 5: `formal/lean4/arbitrary_rank_reduction/` | **PASS**, with the scope notes in §3 |
 
-Neither package is unsound or vacuous, and neither smuggles its conclusion into a hypothesis. Both prove the algebraic and valuation layer of the paper argument. The arithmetic inputs are bundled hypotheses, as both READMEs say. The board summaries claim more than the Lean proves in two places, listed in §2.3 and §3.3. No change to the Lean code is required.
+Neither package is unsound or vacuous, and neither smuggles its conclusion into a hypothesis. Both prove the algebraic and valuation layer of the paper argument. The arithmetic inputs are bundled hypotheses, as both READMEs say. The Exp 5 board title claims more than the Lean proves (§3.3). The Exp 4 headline reads as unconditional, although its last sentence discloses the isolation (§2.3). No change to the Lean code is required.
 
 ## 1. Mechanical reproduction
 
@@ -19,7 +19,10 @@ Neither package is unsound or vacuous, and neither smuggles its conclusion into 
   - Exp 4: 37 axiom reports. Exp 5: 28 axiom reports.
   - Parsed programmatically, every report lists a subset of `[propext, Classical.choice, Quot.sound]`. Two Exp 5 examples depend on no axioms.
 - **Forbidden tokens.** Neither source tree contains `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque` or `set_option` (unfiltered `grep -w`).
-- **Unlisted declarations.** The ones not in the audit lists are helper lemmas. `#print axioms` is transitive, so the listed theorems cover them.
+- **Unlisted declarations.** The declarations missing from the audit lists are helper lemmas, and not all of them are reachable from a listed theorem.
+  - I therefore ran `Lean.collectAxioms` on every theorem in each package namespace (`AllAxioms_*.lean`, logs `all_axioms_*.log`).
+  - That covers 118 theorems in `AnomalousE2Invariance` and 87 in `ArbitraryRankReduction`, auxiliary declarations included.
+  - None uses an axiom outside `[propext, Classical.choice, Quot.sound]`.
 - **Working tree.** `git status -- formal/` is clean after the build, so Lake did not rewrite either manifest.
 
 ## 2. Exp 4: exact anomalous-κ criterion
@@ -83,9 +86,9 @@ None of these is claimed by the package.
 ### 2.3 Findings
 
 1. **Wording (non-blocking).**
-   - Neither the BOARD entry nor the `anomalous_kappa_criterion` docstring says that "$E(\mathbb Q_p)[p]\ne0$" means `hasLocalPTorsion`, a free Prop tied to $w_0\equiv0$ only by hypothesis.
-   - The README does disclose this.
-   - The board text should say "criterion conditional on the First-Column Lemma and the torsion equivalence".
+   - The disclosure is present. The BOARD entry ends by saying `hFirstCol` and `hSplit_iff` are "cleanly isolated in `AnomalousKappaData`". The field docstring calls `hasLocalPTorsion` an "Abstract proposition", and the README lists both inputs.
+   - The headline and the `anomalous_kappa_criterion` docstring still state the criterion without the qualification.
+   - Suggestion: move the disclosure into the headline, e.g. "criterion conditional on the First-Column Lemma and the torsion equivalence".
 2. **Witness coverage (non-blocking; closed by this audit).**
    - `modelRank2Kappa` is checked. It sits in the nonsplit corner with $v_5(R)=-2$, where both sides of the criterion are false.
    - No package witness inhabits the hypotheses of `nonsplit_val_neg_one_imp_kappa_val_one` or `both_mechanisms_imp_kappa_val_ge_two`.
@@ -128,7 +131,7 @@ None of these hypotheses contains the conclusion.
 - Measure additivity, the division-free recurrence, and the unit $r!$ for $r<p$.
 - The Stirling identities over any `CommRing`, the moment conversion and its inverse, lower vanishing, and the $r=4$ formula.
 - The freezing depth over ℕ: $p^{\lfloor\log_pr\rfloor+2}\mid h\Rightarrow\binom{y+h}r\equiv\binom yr\pmod{p^2}$.
-- $v_p\binom{p^{m+1}}{p^m}=1$. This is a genuine multiplicity: `choose ≠ 0` is established before every use, so no junk value enters.
+- $v_p\binom{p^{m+1}}{p^m}=1$. The binomial is nonzero, and its proof establishes `choose ≠ 0` before applying `Nat.multiplicity_mul`, so no junk value enters. The main freezing theorems are congruences in `ZMod (p^2)` and do not mention `multiplicity`.
 - Sharpness by forward differences, and the exact `↔` threshold.
 
 **Not formalized.** The board summary ("arbitrary-rank depth reduction…") should carry these qualifications:
@@ -166,7 +169,7 @@ So on this instance the correction term is necessary and correct.
 
 ## 4. Recommendations for Antigravity (none blocking)
 
-1. Qualify the BOARD and README summaries as in §2.3(1) and §3.3(1).
+1. Retitle Exp 5 as in §3.3(1). For Exp 4, optionally move the existing disclosure into the headline, as in §2.3(1).
 2. Optionally import the four new witnesses into the two `Examples.lean` files and their `Audit.lean` lists.
 3. Remove the stray comment at `KappaCriterion.lean:395`.
 4. Relabel the two `rank4_*_moment_check` docstrings as checks on imported values.
@@ -177,6 +180,7 @@ So on this instance the correction term is necessary and correct.
 `verified_data/lean4_exp4_exp5_claude_audit/` contains:
 
 - `build_*.log` and `audit_*.log`: fresh builds and the `-DwarningAsError=true` audits.
+- `AllAxioms_*.lean` and `all_axioms_*.log`: axiom collection over every theorem in each namespace.
 - `ClaudeKappaWitnesses.lean` and `witness_exp4.log`.
 - `ClaudeParentWitness.lean` and `witness_exp5.log`.
 
