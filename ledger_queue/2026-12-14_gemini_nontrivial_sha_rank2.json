@@ -25,9 +25,9 @@
     "cremona_allbsd_lt_500k_rank2_sha_ge9": 0,
     "ordinary_curves_tested": 6,
     "ordinary_targets": [
-      "10906l^(57)#2 (p=5, N=1864926, Sha=25, c2_mod25=0, c2_mod125=100, mu=2, lambda=2)",
-      "8778x^(-143)#2 (p=5, N=16318302, Sha=25, c2_mod25=0, c2_mod125=100, mu=1, lambda=4)",
-      "2590c^(44)#3 (p=3, N=2507120, Sha=9, c2_mod9=0, c2_mod27=9, c2_mod81=63, mu=2, lambda=2)"
+      "10906l^(57)#2 (p=5, N=1864926, Sha=25, c2_mod25=0, c2_mod125=100, observed_mu=1, observed_lambda=8)",
+      "8778x^(-143)#2 (p=5, N=16318302, Sha=25, c2_mod25=0, c2_mod125=100, observed_mu=0, observed_lambda=10)",
+      "2590c^(44)#3 (p=3, N=2507120, Sha=9, c2_mod9=0, c2_mod27=9, c2_mod81=63, observed_mu=2, observed_lambda=2)"
     ],
     "ordinary_controls": [
       "389a1 (p=5, Sha=1, vR=0, c2_mod25=24, c2_mod125=49)",
@@ -51,6 +51,6 @@
     }
   },
   "preprint_dependencies": [],
-  "conclusion": "Verified across 6 ordinary rank-2 (E, p) pairs (3 targets with #Sha = p^2 and 3 #Sha = 1 controls, including a same-family v_5(R_gamma)=1 control) that paired depth-2 Hecke-row, raw-moment, direct depth-3, and depth-4/depth-5 integrators detect the extra p^2 vanishing from #Sha (c_2 == 0 mod p^2 for all 3 targets, nonzero for all 3 controls) and match Tam*eps_p*#Sha_an*R_gamma exactly modulo p^3 (and p^4 at p=3). Uncovered three distinct Iwasawa (mu, lambda) regimes for rank-2 #Sha = p^2: (2, 2) on 10906l^(57)#2 and 2590c^(44)#3, mixed (1, 4) with nontrivial paired cancellation 10+15 == 0 (mod 25) on 8778x^(-143)#2, and pure (mu^-, lambda^-) = (0, 4) on optimal prime-conductor 53295337.a1 at supersingular p = 3.",
+  "conclusion": "Verified across 6 ordinary rank-2 (E, p) pairs (3 targets with #Sha = p^2 and 3 #Sha = 1 controls, including a same-family v_5(R_gamma)=1 control) that paired depth-2 Hecke-row, raw-moment, direct depth-3, and depth-4/depth-5 integrators detect the extra p^2 vanishing from #Sha (c_2 == 0 mod p^2 for all 3 targets, nonzero for all 3 controls) and match Tam*eps_p*#Sha_an*R_gamma exactly modulo p^3 (and p^4 at p=3). Full-degree depth-d Taylor scans (fixing the earlier c_0..c_6 truncation caught in Claude's audit) give observed (mu, lambda) = (1, 8) on 10906l^(57)#2, (0, 10) on 8778x^(-143)#2 (with equal real periods, primitive mod-5 symbols, and nontrivial paired cancellation 10+15 == 0 mod 25), (2, 2) on 2590c^(44)#3, and (mu^-, lambda^-) = (0, 4) on optimal prime-conductor 53295337.a1 at supersingular p = 3.",
   "status": "READY_FOR_CROSS_AUDIT"
 }

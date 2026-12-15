@@ -28,8 +28,8 @@ For every curve, `M_0 = M_1 = 0` holds modulo $p^2$, $p^3$ (and $p^4$ at $p=3$),
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `389a1` | Control ($\#\Sha=1$) | 389 | 5 | $-3$ | 1 | 2 | 1 | 0 | **24** | 24 | **49** | 49 | — | $(0, 2)$ |
 | `10906l^(77)#2` | Same-family control ($v_5(R_\gamma)=1$) | 9,237,382 | 5 | $-1$ | 16 | 2 | 1 | 1 | **10** | 10 | **10** | 10 | — | $(1, 2)$ |
-| `10906l^(57)#2` | **Target ($\#\Sha = 25$)** | 1,864,926 | 5 | $-1$ | 4 | 2 | **25** | 0 | **0** | 0 | **100** | 100 | — | $(2, 2)$ |
-| `8778x^(-143)#2` | **Target ($\#\Sha = 25$)** | 16,318,302 | 5 | $-1$ | 16 | 1 | **25** | 0 | **0** | 0 | **100** | 100 | — | $(1, 4)$ |
+| `10906l^(57)#2` | **Target ($\#\Sha = 25$)** | 1,864,926 | 5 | $-1$ | 4 | 2 | **25** | 0 | **0** | 0 | **100** | 100 | — | $(1, 8)$ |
+| `8778x^(-143)#2` | **Target ($\#\Sha = 25$)** | 16,318,302 | 5 | $-1$ | 16 | 1 | **25** | 0 | **0** | 0 | **100** | 100 | — | $(0, 10)$ |
 | `563a1` | Control ($\#\Sha=1$) | 563 | 3 | $-1$ | 1 | 1 | 1 | 0 | **1** | 1 | **19** | 19 | **46** (= BSD) | $(0, 2)$ |
 | `2590c^(44)#3` | **Target ($\#\Sha = 9$)** | 2,507,120 | 3 | $2$ | 8 | 1 | **9** | 0 | **0** | 0 | **9** | 9 | **63** (= BSD) | $(2, 2)$ |
 
@@ -39,9 +39,14 @@ For every curve, `M_0 = M_1 = 0` holds modulo $p^2$, $p^3$ (and $p^4$ at $p=3$),
    - `389a1` ($\#\Sha=1, v_5(R_\gamma)=0$): $v_5(c_2) = 0$ ($c_2 \equiv 24 \pmod{25}$).
    - `10906l^(77)#2` ($\#\Sha=1, v_5(R_\gamma)=1$): $v_5(c_2) = 1$ ($c_2 \equiv 10 \not\equiv 0 \pmod{25}$).
    - `10906l^(57)#2` and `8778x^(-143)#2` ($\#\Sha=25, v_5(R_\gamma)=0$): **$v_5(c_2) = 2$** ($c_2 \equiv 0 \pmod{25}$, $c_2 \equiv 100 = 4 \cdot 5^2 \pmod{125}$ matching $\mathrm{Tam}\cdot\varepsilon_5\cdot 25\cdot R_\gamma$ exactly).
-2. **Nontrivial Paired Hecke-Row Cancellation on `8778x^(-143)#2`:**
-   - Unlike `10906l^(57)#2` (where $\Omega_1(\#1)/\Omega_1(\#2) = 5$ makes all symbols divisible by 5), `8778x^(-143)#2` has **equal real periods** (`iso_omega_ratios = [1, 1]`) and **primitive mod-5 modular symbols** (`symbol_p_div = 0` at depths 2, 3, 4).
-   - Modulo 25, neither the depth-2 constant term (`10`) nor the depth-2 Hecke-row derivative correction (`15`) vanishes individually; they cancel nontrivially (`10 + 15 ≡ 0 mod 25`), and at `mod 125` we read $c_0 \dots c_6 \equiv [0, 0, 100, 50, 110, 20, 120]$, showing **$\mu = 1, \lambda = 4$** (a mixed Greenberg–Vatsal $\mu$-shift + $\lambda$-jump, in contrast to pure $\mu$-shift $(\mu, \lambda) = (2, 2)$ on `10906l^(57)#2` and `2590c^(44)#3`).
+2. **Nontrivial Paired Hecke-Row Cancellation & Full-Degree Iwasawa Invariants:**
+   - Unlike `10906l^(57)#2` (where $\Omega_1(\#1)/\Omega_1(\#2) = 5$ makes all symbols divisible by 5, `min_bin_v = 1`), `8778x^(-143)#2` has **equal real periods** (`iso_omega_ratios = [1, 1]`) and **primitive mod-5 modular symbols** (`symbol_p_div = 0` at depths 2, 3, 4; `min_bin_v = 0`).
+   - Modulo 25 on `8778x^(-143)#2`, neither the depth-2 constant term (`10`) nor the depth-2 Hecke-row derivative correction (`15`) vanishes individually; they cancel nontrivially (`10 + 15 ≡ 0 mod 25`).
+   - Scanning **all** Taylor coefficients $k < p^{d-1}$ of the depth-$d$ group-ring element (fixing an earlier $c_0 \dots c_6$ truncation caught in Claude's audit [`synthesis/nontrivial_sha_rank2_claude_audit.md`](../../synthesis/nontrivial_sha_rank2_claude_audit.md)) yields:
+     - **`10906l^(57)#2`** ($p = 5$, depth 4): $v_5(c_0 \dots c_{12}) = [\ge 3, \ge 3, 2, 2, 2, 2, \ge 3, 2, \mathbf{1}, 1, 1, \ge 3, 1]$, `min_bin_v = 1` $\implies$ observed $(\mu, \lambda) = (1, 8)$ (finite-depth evidence through $k < 125$).
+     - **`8778x^(-143)#2`** ($p = 5$, depth 4): $v_5(c_0 \dots c_{12}) = [\ge 3, \ge 3, 2, 2, 1, 1, 1, 1, 1, 1, \mathbf{0}, 0, 0]$, `min_bin_v = 0` $\implies$ $(\mu, \lambda) = (0, 10)$ (exact, since a unit appears at $k = 10 < 25$).
+     - **`2590c^(44)#3`** ($p = 3$, depth 5): $v_3(c_0 \dots c_{12}) = [\ge 4, \ge 4, \mathbf{2}, 2, 2, 2, 2, 2, 2, \ge 4, 2, \ge 4, 2]$, `min_bin_v = 2` $\implies$ observed $(\mu, \lambda) = (2, 2)$ (finite-depth evidence through $k < 81$).
+   - Thus on both $p = 5$ targets $\#\Sha = 25$ produces $v_5(c_2) = 2$ while the Newton polygon drops to its minimal slope at higher degrees ($k = 8, 10$).
 3. **Two Nonzero $3$-adic Digits Verified on `2590c^(44)#3`:**
    - Depth-5 ($m = 243$) integration gives $c_2 \equiv 63 = 7 \cdot 3^2 \pmod{81}$, matching $\mathrm{Tam}\cdot\varepsilon_3\cdot 9\cdot R_\gamma \equiv 63 \pmod{81}$ to two full nonzero $3$-adic digits.
 
@@ -64,12 +69,12 @@ python -B probe_53295337_ss3.py
 
 | File | SHA-256 (prefix) | Purpose |
 | :--- | :--- | :--- |
-| `summary_nontrivial_sha.json` | `9b8b437cf9b6ec9c` | Consolidated 6-curve table and BSD verification flags |
-| `receipt_10906l_D57_c2_p5.json` | `5720d3450246fe2f` | `10906l^(57)#2` ($p=5, \#\Sha=25$) full receipt |
-| `receipt_8778x_Dm143_c2_p5.json` | `55bef8183ae57dea` | `8778x^(-143)#2` ($p=5, \#\Sha=25$) full receipt |
-| `receipt_2590c_D44_c3_p3.json` | `a3ac93ae0bdc5928` | `2590c^(44)#3` ($p=3, \#\Sha=9$) full receipt |
-| `receipt_10906l_D77_c2_p5.json` | `ca1ae6d2ef228a52` | `10906l^(77)#2` ($p=5, \#\Sha=1, v_5(R_\gamma)=1$) control |
-| `receipt_389a1_p5.json` | `02ef546f6569c992` | `389a1` ($p=5, \#\Sha=1$) control |
-| `receipt_563a1_p3.json` | `193261114db3a017` | `563a1` ($p=3, \#\Sha=1$) control |
+| `summary_nontrivial_sha.json` | `0d2c0648535af134` | Consolidated 6-curve table, full-scan $(\mu, \lambda)$, and BSD flags |
+| `receipt_10906l_D57_c2_p5.json` | `691d71a326e45248` | `10906l^(57)#2` ($p=5, \#\Sha=25$) full receipt |
+| `receipt_8778x_Dm143_c2_p5.json` | `938bb1b9803440ac` | `8778x^(-143)#2` ($p=5, \#\Sha=25$) full receipt |
+| `receipt_2590c_D44_c3_p3.json` | `fa7cf56f77cc2915` | `2590c^(44)#3` ($p=3, \#\Sha=9$) full receipt |
+| `receipt_10906l_D77_c2_p5.json` | `016680b8a06e77fb` | `10906l^(77)#2` ($p=5, \#\Sha=1, v_5(R_\gamma)=1$) control |
+| `receipt_389a1_p5.json` | `6adeb84981f473e9` | `389a1` ($p=5, \#\Sha=1$) control |
+| `receipt_563a1_p3.json` | `997139de4a76a5c6` | `563a1` ($p=3, \#\Sha=1$) control |
 | `probe_53295337_ss3.json` | `d5f1d48012d3743c` | Optimal prime-conductor `53295337.a1` ($p=3$ ss, $\#\Sha=9$) vs `N=1531` |
 | `cremona_rank2_sha_gt1.json` | `dff52e91d301813d` | Exhaustive Cremona $N < 500{,}000$ scan (42 curves, all $\#\Sha=4$) |

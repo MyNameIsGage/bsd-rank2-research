@@ -414,34 +414,47 @@ def compute_higher_precision(
     prev_m = p ** (depth - 1)
     dlog = build_dlog_table(p, depth)
 
-    # Also compute higher binomial coefficients c_k = sum binom(y, k) mu_a mod p^prec
-    # Note: for k >= p, binom(y, k) needs exact integer division BEFORE mod Q!
-    c_sums = [0] * 7
+    # Pushforward onto log bins y in {0, ..., Q-1} and compute ALL Taylor coefficients
+    # c_k = sum_y binom(y, k) A_d[y] mod p^prec across the full depth-d group-ring element
+    # (k = 0 .. Q-1), avoiding truncation artifacts when reading (mu, lambda).
+    bins = [0] * Q
     M0, M1 = 0, 0
     for a in range(1, M):
         if a % p == 0:
             continue
         y = dlog[a]
         mu_a = (ad * int(s_cur[a]) - ad1 * int(s_prev[a % prev_m])) % Q
+        bins[y] = (bins[y] + mu_a) % Q
         M0 = (M0 + mu_a) % Q
         M1 = (M1 + y * mu_a) % Q
-        # Exact binomial coefficients binom(y, k) for k = 0..6
-        for k in range(7):
-            bk = math.comb(y, k) % Q
-            c_sums[k] = (c_sums[k] + bk * mu_a) % Q
 
-    c_full = [(v * inv_scale) % Q for v in c_sums]
-    # Also compute p-adic valuations of c_0..c_6 (capped at prec)
-    c_vals = []
-    for v in c_full:
-        if v == 0:
-            c_vals.append(f">={prec}")
-        else:
-            vv, t = 0, v
-            while t % p == 0:
-                vv += 1
-                t //= p
-            c_vals.append(vv)
+    bins_full = [(v * inv_scale) % Q for v in bins]
+
+    def vp_capped(val: int) -> int:
+        if val == 0:
+            return prec
+        vv, t = 0, val
+        while t % p == 0:
+            vv += 1
+            t //= p
+        return vv
+
+    min_bin_val = min(vp_capped(v) for v in bins_full)
+    # Full Taylor scan over k = 0 .. Q-1 using Pascal triangle row recurrence for speed & exactness
+    all_c = [0] * Q
+    for y, ay in enumerate(bins_full):
+        if ay == 0:
+            continue
+        for k in range(min(y + 1, Q)):
+            all_c[k] = (all_c[k] + (math.comb(y, k) % Q) * ay) % Q
+
+    all_vals = [vp_capped(v) for v in all_c]
+    obs_mu = min(all_vals)
+    obs_lambda = all_vals.index(obs_mu)
+
+    n_show = min(13, Q)
+    c_full = all_c[:n_show]
+    c_vals = [f">={prec}" if all_vals[k] >= prec else all_vals[k] for k in range(n_show)]
 
     return {
         "depth": depth,
@@ -452,6 +465,10 @@ def compute_higher_precision(
         "c_full_mod_Q": c_full,
         "c_full_valuations": c_vals,
         "c2_full_mod_Q": c_full[2],
+        "full_scan_degree": Q,
+        "min_bin_valuation": min_bin_val,
+        "observed_mu": obs_mu,
+        "observed_lambda": obs_lambda,
     }
 
 
@@ -533,7 +550,11 @@ def run_curve(curve: dict) -> dict:
             f"  mod p^{d-1} ({p**(d-1)}): c2_full={res_d['c2_full_mod_Q']} vs BSD pred={pred_k} "
             f"({'EXACT MATCH' if match else 'MISMATCH'}) | M0={res_d['M0_mod_Q']}, M1={res_d['M1_mod_Q']}"
         )
-        print(f"    c_0..c_6 mod p^{d-1} = {res_d['c_full_mod_Q']} (vals: {res_d['c_full_valuations']})")
+        print(
+            f"    c_0..c_{len(res_d['c_full_mod_Q'])-1} mod p^{d-1} = {res_d['c_full_mod_Q']} "
+            f"(vals: {res_d['c_full_valuations']}) | full-scan (mu, lambda) = "
+            f"({res_d['observed_mu']}, {res_d['observed_lambda']}), min_bin_v={res_d['min_bin_valuation']}"
+        )
         assert res_d["M0_mod_Q"] == 0 and res_d["M1_mod_Q"] == 0
         assert match, f"mod p^{d-1} BSD mismatch: got {res_d['c2_full_mod_Q']} != pred {pred_k}"
 
@@ -599,6 +620,9 @@ def main():
                     else None
                 ),
                 "c_vals_mod_p3": rec["higher_precision"]["depth_4_mod_p3"]["c_full_valuations"],
+                "observed_mu": rec["higher_precision"][f"depth_{curve['max_depth']}_mod_p{curve['max_depth']-1}"]["observed_mu"],
+                "observed_lambda": rec["higher_precision"][f"depth_{curve['max_depth']}_mod_p{curve['max_depth']-1}"]["observed_lambda"],
+                "min_bin_valuation": rec["higher_precision"][f"depth_{curve['max_depth']}_mod_p{curve['max_depth']-1}"]["min_bin_valuation"],
                 "symbol_p_div": rec["symbol_p_divisibility_by_depth"],
                 "elapsed_s": rec["elapsed_s"],
                 "receipt_sha256": rec["receipt_sha256"],

@@ -14,7 +14,7 @@
     "ap": "-1",
     "cinf": "1",
     "eps_p_mod_p5": "124",
-    "gp_time_s": 9.217,
+    "gp_time_s": 9.486,
     "iso_omega_ratios": "[1, 1]",
     "iso_size": "2",
     "iso_tams": "[16, 10000]",
@@ -37,7 +37,7 @@
     "mod_p3_exact_match": true,
     "mod_p4_exact_match": null
   },
-  "elapsed_s": 23.855,
+  "elapsed_s": 24.388,
   "fourier_max_residuals": {
     "depth_0_m1": 4.029186092568628e-11,
     "depth_1_m5": 1.124163054932905e-12,
@@ -61,7 +61,13 @@
         50,
         110,
         20,
-        120
+        120,
+        10,
+        20,
+        115,
+        64,
+        1,
+        101
       ],
       "c_full_valuations": [
         ">=3",
@@ -70,10 +76,20 @@
         2,
         1,
         1,
-        1
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
       ],
       "depth": 4,
+      "full_scan_degree": 125,
+      "min_bin_valuation": 0,
       "modulus": 125,
+      "observed_lambda": 10,
+      "observed_mu": 0,
       "prec_exp": 3
     }
   },

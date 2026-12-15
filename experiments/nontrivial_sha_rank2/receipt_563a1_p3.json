@@ -14,7 +14,7 @@
     "ap": "-1",
     "cinf": "1",
     "eps_p_mod_p5": "97",
-    "gp_time_s": 0.049,
+    "gp_time_s": 0.048,
     "iso_omega_ratios": "[1]",
     "iso_size": "1",
     "iso_tams": "[1]",
@@ -37,7 +37,7 @@
     "mod_p3_exact_match": true,
     "mod_p4_exact_match": true
   },
-  "elapsed_s": 0.06,
+  "elapsed_s": 0.058,
   "fourier_max_residuals": {
     "depth_0_m1": 1.368595912304998e-13,
     "depth_1_m3": 1.3861674074236794e-13,
@@ -62,7 +62,13 @@
         12,
         25,
         3,
-        18
+        18,
+        8,
+        14,
+        18,
+        21,
+        4,
+        22
       ],
       "c_full_valuations": [
         ">=3",
@@ -71,10 +77,20 @@
         1,
         0,
         1,
-        2
+        2,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0
       ],
       "depth": 4,
+      "full_scan_degree": 27,
+      "min_bin_valuation": 0,
       "modulus": 27,
+      "observed_lambda": 2,
+      "observed_mu": 0,
       "prec_exp": 3
     },
     "depth_5_mod_p4": {
@@ -88,7 +104,13 @@
         12,
         70,
         12,
-        18
+        18,
+        17,
+        77,
+        27,
+        9,
+        70,
+        49
       ],
       "c_full_valuations": [
         ">=4",
@@ -97,10 +119,20 @@
         1,
         0,
         1,
-        2
+        2,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0
       ],
       "depth": 5,
+      "full_scan_degree": 81,
+      "min_bin_valuation": 0,
       "modulus": 81,
+      "observed_lambda": 2,
+      "observed_mu": 0,
       "prec_exp": 4
     }
   },
