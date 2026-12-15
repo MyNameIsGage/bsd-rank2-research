@@ -1,0 +1,9 @@
+=== PART 2: Hunting for explicit class-group witness (3 nmid Tam(E'), a > iota_full(E')) ===
+CLASS_GROUP_WITNESS,37b1,D=-239,N=2113477,r_lo=2,r_hi=2,tam=(2,2),tors=(1,1),h(D)=15,in_L1=1,in_phiQ=0,vG=0,vz=1,vK=2,E=[0, 1, 1, -1332823, 573062730],Ep=[0, 1, 1, -107006673, 426018096307],Q=[-237154901/19881, 202591056484/2803221]
+CLASS_GROUP_WITNESS,37b1,D=-239,N=2113477,r_lo=2,r_hi=2,tam=(2,2),tors=(1,1),h(D)=15,in_L1=1,in_phiQ=0,vG=2,vz=2,vK=4,E=[0, 1, 1, -1332823, 573062730],Ep=[0, 1, 1, -107006673, 426018096307],Q=[483709/81, 28196/729]
+CLASS_GROUP_WITNESS,91b1,D=-239,N=5198011,r_lo=2,r_hi=2,tam=(2,2),tors=(1,1),h(D)=15,in_L1=1,in_phiQ=0,vG=1,vz=1,vK=2,E=[0, 1, 1, -418887, -104677935],Ep=[0, 1, 1, 723533, -518405338],Q=[2886, 160048]
+Total class-group witnesses found: 3
+=== PART 3: Verifying 2-step etale p^2-isogeny algebraic formula for s_2(E_2) mod p^2 ===
+TWOSTEP,8710h,p=3,u1=1,u2=1,v_modp2=2,v_exact=20,s2_2_mod_p2=4,alg_mod_p2=4
+Two-step s_2 mod p^2 verified: 1
+DONE
