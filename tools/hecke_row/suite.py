@@ -7,7 +7,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-from pari import require
+from fricke import period_interval
+from pari import Pari, SAMPLES, model_vector, require
 from benchmark import render
 
 HERE = Path(__file__).resolve().parent
@@ -58,8 +59,26 @@ def call(args,gp,code=0):
     return proc
 
 
+def check_periods(gp, periods):
+    # Round outwards in GP so no precision is lost to Python floats.
+    commands = ["default(realprecision,120);"]
+    for model in periods:
+        commands.append(f"E=ellinit({model_vector(list(model))}); w=E.omega[1]*2^104; "
+                        "print([E.disc,precision(w),floor(w),ceil(w)]);")
+    rows = Pari(gp).run("\n".join(commands))
+    require(len(rows)==len(periods),"PARI period count")
+    for (model,(name,interval)),line in zip(periods.items(),rows):
+        disc,digits,lower,upper = json.loads(line)
+        if interval is None:
+            interval = period_interval(dict(model=model,discriminant=disc))
+        lo,hi = interval
+        require(digits>=100 and lo<=lower<=upper<=hi, f"period enclosure failed for {name}")
+    print(f"Fricke period enclosures: {len(rows)}/{len(periods)}")
+
+
 def run(gp,write=False):
     summary = {}
+    periods = {}
     for i,(curve,p,k,r,engine,direct,expected,status) in enumerate(CASES,1):
         args = [curve,"-p",str(p),"--mod",f"p{k}","--engine",engine,"--json"]
         if r is not None:
@@ -90,6 +109,14 @@ def run(gp,write=False):
             require(not out["lower_moments_zero"] and out["functional_modulus"]>p**k,args)
         N = data["curve"]["conductor"]
         name = f"{i:02d}_N{N}_p{p}_mod{k}.json"
+        if data.get("symbols",{}).get("method")=="fricke":
+            symbols = data["symbols"]
+            model = tuple(data["curve"]["model"])
+            interval = symbols["omega_interval"]
+            require(symbols["scale"]==1<<104, "period scale "+name)
+            if model in periods:
+                require(periods[model][1]==interval, "period drift "+name)
+            periods[model] = name,interval
         if write:
             CERTS.mkdir(exist_ok=True)
             (CERTS/name).write_text(proc.stdout,encoding="utf8",newline="\n")
@@ -100,6 +127,13 @@ def run(gp,write=False):
                              direct=direct,c=expected,status=status)
         print(name,status,expected,flush=True)
     require({x.name for x in CERTS.glob("*.json")}==set(summary),"untracked certificate")
+    for label in ("8699a1","18745a1"):
+        periods.setdefault(tuple(SAMPLES[label][1]), (label,None))
+    periods.setdefault((1,-1,1,-8109,-279017), ("2834d1",None))
+    check_periods(gp,periods)
+    # Rounding the geometric mean down in the upper loop misses by one unit here.
+    controls = [(0,0,1,2,0),(0,0,1,4,14),(0,0,1,7,-1),(0,0,1,8,17)]
+    check_periods(gp,{model:(str(model),None) for model in controls})
     with TemporaryDirectory() as tmp:
         folder = Path(tmp)
         # This file is an external local catalogue. The label isn't a bundled alias.
@@ -115,7 +149,11 @@ def run(gp,write=False):
         cert["integral"]["c_r"] += 1
         dest.write_text(json.dumps(cert),encoding="utf8")
         require("differs" in call(["--replay",str(dest)],gp,2).stderr,"tamper check")
-    for bad in (["389a1","-p","9"], ["389a1","-p","2"], ["[0,1,1,0,true]","-p","7"],
+    for p in ("2","9","15","4294967297"):
+        proc = call(["389a1","-p",p],gp,2)
+        require(not proc.stdout and proc.stderr.splitlines()==["hecke_row: expected an odd prime p"],
+                "prime error "+p)
+    for bad in (["[0,1,1,0,true]","-p","7"],
                 ["389a1;quit","-p","5"], ["[0,0,0,0,0]","-p","5"],
                 ["664a1","-p","7","--engine","fricke"]):
         call(bad,gp,2)

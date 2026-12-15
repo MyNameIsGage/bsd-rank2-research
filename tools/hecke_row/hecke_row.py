@@ -2,6 +2,7 @@
 """Ordinary cyclotomic coefficients modulo p^2 and p^3 over Q."""
 import argparse
 import json
+from math import isqrt
 import os
 from pathlib import Path
 import sys
@@ -73,6 +74,10 @@ def statement(data,curve,checks,out,p,r,k):
 def compute(gp,model,p,k,want,engine,verify_direct=False,expected_N=None,baseline=False):
     model_vector(model)
     require(type(p) is int and p>2 and p%2,"expected an odd prime p")
+    # Bound trial division on large CLI or replay inputs.
+    prime = (all(p%d for d in range(3,isqrt(p)+1,2)) if p.bit_length()<=32
+             else gp.run(f"print(isprime({p}));")==["1"])
+    require(prime,"expected an odd prime p")
     require(type(want) is int and want>=-1,"invalid degree")
     require(type(k) is int and k in (2,3) and engine in ENGINES, "bad mode")
     require(type(verify_direct) is bool, "invalid direct flag")

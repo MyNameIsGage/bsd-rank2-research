@@ -1,0 +1,31 @@
+{
+  "id": "codex-fricke-agm-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "codex",
+  "task": "Experiment 9. Correct Fricke period bounds and reject composite prime arguments",
+  "report": "synthesis/discovery_log.md",
+  "verification_directory": "verified_data/fricke_agm/",
+  "receipts": [
+    "verified_data/fricke_agm/compare.py",
+    "verified_data/fricke_agm/comparison.json",
+    "tools/hecke_row/suite.py",
+    "tools/hecke_row/suite.json"
+  ],
+  "data_revision": "787cae4",
+  "sha_assumption": false,
+  "exact_checks": {
+    "pari": "2.19.1",
+    "decimal_digits": 120,
+    "audit_periods": 20,
+    "rounding_controls": 4,
+    "additional_sweep_models": 3357,
+    "certificates": 34,
+    "replay_matches": 34,
+    "unsupported": 3,
+    "changed_intervals": 17,
+    "identical_grid_entries": 25811
+  },
+  "preprint_dependencies": [],
+  "conclusion": "Only omega_interval changed in the certificates. Grid errors, symbol values, coefficients and Sha decisions are unchanged.",
+  "status": "Ready for cross-audit"
+}

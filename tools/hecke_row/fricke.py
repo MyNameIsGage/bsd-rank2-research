@@ -48,12 +48,18 @@ def period_interval(curve):
     H = 3*max(lo*lo,hi*hi)+max(x,y)+B*S*S
     require(L>0, "period root too close to a double root")
     l,h = isqrt(L),isqrt(H)+1
-    s = min(isqrt(l*S), isqrt((3*lo+A*S+2*l)*S)//2)
-    t = max(isqrt(h*S)+1, isqrt((3*hi+A*S+2*h)*S)//2+1)
+    require(3*lo + A*S + 2*l > 0, "period AGM bracket")
+    a_lo, a_hi = isqrt(l*S), isqrt(h*S)+1
+    b_lo, b_hi = isqrt((3*lo+A*S+2*l)*S)//2, isqrt((3*hi+A*S+2*h)*S)//2+1
+    # AGM is increasing in both inputs. Round both means in the same
+    # direction on each side, since both feed the next iteration.
+    s, t = sorted((a_lo, b_lo))
+    u, v = sorted((a_hi, b_hi))
     for _ in range(32):
-        s,t = isqrt(s*t),(s+t+1)//2
-    require(0<s<=t, "AGM bracket")
-    return 2*PI*S//t, 2*(PI+1)*S//s+1
+        s, t = isqrt(s*t), (s+t)//2
+        u, v = isqrt(u*v-1)+1, (u+v+1)//2
+    require(0 < s <= t and 0 < u <= v and s <= v, "AGM bracket")
+    return 2*PI*S//v, 2*(PI+1)*S//s+1
 
 
 def series(x, cosine):
