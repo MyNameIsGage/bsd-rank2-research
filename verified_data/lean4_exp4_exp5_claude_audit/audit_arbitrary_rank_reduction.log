@@ -1,0 +1,140 @@
+ArbitraryRankReduction.descPochhammer_eq_sum_stirling1.{u_1} (R : Type u_1) [CommRing R] (r : ℕ) :
+  descPochhammer R r =
+    ∑ j ∈ Finset.range (r + 1), Polynomial.C ↑(ArbitraryRankReduction.stirling1 r j) * Polynomial.X ^ j
+ArbitraryRankReduction.descPochhammer_eval_eq_sum_stirling1.{u_1} (R : Type u_1) [CommRing R] {r : ℕ} (hr : 1 ≤ r)
+  (y : R) :
+  Polynomial.eval y (descPochhammer R r) = ∑ j ∈ Finset.Icc 1 r, ↑(ArbitraryRankReduction.stirling1 r j) * y ^ j
+ArbitraryRankReduction.X_pow_eq_sum_stirling2.{u_1} (R : Type u_1) [CommRing R] (j : ℕ) :
+  Polynomial.X ^ j =
+    ∑ i ∈ Finset.range (j + 1), Polynomial.C ↑(ArbitraryRankReduction.stirling2 j i) * descPochhammer R i
+ArbitraryRankReduction.factorial_mul_binomSum_eq_stirling1.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2}
+  (s : Finset ι) (μ η : ι → R) (cInf : R) {r : ℕ} (hr : 1 ≤ r) (c_r : R)
+  (hcr : ↑r.factorial * c_r = ArbitraryRankReduction.descMoment s μ η r) :
+  cInf * ↑r.factorial * c_r =
+    ∑ j ∈ Finset.Icc 1 r,
+      ↑(ArbitraryRankReduction.stirling1 r j) * ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η j
+ArbitraryRankReduction.rawMoment_eq_sum_stirling2.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2} (s : Finset ι)
+  (μ η : ι → R) (cInf : R) (j : ℕ) (c : ℕ → R)
+  (hc : ∀ i ≤ j, ↑i.factorial * c i = ArbitraryRankReduction.descMoment s μ η i) :
+  ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η j =
+    cInf * ∑ i ∈ Finset.range (j + 1), ↑(ArbitraryRankReduction.stirling2 j i) * (↑i.factorial * c i)
+ArbitraryRankReduction.lower_vanishing_imp_rawMoment_eq.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2}
+  (s : Finset ι) (μ η : ι → R) (cInf : R) (r : ℕ) (c : ℕ → R)
+  (hc : ∀ i ≤ r, ↑i.factorial * c i = ArbitraryRankReduction.descMoment s μ η i) (hvan : ∀ i < r, c i = 0) :
+  (∀ j < r, ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η j = 0) ∧
+    ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η r = cInf * (↑r.factorial * c r)
+ArbitraryRankReduction.rank4_stirling_conversion.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2} (s : Finset ι)
+  (μ η : ι → R) (cInf c4 : R) (hcr : 24 * c4 = ArbitraryRankReduction.descMoment s μ η 4) :
+  24 * cInf * c4 =
+    ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η 4 -
+          6 * ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η 3 +
+        11 * ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η 2 -
+      6 * ArbitraryRankReduction.rawMoment s (fun x => cInf * μ x) η 1
+ArbitraryRankReduction.poly_taylor_quadratic_rem.{u_1} {R : Type u_1} [CommRing R] (f : Polynomial R) (y h : R) :
+  ∃ q, Polynomial.eval (y + h) f = Polynomial.eval y f + Polynomial.eval y (Polynomial.derivative f) * h + h ^ 2 * q
+ArbitraryRankReduction.binomRec_spec.{u_1} {R : Type u_1} [CommRing R] (y : R) (r : ℕ) :
+  ArbitraryRankReduction.binomRec y r =
+    (Polynomial.eval y (descPochhammer R r), Polynomial.eval y (Polynomial.derivative (descPochhammer R r)))
+ArbitraryRankReduction.isUnit_factorial_padicInt {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} (hr : r < p) :
+  IsUnit ↑r.factorial
+ArbitraryRankReduction.measure_additivity {p : ℕ} [hp : Fact (Nat.Prime p)] (α cInf : ℤ_[p]ˣ) (ap s1 s2 : ℤ_[p])
+  (s3 : Fin p → ℤ_[p]) (hHecke : ∑ t, s3 t = ap * s2 - s1) (hEuler : ↑α ^ 2 - ap * ↑α + ↑p = 0) :
+  ∑ t, ↑cInf⁻¹ * (↑α⁻¹ ^ 3 * s3 t - ↑α⁻¹ ^ 4 * s2) = ↑cInf⁻¹ * (↑α⁻¹ ^ 2 * s2 - ↑α⁻¹ ^ 3 * s1)
+ArbitraryRankReduction.ParentDepthData (p : ℕ) [Fact (Nat.Prime p)] : Type
+ArbitraryRankReduction.ParentDepthData.parent_depth3_to_depth2_mod_p2 {p : ℕ} [Fact (Nat.Prime p)]
+  (D : ArbitraryRankReduction.ParentDepthData p) (f : Polynomial ℤ_[p]) :
+  (PadicInt.toZModPow 2) (∑ t, Polynomial.eval (D.η t) f * D.μ₃ t) =
+    (PadicInt.toZModPow 2)
+      (Polynomial.eval D.y f * D.μ₂ +
+        ↑p * ↑D.α⁻¹ ^ 3 * ↑D.cInf⁻¹ * ↑D.b⁻¹ * Polynomial.eval D.y (Polynomial.derivative f) * D.S_b)
+ArbitraryRankReduction.ParentDepthData.parent_binom_depth3_to_depth2_mod_p2 {p : ℕ} [Fact (Nat.Prime p)]
+  (D : ArbitraryRankReduction.ParentDepthData p) {r : ℕ} (hr : r < p) :
+  have F := ArbitraryRankReduction.binomPoly p r hr;
+  (PadicInt.toZModPow 2) (∑ t, Polynomial.eval (D.η t) F * D.μ₃ t) =
+    (PadicInt.toZModPow 2)
+      (Polynomial.eval D.y F * D.μ₂ +
+        ↑p * ↑D.α⁻¹ ^ 3 * ↑D.cInf⁻¹ * ↑D.b⁻¹ * Polynomial.eval D.y (Polynomial.derivative F) * D.S_b)
+ArbitraryRankReduction.parent_pairing_neg_eq_mod_p2 {p : ℕ} [hp : Fact (Nat.Prime p)] (f : Polynomial ℤ_[p])
+  (α cInf b : ℤ_[p]ˣ) (y μ₂ S_pos S_neg : ℤ_[p]) (hS : ↑p ∣ S_neg + S_pos) :
+  (PadicInt.toZModPow 2)
+      (Polynomial.eval y f * μ₂ +
+        ↑p * ↑α⁻¹ ^ 3 * ↑cInf⁻¹ * ↑(-b)⁻¹ * Polynomial.eval y (Polynomial.derivative f) * S_neg) =
+    (PadicInt.toZModPow 2)
+      (Polynomial.eval y f * μ₂ + ↑p * ↑α⁻¹ ^ 3 * ↑cInf⁻¹ * ↑b⁻¹ * Polynomial.eval y (Polynomial.derivative f) * S_pos)
+ArbitraryRankReduction.parent_shift_invariance_mod_p2 {p : ℕ} [hp : Fact (Nat.Prime p)] (f : Polynomial ℤ_[p])
+  (α cInf b : ℤ_[p]ˣ) (ap s1 s2 y S_b k : ℤ_[p]) (hEuler : ↑α ^ 2 - ap * ↑α + ↑p = 0) :
+  have μ₂ := ↑cInf⁻¹ * (↑α⁻¹ ^ 2 * s2 - ↑α⁻¹ ^ 3 * s1);
+  have y' := y + k * ↑p * ↑b⁻¹;
+  have S' := S_b - k * (ap * s2 - s1);
+  (PadicInt.toZModPow 2)
+      (Polynomial.eval y' f * μ₂ + ↑p * ↑α⁻¹ ^ 3 * ↑cInf⁻¹ * ↑b⁻¹ * Polynomial.eval y' (Polynomial.derivative f) * S') =
+    (PadicInt.toZModPow 2)
+      (Polynomial.eval y f * μ₂ + ↑p * ↑α⁻¹ ^ 3 * ↑cInf⁻¹ * ↑b⁻¹ * Polynomial.eval y (Polynomial.derivative f) * S_b)
+ArbitraryRankReduction.p_sq_dvd_choose_of_pow_dvd {p : ℕ} [hp : Fact (Nat.Prime p)] {r j h : ℕ} (hj1 : 1 ≤ j)
+  (hjr : j ≤ r) (hdvd : p ^ (Nat.log p r + 2) ∣ h) : p ^ 2 ∣ h.choose j
+ArbitraryRankReduction.p_sq_dvd_choose_add_sub {p : ℕ} [hp : Fact (Nat.Prime p)] {r y h : ℕ}
+  (hdvd : p ^ (Nat.log p r + 2) ∣ h) : ↑(p ^ 2) ∣ ↑((y + h).choose r) - ↑(y.choose r)
+ArbitraryRankReduction.choose_add_congr_mod_p_sq {p : ℕ} [hp : Fact (Nat.Prime p)] {r y h : ℕ}
+  (hdvd : p ^ (Nat.log p r + 2) ∣ h) : ↑((y + h).choose r) = ↑(y.choose r)
+ArbitraryRankReduction.multiplicity_choose_pow_succ_pow {p : ℕ} [hp : Fact (Nat.Prime p)] (m : ℕ) :
+  multiplicity p ((p ^ (m + 1)).choose (p ^ m)) = 1
+ArbitraryRankReduction.freezing_depth_sharp {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} (hr : 1 ≤ r) :
+  ∃ y ≤ r - p ^ Nat.log p r, ↑((y + p ^ (Nat.log p r + 1)).choose r) ≠ ↑(y.choose r)
+ArbitraryRankReduction.sharp_freezing_depth_iff {p : ℕ} [hp : Fact (Nat.Prime p)] {r d : ℕ} (hr : 1 ≤ r) (hd : 1 ≤ d) :
+  (∀ (y : ℕ), ↑((y + p ^ (d - 1)).choose r) = ↑(y.choose r)) ↔ ArbitraryRankReduction.freezingDepth p r ≤ d
+ArbitraryRankReduction.Examples.stirling1_rank4 :
+  ArbitraryRankReduction.stirling1 4 1 = -6 ∧
+    ArbitraryRankReduction.stirling1 4 2 = 11 ∧
+      ArbitraryRankReduction.stirling1 4 3 = -6 ∧ ArbitraryRankReduction.stirling1 4 4 = 1
+ArbitraryRankReduction.Examples.rank4_p7_moment_check : ↑(2 * 24 * 21) = 28
+ArbitraryRankReduction.Examples.rank4_p5_moment_check : ↑(2 * 24 * 11) = 3
+ArbitraryRankReduction.Examples.freezing_p7_r4 :
+  ArbitraryRankReduction.freezingDepth 7 4 = 3 ∧
+    (∀ (y : ℕ), ↑((y + 49).choose 4) = ↑(y.choose 4)) ∧ ↑((3 + 7).choose 4) ≠ ↑(Nat.choose 3 4)
+ArbitraryRankReduction.Examples.freezing_p5_r5 :
+  ArbitraryRankReduction.freezingDepth 5 5 = 4 ∧
+    (∀ (y : ℕ), ↑((y + 125).choose 5) = ↑(y.choose 5)) ∧ ↑((0 + 25).choose 5) ≠ ↑(Nat.choose 0 5)
+ArbitraryRankReduction.Examples.freezing_p5_r25 : ArbitraryRankReduction.freezingDepth 5 25 = 5
+ArbitraryRankReduction.Examples.witnessParent7_rank4_eval :
+  have F := ArbitraryRankReduction.binomPoly 7 4 ArbitraryRankReduction.Examples.witnessParent7_rank4_eval._proof_1;
+  (PadicInt.toZModPow 2)
+      (∑ t,
+        Polynomial.eval (ArbitraryRankReduction.Examples.witnessParent7.η t) F *
+          ArbitraryRankReduction.Examples.witnessParent7.μ₃ t) =
+    0
+'ArbitraryRankReduction.descPochhammer_eq_sum_stirling1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.descPochhammer_eval_eq_sum_stirling1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.X_pow_eq_sum_stirling2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.factorial_mul_binomSum_eq_stirling1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.rawMoment_eq_sum_stirling2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.lower_vanishing_imp_rawMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.rank4_stirling_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.poly_taylor_quadratic_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.binomRec_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.isUnit_factorial_padicInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.measure_additivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.ParentDepthData.parent_depth3_to_depth2_mod_p2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArbitraryRankReduction.ParentDepthData.parent_binom_depth3_to_depth2_mod_p2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArbitraryRankReduction.parent_pairing_neg_eq_mod_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.parent_shift_invariance_mod_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.p_sq_dvd_choose_of_pow_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.p_sq_dvd_choose_add_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.choose_add_congr_mod_p_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.multiplicity_choose_pow_succ_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.freezing_depth_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.sharp_freezing_depth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.Examples.stirling1_rank4' does not depend on any axioms
+'ArbitraryRankReduction.Examples.rank4_p7_moment_check' depends on axioms: [propext, Quot.sound]
+'ArbitraryRankReduction.Examples.rank4_p5_moment_check' depends on axioms: [propext, Quot.sound]
+'ArbitraryRankReduction.Examples.freezing_p7_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.Examples.freezing_p5_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryRankReduction.Examples.freezing_p5_r25' does not depend on any axioms
+'ArbitraryRankReduction.Examples.witnessParent7_rank4_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.737s
+user	0m0.000s
+sys	0m0.015s

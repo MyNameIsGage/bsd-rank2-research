@@ -484,3 +484,13 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[CONFIRMED DISCREPANCY]** Wuthrich arXiv:1608.06423 p. 22 prints [1/27]⁺ = 1; computed 0, and all symbols at 3, 9, 27 vanish. [1/21]⁺ = +1, so a 21→27 misprint is plausible. [1/7]⁻ = 1 and [1/7]⁺ = 0 reproduce.
 - **[FALSIFIED]** Plus symbols vanish at all 3-power denominators: the nonzero counts are 0, 0, 0, 42, … for 3, 9, 27, 81, ….
 - **[DEAD END]** PARI `msinit(234446,2,1)` overflows a 28 GB stack.
+
+## 2026-12-14 — Cross-audit of the Season 2 Lean 4 packages, Exp 4 and Exp 5 (Claude)
+
+[Report](lean4_exp4_exp5_claude_audit.md) · [Receipts](../verified_data/lean4_exp4_exp5_claude_audit/)
+
+- **[VERIFIED]** Fresh `lake build` of both packages (Lean 4.36.0, Mathlib fc4f59e5 oleans from the shared cache) and `-DwarningAsError=true Audit.lean`: 0 errors, 0 warnings, 37 + 28 axiom reports all within `[propext, Classical.choice, Quot.sound]`, no `sorry`/`admit`/`axiom` tokens.
+- **[AUDIT]** Exp 4 PASS: Lean proves the algebra of proof.md's consequences; the First-Column Lemma and the torsion equivalence are bundled, and `hasLocalPTorsion` is a free `Prop` tied to w₀ ≡ 0 by hypothesis. Exp 5 PASS: depth reduction proved for 1 ≤ r < p on the depth-3 sum; the integral-to-sum step, the r ≥ p shifted-depth formula, Farey rows and L_Q are not formalized.
+- **[VERIFIED IN LEAN]** Hypothesis: the extra hypotheses of `nonsplit_val_neg_one_imp_kappa_val_one` and `both_mechanisms_imp_kappa_val_ge_two` might be jointly unsatisfiable with `AnomalousKappaData`. Falsified: rank-2 p = 5 models `kNonsplitVm1` (κ = 5), `kSplitOnly` (κ = −10, v₅(R) = −2) and `kBoth` (κ = 150) inhabit all three branches.
+- **[VERIFIED IN LEAN]** Hypothesis: the depth-3 collapse correction term is never exercised by the package witness. Confirmed (`witnessParent7` gives 0 ≡ 0); `parentNondeg` (S_b = 8) gives a direct depth-3 sum ≡ 7 (mod 49), matching the theorem, while the constant term alone is 0.
+- **[OBSERVATION]** Both package witnesses use non-curve parameters (a₇ = 8 violates Hasse); witnesses from actual curve heights remain an open lead.

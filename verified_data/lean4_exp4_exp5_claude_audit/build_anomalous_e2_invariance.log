@@ -1,0 +1,11 @@
+✔ [4302/4314] Built AnomalousE2Invariance.PadicValuations (5.6s)
+✔ [4304/4314] Built AnomalousE2Invariance.MatrixDetLemma (5.0s)
+✔ [4306/4314] Built AnomalousE2Invariance.Theorem41 (6.9s)
+✔ [4308/4314] Built AnomalousE2Invariance.KappaCriterion (6.4s)
+✔ [4310/4314] Built AnomalousE2Invariance.Examples (6.0s)
+✔ [4312/4314] Built AnomalousE2Invariance (5.3s)
+Build completed successfully (4314 jobs).
+
+real	0m34.642s
+user	0m0.015s
+sys	0m0.000s

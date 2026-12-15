@@ -1,0 +1,5 @@
+'ClaudeAudit.kNonsplitVm1_kappa_val_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeAudit.kSplitOnly_reg_not_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeAudit.kSplitOnly_kappa_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeAudit.kBoth_kappa_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
