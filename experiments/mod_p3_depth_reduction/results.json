@@ -1,0 +1,1152 @@
+{
+  "389a1_3": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 389,
+      "disc": 389,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "1.51863300057685354046038521578944403815619503298984870317161",
+      "real_regulator": "0.152460177943143751624324757049455823243727077486630817840281",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 3,
+      "a_p": -2,
+      "inv_alpha": 7,
+      "p_over_log_mod_p2": 4
+    },
+    "reduced": [
+      0,
+      0,
+      26
+    ],
+    "direct": [
+      0,
+      0,
+      26
+    ],
+    "raw": [
+      0,
+      0,
+      23
+    ],
+    "parts": [
+      8,
+      18,
+      0,
+      0,
+      0,
+      0
+    ],
+    "centered": [
+      8,
+      18,
+      0,
+      0,
+      0,
+      0
+    ],
+    "checked": {
+      "row_traces": 390,
+      "parents": 6,
+      "centered_nonzero_old_square": 6,
+      "depth3_moments": 18,
+      "depth4_units": 54
+    },
+    "bsd": {
+      "alpha": 4,
+      "v_R": -2,
+      "R_unit": 20,
+      "v_epsilon": 2,
+      "epsilon_unit": 4,
+      "epsilon": 9,
+      "product": 26
+    },
+    "nocarry": {
+      "uncorrected_c2": 26,
+      "wrong_half_parents": 2
+    },
+    "shifted": {
+      "depth5_units": 162,
+      "depth3_parents": 18,
+      "reduced": [
+        2,
+        25
+      ],
+      "direct_depth5": [
+        2,
+        25
+      ],
+      "canonical_depth4": [
+        20,
+        7
+      ]
+    },
+    "model": [
+      0,
+      1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        26
+      ],
+      "c2": 26,
+      "v_c2": 0,
+      "omit_nested": 26,
+      "omit_square": 26,
+      "replace_p_over_log_by_one": 26
+    }
+  },
+  "389a1_5": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 389,
+      "disc": 389,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "1.51863300057685354046038521578944403815619503298984870317161",
+      "real_regulator": "0.152460177943143751624324757049455823243727077486630817840281",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 5,
+      "a_p": -3,
+      "inv_alpha": 43,
+      "p_over_log_mod_p2": 16
+    },
+    "reduced": [
+      0,
+      0,
+      49,
+      22,
+      53
+    ],
+    "direct": [
+      0,
+      0,
+      49,
+      22,
+      53
+    ],
+    "raw": [
+      0,
+      0,
+      71,
+      102,
+      0
+    ],
+    "parts": [
+      64,
+      10,
+      25,
+      25,
+      50,
+      0
+    ],
+    "centered": [
+      64,
+      35,
+      0,
+      25,
+      50,
+      0
+    ],
+    "checked": {
+      "row_traces": 390,
+      "parents": 20,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 100,
+      "depth4_units": 500
+    },
+    "bsd": {
+      "alpha": 32,
+      "v_R": 0,
+      "R_unit": 66,
+      "v_epsilon": 0,
+      "epsilon_unit": 14,
+      "epsilon": 14,
+      "product": 49
+    },
+    "nocarry": {
+      "uncorrected_c2": 49,
+      "wrong_half_parents": 7
+    },
+    "shifted": {
+      "depth5_units": 2500,
+      "depth3_parents": 100,
+      "reduced": [
+        111,
+        80
+      ],
+      "direct_depth5": [
+        111,
+        80
+      ],
+      "canonical_depth4": [
+        61,
+        30
+      ]
+    },
+    "model": [
+      0,
+      1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        49,
+        22,
+        53
+      ],
+      "c2": 49,
+      "v_c2": 0,
+      "omit_nested": 24,
+      "omit_square": 124,
+      "replace_p_over_log_by_one": 24
+    }
+  },
+  "389a1_7": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 389,
+      "disc": 389,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "1.51863300057685354046038521578944403815619503298984870317161",
+      "real_regulator": "0.152460177943143751624324757049455823243727077486630817840281",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 7,
+      "a_p": -5,
+      "inv_alpha": 193,
+      "p_over_log_mod_p2": 29
+    },
+    "reduced": [
+      0,
+      0,
+      278,
+      241,
+      174,
+      176,
+      235
+    ],
+    "direct": [
+      0,
+      0,
+      278,
+      241,
+      174,
+      176,
+      235
+    ],
+    "raw": [
+      0,
+      0,
+      83,
+      54,
+      217,
+      22,
+      307
+    ],
+    "parts": [
+      159,
+      168,
+      98,
+      196,
+      0,
+      0
+    ],
+    "centered": [
+      159,
+      315,
+      0,
+      147,
+      0,
+      0
+    ],
+    "checked": {
+      "row_traces": 390,
+      "parents": 42,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 294,
+      "depth4_units": 2058
+    },
+    "bsd": {
+      "alpha": 16,
+      "v_R": 0,
+      "R_unit": 48,
+      "v_epsilon": 0,
+      "epsilon_unit": 163,
+      "epsilon": 163,
+      "product": 278
+    },
+    "nocarry": {
+      "uncorrected_c2": 327,
+      "wrong_half_parents": 16
+    },
+    "model": [
+      0,
+      1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        278,
+        241,
+        174,
+        176,
+        235
+      ],
+      "c2": 278,
+      "v_c2": 0,
+      "omit_nested": 82,
+      "omit_square": 278,
+      "replace_p_over_log_by_one": 33
+    }
+  },
+  "389a1_11": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 389,
+      "disc": 389,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "1.51863300057685354046038521578944403815619503298984870317161",
+      "real_regulator": "0.152460177943143751624324757049455823243727077486630817840281",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 11,
+      "a_p": -4,
+      "inv_alpha": 943,
+      "p_over_log_mod_p2": 67
+    },
+    "reduced": [
+      0,
+      0,
+      1252,
+      812,
+      812,
+      924,
+      1227,
+      676,
+      881,
+      114,
+      979
+    ],
+    "direct": [
+      0,
+      0,
+      1252,
+      812,
+      812,
+      924,
+      1227,
+      676,
+      881,
+      114,
+      979
+    ],
+    "raw": [
+      0,
+      0,
+      1015,
+      810,
+      727,
+      1202,
+      773,
+      36,
+      40,
+      702,
+      173
+    ],
+    "parts": [
+      691,
+      924,
+      363,
+      605,
+      0,
+      0
+    ],
+    "centered": [
+      691,
+      77,
+      0,
+      484,
+      0,
+      0
+    ],
+    "checked": {
+      "row_traces": 390,
+      "parents": 110,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 1210,
+      "depth4_units": 13310
+    },
+    "bsd": {
+      "alpha": 271,
+      "v_R": 0,
+      "R_unit": 851,
+      "v_epsilon": 0,
+      "epsilon_unit": 918,
+      "epsilon": 918,
+      "product": 1252
+    },
+    "nocarry": {
+      "uncorrected_c2": 42,
+      "wrong_half_parents": 48
+    },
+    "model": [
+      0,
+      1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        1252,
+        812,
+        812,
+        924,
+        1227,
+        676,
+        881,
+        114,
+        979
+      ],
+      "c2": 1252,
+      "v_c2": 0,
+      "omit_nested": 647,
+      "omit_square": 1252,
+      "replace_p_over_log_by_one": 163
+    }
+  },
+  "709a1_3": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 709,
+      "disc": 709,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "2.10740330761898674434306662106651343740362047624998434104668",
+      "real_regulator": "0.258683172736406669969244323486181605005230011787390172859910",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 3,
+      "a_p": -1,
+      "inv_alpha": 5,
+      "p_over_log_mod_p2": 4
+    },
+    "reduced": [
+      0,
+      0,
+      23
+    ],
+    "direct": [
+      0,
+      0,
+      23
+    ],
+    "raw": [
+      0,
+      0,
+      11
+    ],
+    "parts": [
+      14,
+      0,
+      0,
+      0,
+      9,
+      0
+    ],
+    "centered": [
+      14,
+      0,
+      0,
+      0,
+      9,
+      0
+    ],
+    "checked": {
+      "row_traces": 710,
+      "parents": 6,
+      "centered_nonzero_old_square": 6,
+      "depth3_moments": 18,
+      "depth4_units": 54
+    },
+    "bsd": {
+      "alpha": 11,
+      "v_R": 0,
+      "R_unit": 20,
+      "v_epsilon": 0,
+      "epsilon_unit": 16,
+      "epsilon": 16,
+      "product": 23
+    },
+    "nocarry": {
+      "uncorrected_c2": 23,
+      "wrong_half_parents": 2
+    },
+    "shifted": {
+      "depth5_units": 162,
+      "depth3_parents": 18,
+      "reduced": [
+        2,
+        7
+      ],
+      "direct_depth5": [
+        2,
+        7
+      ],
+      "canonical_depth4": [
+        20,
+        7
+      ]
+    },
+    "model": [
+      0,
+      -1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        23
+      ],
+      "c2": 23,
+      "v_c2": 0,
+      "omit_nested": 23,
+      "omit_square": 14,
+      "replace_p_over_log_by_one": 23
+    }
+  },
+  "709a1_5": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 709,
+      "disc": 709,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "2.10740330761898674434306662106651343740362047624998434104668",
+      "real_regulator": "0.258683172736406669969244323486181605005230011787390172859910",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 5,
+      "a_p": -3,
+      "inv_alpha": 43,
+      "p_over_log_mod_p2": 16
+    },
+    "reduced": [
+      0,
+      0,
+      60,
+      25,
+      115
+    ],
+    "direct": [
+      0,
+      0,
+      60,
+      25,
+      115
+    ],
+    "raw": [
+      0,
+      0,
+      115,
+      20,
+      0
+    ],
+    "parts": [
+      65,
+      95,
+      25,
+      75,
+      50,
+      0
+    ],
+    "centered": [
+      65,
+      45,
+      0,
+      25,
+      50,
+      0
+    ],
+    "checked": {
+      "row_traces": 710,
+      "parents": 20,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 100,
+      "depth4_units": 500
+    },
+    "bsd": {
+      "alpha": 32,
+      "v_R": 1,
+      "R_unit": 58,
+      "v_epsilon": 0,
+      "epsilon_unit": 14,
+      "epsilon": 14,
+      "product": 60
+    },
+    "nocarry": {
+      "uncorrected_c2": 110,
+      "wrong_half_parents": 5
+    },
+    "shifted": {
+      "depth5_units": 2500,
+      "depth3_parents": 100,
+      "reduced": [
+        85,
+        117
+      ],
+      "direct_depth5": [
+        85,
+        117
+      ],
+      "canonical_depth4": [
+        10,
+        117
+      ]
+    },
+    "model": [
+      0,
+      -1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        60,
+        25,
+        115
+      ],
+      "c2": 60,
+      "v_c2": 1,
+      "omit_nested": 110,
+      "omit_square": 10,
+      "replace_p_over_log_by_one": 10
+    }
+  },
+  "709a1_7": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 709,
+      "disc": 709,
+      "c_inf": 2,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 1
+    },
+    "arch": {
+      "L_second_derivative": "2.10740330761898674434306662106651343740362047624998434104668",
+      "real_regulator": "0.258683172736406669969244323486181605005230011787390172859910",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 7,
+      "a_p": -4,
+      "inv_alpha": 299,
+      "p_over_log_mod_p2": 29
+    },
+    "reduced": [
+      0,
+      0,
+      98,
+      98,
+      60,
+      63,
+      68
+    ],
+    "direct": [
+      0,
+      0,
+      98,
+      98,
+      60,
+      63,
+      68
+    ],
+    "raw": [
+      0,
+      0,
+      49,
+      294,
+      332,
+      310,
+      164
+    ],
+    "parts": [
+      336,
+      154,
+      49,
+      294,
+      294,
+      0
+    ],
+    "centered": [
+      336,
+      301,
+      0,
+      196,
+      294,
+      0
+    ],
+    "checked": {
+      "row_traces": 710,
+      "parents": 42,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 294,
+      "depth4_units": 2058
+    },
+    "bsd": {
+      "alpha": 304,
+      "v_R": 2,
+      "R_unit": 36,
+      "v_epsilon": 0,
+      "epsilon_unit": 310,
+      "epsilon": 310,
+      "product": 98
+    },
+    "nocarry": {
+      "uncorrected_c2": 196,
+      "wrong_half_parents": 16
+    },
+    "model": [
+      0,
+      -1,
+      1,
+      -2,
+      0
+    ],
+    "basis": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        98,
+        98,
+        60,
+        63,
+        68
+      ],
+      "c2": 98,
+      "v_c2": 2,
+      "omit_nested": 147,
+      "omit_square": 147,
+      "replace_p_over_log_by_one": 245
+    }
+  },
+  "571b1_5": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 571,
+      "disc": -571,
+      "c_inf": 1,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 2
+    },
+    "arch": {
+      "L_second_derivative": "1.80632103394332893986229725051447875727844606228630606644607",
+      "real_regulator": "0.177253140262004931744091099725954374009088919514882655913977",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 5,
+      "a_p": -2,
+      "inv_alpha": 52,
+      "p_over_log_mod_p2": 16
+    },
+    "reduced": [
+      0,
+      0,
+      31,
+      42,
+      35
+    ],
+    "direct": [
+      0,
+      0,
+      31,
+      42,
+      35
+    ],
+    "raw": [
+      0,
+      0,
+      62,
+      63,
+      36
+    ],
+    "parts": [
+      76,
+      80,
+      100,
+      0,
+      25,
+      0
+    ],
+    "centered": [
+      76,
+      80,
+      0,
+      100,
+      25,
+      0
+    ],
+    "checked": {
+      "row_traces": 572,
+      "parents": 20,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 100,
+      "depth4_units": 500
+    },
+    "bsd": {
+      "alpha": 113,
+      "v_R": 0,
+      "R_unit": 56,
+      "v_epsilon": 0,
+      "epsilon_unit": 101,
+      "epsilon": 101,
+      "product": 31
+    },
+    "nocarry": {
+      "uncorrected_c2": 56,
+      "wrong_half_parents": 7
+    },
+    "model": [
+      0,
+      1,
+      1,
+      -4,
+      2
+    ],
+    "basis": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        31,
+        42,
+        35
+      ],
+      "c2": 31,
+      "v_c2": 0,
+      "omit_nested": 31,
+      "omit_square": 6,
+      "replace_p_over_log_by_one": 81
+    }
+  },
+  "433a1_5": {
+    "version": [
+      2,
+      19,
+      1
+    ],
+    "curve": {
+      "N": 433,
+      "disc": -433,
+      "c_inf": 1,
+      "finite_Tam": 1,
+      "torsion": 1,
+      "rank_lower": 2,
+      "rank_upper": 2,
+      "analytic_rank": 2,
+      "Sha_an": 1,
+      "symbol_den": 2
+    },
+    "arch": {
+      "L_second_derivative": "1.89404156173162906697945280196150250640869671629272616253638",
+      "real_regulator": "0.224694163418166741612071133995500441366828602504245122090390",
+      "analytic_quotient": "1.00000000000000000000000000000000000000000000000000000000000"
+    },
+    "ordinary": {
+      "p": 5,
+      "a_p": -4,
+      "inv_alpha": 36,
+      "p_over_log_mod_p2": 16
+    },
+    "reduced": [
+      0,
+      0,
+      8,
+      48,
+      106
+    ],
+    "direct": [
+      0,
+      0,
+      8,
+      48,
+      106
+    ],
+    "raw": [
+      0,
+      0,
+      16,
+      86,
+      9
+    ],
+    "parts": [
+      43,
+      65,
+      100,
+      0,
+      50,
+      0
+    ],
+    "centered": [
+      43,
+      15,
+      0,
+      25,
+      50,
+      0
+    ],
+    "checked": {
+      "row_traces": 434,
+      "parents": 20,
+      "centered_nonzero_old_square": 0,
+      "depth3_moments": 100,
+      "depth4_units": 500
+    },
+    "bsd": {
+      "alpha": 66,
+      "v_R": -2,
+      "R_unit": 67,
+      "v_epsilon": 2,
+      "epsilon_unit": 99,
+      "epsilon": 100,
+      "product": 8
+    },
+    "nocarry": {
+      "uncorrected_c2": 108,
+      "wrong_half_parents": 7
+    },
+    "model": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "basis": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "derived": {
+      "c_from_M": [
+        0,
+        0,
+        8,
+        48,
+        106
+      ],
+      "c2": 8,
+      "v_c2": 0,
+      "omit_nested": 8,
+      "omit_square": 83,
+      "replace_p_over_log_by_one": 33
+    }
+  }
+}
