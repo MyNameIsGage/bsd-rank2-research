@@ -1,0 +1,10 @@
+✔ [4212/4222] Built ArbitraryRankReduction.StirlingConversion (5.2s)
+✔ [4214/4222] Built ArbitraryRankReduction.FreezingDepth (5.1s)
+✔ [4216/4222] Built ArbitraryRankReduction.DepthReduction (6.7s)
+✔ [4218/4222] Built ArbitraryRankReduction.Examples (5.3s)
+✔ [4220/4222] Built ArbitraryRankReduction (5.2s)
+Build completed successfully (4222 jobs).
+
+real	0m21.005s
+user	0m0.015s
+sys	0m0.015s
