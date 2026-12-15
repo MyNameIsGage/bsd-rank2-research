@@ -1,0 +1,63 @@
+{
+  "id": "gemini-anomalous-prime-census-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "gemini",
+  "task": "Season 2 Experiment 8: Theorem C anomalous-prime census in ranks 2 & 3 (p in {3, 5, 7, 11, 13}), four-bucket mechanism classification, rank-3 criterion verification, and v_p(kappa) >= 2 driver analysis",
+  "reports": [
+    "experiments/anomalous_prime_census/README.md"
+  ],
+  "verification_directory": "experiments/anomalous_prime_census/",
+  "receipts": [
+    "experiments/anomalous_prime_census/census_table.csv",
+    "experiments/anomalous_prime_census/census_results.json",
+    "experiments/anomalous_prime_census/census_summary.json",
+    "experiments/anomalous_prime_census/exploratory_probes.json",
+    "experiments/anomalous_prime_census/candidates.json"
+  ],
+  "data_revision": "297aa89",
+  "exact_checks": {
+    "pari_version": "2.19.1",
+    "primary_census_pairs": 225,
+    "primary_rank2_pairs": 150,
+    "primary_rank3_pairs": 75,
+    "primes": [3, 5, 7, 11, 13],
+    "primary_criterion_pass": 225,
+    "primary_errors": 0,
+    "primary_tor_log_disagreements": 0,
+    "primary_rank2_buckets": {
+      "neither": 110,
+      "pure_regulator": 16,
+      "pure_local_torsion": 24,
+      "both": 0
+    },
+    "primary_rank3_buckets": {
+      "neither": 42,
+      "pure_regulator": 18,
+      "pure_local_torsion": 11,
+      "both": 4
+    },
+    "primary_vK_ge2_total": 21,
+    "primary_vK_ge2_drivers": {
+      "pure_reg_vR_ge_0": 8,
+      "pure_tor_deep_chi": 9,
+      "both_mechanisms": 4
+    },
+    "exploratory_probe_distinct_added": 953,
+    "total_distinct_pairs": 1178,
+    "total_distinct_criterion_pass": 1178,
+    "total_distinct_p3_pairs": 913,
+    "total_distinct_p3_criterion_pass": 913,
+    "probe1_p3_p5m5_rank2_10k_rows": 354,
+    "probe2_nonoptimal_rank2_rows": 108,
+    "probe2_isogeny_iota0_hits": ["8710h3", "9709b3"],
+    "probe3_rank1_sha_p2_rows": 10,
+    "probe3_intrinsic_sha9_counterexample": "46462a1 (iso_size=1, p=3, m=3, sha_an=9, iota=1, vR=-2, local_tor=0, vK=0)",
+    "probe4_rank2_p3_10k_20k_rows": 511,
+    "probe4_rank2_p3_both_iota1_hits": 14,
+    "precision_dual_check": [18, 26],
+    "kappa_adj_vs_s2_shift_agree": true
+  },
+  "preprint_dependencies": [],
+  "conclusion": "Independent PARI/GP 2.19.1 census across 225 smallest-conductor Cremona pairs (150 rank-2, 75 rank-3, p in {3, 5, 7, 11, 13}) plus 953 distinct exploratory probe pairs (1,178 distinct pairs total, including 913 at p = 3) verifies v_p(kappa) >= 1 <=> v_p(R_gamma) >= -1 or E(Q_p)[p] != 0 with 0 exceptions (1,178/1,178), confirming the criterion holds universally in rank 3 (75/75) and extends cleanly to p = 3 in Katz s_2-coordinates (913/913). Every v_p(kappa) >= 2 case is driven exhaustively by v_p(R_gamma) >= 0 (with d*chi vs p^2*u^T*adj(A)*u cancellation lifting v_p(kappa) up to 4), second-digit chi-vanishing under pure local torsion, both mechanisms firing simultaneously, or iota = 0 (including étale p-isogeny induced iota = 0 on non-optimal curves); intrinsic #Sha[p^infty] is directly falsified as a driver on optimal 46462a1 (#Sha = 9, p = 3, v_3(kappa) = 0).",
+  "status": "READY_FOR_CROSS_AUDIT"
+}
