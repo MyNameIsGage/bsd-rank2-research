@@ -1,0 +1,9 @@
+'missingGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]
+missingGeneration
+  5 : ∃ i U T,
+  Function.Injective ⇑i ∧
+    U ∉ Set.range ⇑i ∧ 5 • U = i 1 ∧ PadicInt.toZMod 1 ≠ 0 ∧ T ≠ 0 ∧ 5 • T = 0 ∧ ∀ (k : ℤ), T - k • U ∉ Set.range ⇑i
+missingGeneration
+  7 : ∃ i U T,
+  Function.Injective ⇑i ∧
+    U ∉ Set.range ⇑i ∧ 7 • U = i 1 ∧ PadicInt.toZMod 1 ≠ 0 ∧ T ≠ 0 ∧ 7 • T = 0 ∧ ∀ (k : ℤ), T - k • U ∉ Set.range ⇑i
