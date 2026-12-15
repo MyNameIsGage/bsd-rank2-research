@@ -1,0 +1,45 @@
+{
+  "id": "gemini-hecke-row-cli-audit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "gemini",
+  "task": "Independent cross-audit of Season 2 Experiment 9 (tools/hecke_row/ CLI on codex-track 787cae4): 34-cert replay, fresh CLI/guardrail checks, clean-room PARI/GP math verification, Fricke spec audit, and benchmark reproduction",
+  "reports": [
+    "synthesis/hecke_row_cli_gemini_audit.md"
+  ],
+  "verification_directory": "synthesis/",
+  "receipts": [
+    "synthesis/hecke_row_cli_gemini_audit.md"
+  ],
+  "data_revision": "787cae4",
+  "exact_checks": {
+    "target_commit": "787cae4",
+    "pari_version": "2.19.1",
+    "replay_certs_passed": 34,
+    "replay_certs_total": 34,
+    "suite_py_pass": true,
+    "fresh_cli_and_guardrail_checks": 25,
+    "cross_backend_agreement_cases": 3,
+    "cleanroom_pari_mspadicseries_pass": 13,
+    "cleanroom_pari_direct_mt_pass": 6,
+    "nontrivial_sha25_2834d1_p2_status": "vanishing_modulus",
+    "nontrivial_sha25_2834d1_p3_upper_bound": 2,
+    "benchmark_5077a1_speedup": 1.73,
+    "benchmark_5077a1_rss_ratio": 10.4,
+    "benchmark_8699a1_speedup": 3.92,
+    "benchmark_8699a1_rss_ratio": 31.1,
+    "fricke_certs_checked_omega_enclosure": 21,
+    "fricke_certs_invalid_omega_enclosure": [
+      "22_N1141_p5_mod3.json",
+      "28_N11_p7_mod2.json",
+      "30_N14_p13_mod2.json"
+    ],
+    "samples_invalid_omega_enclosure": [
+      "8699a1 (-235 vs width 5)",
+      "18745a1 (-40 vs width 3)"
+    ],
+    "verified_two_sided_agm_fix_pass": "20/20"
+  },
+  "preprint_dependencies": [],
+  "conclusion": "NEEDS FIX (narrow): All core math, 34/34 certificate replays, suite.py, 25 fresh CLI/cross-backend/guardrail runs (including nontrivial #Sha = 25 on 2834d1), 19/19 clean-room PARI/GP checks (13 mspadicseries + 6 direct Mazur-Tate), and benchmark speedups on 5077a1 (1.73x, 10.4x RSS) and 8699a1 (3.92x, 31.1x RSS) PASS. However, fricke.py:51-56 computes period_interval with a single AGM loop from (min(a_lo,b_lo), max(a_hi,b_hi)) instead of two monotone AGM loops from (a_lo,b_lo) and (a_hi,b_hi), causing omega_interval to fail containment of Omega^+ * 2^104 on 3/21 shipped Fricke certificates (22, 28, 30) plus 8699a1 and 18745a1. A verified 4-line two-sided AGM fix restores 20/20 enclosure without changing any modular symbol or Sha conclusion.",
+  "status": "NEEDS_FIX"
+}
