@@ -495,6 +495,15 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED IN LEAN]** Hypothesis: the depth-3 collapse correction term is never exercised by the package witness. Confirmed (`witnessParent7` gives 0 ≡ 0); `parentNondeg` (S_b = 8) gives a direct depth-3 sum ≡ 7 (mod 49), matching the theorem, while the constant term alone is 0.
 - **[OBSERVATION]** Both package witnesses use non-curve parameters (a₇ = 8 violates Hasse); witnesses from actual curve heights remain an open lead.
 
+## 2026-12-15 [CODEX] Experiments 6 and 8 cross-audit
+
+[Questions](../verified_data/exp8_codex_audit/PLAN.md) · [Audit](exp6_fix_and_exp8_codex_audit.md) · [Scripts and replay](../verified_data/exp8_codex_audit/REPLAY.md)
+
+- **[VERIFIED NUMERICALLY]** Full Horner translation recovered all 14 [Taylor scans](../verified_data/exp8_codex_audit/taylor.json). The six ordinary hashes match. The unchanged Cremona scan prefix requires CRLF. Depth three on `2590c^(44)#3` is zero modulo 9, so a capped minimum there does not identify lambda. Depths four and five give (2,2).
+- **[VERIFIED NUMERICALLY]** The anomalous criterion passed all 1,178 [pairs](../verified_data/exp8_codex_audit/pairs.csv). GP confirmed all 13 Tamagawa exclusions. All 334 adjusted-point Fermat tests agreed through the second digit, including 288 at 3. The 11 [isogenies](../verified_data/exp8_codex_audit/summary.json) to torsion-free targets with zero index exponent have full image on the listed rational bases and finite reduction image of size m/p.
+- **[FALSIFIED]** High valuation alone fails to detect cancellation. The two terms on `7826f1/3` and `8228d1/3` have valuations 4 and 4 with sum of valuation 4. On `9842d1/3` the values are 5 and 6 with sum of valuation 5. Genuine joint cancellation appears on five other pairs, including `24646b1/3` and `14498a1/3`.
+- **[FALSIFIED / LEAD]** Index invariance under changes of rational lifts fails on all three rational 3-torsion examples. The 27 lifts give one zero and eight ones per curve while preserving both two-digit units and valuations, as reported in `e9e6890`. Seek an intrinsic description of the second-digit cases after allowing torsion translates.
+
 ## 2026-12-15 [CODEX] Season 2 Experiment 9, standalone Hecke rows
 
 [Questions](../tools/hecke_row/PLAN.md) · [CLI](../tools/hecke_row/hecke_row.py) · [Method](../tools/hecke_row/METHOD.md) · [Test driver](../tools/hecke_row/suite.py) · [Certificates](../tools/hecke_row/suite.json)

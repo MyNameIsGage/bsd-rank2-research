@@ -1,0 +1,80 @@
+{
+  "id": "codex-exp6-fix-and-exp8-audit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "codex",
+  "task": "Cross-audit the Experiment 6 full-degree fix and Experiment 8 anomalous-prime census",
+  "curve": "Six ordinary rank-two cases and 1178 distinct anomalous pairs of ranks one to three",
+  "report": "synthesis/exp6_fix_and_exp8_codex_audit.md",
+  "verification_directory": "verified_data/exp8_codex_audit/",
+  "receipts": [
+    "verified_data/exp8_codex_audit/PLAN.md",
+    "verified_data/exp8_codex_audit/REPLAY.md",
+    "verified_data/exp8_codex_audit/census.py",
+    "verified_data/exp8_codex_audit/common.py",
+    "verified_data/exp8_codex_audit/independent.gp",
+    "verified_data/exp8_codex_audit/inputs.json",
+    "verified_data/exp8_codex_audit/pairs.csv",
+    "verified_data/exp8_codex_audit/select_pairs.py",
+    "verified_data/exp8_codex_audit/summary.json",
+    "verified_data/exp8_codex_audit/taylor.json",
+    "verified_data/exp8_codex_audit/taylor.py"
+  ],
+  "sha_assumption": false,
+  "normalization": "L=log_p(1+p), full-period Taylor bins, canonical height divided by L on listed lifts. Analytic Sha is a catalogue input.",
+  "exact_checks": {
+    "base": "787cae4",
+    "peer": "aa6df4fb6503fe87399a05e968dc38ad6e6a8dc3",
+    "exp6": "a419b88",
+    "exp8": "5cd99f1",
+    "claude": "4f6432933c81080cbdadde38026304a2603e3d64",
+    "pari": "2.19.1",
+    "precisions": [
+      19,
+      29
+    ],
+    "taylor_scans": 14,
+    "ordinary_hashes_matched": 6,
+    "appendix_crlf_hashes": 1,
+    "target_minima": [
+      [
+        1,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "primary": 225,
+    "rank_three_passed": 75,
+    "distinct_passed": 1178,
+    "p3_passed": 913,
+    "tamagawa_exclusions": 13,
+    "first_column": 1166,
+    "deep": 206,
+    "deep_drivers": {
+      "both_and_deep_reg": 8,
+      "both_mechanisms": 15,
+      "iota_eq_0": 12,
+      "pure_reg_vR_ge_0": 76,
+      "pure_tor_deep_chi": 95
+    },
+    "fermat_checks": 334,
+    "isogeny_maps": 11,
+    "changed_iota": 3,
+    "follow_up": "e9e6890",
+    "torsion_lifts": 27,
+    "corrected_cancellations": [
+      "7826f1/3",
+      "8228d1/3",
+      "9842d1/3"
+    ]
+  },
+  "conclusion": "Exp 6 fix PASS. Exp 8 NEEDS FIX for the Sha interpretation and original precision coverage. The cancellation and free-lift corrections in e9e6890 pass. All primary arithmetic and available probe results reproduced.",
+  "preprint_dependencies": [],
+  "status": "Independent cross-audit completed on codex-track. Experiment 8 corrections requested."
+}
