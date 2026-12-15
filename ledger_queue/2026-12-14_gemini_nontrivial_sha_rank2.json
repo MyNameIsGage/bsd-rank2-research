@@ -1,0 +1,56 @@
+{
+  "id": "gemini-nontrivial-sha-rank2-2026-12-14",
+  "date": "2026-12-14",
+  "agent": "gemini",
+  "task": "Season 2 Experiment 6: Non-trivial Sha[p^infty] detection in rank 2 via paired Hecke-row (mod p^2), raw-moment, and higher-precision (mod p^3, mod p^4) p-adic L-function integration",
+  "reports": [
+    "experiments/nontrivial_sha_rank2/README.md"
+  ],
+  "verification_directory": "experiments/nontrivial_sha_rank2/",
+  "receipts": [
+    "experiments/nontrivial_sha_rank2/summary_nontrivial_sha.json",
+    "experiments/nontrivial_sha_rank2/receipt_10906l_D57_c2_p5.json",
+    "experiments/nontrivial_sha_rank2/receipt_8778x_Dm143_c2_p5.json",
+    "experiments/nontrivial_sha_rank2/receipt_2590c_D44_c3_p3.json",
+    "experiments/nontrivial_sha_rank2/receipt_10906l_D77_c2_p5.json",
+    "experiments/nontrivial_sha_rank2/receipt_389a1_p5.json",
+    "experiments/nontrivial_sha_rank2/receipt_563a1_p3.json",
+    "experiments/nontrivial_sha_rank2/probe_53295337_ss3.json",
+    "experiments/nontrivial_sha_rank2/cremona_rank2_sha_gt1.json"
+  ],
+  "data_revision": "387b739",
+  "exact_checks": {
+    "pari_version": "2.19.1",
+    "cremona_allbsd_lt_500k_rank2_sha_gt1": 42,
+    "cremona_allbsd_lt_500k_rank2_sha_ge9": 0,
+    "ordinary_curves_tested": 6,
+    "ordinary_targets": [
+      "10906l^(57)#2 (p=5, N=1864926, Sha=25, c2_mod25=0, c2_mod125=100, mu=2, lambda=2)",
+      "8778x^(-143)#2 (p=5, N=16318302, Sha=25, c2_mod25=0, c2_mod125=100, mu=1, lambda=4)",
+      "2590c^(44)#3 (p=3, N=2507120, Sha=9, c2_mod9=0, c2_mod27=9, c2_mod81=63, mu=2, lambda=2)"
+    ],
+    "ordinary_controls": [
+      "389a1 (p=5, Sha=1, vR=0, c2_mod25=24, c2_mod125=49)",
+      "10906l^(77)#2 (p=5, Sha=1, vR=1, c2_mod25=10, c2_mod125=10)",
+      "563a1 (p=3, Sha=1, vR=0, c2_mod9=1, c2_mod27=19, c2_mod81=46)"
+    ],
+    "max_fourier_residual": 4.113189788768068e-10,
+    "M0_M1_zero_all_precisions": true,
+    "paired_raw_direct_mod_p2_agree_6_of_6": true,
+    "bsd_exact_match_mod_p2_6_of_6": true,
+    "bsd_exact_match_mod_p3_6_of_6": true,
+    "bsd_exact_match_mod_p4_2_of_2_p3": true,
+    "exploratory_probe_53295337a1_ss3": {
+      "N": 53295337,
+      "iso_size": 1,
+      "sha_an": 9,
+      "theta2_exact": "T^2*(T^2+3T+3)^2",
+      "mu_minus": 0,
+      "lambda_minus": 4,
+      "theta3_c2": -2835
+    }
+  },
+  "preprint_dependencies": [],
+  "conclusion": "Verified across 6 ordinary rank-2 (E, p) pairs (3 targets with #Sha = p^2 and 3 #Sha = 1 controls, including a same-family v_5(R_gamma)=1 control) that paired depth-2 Hecke-row, raw-moment, direct depth-3, and depth-4/depth-5 integrators detect the extra p^2 vanishing from #Sha (c_2 == 0 mod p^2 for all 3 targets, nonzero for all 3 controls) and match Tam*eps_p*#Sha_an*R_gamma exactly modulo p^3 (and p^4 at p=3). Uncovered three distinct Iwasawa (mu, lambda) regimes for rank-2 #Sha = p^2: (2, 2) on 10906l^(57)#2 and 2590c^(44)#3, mixed (1, 4) with nontrivial paired cancellation 10+15 == 0 (mod 25) on 8778x^(-143)#2, and pure (mu^-, lambda^-) = (0, 4) on optimal prime-conductor 53295337.a1 at supersingular p = 3.",
+  "status": "READY_FOR_CROSS_AUDIT"
+}
