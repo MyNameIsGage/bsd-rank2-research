@@ -1,0 +1,96 @@
+{
+  "id": "codex-mod-p3-depth-reduction-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "codex",
+  "task": "Season 2 Experiment 7. Modulo p^3 Hecke-row depth reduction and higher-valuation rank-two tests",
+  "curve": "389a1, 709a1, 571b1, 433a1",
+  "report": "experiments/mod_p3_depth_reduction/README.md",
+  "verification_directory": "experiments/mod_p3_depth_reduction/",
+  "receipts": [
+    "experiments/mod_p3_depth_reduction/proof.md",
+    "experiments/mod_p3_depth_reduction/plan.md",
+    "experiments/mod_p3_depth_reduction/integrator.gp",
+    "experiments/mod_p3_depth_reduction/check.gp",
+    "experiments/mod_p3_depth_reduction/verify.py",
+    "experiments/mod_p3_depth_reduction/boundary.py",
+    "experiments/mod_p3_depth_reduction/results.json",
+    "experiments/mod_p3_depth_reduction/parents.json",
+    "experiments/mod_p3_depth_reduction/boundary.json",
+    "experiments/mod_p3_depth_reduction/timings_ms.json"
+  ],
+  "sha_assumption": false,
+  "normalization": "gamma = 1+p. Full real period for c_r, connected M_j, 2 c_inf c2 = M2 - M1. Compare finite Tam * epsilon_p * Sha_an * R_gamma / torsion^2.",
+  "exact_checks": {
+    "base": "6b35848",
+    "pari": "2.19.1",
+    "curve_prime_c2_vR": [
+      [
+        "389a1",
+        3,
+        26,
+        -2
+      ],
+      [
+        "389a1",
+        5,
+        49,
+        0
+      ],
+      [
+        "389a1",
+        7,
+        278,
+        0
+      ],
+      [
+        "389a1",
+        11,
+        1252,
+        0
+      ],
+      [
+        "709a1",
+        3,
+        23,
+        0
+      ],
+      [
+        "709a1",
+        5,
+        60,
+        1
+      ],
+      [
+        "709a1",
+        7,
+        98,
+        2
+      ],
+      [
+        "571b1",
+        5,
+        31,
+        0
+      ],
+      [
+        "433a1",
+        5,
+        8,
+        -2
+      ]
+    ],
+    "lower_moments_zero": true,
+    "paired_raw_direct_BSD_agree": true,
+    "hecke_traces": 4696,
+    "depth4_units": 19534,
+    "parents": 286,
+    "parent_degree_checks": 2234,
+    "aggregate_degree_checks": 51,
+    "shifted_depth5_units": 5324,
+    "shifted_degree_checks": 8,
+    "scaled_Taylor_tests": 12765
+  },
+  "conclusion": "Sharp freezing depth 4 + floor(log_p r). Two-level reduction uses first and second derivatives plus a nested first moment. At 709a1/7 the coefficient is 98 mod 343. All analytic Sha estimates are 1. The BSD products are numerical comparisons only.",
+  "preprint_dependencies": [],
+  "status": "Ready for cross-audit. No general BSD claim."
+}
