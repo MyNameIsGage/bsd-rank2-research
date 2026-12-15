@@ -1,0 +1,153 @@
+{
+ "tag": "389a1_p3",
+ "p": 3,
+ "N": 389,
+ "cinf": 2,
+ "ap": -2,
+ "max_residual": 1.674216321134736e-12,
+ "evenness_fail": 0,
+ "hecke_p": [
+  242,
+  0
+ ],
+ "s0": 0,
+ "direct4_c": [
+  0,
+  0,
+  26
+ ],
+ "direct4_M": [
+  0,
+  0,
+  23
+ ],
+ "direct4_M3_M4": [
+  12,
+  20
+ ],
+ "raw_conversion_c2": 26,
+ "pred_p3": 26,
+ "v_Rgamma": -2,
+ "sha_an": 1,
+ "B_unpaired_parts_std": [
+  26,
+  18,
+  0,
+  0,
+  9,
+  0
+ ],
+ "B_paired_parts_std": [
+  8,
+  18,
+  0,
+  0,
+  0,
+  0
+ ],
+ "B_unpaired_total_std": 26,
+ "B_paired_total_std": 26,
+ "B_paired_parts_centred": [
+  8,
+  18,
+  0,
+  0,
+  0,
+  0
+ ],
+ "B_paired_total_centred": 26,
+ "B_unpaired_total_centred": 26,
+ "D_drops_paired_std": {
+  "no_nested": 26,
+  "no_square_new": 26,
+  "no_square_old": 26,
+  "no_first_old": 26,
+  "no_square_any": 26,
+  "U_to_1": 26
+ },
+ "C_raw_M": [
+  0,
+  0,
+  23
+ ],
+ "C_raw_c2": 26,
+ "E_shifted": {
+  "3": {
+   "m": 1,
+   "direct": 2,
+   "shifted_unpaired": 2,
+   "shifted_paired": 2,
+   "shifted_paired_centred": 2
+  },
+  "4": {
+   "m": 1,
+   "direct": 25,
+   "shifted_unpaired": 25,
+   "shifted_paired": 25,
+   "shifted_paired_centred": 25
+  },
+  "5": {
+   "m": 1,
+   "direct": 19,
+   "shifted_unpaired": 19,
+   "shifted_paired": 19,
+   "shifted_paired_centred": 19
+  },
+  "6": {
+   "m": 1,
+   "direct": 2,
+   "shifted_unpaired": 2,
+   "shifted_paired": 2,
+   "shifted_paired_centred": 2
+  },
+  "7": {
+   "m": 1,
+   "direct": 19,
+   "shifted_unpaired": 19,
+   "shifted_paired": 19,
+   "shifted_paired_centred": 19
+  },
+  "8": {
+   "m": 1,
+   "direct": 16,
+   "shifted_unpaired": 16,
+   "shifted_paired": 16,
+   "shifted_paired_centred": 16
+  },
+  "9": {
+   "m": 2,
+   "direct": 13,
+   "shifted_unpaired": 13,
+   "shifted_paired": 13,
+   "shifted_paired_centred": 13
+  },
+  "10": {
+   "m": 2,
+   "direct": 7,
+   "shifted_unpaired": 7,
+   "shifted_paired": 7,
+   "shifted_paired_centred": 7
+  },
+  "12": {
+   "m": 2,
+   "direct": 4,
+   "shifted_unpaired": 4,
+   "shifted_paired": 4,
+   "shifted_paired_centred": 4
+  },
+  "18": {
+   "m": 2,
+   "direct": 19,
+   "shifted_unpaired": 19,
+   "shifted_paired": 19,
+   "shifted_paired_centred": 19
+  },
+  "26": {
+   "m": 2,
+   "direct": 13,
+   "shifted_unpaired": 13,
+   "shifted_paired": 13,
+   "shifted_paired_centred": 13
+  }
+ }
+}

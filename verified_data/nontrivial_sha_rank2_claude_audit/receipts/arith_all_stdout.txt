@@ -1,0 +1,242 @@
+===== 389a1_p5 rc 0
+KV minimal_same_disc=1
+KV N=389
+KV N_factor=Mat([389, 1])
+KV N_prime=1
+KV tam=1  local_data[p,f,cp]=Mat([389, 1])
+KV tors=1 []
+KV rootno=1 cinf=2
+KV ap=-3  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=2.4902125608550550753213577919423024602
+KV iso_size=1  iso_matrix=Mat(1)
+KV iso_period_ratios_over_omega1=[1]  tams=[1]
+KV twistmin_fundamental_D=1  twistmin_conductor=389  twistmin_ainvs=[0, 1, 1, -2, 0]
+KV is_0_twist_of_twistmin(q<400)=0  (D=0)
+KV Reg=0.15246017794314375162432475704945582324
+KV sha_an=1.0000000000000000000000000000000000000
+KV sha_an_round=1  dist=0.E-38
+KV sat_index_detect=[1, 2]  Reg_sat=0.15246017794314375162432475704945582324 ratio=1.0000000000000000000000000000000000000
+KV alpha_mod_p6=15407
+KV v_eps=0  eps_mod_p6=4889
+KV v_Rgamma=0  Rgamma_unit_part_mod_p6=7566
+KV v_pred=0
+KV pred_mod_p^2=24
+KV pred_mod_p^3=49
+KV pred_mod_p^4=174
+KV pred_mod_p^5=2674
+KV Rgamma_prec_stable=1
+KV an_written=51874
+
+STDERR:
+
+===== 563a1_p3 rc 0
+KV minimal_same_disc=1
+KV N=563
+KV N_factor=Mat([563, 1])
+KV N_prime=1
+KV tam=1  local_data[p,f,cp]=Mat([563, 1])
+KV tors=1 []
+KV rootno=1 cinf=1
+KV ap=-1  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=5.1752090225151419072715353142398772515
+KV iso_size=1  iso_matrix=Mat(1)
+KV iso_period_ratios_over_omega1=[1]  tams=[1]
+KV twistmin_fundamental_D=1  twistmin_conductor=563  twistmin_ainvs=[1, 1, 1, -15, 16]
+KV is_0_twist_of_twistmin(q<400)=0  (D=0)
+KV Reg=0.21922900351799545628694619104334244595
+KV sha_an=0.99999999999999999999999999999999999995
+KV sha_an_round=1  dist=4.701977403289150032 E-38
+KV sat_index_detect=[1, 2]  Reg_sat=0.21922900351799545628694619104334244595 ratio=1.0000000000000000000000000000000000000
+KV alpha_mod_p6=227
+KV v_eps=0  eps_mod_p6=583
+KV v_Rgamma=0  Rgamma_unit_part_mod_p6=256
+KV v_pred=0
+KV pred_mod_p^2=1
+KV pred_mod_p^3=19
+KV pred_mod_p^4=46
+KV pred_mod_p^5=46
+KV Rgamma_prec_stable=1
+KV an_written=24317
+
+STDERR:
+
+===== 10906l_D77_p5 rc 0
+KV minimal_same_disc=1
+KV N=9237382
+KV N_factor=[2, 1; 7, 2; 11, 2; 19, 1; 41, 1]
+KV N_prime=0
+KV tam=16  local_data[p,f,cp]=[2, 1; 7, 2; 11, 2; 19, 1; 41, 1]
+KV tors=1 []
+KV rootno=1 cinf=2
+KV ap=-1  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=0.0039484189242442017952582373080256637222
+KV iso_size=2  iso_matrix=[1, 5; 5, 1]
+KV iso_period_ratios_over_omega1=[1, 5]  tams=[16, 80]
+KV twistmin_fundamental_D=77  twistmin_conductor=10906  twistmin_ainvs=[1, 1, 1, -22532215, -41176836177]
+KV is_77_twist_of_twistmin(q<400)=1  (D=77)
+KV Reg=168.35904395883047895559385368720698066
+KV sha_an=0.99999999999999999999999999999999999998
+KV sha_an_round=1  dist=1.7632415262334312620 E-38
+KV sat_index_detect=[1, 2]  Reg_sat=168.35904395883047895559385368720698066 ratio=1.0000000000000000000000000000000000000
+KV alpha_mod_p6=279
+KV v_eps=0  eps_mod_p6=3249
+KV v_Rgamma=1  Rgamma_unit_part_mod_p6=8903
+KV v_pred=1
+KV pred_mod_p^2=10
+KV pred_mod_p^3=10
+KV pred_mod_p^4=260
+KV pred_mod_p^5=2135
+KV Rgamma_prec_stable=1
+KV an_written=7978279
+
+STDERR:
+
+===== 10906l_D57_p5 rc 0
+KV minimal_same_disc=1
+KV N=1864926
+KV N_factor=[2, 1; 3, 2; 7, 1; 19, 2; 41, 1]
+KV N_prime=0
+KV tam=4  local_data[p,f,cp]=[2, 1; 3, 2; 7, 1; 19, 2; 41, 1]
+KV tors=1 []
+KV rootno=1 cinf=2
+KV ap=-1  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=0.0045891384432068643058235779597364327808
+KV iso_size=2  iso_matrix=[1, 5; 5, 1]
+KV iso_period_ratios_over_omega1=[1, 5]  tams=[4, 500]
+KV twistmin_fundamental_D=57  twistmin_conductor=10906  twistmin_ainvs=[1, 1, 1, -22532215, -41176836177]
+KV is_57_twist_of_twistmin(q<400)=1  (D=57)
+KV Reg=33.737403696401021806931118369314675223
+KV sha_an=25.000000000000000000000000000000000001
+KV sha_an_round=25  dist=7.523163845262640051 E-37
+KV sat_index_detect=[1, 2]  Reg_sat=33.737403696401021806931118369314675224 ratio=0.99999999999999999999999999999999999997
+KV alpha_mod_p6=279
+KV v_eps=0  eps_mod_p6=3249
+KV v_Rgamma=0  Rgamma_unit_part_mod_p6=11869
+KV v_pred=2
+KV pred_mod_p^2=0
+KV pred_mod_p^3=100
+KV pred_mod_p^4=600
+KV pred_mod_p^5=600
+KV Rgamma_prec_stable=1
+KV an_written=3584861
+
+STDERR:
+
+===== 8778x_Dm143_p5 rc 0
+KV minimal_same_disc=1
+KV N=16318302
+KV N_factor=[2, 1; 3, 1; 7, 1; 11, 2; 13, 2; 19, 1]
+KV N_prime=0
+KV tam=16  local_data[p,f,cp]=[2, 1; 3, 1; 7, 1; 11, 2; 13, 2; 19, 1]
+KV tors=1 []
+KV rootno=1 cinf=1
+KV ap=-1  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=0.027455269899811342746874369629811399968
+KV iso_size=2  iso_matrix=[1, 5; 5, 1]
+KV iso_period_ratios_over_omega1=[1, 1]  tams=[16, 10000]
+KV twistmin_fundamental_D=-143  twistmin_conductor=8778  twistmin_ainvs=[1, 0, 0, -165742940, -821311633692]
+KV is_-143_twist_of_twistmin(q<400)=1  (D=-143)
+KV Reg=5.5874141822769431086404035473286917391
+KV sha_an=25.000000000000000000000000000000000108
+KV sha_an_round=25  dist=1.0833355937178201673 E-34
+KV sat_index_detect=[1, 2]  Reg_sat=5.5874141822769431086404035473286917512 ratio=0.99999999999999999999999999999999999783
+KV alpha_mod_p6=279
+KV v_eps=0  eps_mod_p6=3249
+KV v_Rgamma=0  Rgamma_unit_part_mod_p6=11596
+KV v_pred=2
+KV pred_mod_p^2=0
+KV pred_mod_p^3=100
+KV pred_mod_p^4=350
+KV pred_mod_p^5=2225
+KV Rgamma_prec_stable=1
+KV an_written=10604029
+
+STDERR:
+
+===== 2590c_D44_p3 rc 0
+KV minimal_same_disc=1
+KV N=2507120
+KV N_factor=[2, 4; 5, 1; 7, 1; 11, 2; 37, 1]
+KV N_prime=0
+KV tam=8  local_data[p,f,cp]=[2, 4; 5, 1; 7, 1; 11, 2; 37, 1]
+KV tors=1 []
+KV rootno=1 cinf=1
+KV ap=2  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=0.020853567015935047567863780581386543259
+KV iso_size=3  iso_matrix=[1, 3, 9; 3, 1, 3; 9, 3, 1]
+KV iso_period_ratios_over_omega1=[1, 3, 9]  tams=[8, 216, 72]
+KV twistmin_fundamental_D=44  twistmin_conductor=2590  twistmin_ainvs=[1, 0, 1, -76353, -13098892]
+KV is_44_twist_of_twistmin(q<400)=1  (D=44)
+KV Reg=24.780185461603426260526782582280932473
+KV sha_an=8.9999999999999999999999999999999999997
+KV sha_an_round=9  dist=2.821186441973490019 E-37
+KV sat_index_detect=[1, 2]  Reg_sat=24.780185461603426260526782582280932473 ratio=1.0000000000000000000000000000000000000
+KV alpha_mod_p6=509
+KV v_eps=0  eps_mod_p6=469
+KV v_Rgamma=0  Rgamma_unit_part_mod_p6=74
+KV v_pred=2
+KV pred_mod_p^2=0
+KV pred_mod_p^3=9
+KV pred_mod_p^4=63
+KV pred_mod_p^5=63
+KV Rgamma_prec_stable=1
+KV an_written=1616107
+
+STDERR:
+
+===== 53295337a1_p3 rc 0
+KV minimal_same_disc=1
+KV N=53295337
+KV N_factor=Mat([53295337, 1])
+KV N_prime=1
+KV tam=1  local_data[p,f,cp]=Mat([53295337, 1])
+KV tors=1 []
+KV rootno=1 cinf=1
+KV ap=0  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=0
+KV omega1=1.2053311470355926288757735728313912941
+KV iso_size=1  iso_matrix=Mat(1)
+KV iso_period_ratios_over_omega1=[1]  tams=[1]
+KV twistmin_fundamental_D=1  twistmin_conductor=53295337  twistmin_ainvs=[1, -1, 0, 94, 9]
+KV is_0_twist_of_twistmin(q<400)=0  (D=0)
+KV Reg=5.9531800997930001096723076481847436683
+KV sha_an=8.9999999999999999999999999999999999999
+KV sha_an_round=9  dist=1.4105932209867450096 E-37
+KV sat_index_detect=[1, 2]  Reg_sat=5.9531800997930001096723076481847436683 ratio=1.0000000000000000000000000000000000000
+KV ss_Rp=[3^4 + 2*3^5 + 2*3^6 + 3^7 + 2*3^9 + 3^10 + 2*3^11 + O(3^12), 3^2 + 3^3 + 3^4 + 2*3^5 + 3^7 + 2*3^8 + 2*3^9 + O(3^11)]
+KV ss_Rp_over_log2_valuations=[2, 0]
+KV an_written=2483685
+
+STDERR:
+
+===== N1531_p3 rc 0
+KV minimal_same_disc=1
+KV N=1531
+KV N_factor=Mat([1531, 1])
+KV N_prime=1
+KV tam=1  local_data[p,f,cp]=Mat([1531, 1])
+KV tors=1 []
+KV rootno=1 cinf=1
+KV ap=0  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=0
+KV omega1=4.7912228362540083448370203644584111723
+KV iso_size=1  iso_matrix=Mat(1)
+KV iso_period_ratios_over_omega1=[1]  tams=[1]
+KV twistmin_fundamental_D=1  twistmin_conductor=1531  twistmin_ainvs=[0, 0, 1, -14, 20]
+KV is_0_twist_of_twistmin(q<400)=0  (D=0)
+KV Reg=0.48954174157487543362537240724848353024
+KV sha_an=1.0000000000000000000000000000000000000
+KV sha_an_round=1  dist=5.877471754111437540 E-39
+KV sat_index_detect=[1, 2]  Reg_sat=0.48954174157487543362537240724848353024 ratio=1.0000000000000000000000000000000000000
+KV ss_Rp=[2*3^2 + 3^3 + 3^4 + 3^5 + 3^7 + 2*3^8 + 3^11 + O(3^12), 3^2 + 2*3^6 + 2*3^7 + 2*3^8 + O(3^11)]
+KV ss_Rp_over_log2_valuations=[0, 0]
+KV an_written=13412
+
+STDERR:
+

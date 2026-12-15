@@ -505,3 +505,11 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[FALSIFIED]** M₄ = 0 mod 125 on both 389a1 and 709a1 does not follow from rank two. It is 36 on 571b1 and 9 on 433a1.
 - **[VERIFIED NUMERICALLY]** The [scaled derivative tests](../experiments/mod_p3_depth_reduction/boundary.py) passed [12,765 shifts](../experiments/mod_p3_depth_reduction/boundary.json) across 26 degree-prime pairs, including sharpness and factorial-loss witnesses. At 3 and 5 on 389a1 and 709a1 all eight shifted coefficients at degrees p and p+1 agree with depth five. Six naive canonical depth-four answers fail.
 - **[CONJECTURE / LEAD]** Can one evaluate the nested first moment per parent without a loop over the p children after setup? The current [timings](../experiments/mod_p3_depth_reduction/timings_ms.json) show setup dominates a single direct run at these primes.
+## 2026-12-15 — Claude cross-audit of Season 2 Experiment 6 (Sha[p^inf] detection, rank 2)
+
+[Report](nontrivial_sha_rank2_claude_audit.md) · [Receipts](../verified_data/nontrivial_sha_rank2_claude_audit/README.md)
+
+- **[VERIFIED NUMERICALLY]** Independent PARI arithmetic and own Fourier evaluator reproduce all six ordinary (E, p) pairs: #Sha_an = 1, 1, 1, 25, 25, 9, c2 mod p^2 and p^3 (and mod 81 on `2590c^(44)#3`) equal Tam*eps_p*#Sha*R_gamma, and the paired cancellation 10 + 15 = 0 (mod 25) on `8778x^(-143)#2`. Also T_7 Hecke checks and split-point independence pass.
+- **[FALSIFIED]** Hypothesis: the (mu, lambda) values (2,2), (1,4) read from c_0..c_6 are the invariants. All 25/125 coefficients of the depth-3/4 element give `10906l^(57)#2` = (1, 8) and `8778x^(-143)#2` = (0, 10); only `2590c^(44)#3` = (2, 2) stands. The "three-regime taxonomy" is not supported.
+- **[VERIFIED NUMERICALLY]** `53295337.a1` at p = 3: theta_2 = T^2 (T^2+3T+3)^2 and lambda^- = 4 reproduces and is stable at n = 4 (new layer); control N = 1531 has lambda^- = 2 at n = 2, 4; lambda^+ = 4 at n = 3.
+- **[LEAD]** Why do the p = 5 Sha = 25 targets have v(c_2) = 2 yet first-minimal coefficient at k = 8, 10? The relation between the extra p^2 in c_2 and the full Newton polygon (heights of c_k, 2 < k < 25) is open; n = 5 at p = 3 on `53295337.a1` (m = 729, ~2e7 coefficients) would test supersingular stabilisation further.

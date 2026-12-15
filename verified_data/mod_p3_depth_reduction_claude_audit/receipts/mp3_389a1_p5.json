@@ -1,0 +1,90 @@
+{
+ "tag": "389a1_p5",
+ "p": 5,
+ "N": 389,
+ "cinf": 2,
+ "ap": -3,
+ "max_residual": 2.0090595853616833e-12,
+ "evenness_fail": 0,
+ "hecke_p": [
+  624,
+  0
+ ],
+ "s0": 0,
+ "direct4_c": [
+  0,
+  0,
+  49
+ ],
+ "direct4_M": [
+  0,
+  0,
+  71
+ ],
+ "direct4_M3_M4": [
+  102,
+  0
+ ],
+ "raw_conversion_c2": 49,
+ "pred_p3": 49,
+ "v_Rgamma": 0,
+ "sha_an": 1,
+ "B_unpaired_parts_std": [
+  14,
+  60,
+  0,
+  25,
+  75,
+  0
+ ],
+ "B_paired_parts_std": [
+  64,
+  10,
+  25,
+  25,
+  50,
+  0
+ ],
+ "B_unpaired_total_std": 49,
+ "B_paired_total_std": 49,
+ "B_paired_parts_centred": [
+  64,
+  35,
+  0,
+  25,
+  50,
+  0
+ ],
+ "B_paired_total_centred": 49,
+ "B_unpaired_total_centred": 49,
+ "D_drops_paired_std": {
+  "no_nested": 24,
+  "no_square_new": 124,
+  "no_square_old": 49,
+  "no_first_old": 24,
+  "no_square_any": 124,
+  "U_to_1": 24
+ },
+ "C_raw_M": [
+  0,
+  0,
+  71
+ ],
+ "C_raw_c2": 49,
+ "E_shifted": {
+  "5": {
+   "m": 1,
+   "direct": 111,
+   "shifted_unpaired": 111,
+   "shifted_paired": 111,
+   "shifted_paired_centred": 111
+  },
+  "6": {
+   "m": 1,
+   "direct": 80,
+   "shifted_unpaired": 80,
+   "shifted_paired": 80,
+   "shifted_paired_centred": 80
+  }
+ }
+}

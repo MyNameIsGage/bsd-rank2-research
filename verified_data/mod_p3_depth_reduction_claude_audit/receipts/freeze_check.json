@@ -1,0 +1,590 @@
+{
+ "mismatches": [],
+ "table": {
+  "p3_r1": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p3_r2": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p3_r3": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p3_r4": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p3_r5": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p3_r6": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p3_r7": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p3_r8": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p3_r9": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r10": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r11": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r12": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r13": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r14": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r15": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r16": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r17": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r18": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r19": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r20": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r21": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r22": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r23": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r24": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r25": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r26": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p3_r27": {
+   "m": 3,
+   "least_depth": 7,
+   "claimed": 7
+  },
+  "p3_r28": {
+   "m": 3,
+   "least_depth": 7,
+   "claimed": 7
+  },
+  "p3_r29": {
+   "m": 3,
+   "least_depth": 7,
+   "claimed": 7
+  },
+  "p3_r30": {
+   "m": 3,
+   "least_depth": 7,
+   "claimed": 7
+  },
+  "p5_r1": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p5_r2": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p5_r3": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p5_r4": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p5_r5": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r6": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r7": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r8": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r9": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r10": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r11": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r12": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r13": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r14": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r15": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r16": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r17": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r18": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r19": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r20": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r21": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r22": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r23": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r24": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p5_r25": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p5_r26": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p5_r27": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p5_r28": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p5_r29": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p5_r30": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r1": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p7_r2": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p7_r3": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p7_r4": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p7_r5": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p7_r6": {
+   "m": 0,
+   "least_depth": 4,
+   "claimed": 4
+  },
+  "p7_r7": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r8": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r9": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r10": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r11": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r12": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r13": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r14": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r15": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r16": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r17": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r18": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r19": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r20": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r21": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r22": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r23": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r24": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r25": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r26": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r27": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r28": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r29": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r30": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r31": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r32": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r33": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r34": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r35": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r36": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r37": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r38": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r39": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r40": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r41": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r42": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r43": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r44": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r45": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r46": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r47": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r48": {
+   "m": 1,
+   "least_depth": 5,
+   "claimed": 5
+  },
+  "p7_r49": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r50": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r51": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r52": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r53": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r54": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r55": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r56": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  },
+  "p7_r57": {
+   "m": 2,
+   "least_depth": 6,
+   "claimed": 6
+  }
+ }
+}
