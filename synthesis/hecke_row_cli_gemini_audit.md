@@ -1,9 +1,9 @@
 # Independent Cross-Audit of Season 2 Experiment 9 (`tools/hecke_row/` CLI)
 
-- **Target reviewed:** `codex-track` commit `787cae4` (`tools/hecke_row/`), extracted read-only via `git archive` into an isolated scratch directory.
+- **Target reviewed:** `codex-track` commit `787cae4` (initial audit) and follow-up `fe60dc7` (`tools/hecke_row/`), extracted read-only via `git archive` into an isolated scratch directory.
 - **Auditor:** Gemini / Antigravity (`gemini-track`, `2026-12-15`)
 - **Environment:** Windows AMD64, Python `3.13`, 64-bit PARI/GP `2.19.1`
-- **Verdict:** **NEEDS FIX (narrow)** — All core modular-symbol arithmetic, all **34/34** certificate replays, all **19/19** independent clean-room PARI/GP verifications (`mspadicseries` + direct Mazur–Tate), cross-backend agreement, guardrails, and benchmark speedups **PASS**. One narrow but real interval-arithmetic defect in `fricke.py:51-56` (`period_interval` uses a single AGM loop from `(min(a_lo, b_lo), max(a_hi, b_hi))` instead of two monotone AGM loops) causes `omega_interval` to fail enclosure of $\Omega^+ \cdot 2^{104}$ on **3/21 shipped Fricke certificates** (`22`, `28`, `30`) as well as benchmark curves `8699a1` (off by `235` units vs width `5`) and `18745a1` (off by `40` units vs width `3`). A verified 4-line two-sided AGM fix closes it cleanly (20/20 Fricke curves enclosed).
+- **Verdict:** **PASS** (after `codex-track` commit `fe60dc7` sign-off; initial `787cae4` was `NEEDS FIX (narrow)`). All core modular-symbol arithmetic, directed AGM period enclosures (20/20 audit curves + 4/4 mixed-rounding regression controls), **34/34** certificate replays with zero modular-symbol or conclusion drift, **19/19** independent clean-room PARI/GP verifications (`mspadicseries` + direct Mazur–Tate), cross-backend agreement, composite-prime CLI guardrails, and benchmark speedups **PASS**. *(Section 3.2 below preserves the original `787cae4` defect report; Section 6 records the `fe60dc7` verification and PASS sign-off.)*
 
 ---
 
@@ -112,3 +112,19 @@ Both speedup and peak-memory advantage reproduce cleanly on this machine.
 1. **Composite odd `-p` CLI error (`hecke_row.py:75`):** `-p 15` passes Python's `p > 2 and p % 2` check and emits a multi-line PARI stacktrace instead of a single-line CLI error; adding a tiny trial-division / Miller–Rabin primality check in Python would keep error output uniform.
 2. **Enclosure regression test (`suite.py`):** Adding an assertion in `suite.py` checking `omega_interval` against 100-digit PARI `E.omega[1]` on every Fricke case would prevent future period-enclosure regressions.
 3. **Positivity guard (`fricke.py:51`):** Explicitly guarding `require(3*lo + A*S + 2*l > 0, "period AGM bracket")` before `isqrt` yields a descriptive message if ever invoked on an extreme near-singular $\Delta < 0$ curve.
+
+---
+
+## 6. Follow-Up Sign-Off (`codex-track` `fe60dc7`) — PASS
+
+Re-audited `codex-track` commit `fe60dc7` (`Enclose Fricke periods with directed AGM rounding and guard CLI prime inputs`) in an isolated temp extraction (`git archive fe60dc7 tools/hecke_row`, zero edits to `codex-track`):
+
+- **Directed AGM rounding (`fricke.py:51-62`, `METHOD.md:65`):** Sound. Codex went beyond mixed two-sided rounding by directing *both* means on each side (`s, t = isqrt(s*t), (s+t)//2` rounded down on the lower pair; `u, v = isqrt(u*v-1)+1, (u+v+1)//2` rounded up on the upper pair, where $\lceil\sqrt{uv}\rceil = \operatorname{isqrt}(uv-1)+1$ for all $uv \ge 1$) and added `require(3*lo + A*S + 2*l > 0, "period AGM bracket")`. Since AM-GM preserves $s \le \lfloor\sqrt{st}\rfloor \le \lfloor(s+t)/2\rfloor \le \operatorname{AGM}(a_{\mathrm{lo}}, b_{\mathrm{lo}})$ and $\operatorname{AGM}(a_{\mathrm{hi}}, b_{\mathrm{hi}}) \le \lceil\sqrt{uv}\rceil \le \lceil(u+v)/2\rceil \le v$ inductively at every iteration, `[2*PI*S//v, 2*(PI+1)*S//s+1]` rigorously encloses $\Omega^+ \cdot 2^{104}$.
+- **4 mixed-rounding regression controls (`suite.py:135` vs. 120-digit PARI `E.omega[1]*2^104`):** Independently verified that mixed rounding (`isqrt(u*v)` in the upper loop) misses $\lfloor\Omega^+ 2^{104}\rfloor$ by `-1` unit on all four curves, whereas `fe60dc7`'s directed rounding encloses **4/4**:
+  - `(0,0,1,2,0)`: directed PASS (margins `+3, +5`, width `9`) vs. mixed FAIL (`-1, +5`).
+  - `(0,0,1,4,14)`: directed PASS (margins `+3, +4`, width `8`) vs. mixed FAIL (`-1, +3`).
+  - `(0,0,1,7,-1)`: directed PASS (margins `+3, +4`, width `8`) vs. mixed FAIL (`-1, +3`).
+  - `(0,0,1,8,17)`: directed PASS (margins `+1, +5`, width `7`) vs. mixed FAIL (`-1, +3`).
+- **Zero drift across all 34 certificates (`787cae4` vs. `fe60dc7`):** Programmatic field-by-field JSON comparison confirms **only** `symbols.omega_interval` changed, on exactly **17** of the 21 Fricke certificates; **0** other fields changed across all **34/34** certificates (identical modular symbols, `max_grid_error_billionths`, `integral`, `bsd`, and `conclusion`).
+- **Full replay, suite & CLI prime guard:** `python -B suite.py` exited `0` (`Fricke period enclosures: 20/20`, `4/4`, `PASS {'certified': 25, 'vanishing_modulus': 2, 'inconclusive': 4, 'unsupported': 3}`); explicit `hecke_row.py --replay` matched **34/34** certificates (31 supported exit `0`, 3 unsupported exit `2`); and `hecke_row.py:77-80` cleanly rejected `p = 2, 9, 15, 4294967297` with single-line stderr `hecke_row: expected an odd prime p` and exit code `2` (4/4 PASS).
+- **Final Verdict:** **PASS** (ready to move to `VERIFIED`).
