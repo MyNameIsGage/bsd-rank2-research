@@ -1,103 +1,126 @@
-# The exceptional prime 16231 for the elliptic curve 389a1
+# Hecke-Row $p$-Adic $L$-Function Certificates & Rank-$\ge 2$ BSD Research
 
-This repository contains the computation behind one claim:
+This repository contains the algorithms, machine-checked Lean 4 formalizations, and reproducible computational certificates behind our preprints on $p$-adic $L$-function leading terms and Tate–Shafarevich groups $\Sha(E/\mathbb{Q})[p^\infty]$ for elliptic curves of rank $r \ge 2$.
 
-> For the rank-two elliptic curve E = 389a1 (y² + y = x³ + x² − 2x), the 16231-part of the Tate–Shafarevich group is trivial: Sha(E/Q)[16231] = 0.
+## Published Preprints (Zenodo)
 
-Stein and Wuthrich proved Sha(E/Q)[p] = 0 for every good ordinary prime p < 48859 except p = 16231 ([Math. Comp. 82 (2013)](https://doi.org/10.1090/S0025-5718-2012-02649-4), Thm. 12.3). At that prime the p-adic regulator is divisible by p, so their bound needs the quadratic coefficient c₂ of the p-adic L-function modulo p² instead of modulo p. They estimated the direct computation at several CPU-years (Rem. 12.4).
+- **Unified v2 manuscript (v1.0):** [doi.org/10.5281/zenodo.25246486](https://zenodo.org/records/25246486) (`10.5281/zenodo.25246486`)
+  - Source & PDF: [`paper/v2/sha_hecke_rows_v2.tex`](paper/v2/sha_hecke_rows_v2.tex) · [`paper/v2/sha_hecke_rows_v2.pdf`](paper/v2/sha_hecke_rows_v2.pdf) (20 pp.)
+  - Covers ordinary rank-2 certificates (26 pairs, including `389a1` at `16231` and `48859`–`49003`, `433a1/78467`, `643a1/91513`), rank-3 certificates (`16811a1/2909`, `18562c1/1553`, `18745a1/21433`), Theorem C (anomalous $E_2$-invariance), and all 28 supersingular primes of `389a1` $\le 10^5$.
+- **Focused `389a1 / 16231` paper (v3):** [doi.org/10.5281/zenodo.25055995](https://doi.org/10.5281/zenodo.25055995) (`10.5281/zenodo.25055995`; concept DOI: [10.5281/zenodo.24754589](https://doi.org/10.5281/zenodo.24754589))
+  - Source: [`paper/sha389_p16231_focused.tex`](paper/sha389_p16231_focused.tex) (submitted to *Mathematics of Computation*).
+  - Proves $\Sha(389\mathrm{a}1/\mathbb{Q})[16231] = 0$, closing the sole ordinary exception below $48{,}859$ left open by Stein–Wuthrich ([Math. Comp. 82 (2013)](https://doi.org/10.1090/S0025-5718-2012-02649-4), Thm. 12.3 & Rem. 12.4) via **$c_2 \equiv 9534 \cdot 16231 \pmod{16231^2}$**.
+- **Next manuscript roadmap (v3):** [`paper/v3_outline.md`](paper/v3_outline.md).
 
-The computation here gives **c₂ ≡ 9534·p (mod p²)**. With v_p(R_γ) = 1, the bound in Stein–Wuthrich gives v_p(#Sha[p^∞]) ≤ 1 − 1 = 0.
+**Status:** preprints, not peer reviewed. Corrections are very welcome.  
+**Author:** Gage Selmes, independent researcher, North Vancouver, BC. See [How AI was used](#how-ai-was-used).
 
-**Status:** preprint, not peer reviewed. No specialist has checked the argument yet. Corrections are very welcome.
+---
 
-- Preprint: [doi.org/10.5281/zenodo.24754589](https://doi.org/10.5281/zenodo.24754589) (always the latest version; v3 is [10.5281/zenodo.25055995](https://doi.org/10.5281/zenodo.25055995))
-- Paper source: [`paper/sha389_p16231_focused.tex`](paper/sha389_p16231_focused.tex) (the version submitted to Mathematics of Computation; section numbers below refer to it)
-- Author: Gage Selmes, independent researcher, North Vancouver, BC. Not a professional mathematician. See [How AI was used](#how-ai-was-used).
+## Verified Season 2 Results & Lean 4 Formalizations
 
-## How the computation works
+All items below have been independently cross-audited across separate agent tracks (see [`BOARD.md`](BOARD.md) and [`ledger.jsonl`](ledger.jsonl)):
 
-A direct evaluation is a Riemann sum over about p³ ≈ 4.3 × 10¹² modular symbols. The paper (Section 3) reduces this in two steps:
+1. **Arbitrary-rank depth reduction & rank-4 certificate (`experiments/arbitrary_rank_reduction/`):**
+   - Extends the depth-3 $\to$ depth-2 Hecke-row collapse mod $p^2$ to arbitrary degree $1 \le r < p$ (plus shifted-depth formula for $r \ge p$), proves exact sharp pointwise freezing depth $3 + \lfloor \log_p r \rfloor$ and two-way Stirling raw-moment conversion, and certifies the rank-4 curve **`234446a1` at $p = 157$**: $c_0 = \dots = c_3 = 0$, $c_4 \equiv 34 \cdot 157 = 5338 \pmod{157^2}$, proving **$\Sha(234446\mathrm{a}1/\mathbb{Q})[157^\infty] = 0$** ([`cert_234446a1_157/`](experiments/arbitrary_rank_reduction/cert_234446a1_157/README.md)).
+2. **Modulo $p^3$ Hecke-row depth reduction (`experiments/mod_p3_depth_reduction/`):**
+   - Extends ordinary Hecke-row reduction from $\bmod p^2$ to $\bmod p^3$: sharp freezing depth $4 + \lfloor \log_p r \rfloor$, depth-4 $\to$ depth-2 collapse with nested first-moment and quadratic terms, shifted arbitrary-degree formula ($r \ge p$), and **9/9** rank-2 benchmark pairs passing direct, raw-moment, reduced, and PARI $p$-adic BSD comparisons — including the third digit on **`709a1` at $p = 7$**: $c_2 \equiv 98 = 2 \cdot 7^2 \pmod{343}$ ([`README.md`](experiments/mod_p3_depth_reduction/README.md), [`proof.md`](experiments/mod_p3_depth_reduction/proof.md)).
+3. **Exact anomalous-$\kappa$ criterion (`experiments/anomalous_kappa_anomaly/`):**
+   - Proves for every rank $r \ge 1$ and $\iota = 1$ that $v_p(\kappa) \ge 1 \iff v_p(R_\gamma) \ge -1 \lor E(\mathbb{Q}_p)[p] \ne 0$, plus the exact $p = 5, m = 10$ formula $\min(2, v_5(\kappa)) = \min(2, v_5(25 R_\gamma) + v_5(c_6) - 1)$, independently verified across 982 Cremona pairs + 6,475 random pairs (0 failures; [`proof.md`](experiments/anomalous_kappa_anomaly/proof.md), [`synthesis/kappa_anomaly_audit.md`](synthesis/kappa_anomaly_audit.md)).
+4. **Machine-checked Lean 4 formalizations (`formal/`):**
+   - [`formal/lean4/anomalous_e2_invariance/`](formal/lean4/anomalous_e2_invariance/README.md): Lean `4.36.0` + Mathlib formalization of Theorem C (Theorem 4.1: anomalous $E_2$-invariance) and `KappaCriterion.lean` (exact anomalous-$\kappa$ equivalence, 37 audited theorems, 0 errors/warnings/`sorry`s/custom axioms; cross-audit PASS in [`synthesis/lean4_exp4_exp5_claude_audit.md`](synthesis/lean4_exp4_exp5_claude_audit.md)).
+   - [`formal/lean4/arbitrary_rank_reduction/`](formal/lean4/arbitrary_rank_reduction/README.md): Lean `4.36.0` + Mathlib formalization of arbitrary-rank depth reduction ($1 \le r < p$), exact Stirling conversion, and sharp freezing depth $3 + \lfloor \log_p r \rfloor$ (28 audited theorems, 0 errors/warnings/`sorry`s/custom axioms; cross-audit PASS).
 
-1. Expand the integrand to first order on each disc of depth two. This leaves about p²/2 parent discs, each with a correction term S_b = Σ t · s((b/p² + t)/p) needed only modulo p.
-2. Evaluate each S_b through precomputed Hecke rows of the 390 Manin symbols of level 389: a table of 390·p entries, built once.
+*(Additional Season 2 work currently under cross-audit on `gemini-track`: rank-2 non-trivial $\Sha[p^\infty]$ detection mod $p^2, p^3, p^4$ in [`experiments/nontrivial_sha_rank2/`](experiments/nontrivial_sha_rank2/README.md) and the rank-2/rank-3 Theorem C anomalous-prime census for $p \in \{3, 5, 7, 11, 13\}$ in [`experiments/anomalous_prime_census/`](experiments/anomalous_prime_census/README.md).)*
 
-The cost is one continued-fraction expansion per unit class modulo p², plus table lookups. The full run takes about 1.5 minutes on two cores.
+---
 
-## Reproduce it
+## Quick-Start Reproduction
 
-Requirements: Python 3.10 or later (tested with 3.13), a C compiler (`clang` or `cc`), and PARI/GP for the rebuild and control steps (tested with 2.15.4 and 2.19.1). The commands below were tested on Linux. On Windows, use `python` and give the full path to `gp.exe`.
+Requirements: Python 3.10+ (tested with 3.13), a C compiler (`clang` or `cc`), PARI/GP (`2.15.4` or `2.19.1`), and Lean `4.36.0` / `lake` (for `formal/`). On Windows, use `python` and pass `--gp /path/to/gp.exe`.
+
+### 1. Core `389a1 / 16231` Certificate (~1.5 min on 2 cores)
 
 ```sh
 cd verified_data/prime16231
 
-# 1. The main result, from the shipped row table (about 1.5 min on 2 cores)
+# Main result from the shipped row table (expect weighted_sum_mod_p2 = 154746354 = 9534 * 16231)
 python3 -B quadrature.py 16231 --workers 4 --output replay_16231.json
-```
 
-Expected fields: `coarse = 34442182`, `correction_mod_p = 7412`, `weighted_sum_mod_p2 = 154746354`. Note that 154746354 = 9534 × 16231.
-
-```sh
-# 2. Rebuild the row table from the curve with PARI/GP, then rerun (about 45 s more)
+# Rebuild the row table from PARI/GP and verify SHA-256 (cdb6a023...dbb178b)
 python3 -B build_rows.py 16231 --gp "$(command -v gp)" --outdir rebuilt
 sha256sum rebuilt/rows_16231.bin
-# expected: cdb6a02398f294b7f9f0664820bed195fc386aa07761f6530431ad600dbb178b
 python3 -B quadrature.py 16231 --cache rebuilt/rows_16231.bin --output replay_rebuilt.json
 
-# 3. Controls at small primes (seconds each)
+# Small-prime controls & independent PARI/Sage checks
 python3 -B quadrature.py 5  --output replay_5.json    # expect 24
 python3 -B quadrature.py 11 --output replay_11.json   # expect 42
 python3 -B quadrature.py 23 --output replay_23.json   # expect 511
-gp -fq quadrature_controls.gp    # direct depth-three sums; ends with PASS
-
-# 4. Checks that use only PARI and Sage built-ins, none of this project's code
+gp -fq quadrature_controls.gp
 gp -fq external_checks.gp
-python3 sage_comparison.py      # needs Sage, or passagemath-schemes, -eclib and -graphs; about 25 s
+python3 sage_comparison.py
 ```
 
-[`REPRODUCE.md`](REPRODUCE.md) has the full replay, including the second implementation and the input audits.
+[`REPRODUCE.md`](REPRODUCE.md) has the full replay for v1/v2, including the second implementation and input audits.
 
-## What has been checked
+### 2. Season 2 Verified Packages
+
+```sh
+# Rank-4 certificate Sha(234446a1/Q)[157^infty] = 0 (offline digest + arithmetic check)
+python3 -B experiments/arbitrary_rank_reduction/cert_234446a1_157/verify.py
+
+# Mod p^3 depth reduction & 709a1/7 third digit (offline check, then full GP replay)
+python3 -B experiments/mod_p3_depth_reduction/verify.py --offline
+python3 -B experiments/mod_p3_depth_reduction/verify.py --gp "$(command -v gp)"
+
+# Exact anomalous-kappa criterion replay (offline CSV check)
+python3 -B experiments/anomalous_kappa_anomaly/replay.py --gp "$(command -v gp)"
+
+# Lean 4 formalizations (zero warnings/sorrys/custom axioms)
+cd formal/lean4/anomalous_e2_invariance && lake build && lake env lean -DwarningAsError=true Audit.lean
+cd formal/lean4/arbitrary_rank_reduction && lake build && lake env lean -DwarningAsError=true Audit.lean
+```
+
+---
+
+## How the Core Computation Works
+
+A direct evaluation of $c_2 \bmod p^2$ is a Riemann sum over about $p^3$ ($\approx 4.3 \times 10^{12}$ at $p = 16{,}231$) modular symbols. The method reduces this in two steps:
+
+1. Expand the integrand $F_r(\eta) = \binom{\eta}{r}$ to first order (mod $p^2$) or second order (mod $p^3$) on each depth-2 parent disc. This leaves about $p^2/2$ parent discs, each needing translated row moments $S_b = \sum t \cdot s((b/p^2 + t)/p) \bmod p$ (and nested/quadratic moments mod $p^3$).
+2. Evaluate each $S_b$ through precomputed Hecke rows of the Manin symbols of level $N$: a table of $\psi(N) \cdot p$ entries built once, reducing each parent to a continued-fraction expansion plus table lookups.
+
+## What Has Been Checked (Core `389a1 / 16231`)
 
 | Check | What it rules out | Uses project code? |
 |---|---|---|
-| Two implementations (Python/C and C#) with different digit formulas and accumulation code give the same c₂ | Errors in one implementation's summation | Yes. Both share the Manin table and the Hecke identity |
-| Row table rebuilt from the curve under PARI 2.15.4 on Linux, byte-identical to the original | A corrupted or platform-specific table | Partly. The build script is project code, the symbols come from PARI's `mseval` |
-| At p = 5, 11, 23, the Hecke-row method matches a direct depth-three sum of modular symbols | Errors in the depth reduction (Lemma 3.1) and the Hecke-row step | Partly. The direct sum is a short GP script |
-| At p = 5, 11, 23, the method matches PARI's overconvergent modular symbols (`mspadicseries`) | Normalization or convention errors (period, generator, branch) | No. PARI built-in, a different algorithm |
-| At p = 5, 11, 23, the method matches Sage's `padic_lseries` (eclib modular symbols, exact match; Sage's native symbols give exactly half, the expected period factor 2) | Normalization errors, and bugs shared with PARI | No. Sage built-in |
-| At p = 16231, PARI's `ellpadicregulator` gives (1 − 1/α)² R_γ = 9534p + O(p²), exactly the c₂ computed from modular symbols | A wrong second digit. If c₂ were wrong, matching this by chance has probability about 1/16231 | No. PARI built-in, using heights and not L-values |
+| Two implementations (Python/C and C#) with different digit formulas and accumulation code give the same $c_2$ | Errors in one implementation's summation | Yes. Both share the Manin table and Hecke identity |
+| Row table rebuilt from the curve under PARI 2.15.4 on Linux, byte-identical to original | Corrupted or platform-specific table | Partly. Build script is project code; symbols come from PARI's `mseval` |
+| At $p = 5, 11, 23$, Hecke-row method matches direct depth-3 sum of modular symbols | Errors in depth reduction (Lemma 3.1) and Hecke-row step | Partly. Direct sum is a short GP script |
+| At $p = 5, 11, 23$, method matches PARI `mspadicseries` | Normalization or convention errors | No. PARI built-in, different algorithm |
+| At $p = 5, 11, 23$, method matches Sage `padic_lseries` (eclib symbols exact; native symbols exact factor 2) | Normalization errors and bugs shared with PARI | No. Sage built-in |
+| At $p = 16{,}231$, PARI `ellpadicregulator` gives $(1 - 1/\alpha)^2 R_\gamma = 9534 p + O(p^2)$, matching $c_2$ from modular symbols | Wrong second digit (chance match $\approx 1/16231$) | No. PARI built-in, heights not $L$-values |
 
-The last check is the strongest single piece of evidence. The two sides of the p-adic BSD formula were computed by unrelated methods, and they agree in the exact digit the proof needs. This is evidence, not part of the proof, because it assumes #Sha = 1.
+## What Has Not Been Checked
 
-## What has not been checked
+- No human specialist has peer-reviewed the arguments yet.
+- The code and manuscript drafts were produced with AI assistance, cross-audited across separate models and implementations; see `synthesis/` for full audit scopes and caveats.
+- External theorems (Kato's divisibility, Stein–Wuthrich Thm. 6.1 / Prop. 7.2, Sprung 2012, Iovita–Pollack 2006, Kim 2013) are applied with hypotheses verified rather than re-proved.
 
-- No human specialist has reviewed the argument.
-- The project code was written with AI assistance. The two internal implementations share the same modular symbol table and Hecke identity, so they are not fully independent of each other.
-- The theorems used (Kato's divisibility, Stein–Wuthrich Thm. 6.1 and Prop. 7.2) are applied, not re-proved. Their hypotheses are checked in the paper, Sections 2 and 3.6.
-- PARI's overconvergent code cannot reach p = 16231 directly. It would build a modular symbol space at level 389·p with a dense matrix of about 8 TiB.
+## Repository Layout
 
-## Where to look in the paper
+- `paper/`: preprints (`sha389_p16231_focused.tex`, `v2/sha_hecke_rows_v2.tex`, `v3_outline.md`)
+- `formal/lean4/`: standalone Lean 4 + Mathlib packages (`anomalous_e2_invariance/`, `arbitrary_rank_reduction/`)
+- `experiments/`: Season 2 research packages (`arbitrary_rank_reduction/`, `mod_p3_depth_reduction/`, `anomalous_kappa_anomaly/`, `anomalous_prime_census/`, `nontrivial_sha_rank2/`, `hecke_row_general/`, `rank2_census/`, `supersingular_389a1/`)
+- `verified_data/`: v1/v2 receipts (`prime16231/` and independent cross-audit bundles)
+- `synthesis/`: independent cross-audit reports and `discovery_log.md`
+- `REPRODUCE.md`, `REVIEWER_GUIDE.md`, `CLAIMS.md`: reviewer guides and reproduction steps
+- `BOARD.md`, `ledger.jsonl`, `ledger_queue/`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`: multi-agent research coordination files
 
-- Section 2: the bound from Stein–Wuthrich and the image lemma.
-- Section 3.2: normalization (period, generator, branch, unit root, sign) and why the residue is exact modulo p².
-- Section 3.3: the reduction from depth three to depth two (Lemma 3.1). This is the step most worth checking.
-- Section 3.4: the Hecke-row evaluation.
-- Section 3.6: the proof at 16231, with all valuations.
+## How AI Was Used
 
-## Repository layout
+The code, computations, Lean 4 formalizations, and manuscript drafts were produced with AI coding assistants (OpenAI Codex, Anthropic Claude, and Google Gemini), directed by the author. Every verified result was independently cross-audited across agents using separately written code and receipts. The author takes full responsibility for the content.
 
-For reviewing the 16231 result you only need:
+## Reporting a Problem
 
-- `paper/`: the preprint and its source
-- `verified_data/prime16231/`: code, row tables, logs and receipts for this computation
-- `REPRODUCE.md`, `REVIEWER_GUIDE.md`, `CLAIMS.md`
-
-Files such as `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `BOARD.md`, `ledger.jsonl`, `ledger_queue/` and `BSD_Parallel_Prompt_Pack/` are working files for the AI agents that ran the project. They are kept for transparency but are not needed to check the result. The other folders in `verified_data/` hold work on other primes and curves.
-
-## How AI was used
-
-The code, the computations and drafts of the paper were produced with AI coding assistants (OpenAI Codex, Anthropic Claude and Google Gemini), directed by the author. Results were cross-checked between agents with separately written code. The checks marked "No" in the table above do not depend on that code. The author takes full responsibility for the content.
-
-## Reporting a problem
-
-Please open an issue, or email gageselmes@gmail.com. Pointing out an error is as useful as confirming the result.
+Please open an issue, or email `gageselmes@gmail.com`. Pointing out an error is as useful as confirming a result.

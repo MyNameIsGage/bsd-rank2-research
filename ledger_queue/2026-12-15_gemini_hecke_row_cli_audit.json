@@ -1,0 +1,50 @@
+{
+  "id": "gemini-hecke-row-cli-audit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "gemini",
+  "task": "Independent cross-audit of Season 2 Experiment 9 (tools/hecke_row/ CLI on codex-track 787cae4): 34-cert replay, fresh CLI/guardrail checks, clean-room PARI/GP math verification, Fricke spec audit, and benchmark reproduction",
+  "reports": [
+    "synthesis/hecke_row_cli_gemini_audit.md"
+  ],
+  "verification_directory": "synthesis/",
+  "receipts": [
+    "synthesis/hecke_row_cli_gemini_audit.md"
+  ],
+  "data_revision": "fe60dc7",
+  "exact_checks": {
+    "target_commit": "787cae4",
+    "followup_commit": "fe60dc7",
+    "pari_version": "2.19.1",
+    "replay_certs_passed": 34,
+    "replay_certs_total": 34,
+    "suite_py_pass": true,
+    "fresh_cli_and_guardrail_checks": 25,
+    "cross_backend_agreement_cases": 3,
+    "cleanroom_pari_mspadicseries_pass": 13,
+    "cleanroom_pari_direct_mt_pass": 6,
+    "nontrivial_sha25_2834d1_p2_status": "vanishing_modulus",
+    "nontrivial_sha25_2834d1_p3_upper_bound": 2,
+    "benchmark_5077a1_speedup": 1.73,
+    "benchmark_5077a1_rss_ratio": 10.4,
+    "benchmark_8699a1_speedup": 3.92,
+    "benchmark_8699a1_rss_ratio": 31.1,
+    "fricke_certs_checked_omega_enclosure": 21,
+    "fricke_certs_invalid_omega_enclosure_at_787cae4": [
+      "22_N1141_p5_mod3.json",
+      "28_N11_p7_mod2.json",
+      "30_N14_p13_mod2.json"
+    ],
+    "samples_invalid_omega_enclosure_at_787cae4": [
+      "8699a1 (-235 vs width 5)",
+      "18745a1 (-40 vs width 3)"
+    ],
+    "followup_fe60dc7_omega_interval_changed_certs": 17,
+    "followup_fe60dc7_other_cert_field_diffs": 0,
+    "followup_fe60dc7_fricke_enclosures_pass": "20/20",
+    "followup_fe60dc7_mixed_rounding_controls_pass": "4/4",
+    "followup_fe60dc7_cli_prime_guard_pass": "4/4"
+  },
+  "preprint_dependencies": [],
+  "conclusion": "PASS (signed off on codex-track fe60dc7; initial 787cae4 was NEEDS FIX): All core math, 34/34 certificate replays, suite.py, 25 fresh CLI/cross-backend/guardrail runs (including nontrivial #Sha = 25 on 2834d1), 19/19 clean-room PARI/GP checks (13 mspadicseries + 6 direct Mazur-Tate), and benchmark speedups on 5077a1 (1.73x, 10.4x RSS) and 8699a1 (3.92x, 31.1x RSS) PASS. Follow-up commit fe60dc7 resolves the fricke.py period_interval defect with directed AGM rounding on both means (down on the lower pair, up on the upper pair) plus a positivity guard and composite-prime CLI validation: 20/20 audit curves and 4/4 mixed-rounding regression controls are enclosed against 120-digit PARI, field-by-field comparison of all 34 certificates confirms only symbols.omega_interval changed (17 Fricke certificates) with 0 modular-symbol or conclusion drift, and suite.py plus 34/34 --replay pass cleanly.",
+  "status": "PASS"
+}

@@ -1,0 +1,129 @@
+{
+  "ainvs": [
+    0,
+    1,
+    1,
+    -2,
+    0
+  ],
+  "arithmetic": {
+    "N": "389",
+    "R_gamma_mod_p5": "1316",
+    "alpha_mod_p5": "2907",
+    "an_len": 51774,
+    "ap": "-3",
+    "cinf": "2",
+    "eps_p_mod_p5": "1764",
+    "gp_time_s": 0.067,
+    "iso_omega_ratios": "[1]",
+    "iso_size": "1",
+    "iso_tams": "[1]",
+    "nmax": "51774",
+    "omega1": "2.490212560855055075321357791942",
+    "on_E": "[1, 1]",
+    "pred_full_mod_p2": "24",
+    "pred_full_mod_p3": "49",
+    "pred_full_mod_p4": "174",
+    "sha_an_float": "1.000000000000000",
+    "sha_an_round": "1",
+    "tam": "1",
+    "tor": "1",
+    "v_p_R_gamma": "0",
+    "v_p_pred_full": "0",
+    "w_root": "1"
+  },
+  "bsd_verification": {
+    "mod_p2_exact_match": true,
+    "mod_p3_exact_match": true,
+    "mod_p4_exact_match": null
+  },
+  "elapsed_s": 0.088,
+  "fourier_max_residuals": {
+    "depth_0_m1": 1.081414135389175e-12,
+    "depth_1_m5": 8.268941087408166e-13,
+    "depth_2_m25": 1.1679546219056647e-12,
+    "depth_3_m125": 1.1577405700791132e-12,
+    "depth_4_m625": 1.5216280589142863e-12
+  },
+  "hecke_and_evenness_self_tests": {
+    "even_checks": 624,
+    "hecke_checks": 124
+  },
+  "higher_precision": {
+    "depth_4_mod_p3": {
+      "M0_mod_Q": 0,
+      "M1_mod_Q": 0,
+      "c2_full_mod_Q": 49,
+      "c_full_mod_Q": [
+        0,
+        0,
+        49,
+        22,
+        53,
+        61,
+        30,
+        99,
+        122,
+        75,
+        45,
+        5,
+        2
+      ],
+      "c_full_valuations": [
+        ">=3",
+        ">=3",
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "depth": 4,
+      "full_scan_degree": 125,
+      "min_bin_valuation": 0,
+      "modulus": 125,
+      "observed_lambda": 2,
+      "observed_mu": 0,
+      "prec_exp": 3
+    }
+  },
+  "id": "389a1_p5",
+  "label": "389a1",
+  "mod_p2_hecke_row": {
+    "M0_depth2_mod_p2": 0,
+    "M0_depth3_mod_p2": 0,
+    "M1_depth2_mod_p2": 0,
+    "M1_depth3_mod_p2": 0,
+    "M2_depth2_mod_p2": 23,
+    "c2_direct_mod_p2": 24,
+    "c2_paired_mod_p2": 24,
+    "c2_raw_mod_p2": 24,
+    "paired_const_full": 14,
+    "paired_corr_full": 10,
+    "parent_pairs": 10
+  },
+  "p": 5,
+  "pts": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "role": "control_sha1_vR0",
+  "symbol_p_divisibility_by_depth": {
+    "depth_1": 0,
+    "depth_2": 0,
+    "depth_3": 0,
+    "depth_4": 0
+  }
+}

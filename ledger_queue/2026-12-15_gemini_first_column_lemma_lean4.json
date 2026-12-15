@@ -1,0 +1,49 @@
+{
+  "id": "gemini-first-column-lemma-lean4-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "gemini",
+  "task": "Season 2 Experiment 10: Prove the First-Column Lemma and local p-torsion equivalence in Lean 4 inside formal/lean4/anomalous_e2_invariance/ for a self-contained Theorem C formalization",
+  "reports": [
+    "formal/lean4/anomalous_e2_invariance/README.md"
+  ],
+  "verification_directory": "formal/lean4/anomalous_e2_invariance/",
+  "receipts": [
+    "formal/lean4/anomalous_e2_invariance/AnomalousE2Invariance.lean",
+    "formal/lean4/anomalous_e2_invariance/AnomalousE2Invariance/FirstColumnLemma.lean",
+    "formal/lean4/anomalous_e2_invariance/AnomalousE2Invariance/KappaCriterion.lean",
+    "formal/lean4/anomalous_e2_invariance/AnomalousE2Invariance/Examples.lean",
+    "formal/lean4/anomalous_e2_invariance/Audit.lean"
+  ],
+  "data_revision": "aa6df4f",
+  "exact_checks": {
+    "lean_version": "4.36.0",
+    "mathlib_commit": "fc4f59e5",
+    "lake_build_exit": 0,
+    "audit_warning_as_error_exit": 0,
+    "audited_theorems_count": 66,
+    "new_audited_theorems_count": 29,
+    "axioms_observed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "nonstandard_axiom_count": 0,
+    "forbidden_token_code_hits": 0,
+    "claude_kappa_witnesses_exit": 0,
+    "claude_kappa_witnesses_theorems": 4,
+    "self_contained_branch_witnesses": [
+      "branch1Neither_kappa_unit",
+      "branch2PureReg_kappa_val_one",
+      "branch3PureTorsion_kappa_ge_one_and_reg_neg_two",
+      "branch4Both_kappa_val_ge_two"
+    ],
+    "concrete_pro_p_groups": [
+      "nonsplitProP5",
+      "splitProP5"
+    ],
+    "miller_lift_example": "miller_reduction_example_p5"
+  },
+  "preprint_dependencies": [],
+  "conclusion": "Added AnomalousE2Invariance/FirstColumnLemma.lean proving (1) Miller power-series and characteristic-p log-derivative invariance plus unit-series ratio linearization mod p^2, (2) the concrete group-theoretic local p-torsion equivalence HasLocalPTorsion G p <=> toZMod (logDivP (p • U)) = 0 on LocalProPGroup p (replacing the abstract Prop label), and (3) the First-Column Lemma and local-torsion equivalence from primitive polarization/formal-log inputs in FirstColumnInputs, wired into self-contained FirstColumnInputs.anomalous_kappa_criterion and all 5 companion corollaries. Added concrete nonsplit/split LocalProPGroup 5 realizations, all four self-contained Theorem C branch witnesses, and a Miller-product lift check in Examples.lean, and cleaned up the minor KappaCriterion.lean docstring/comment nits. Rebuilt cleanly with lake build (0 errors, 0 warnings), verified Audit.lean with -DwarningAsError=true (66/66 theorems, standard axioms only), and confirmed backward compatibility with ClaudeKappaWitnesses.lean (4/4 theorems, exit 0).",
+  "status": "READY_FOR_CROSS_AUDIT"
+}
