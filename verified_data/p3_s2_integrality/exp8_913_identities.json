@@ -1,0 +1,11 @@
+{
+  "total_p3_pairs": 913,
+  "m3_count": 159,
+  "m6_count": 754,
+  "split_count": 313,
+  "bad_b2_mod3": 0,
+  "bad_vs2_ge1_iff_3_div_b4": 0,
+  "bad_split_iff_disc_pm1_mod9": 0,
+  "bad_split_iff_j_pm1_mod9": 0,
+  "bad_m_sign": 0
+}
