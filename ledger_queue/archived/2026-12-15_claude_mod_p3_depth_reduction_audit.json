@@ -1,0 +1,85 @@
+{
+  "id": "claude-mod-p3-depth-reduction-cross-audit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "claude",
+  "task": "Independent cross-audit of Season 2 Experiment 7 (codex-track 65eab83): Hecke-row depth reduction modulo p^3",
+  "report": "synthesis/mod_p3_depth_reduction_claude_audit.md",
+  "verification_directory": "verified_data/mod_p3_depth_reduction_claude_audit/",
+  "receipts": [
+    "verified_data/mod_p3_depth_reduction_claude_audit/receipts/freeze_check.json",
+    "verified_data/mod_p3_depth_reduction_claude_audit/receipts/mp3_709a1_p7.json",
+    "verified_data/mod_p3_depth_reduction_claude_audit/receipts/mp3_389a1_p5.json",
+    "verified_data/mod_p3_depth_reduction_claude_audit/receipts/mp3_389a1_p3.json"
+  ],
+  "data_revision": "65eab83",
+  "sha_assumption": false,
+  "exact_checks": {
+    "pari_version": "2.19.1",
+    "freezing_depth_mismatches": 0,
+    "freezing_ranges": {
+      "p3": "r<=30",
+      "p5": "r<=30",
+      "p7": "r<=57"
+    },
+    "c2_mod_p3": {
+      "389a1_p5": 49,
+      "389a1_p7": 278,
+      "389a1_p11": 1252,
+      "709a1_p5": 60,
+      "709a1_p7": 98,
+      "389a1_p3": 26,
+      "709a1_p3": 23,
+      "571b1_p5": 31,
+      "433a1_p5": 8
+    },
+    "paths_agree_all_nine": [
+      "direct_depth4",
+      "raw_moment_conversion",
+      "formula_1_paired",
+      "formula_1_unpaired",
+      "formula_1_centred",
+      "raw_via_formula_2",
+      "PARI_BSD"
+    ],
+    "shifted_formula_p3_r_values": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      18,
+      26
+    ],
+    "shifted_formula_equal": "22/22 (389a1, 709a1)",
+    "709a1_p7_split_std": [
+      336,
+      154,
+      49,
+      294,
+      294,
+      0
+    ],
+    "709a1_p7_split_centred": [
+      336,
+      301,
+      0,
+      196,
+      294,
+      0
+    ],
+    "M4_mod125_p5": {
+      "389a1": 0,
+      "709a1": 0,
+      "571b1": 36,
+      "433a1": 9
+    },
+    "hecke_p_failures": 0
+  },
+  "preprint_dependencies": [],
+  "conclusion": "PASS. Sharp freezing depth 4+floor(log_p r) re-derived and brute-force confirmed; depth-4 to depth-2 collapse (1), depth-3 formula (2) and the shifted scaled-derivative version reproduce direct sums on all tested (curve,p,r) with no hidden divisibility; pairing does not eliminate nested/quadratic terms in general; third digit matches p-adic BSD on 9 rank-two pairs incl. 709a1 at 7 (98 = 2*7^2, v_7(R_gamma)=2). Caveats: Codex's row/continued-fraction first-moment machinery not independently re-implemented (verified via matching outputs only); BSD side shares PARI padic regulator; analytic Sha only.",
+  "status": "Cross-audit PASS; minor wording notes only; codex-track unmerged."
+}

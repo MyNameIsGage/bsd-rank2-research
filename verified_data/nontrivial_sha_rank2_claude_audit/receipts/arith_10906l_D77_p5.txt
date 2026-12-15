@@ -1,0 +1,33 @@
+KV minimal_same_disc=1
+KV on_curve=[1, 1]
+KV N=9237382
+KV N_factor=[2, 1; 7, 2; 11, 2; 19, 1; 41, 1]
+KV N_prime=0
+KV tam=16  local_data[p,f,cp]=[2, 1; 7, 2; 11, 2; 19, 1; 41, 1]
+KV tors=1 []
+KV rootno=1 cinf=2
+KV ap=-1  p_div_N=0  p_div_tam=0
+KV p_div_apminus1=0  ordinary=1
+KV omega1=0.0039484189242442017952582373080256637222
+KV iso_size=2  iso_matrix=[1, 5; 5, 1]
+KV iso_period_ratios_over_omega1=[1, 5]  tams=[16, 80]
+KV twistmin_fundamental_D=77  twistmin_conductor=10906  twistmin_ainvs=[1, 1, 1, -22532215, -41176836177]
+KV is_77_twist_of_twistmin(q<400)=1  (D=77)
+KV L1=-6.7312598475117604938376559904179531135 E-42  L1d=3.7723944392376509360487050677439399587 E-41  L2/2=21.272065127510647065566637533184759327
+KV Reg=168.35904395883047895559385368720698066
+KV sha_an=0.99999999999999999999999999999999999998
+KV sha_an_round=1  dist=1.7632415262334312620 E-38
+KV sat_index_detect=[1, 2]  Reg_sat=168.35904395883047895559385368720698066 ratio=1.0000000000000000000000000000000000000
+KV alpha_mod_p6=279
+KV v_eps=0  eps_mod_p6=3249
+KV v_Rgamma=1  Rgamma_unit_part_mod_p6=8903
+KV v_pred=1
+KV pred_mod_p^2=10
+KV pred_mod_p^3=10
+KV pred_mod_p^4=260
+KV pred_mod_p^5=2135
+KV Rgamma_prec_stable=1
+KV an_written=7978279
+
+STDERR:
+  ***   Warning: new maximum stack size = 3000000000 (2861.023 Mbytes).

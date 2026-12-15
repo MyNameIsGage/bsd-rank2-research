@@ -508,3 +508,22 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED IN LEAN]** Hypothesis: the extra hypotheses of `nonsplit_val_neg_one_imp_kappa_val_one` and `both_mechanisms_imp_kappa_val_ge_two` might be jointly unsatisfiable with `AnomalousKappaData`. Falsified: rank-2 p = 5 models `kNonsplitVm1` (κ = 5), `kSplitOnly` (κ = −10, v₅(R) = −2) and `kBoth` (κ = 150) inhabit all three branches.
 - **[VERIFIED IN LEAN]** Hypothesis: the depth-3 collapse correction term is never exercised by the package witness. Confirmed (`witnessParent7` gives 0 ≡ 0); `parentNondeg` (S_b = 8) gives a direct depth-3 sum ≡ 7 (mod 49), matching the theorem, while the constant term alone is 0.
 - **[OBSERVATION]** Both package witnesses use non-curve parameters (a₇ = 8 violates Hasse); witnesses from actual curve heights remain an open lead.
+
+## 2026-12-15 [CODEX] Season 2 Experiment 7, ordinary Hecke rows modulo p³
+
+[Questions](../experiments/mod_p3_depth_reduction/plan.md) · [Proof](../experiments/mod_p3_depth_reduction/proof.md) · [GP integrator](../experiments/mod_p3_depth_reduction/integrator.gp) · [GP checks](../experiments/mod_p3_depth_reduction/check.gp) · [Replay](../experiments/mod_p3_depth_reduction/verify.py) · [Results](../experiments/mod_p3_depth_reduction/results.json) · [Parents](../experiments/mod_p3_depth_reduction/parents.json)
+
+- **[VERIFIED NUMERICALLY]** Paired depth-two, unpaired depth-three raw moments and direct depth-four sums agree on all 286 parents and 51 aggregate coefficients. All nine quadratic terms agree with the numerical BSD prediction. On 709a1 the residues are 60 mod 125 and 98 mod 343, with regulator valuations 1 and 2. Each analytic Sha estimate was 1.
+- **[FALSIFIED]** Neither pairing nor the unweighted square sum permits general omission of the nested or weighted square term. Each contributes 294 mod 343 on 709a1/7 with standard digits. Using p/log(1+p) = 1 gives 245. Centering removes the old linear term. The old square is nonzero locally at all 12 parents tested at 3, but zero in both totals.
+- **[CORRECTION]** Centering first failed on 389a1/5 because reducing a negative child changed its weighted row. Reindexing by the carry fixed it. Suppressing the correction breaks 7 of 10 retained parents there despite an unchanged total. On 709a1/7 it gives 196.
+- **[FALSIFIED]** M₄ = 0 mod 125 on both 389a1 and 709a1 does not follow from rank two. It is 36 on 571b1 and 9 on 433a1.
+- **[VERIFIED NUMERICALLY]** The [scaled derivative tests](../experiments/mod_p3_depth_reduction/boundary.py) passed [12,765 shifts](../experiments/mod_p3_depth_reduction/boundary.json) across 26 degree-prime pairs, including sharpness and factorial-loss witnesses. At 3 and 5 on 389a1 and 709a1 all eight shifted coefficients at degrees p and p+1 agree with depth five. Six naive canonical depth-four answers fail.
+- **[CONJECTURE / LEAD]** Can one evaluate the nested first moment per parent without a loop over the p children after setup? The current [timings](../experiments/mod_p3_depth_reduction/timings_ms.json) show setup dominates a single direct run at these primes.
+## 2026-12-15 — Claude cross-audit of Season 2 Experiment 6 (Sha[p^inf] detection, rank 2)
+
+[Report](nontrivial_sha_rank2_claude_audit.md) · [Receipts](../verified_data/nontrivial_sha_rank2_claude_audit/README.md)
+
+- **[VERIFIED NUMERICALLY]** Independent PARI arithmetic and own Fourier evaluator reproduce all six ordinary (E, p) pairs: #Sha_an = 1, 1, 1, 25, 25, 9, c2 mod p^2 and p^3 (and mod 81 on `2590c^(44)#3`) equal Tam*eps_p*#Sha*R_gamma, and the paired cancellation 10 + 15 = 0 (mod 25) on `8778x^(-143)#2`. Also T_7 Hecke checks and split-point independence pass.
+- **[FALSIFIED]** Hypothesis: the (mu, lambda) values (2,2), (1,4) read from c_0..c_6 are the invariants. All 25/125 coefficients of the depth-3/4 element give `10906l^(57)#2` = (1, 8) and `8778x^(-143)#2` = (0, 10); only `2590c^(44)#3` = (2, 2) stands. The "three-regime taxonomy" is not supported.
+- **[VERIFIED NUMERICALLY]** `53295337.a1` at p = 3: theta_2 = T^2 (T^2+3T+3)^2 and lambda^- = 4 reproduces and is stable at n = 4 (new layer); control N = 1531 has lambda^- = 2 at n = 2, 4; lambda^+ = 4 at n = 3.
+- **[LEAD]** Why do the p = 5 Sha = 25 targets have v(c_2) = 2 yet first-minimal coefficient at k = 8, 10? The relation between the extra p^2 in c_2 and the full Newton polygon (heights of c_k, 2 < k < 25) is open; n = 5 at p = 3 on `53295337.a1` (m = 729, ~2e7 coefficients) would test supersingular stabilisation further.
