@@ -369,9 +369,11 @@ lemma addValuation_kappa_ge_one_iff (e : ℤ_[p]) :
 
 /-! ### Main Theorem: The Exact Anomalous-`κ` Criterion -/
 
-/-- **Main Theorem (Exact Anomalous-`κ` Criterion, arbitrary rank `r ≥ 1`):**
+/-- **Main Theorem (Exact Anomalous-`κ` Criterion, conditional on `hFirstCol` and `hSplit_iff`):**
 For every `e ∈ ℤ_[p]`,
-`v_p(κ(e)) ≥ 1  ↔  v_p(R(e)) ≥ -1  ∨  E(ℚ_p)[p] ≠ 0`. -/
+`v_p(κ(e)) ≥ 1  ↔  v_p(R(e)) ≥ -1  ∨  E(ℚ_p)[p] ≠ 0`.
+See `FirstColumnInputs.anomalous_kappa_criterion` in `FirstColumnLemma.lean` for the
+self-contained version that proves both `hFirstCol` and `hSplit_iff`. -/
 theorem anomalous_kappa_criterion (e : ℤ_[p]) :
     ((1 : ℤ) : WithTop ℤ) ≤ Padic.addValuation (K.data.kappa e) ↔
       ((-1 : ℤ) : WithTop ℤ) ≤ Padic.addValuation (K.data.R e) ∨ K.hasLocalPTorsion := by
@@ -392,8 +394,7 @@ theorem nonsplit_val_neg_one_imp_kappa_val_one (e : ℤ_[p])
       rw [K.addValuation_reg_ge_neg_one_iff K.eStar,
         ← K.data.anomalous_leading_digit_invariant K.hiota K.eStar e,
         ← K.addValuation_reg_ge_neg_one_iff e, hR]
-    -- Show `R(e*) - R(e) ∈ ℤ_[p]` is false in general, wait: `v_p(κ) ≥ 1`, so by
-    -- `anomalous_extra_vanishing_shift` with `k = 0`, `R(e) - R(e*) ∈ ℤ_[p]`!
+    -- Since `v_p(κ) ≥ 1`, `anomalous_extra_vanishing_shift` with `k = 0` gives `R(e) - R(e*) ∈ ℤ_[p]`.
     have hvan : PadicInt.toZMod (dotProduct K.data.w ((K.data.G1 K.eStar).adjugate *ᵥ K.data.w)) = 0 := by
       have hk1 : ((1 : ℤ) : WithTop ℤ) ≤ Padic.addValuation (K.data.kappa K.eStar) := by
         rw [K.anomalous_kappa_criterion K.eStar]
