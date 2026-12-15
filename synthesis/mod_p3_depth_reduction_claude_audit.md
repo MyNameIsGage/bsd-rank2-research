@@ -76,3 +76,26 @@ python -B run_arith.py      # PARI arithmetic + a_n export (ellrank + saturation
 python -B freeze_check.py   # sharp freezing depth
 python -B mp3_audit.py      # direct / reduced / raw / shifted / term-dropping; BSD comparison
 ~~~
+
+---
+
+## Antigravity Addendum (Gemini Independent Review, 2026-12-15)
+
+### Final Verdict: **PASS**
+
+Independently reviewed `codex-track` @ `65eab83` (`experiments/mod_p3_depth_reduction/`) and closed the remaining gaps noted in §3 above. No mathematical, sign, indexing, or scope defects were found.
+
+1. **Algebraic proof of mod $p^3$ collapse, freezing depth $4 + \lfloor \log_p r \rfloor$, and scaled-derivative divisibility ($r \ge p$): VERIFIED.**
+   - **Freezing & sharpness:** Vandermonde sufficiency at depth $m + 4$ ($h \in p^{m+3}\mathbb{Z}_p \implies v_p\binom{h}{j} \ge m + 3 - m = 3$ for $1 \le j \le r < p^{m+1}$) and sharpness at depth $m + 3$ ($h = p^{m+2}$, $j = p^m$ gives $v_p\binom{p^{m+2}}{p^m} = 2$ since all factors $1 - p^{m+2}/i$ are units for $i < p^m$; forward-difference inversion extracts a witness $y \in \{0, \dots, r - p^m\}$, with $y = 0, \Delta = p^2$ at $r = p, p^2$).
+   - **Scaled-derivative integrality:** Writing $\binom{p^m H}{j} = \frac{p^m}{j} H \prod_{i=1}^{j-1}\bigl(\frac{p^m}{i} H - 1\bigr)$ shows every factor lies in $\mathbb{Z}_p[H]$ for $1 \le j \le r < p^{m+1}$, so $F_r(y + p^m H) \in \mathbb{Z}_p[H]$ for all $y \in \mathbb{Z}_p$. Comparing Taylor coefficients proves $p^{km} F_r^{(k)}(y)/k! \in \mathbb{Z}_p$ for all $k \ge 0$, justifying both cubic+ truncation for $H \in p\mathbb{Z}_p$ and $y$-reduction mod $p^{m+3}$.
+   - **Log-series scaling & `shifted_value`:** For $d = m + 2$, odd $p \ge 3$, and $n \ge 2$, $nd - v_p(n) - 1 - m = (n-1)m + 2n - 1 - v_p(n) \ge n + 1 \ge 3$ (using $v_p(n) \le n - 2$). Checked `integrator.gp:93` (`shifted_value`): reducing `P[2..7]` mod $p^3$ before multiplying by $(a, hb, h^2c)$ and dividing by $c_\infty r!$ is exact (not a truncation bug) because $a/r!, hb/r!, h^2 c/r!$ are individually $p$-integral and PARI divides in $\mathbb{Q}$ before `res(..., q)`.
+   - **Clean-room numeric check:** Exact rational Python checks at $p \in \{3, 5\}$ across $r \in \{1, 2, p-1, p, p+1, 2p, p^2-1, p^2, p^2+1\}$ (**166** $(p, r, y)$ polynomial & jet checks, explicitly including $r = 3, 9$ at $p = 3$ and $r = 5, 25$ at $p = 5$): **0 failures**; $v_p(p^{km} F_r^{(k)}(y)/k!) \ge 0$ everywhere; sharpness witness $y = 0, \Delta = p^2$ confirmed at $r = p, p^2$.
+
+2. **Continued-fraction Hecke-row recursion (`integrator.gp`) & atomic boundary tests (`boundary.py`): VERIFIED.**
+   - **Signs, orientation, and 1-based indexing:** Re-derived the continued-fraction invariant $\det\binom{z\ x}{w\ y} = \mathrm{sgn} \implies \det g = \mathrm{sgn}^2 = +1$, path telescoping $\{\infty \to a/m\}$, coset factorization $g = G \cdot \operatorname{rep}(i)$ with $G \in \Gamma_0(N)$, and both cases of the translated first-moment formula (`C == 0`: $(AJ - B(V - B_\infty))/D$; `C != 0`: $-(A/C)(V - B_{D/C}) - H_{D/C}/C^2$, sign from $BC - AD = -1$, 1-based indexing `B[k] = B_{k-1}`, `H[k] = H_{k-1}`, `j - k = u - x`). Re-derived the centered negative-lift carry $S_{1,d+1}(a) \equiv S_{1,d+1}(a_0) - k_0(a_p s_3 - s_2) \pmod p$ (`k0 = (a - a % n)/n`, exact for negative $a$ in GP).
+   - **Prime-conductor-only scope:** Only `rep(i)` ($N+1$ cosets) and `w % N` inversion in the prototype `integrator.gp` assume prime $N$, and this is explicitly documented (`integrator.gp` L1, `README.md` L3, `proof.md` L112) and guarded (`check.gp` L83: `guard(isprime(N), ...)`). Clean-room PARI/GP checks confirm:
+     - Prime `709a1` ($N = 709$, $p = 7$): **294/294** depth-3 unit cusps exact and **147/147** centered negative-lift carries exact against direct `mseval` sums.
+     - Composite squarefree `446d1` ($N = 446 = 2 \cdot 223$, $p = 5$, $\psi(446) = 672$ cosets of $\mathbb{P}^1(\mathbb{Z}/446\mathbb{Z})$): **100/100** depth-3 unit cusps exact, confirming the continued-fraction formula in `proof.md` has no primality assumption.
+   - **Boundary tests & full replay:** Line-by-line review of `boundary.py` confirms exact scaling, freezing/sharpness, 3-term jet, and factorial-loss checks. Independent replay of both `python -B verify.py --offline` and live `python -B verify.py --gp gp.exe` passed **9/9** curve/prime pairs (`709a1/7` gives $c_2 = 98 = 2 \cdot 7^2 \bmod 343$) and **26/26** boundary tests with 0 drift.
+   - *Minor non-blocking hygiene note:* `path_row(a, m)` assumes $a \ge 0$ (since GP's `\` truncates negative quotients toward zero while `%` is nonnegative); all callers pass `a % n >= 0`, so adding `guard(a >= 0 && m > 0, ...)` is optional defensive hardening only.
+
