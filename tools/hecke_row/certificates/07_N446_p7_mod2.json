@@ -1,0 +1,160 @@
+{
+  "schema": "hecke-row/1",
+  "request": {
+    "model": [
+      1,
+      -1,
+      0,
+      -4,
+      4
+    ],
+    "p": 7,
+    "k": 2,
+    "degree": -1,
+    "engine": "exact",
+    "direct": true
+  },
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "curve": {
+    "model": [
+      1,
+      -1,
+      0,
+      -4,
+      4
+    ],
+    "conductor": 446,
+    "discriminant": 892,
+    "components": 2,
+    "torsion": 1,
+    "finite_tamagawa": 2,
+    "trace": -4,
+    "root_number": 1,
+    "factors": [
+      [
+        2,
+        1
+      ],
+      [
+        223,
+        1
+      ]
+    ],
+    "isogeny_lcm": 1
+  },
+  "hypotheses": {
+    "good": true,
+    "ordinary": true,
+    "nonanomalous": true,
+    "tamagawa_unit": true,
+    "torsion_unit": true,
+    "p_at_least_five": true,
+    "residual_surjectivity_witness": true
+  },
+  "image_witness": [
+    2,
+    2,
+    5,
+    -4,
+    -4
+  ],
+  "rank_bounds": [
+    2,
+    2
+  ],
+  "degree": 2,
+  "modulus": 49,
+  "symbols": {
+    "method": "exact",
+    "plus_denominator": 1,
+    "hecke_traces": 110,
+    "evenness_pairs": 990
+  },
+  "integral": {
+    "alpha": 10,
+    "parent_depth": 2,
+    "frozen_depth": 3,
+    "paired_parents": 21,
+    "unpaired_discs": 42,
+    "coefficients": [
+      0,
+      0,
+      7
+    ],
+    "c_r": 7,
+    "moments": [
+      0,
+      0,
+      28
+    ],
+    "lifted_functional": [
+      0,
+      0,
+      28
+    ],
+    "functional_modulus": 49,
+    "from_stirling": [
+      0,
+      0,
+      7
+    ],
+    "lower_moments_zero": true,
+    "lower_coefficients_zero": true,
+    "direct": [
+      0,
+      0,
+      7
+    ]
+  },
+  "bsd": {
+    "available": true,
+    "analytic_rank": 2,
+    "real_bsd_quotient": "1.00000000000000000000000000000000000000000000000000000000000",
+    "sha_analytic_estimate": 1,
+    "v_epsilon": 0,
+    "epsilon_unit_mod_p3": 310,
+    "v_R_gamma": 1,
+    "R_gamma_unit_mod_p3": 51,
+    "product": 7,
+    "agrees": true,
+    "precisions": [
+      16,
+      21
+    ],
+    "saturation_below": 16,
+    "basis_rational_pairs": [
+      [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "conclusion": {
+    "status": "certified",
+    "sha_p_primary_trivial_certified": true,
+    "valuation": 1,
+    "valuation_at_least": 1,
+    "upper_bound": 0,
+    "reasons": []
+  }
+}

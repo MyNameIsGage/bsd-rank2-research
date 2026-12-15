@@ -1,0 +1,132 @@
+{
+  "schema": "hecke-row/1",
+  "request": {
+    "model": [
+      0,
+      -1,
+      1,
+      -10,
+      -20
+    ],
+    "p": 7,
+    "k": 2,
+    "degree": -1,
+    "engine": "fricke",
+    "direct": true
+  },
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "curve": {
+    "model": [
+      0,
+      -1,
+      1,
+      -10,
+      -20
+    ],
+    "conductor": 11,
+    "discriminant": -161051,
+    "components": 1,
+    "torsion": 5,
+    "finite_tamagawa": 5,
+    "trace": -2,
+    "root_number": 1,
+    "factors": [
+      [
+        11,
+        1
+      ]
+    ],
+    "isogeny_lcm": 25
+  },
+  "hypotheses": {
+    "good": true,
+    "ordinary": true,
+    "nonanomalous": true,
+    "tamagawa_unit": true,
+    "torsion_unit": true,
+    "p_at_least_five": true,
+    "residual_surjectivity_witness": true
+  },
+  "image_witness": [
+    11,
+    5,
+    2,
+    -2,
+    -4
+  ],
+  "rank_bounds": [
+    0,
+    0
+  ],
+  "degree": 0,
+  "modulus": 49,
+  "symbols": {
+    "method": "fricke",
+    "grid": 250,
+    "omega_interval": [
+      25742622982163669482009968846621,
+      25742622982163669482009968846624
+    ],
+    "scale": 20282409603651670423947251286016,
+    "max_grid_error_billionths": 62922,
+    "coefficients_used": 5488,
+    "hecke_traces": 49,
+    "evenness_pairs": 171
+  },
+  "integral": {
+    "alpha": 26,
+    "parent_depth": 2,
+    "frozen_depth": 3,
+    "paired_parents": 21,
+    "unpaired_discs": 42,
+    "coefficients": [
+      12
+    ],
+    "c_r": 12,
+    "moments": [
+      12
+    ],
+    "lifted_functional": [
+      12
+    ],
+    "functional_modulus": 49,
+    "from_stirling": [
+      12
+    ],
+    "lower_moments_zero": true,
+    "lower_coefficients_zero": true,
+    "direct": [
+      12
+    ]
+  },
+  "bsd": {
+    "available": true,
+    "analytic_rank": 0,
+    "real_bsd_quotient": "1.00000000000000000000000000000000000000000000000000000000000",
+    "sha_analytic_estimate": 1,
+    "v_epsilon": 0,
+    "epsilon_unit_mod_p3": 256,
+    "v_R_gamma": 0,
+    "R_gamma_unit_mod_p3": 1,
+    "product": 12,
+    "agrees": true,
+    "precisions": [
+      12,
+      17
+    ],
+    "saturation_below": 16,
+    "basis_rational_pairs": []
+  },
+  "conclusion": {
+    "status": "certified",
+    "sha_p_primary_trivial_certified": true,
+    "valuation": 0,
+    "valuation_at_least": 0,
+    "upper_bound": 0,
+    "reasons": []
+  }
+}

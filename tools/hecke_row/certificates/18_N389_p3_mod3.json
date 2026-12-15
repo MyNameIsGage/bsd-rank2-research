@@ -1,0 +1,138 @@
+{
+  "schema": "hecke-row/1",
+  "request": {
+    "model": [
+      0,
+      1,
+      1,
+      -2,
+      0
+    ],
+    "p": 3,
+    "k": 3,
+    "degree": 4,
+    "engine": "auto",
+    "direct": true
+  },
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "curve": {
+    "model": [
+      0,
+      1,
+      1,
+      -2,
+      0
+    ],
+    "conductor": 389,
+    "discriminant": 389,
+    "components": 2,
+    "torsion": 1,
+    "finite_tamagawa": 1,
+    "trace": -2,
+    "root_number": 1,
+    "factors": [
+      [
+        389,
+        1
+      ]
+    ],
+    "isogeny_lcm": 1
+  },
+  "hypotheses": {
+    "good": true,
+    "ordinary": true,
+    "nonanomalous": false,
+    "tamagawa_unit": true,
+    "torsion_unit": true,
+    "p_at_least_five": false,
+    "residual_surjectivity_witness": false
+  },
+  "image_witness": [],
+  "rank_bounds": [
+    2,
+    2
+  ],
+  "degree": 4,
+  "modulus": 27,
+  "symbols": {
+    "method": "fricke",
+    "grid": 2,
+    "omega_interval": [
+      50507511159420588826042979623633,
+      50507511159420588826042979623640
+    ],
+    "scale": 20282409603651670423947251286016,
+    "max_grid_error_billionths": 909,
+    "coefficients_used": 19440,
+    "hecke_traces": 81,
+    "evenness_pairs": 121
+  },
+  "integral": {
+    "alpha": 4,
+    "parent_depth": 3,
+    "frozen_depth": 5,
+    "paired_parents": 9,
+    "unpaired_discs": 54,
+    "coefficients": [
+      0,
+      0,
+      26,
+      2,
+      25
+    ],
+    "c_r": 25,
+    "moments": [
+      0,
+      0,
+      23,
+      12,
+      20
+    ],
+    "lifted_functional": [
+      27,
+      54,
+      23,
+      66,
+      47
+    ],
+    "functional_modulus": 81,
+    "from_stirling": [
+      0,
+      0,
+      26,
+      2,
+      25
+    ],
+    "lower_moments_zero": false,
+    "lower_coefficients_zero": false,
+    "direct": [
+      0,
+      0,
+      26,
+      2,
+      25
+    ]
+  },
+  "bsd": {
+    "available": false
+  },
+  "conclusion": {
+    "status": "inconclusive",
+    "sha_p_primary_trivial_certified": false,
+    "valuation": 0,
+    "valuation_at_least": 0,
+    "upper_bound": null,
+    "reasons": [
+      "degree_does_not_match_proven_rank",
+      "lower_terms_nonzero",
+      "p_at_least_five_not_verified",
+      "nonanomalous_not_verified",
+      "residual_surjectivity_witness_not_verified",
+      "no_full_p_saturated_height_data"
+    ]
+  }
+}

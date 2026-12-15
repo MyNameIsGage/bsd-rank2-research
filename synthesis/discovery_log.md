@@ -495,6 +495,24 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED IN LEAN]** Hypothesis: the depth-3 collapse correction term is never exercised by the package witness. Confirmed (`witnessParent7` gives 0 ≡ 0); `parentNondeg` (S_b = 8) gives a direct depth-3 sum ≡ 7 (mod 49), matching the theorem, while the constant term alone is 0.
 - **[OBSERVATION]** Both package witnesses use non-curve parameters (a₇ = 8 violates Hasse); witnesses from actual curve heights remain an open lead.
 
+## 2026-12-15 [CODEX] Experiments 6 and 8 cross-audit
+
+[Questions](../verified_data/exp8_codex_audit/PLAN.md) · [Audit](exp6_fix_and_exp8_codex_audit.md) · [Scripts and replay](../verified_data/exp8_codex_audit/REPLAY.md)
+
+- **[VERIFIED NUMERICALLY]** Full Horner translation recovered all 14 [Taylor scans](../verified_data/exp8_codex_audit/taylor.json). The six ordinary hashes match. The unchanged Cremona scan prefix requires CRLF. Depth three on `2590c^(44)#3` is zero modulo 9, so a capped minimum there does not identify lambda. Depths four and five give (2,2).
+- **[VERIFIED NUMERICALLY]** The anomalous criterion passed all 1,178 [pairs](../verified_data/exp8_codex_audit/pairs.csv). GP confirmed all 13 Tamagawa exclusions. All 334 adjusted-point Fermat tests agreed through the second digit, including 288 at 3. The 11 [isogenies](../verified_data/exp8_codex_audit/summary.json) to torsion-free targets with zero index exponent have full image on the listed rational bases and finite reduction image of size m/p.
+- **[FALSIFIED]** High valuation alone fails to detect cancellation. The two terms on `7826f1/3` and `8228d1/3` have valuations 4 and 4 with sum of valuation 4. On `9842d1/3` the values are 5 and 6 with sum of valuation 5. Genuine joint cancellation appears on five other pairs, including `24646b1/3` and `14498a1/3`.
+- **[FALSIFIED / LEAD]** Index invariance under changes of rational lifts fails on all three rational 3-torsion examples. The 27 lifts give one zero and eight ones per curve while preserving both two-digit units and valuations, as reported in `e9e6890`. Seek an intrinsic description of the second-digit cases after allowing torsion translates.
+
+## 2026-12-15 [CODEX] Season 2 Experiment 9, standalone Hecke rows
+
+[Questions](../tools/hecke_row/PLAN.md) · [CLI](../tools/hecke_row/hecke_row.py) · [Method](../tools/hecke_row/METHOD.md) · [Test driver](../tools/hecke_row/suite.py) · [Certificates](../tools/hecke_row/suite.json)
+
+- **[VERIFIED NUMERICALLY]** Both precisions, ranks 0–4, and shifted degrees passed in 34 runs. All 29 direct coefficient comparisons and 28 available numerical BSD products agreed. Projective classes over prime powers worked at 664 and 944. On 709a1/7 the two-digit zero is unresolved and 98 mod 343 gives zero slack. Bad, supersingular and nonintegral cases produced no Sha certificate. The anomalous, Tamagawa-divisible and wrong-degree controls also withheld certification.
+- **[FALSIFIED / CORRECTION]** The torsion-only rounding grid failed the first trace at 11.a3/7. The connected symbol at 0 is 1/25. Allowing the isogeny-degree multiplier reproduced all three members of the conductor-11 class at 7 and all six at 14/13. The latter class was supersingular at 5 and 11.
+- **[VERIFIED NUMERICALLY]** The [fresh-process measurements](../tools/hecke_row/benchmark.json) at 7 mod 49 show lower peak memory and faster total time on 5077a1 and 8699a1. A uniform speed advantage is false. Exact PARI won on the four smaller levels. The fast method batches all final cusp values by denominator.
+- **[CONJECTURE / LEAD]** Can one bound the non-semistable optimal Manin factor sharply enough for a similarly certified unitary grid? Use the general exact backend as a control.
+
 ## 2026-12-15 [CODEX] Season 2 Experiment 7, ordinary Hecke rows modulo p³
 
 [Questions](../experiments/mod_p3_depth_reduction/plan.md) · [Proof](../experiments/mod_p3_depth_reduction/proof.md) · [GP integrator](../experiments/mod_p3_depth_reduction/integrator.gp) · [GP checks](../experiments/mod_p3_depth_reduction/check.gp) · [Replay](../experiments/mod_p3_depth_reduction/verify.py) · [Results](../experiments/mod_p3_depth_reduction/results.json) · [Parents](../experiments/mod_p3_depth_reduction/parents.json)
@@ -513,3 +531,11 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[FALSIFIED]** Hypothesis: the (mu, lambda) values (2,2), (1,4) read from c_0..c_6 are the invariants. All 25/125 coefficients of the depth-3/4 element give `10906l^(57)#2` = (1, 8) and `8778x^(-143)#2` = (0, 10); only `2590c^(44)#3` = (2, 2) stands. The "three-regime taxonomy" is not supported.
 - **[VERIFIED NUMERICALLY]** `53295337.a1` at p = 3: theta_2 = T^2 (T^2+3T+3)^2 and lambda^- = 4 reproduces and is stable at n = 4 (new layer); control N = 1531 has lambda^- = 2 at n = 2, 4; lambda^+ = 4 at n = 3.
 - **[LEAD]** Why do the p = 5 Sha = 25 targets have v(c_2) = 2 yet first-minimal coefficient at k = 8, 10? The relation between the extra p^2 in c_2 and the full Newton polygon (heights of c_k, 2 < k < 25) is open; n = 5 at p = 3 on `53295337.a1` (m = 729, ~2e7 coefficients) would test supersingular stabilisation further.
+
+## 2026-12-15 [CODEX] Experiment 9, Fricke period regression
+
+Does replacing the mixed endpoints preserve every rounded symbol in all 21 Fricke grids? Do the audit's rounded AGM updates preserve a lower and upper bound on small integer endpoint pairs, including when a sum is odd? Does a mixed-rounding failure reach real period intervals for small integral models [0,0,0,A,B] with |A|, |B| <= 20? Limit each comparison to 85 seconds.
+
+- **[FALSIFIED]** The two-loop sketch in Gemini's audit (`0fe2d7f`, section 3.2) passed the 20 named curves but its mixed rounding does not preserve both bounds. Starting at (1,7) gives (2,4) then (2,3), while the exact second geometric mean is sqrt(4 sqrt(7)) > 3. Each rounded mean feeds both updates.
+- **[VERIFIED NUMERICALLY]** The sketch missed 5 of 1,676 nonsingular models with a3 = 0. Extending the same box to a3 = 1 gave 8 misses among 1,681 models. Four have squarefree conductor, with (A,B) equal to (2,0), (4,14), (7,-1) and (8,17). On each, the lower period endpoint exceeded the scaled PARI floor by one. These four are now permanent [suite controls](../tools/hecke_row/suite.py). Rounding both means down for the lower pair and up for the upper pair enclosed all 3,357 models against PARI/GP 2.19.1 at 120 decimal digits, including 1,059 with squarefree conductor.
+- **[VERIFIED NUMERICALLY]** [Comparison script](../verified_data/fricke_agm/compare.py) · [Receipt](../verified_data/fricke_agm/comparison.json). Compared with `787cae4`, only 17 period intervals changed across 34 certificates. Re-evaluating every layer with both sets of bounds gave identical integers for 25,811 grid entries. No new Sha claim follows from these checks.
