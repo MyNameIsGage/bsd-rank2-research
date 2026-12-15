@@ -494,3 +494,12 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED IN LEAN]** Hypothesis: the extra hypotheses of `nonsplit_val_neg_one_imp_kappa_val_one` and `both_mechanisms_imp_kappa_val_ge_two` might be jointly unsatisfiable with `AnomalousKappaData`. Falsified: rank-2 p = 5 models `kNonsplitVm1` (κ = 5), `kSplitOnly` (κ = −10, v₅(R) = −2) and `kBoth` (κ = 150) inhabit all three branches.
 - **[VERIFIED IN LEAN]** Hypothesis: the depth-3 collapse correction term is never exercised by the package witness. Confirmed (`witnessParent7` gives 0 ≡ 0); `parentNondeg` (S_b = 8) gives a direct depth-3 sum ≡ 7 (mod 49), matching the theorem, while the constant term alone is 0.
 - **[OBSERVATION]** Both package witnesses use non-curve parameters (a₇ = 8 violates Hasse); witnesses from actual curve heights remain an open lead.
+
+## 2026-12-15 — Claude cross-audit of Season 2 Experiment 6 (Sha[p^inf] detection, rank 2)
+
+[Report](nontrivial_sha_rank2_claude_audit.md) · [Receipts](../verified_data/nontrivial_sha_rank2_claude_audit/README.md)
+
+- **[VERIFIED NUMERICALLY]** Independent PARI arithmetic and own Fourier evaluator reproduce all six ordinary (E, p) pairs: #Sha_an = 1, 1, 1, 25, 25, 9, c2 mod p^2 and p^3 (and mod 81 on `2590c^(44)#3`) equal Tam*eps_p*#Sha*R_gamma, and the paired cancellation 10 + 15 = 0 (mod 25) on `8778x^(-143)#2`. Also T_7 Hecke checks and split-point independence pass.
+- **[FALSIFIED]** Hypothesis: the (mu, lambda) values (2,2), (1,4) read from c_0..c_6 are the invariants. All 25/125 coefficients of the depth-3/4 element give `10906l^(57)#2` = (1, 8) and `8778x^(-143)#2` = (0, 10); only `2590c^(44)#3` = (2, 2) stands. The "three-regime taxonomy" is not supported.
+- **[VERIFIED NUMERICALLY]** `53295337.a1` at p = 3: theta_2 = T^2 (T^2+3T+3)^2 and lambda^- = 4 reproduces and is stable at n = 4 (new layer); control N = 1531 has lambda^- = 2 at n = 2, 4; lambda^+ = 4 at n = 3.
+- **[LEAD]** Why do the p = 5 Sha = 25 targets have v(c_2) = 2 yet first-minimal coefficient at k = 8, 10? The relation between the extra p^2 in c_2 and the full Newton polygon (heights of c_k, 2 < k < 25) is open; n = 5 at p = 3 on `53295337.a1` (m = 729, ~2e7 coefficients) would test supersingular stabilisation further.

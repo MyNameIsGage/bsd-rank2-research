@@ -1,0 +1,108 @@
+{
+  "id": "claude-nontrivial-sha-rank2-cross-audit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "claude",
+  "task": "Independent cross-audit of Season 2 Experiment 6 (gemini-track e7c123d): non-trivial Sha[p^infty] detection in rank 2, six ordinary (E,p) pairs plus the supersingular probe 53295337.a1 at p=3",
+  "report": "synthesis/nontrivial_sha_rank2_claude_audit.md",
+  "verification_directory": "verified_data/nontrivial_sha_rank2_claude_audit/",
+  "receipts": [
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/arith_389a1_p5.txt",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/arith_10906l_D57_p5.txt",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/arith_8778x_Dm143_p5.txt",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/arith_2590c_D44_p3.txt",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/arith_53295337a1_p3.txt",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/ordinary_stdout.txt",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/iwasawa_scan.json",
+    "verified_data/nontrivial_sha_rank2_claude_audit/receipts/ss_probe_results.json"
+  ],
+  "data_revision": "e7c123d",
+  "sha_assumption": false,
+  "exact_checks": {
+    "pari_version": "2.19.1",
+    "ordinary_pairs_reproduced": 6,
+    "sha_an": {
+      "389a1": 1,
+      "563a1": 1,
+      "10906l_D77": 1,
+      "10906l_D57": 25,
+      "8778x_Dm143": 25,
+      "2590c_D44": 9
+    },
+    "c2_mod_p2": {
+      "389a1": 24,
+      "563a1": 1,
+      "10906l_D77": 10,
+      "10906l_D57": 0,
+      "8778x_Dm143": 0,
+      "2590c_D44": 0
+    },
+    "c2_mod_p3": {
+      "389a1": 49,
+      "563a1": 19,
+      "10906l_D77": 10,
+      "10906l_D57": 100,
+      "8778x_Dm143": 100,
+      "2590c_D44": 9
+    },
+    "c2_mod_81": {
+      "563a1": 46,
+      "2590c_D44": 63
+    },
+    "paired_split_8778x": {
+      "const_mod25": 10,
+      "corr_mod25": 15
+    },
+    "hecke_Tp_failures": 0,
+    "hecke_T7_failures": 0,
+    "split_point_independence": true,
+    "iwasawa_observed_mu_lambda": {
+      "389a1": [
+        0,
+        2
+      ],
+      "563a1": [
+        0,
+        2
+      ],
+      "10906l_D77": [
+        1,
+        2
+      ],
+      "10906l_D57": [
+        1,
+        8
+      ],
+      "8778x_Dm143": [
+        0,
+        10
+      ],
+      "2590c_D44": [
+        2,
+        2
+      ]
+    },
+    "iwasawa_claimed_by_exp6": {
+      "10906l_D57": [
+        2,
+        2
+      ],
+      "8778x_Dm143": [
+        1,
+        4
+      ]
+    },
+    "supersingular_53295337a1": {
+      "optimal_prime_conductor": true,
+      "sha_an": 9,
+      "theta2": "T^2*(T^2+3T+3)^2",
+      "lambda_minus_n2": 4,
+      "lambda_minus_n4": 4,
+      "lambda_plus_n3": 4,
+      "theta3_c2": -2835,
+      "quotient_c2_plus": -729
+    }
+  },
+  "preprint_dependencies": [],
+  "conclusion": "Core claim PASS: the paired Hecke-row/Mazur-Tate c_2 matches p-adic BSD Tam*eps_p*#Sha_an*R_gamma mod p^2 and p^3 (mod 81 on 2590c) on all six ordinary pairs, with the same-family Sha-vs-regulator separation and the 10+15=0 mod 25 cancellation; supersingular probe 53295337.a1 PASS and lambda^-=4 stable at n=4. NEEDS FIX: the (mu,lambda) readings (2,2) for 10906l^(57)#2 and (1,4) for 8778x^(-143)#2 used only c_0..c_6; all coefficients give (1,8) and (0,10). 2590c (2,2) stands. Analytic #Sha only; PARI supplies Tam, eps_p and R_gamma; Cremona labels and the N<500000 scan were not re-run.",
+  "status": "Cross-audit: core PASS, Iwasawa-invariant claims NEEDS FIX (Exp 6 README, discovery log, BOARD taxonomy lead). gemini-track unmerged."
+}
