@@ -1,0 +1,342 @@
+{
+  "01_N389_p5_mod2.json": {
+    "curve": "389a1",
+    "p": 5,
+    "k": 2,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 24,
+    "status": "certified"
+  },
+  "02_N389_p5_mod3.json": {
+    "curve": "389a1",
+    "p": 5,
+    "k": 3,
+    "r": 2,
+    "engine": "fricke",
+    "direct": true,
+    "c": 49,
+    "status": "certified"
+  },
+  "03_N389_p11_mod3.json": {
+    "curve": "389a1",
+    "p": 11,
+    "k": 3,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 1252,
+    "status": "certified"
+  },
+  "04_N709_p7_mod2.json": {
+    "curve": "709a1",
+    "p": 7,
+    "k": 2,
+    "r": 2,
+    "engine": "fricke",
+    "direct": true,
+    "c": 0,
+    "status": "vanishing_modulus"
+  },
+  "05_N709_p7_mod3.json": {
+    "curve": "709.a1",
+    "p": 7,
+    "k": 3,
+    "r": 2,
+    "engine": "fricke",
+    "direct": true,
+    "c": 98,
+    "status": "certified"
+  },
+  "06_N709_p7_mod3.json": {
+    "curve": "709a1",
+    "p": 7,
+    "k": 3,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 98,
+    "status": "certified"
+  },
+  "07_N446_p7_mod2.json": {
+    "curve": "446.a1",
+    "p": 7,
+    "k": 2,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 7,
+    "status": "certified"
+  },
+  "08_N446_p7_mod3.json": {
+    "curve": "446d1",
+    "p": 7,
+    "k": 3,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 105,
+    "status": "certified"
+  },
+  "09_N446_p7_mod3.json": {
+    "curve": "446d1",
+    "p": 7,
+    "k": 3,
+    "r": 2,
+    "engine": "fricke",
+    "direct": true,
+    "c": 105,
+    "status": "certified"
+  },
+  "10_N664_p7_mod2.json": {
+    "curve": "664a1",
+    "p": 7,
+    "k": 2,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 18,
+    "status": "certified"
+  },
+  "11_N664_p7_mod3.json": {
+    "curve": "664a1",
+    "p": 7,
+    "k": 3,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 116,
+    "status": "certified"
+  },
+  "12_N944_p5_mod2.json": {
+    "curve": "[0,0,0,-19,34]",
+    "p": 5,
+    "k": 2,
+    "r": 2,
+    "engine": "exact",
+    "direct": true,
+    "c": 21,
+    "status": "certified"
+  },
+  "13_N5077_p7_mod2.json": {
+    "curve": "5077a1",
+    "p": 7,
+    "k": 2,
+    "r": 3,
+    "engine": "exact",
+    "direct": true,
+    "c": 30,
+    "status": "certified"
+  },
+  "14_N5077_p7_mod3.json": {
+    "curve": "5077a1",
+    "p": 7,
+    "k": 3,
+    "r": 3,
+    "engine": "fricke",
+    "direct": true,
+    "c": 226,
+    "status": "certified"
+  },
+  "15_N18562_p7_mod2.json": {
+    "curve": "18562c1",
+    "p": 7,
+    "k": 2,
+    "r": 3,
+    "engine": "fricke",
+    "direct": false,
+    "c": 15,
+    "status": "certified"
+  },
+  "16_N234446_p7_mod2.json": {
+    "curve": "234446a1",
+    "p": 7,
+    "k": 2,
+    "r": 4,
+    "engine": "fricke",
+    "direct": false,
+    "c": 21,
+    "status": "certified"
+  },
+  "17_N37_p5_mod3.json": {
+    "curve": "37.a1",
+    "p": 5,
+    "k": 3,
+    "r": 1,
+    "engine": "fricke",
+    "direct": true,
+    "c": 71,
+    "status": "certified"
+  },
+  "18_N389_p3_mod3.json": {
+    "curve": "389a1",
+    "p": 3,
+    "k": 3,
+    "r": 4,
+    "engine": "fricke",
+    "direct": true,
+    "c": 25,
+    "status": "inconclusive"
+  },
+  "19_N389_p5_mod2.json": {
+    "curve": "389a1",
+    "p": 5,
+    "k": 2,
+    "r": 5,
+    "engine": "fricke",
+    "direct": true,
+    "c": 11,
+    "status": "inconclusive"
+  },
+  "20_N389_p5_mod3.json": {
+    "curve": "389a1",
+    "p": 5,
+    "k": 3,
+    "r": 5,
+    "engine": "exact",
+    "direct": true,
+    "c": 111,
+    "status": "inconclusive"
+  },
+  "21_N446_p5_mod3.json": {
+    "curve": "446d1",
+    "p": 5,
+    "k": 3,
+    "r": 2,
+    "engine": "fricke",
+    "direct": true,
+    "c": 30,
+    "status": "inconclusive"
+  },
+  "22_N1141_p5_mod3.json": {
+    "curve": "1141a1",
+    "p": 5,
+    "k": 3,
+    "r": 2,
+    "engine": "fricke",
+    "direct": true,
+    "c": 0,
+    "status": "vanishing_modulus"
+  },
+  "23_N389_p389_mod2.json": {
+    "curve": "389a1",
+    "p": 389,
+    "k": 2,
+    "r": null,
+    "engine": null,
+    "direct": false,
+    "c": null,
+    "status": "unsupported"
+  },
+  "24_N389_p107_mod3.json": {
+    "curve": "389a1",
+    "p": 107,
+    "k": 3,
+    "r": null,
+    "engine": null,
+    "direct": false,
+    "c": null,
+    "status": "unsupported"
+  },
+  "25_N11_p5_mod2.json": {
+    "curve": "11a1",
+    "p": 5,
+    "k": 2,
+    "r": 0,
+    "engine": null,
+    "direct": false,
+    "c": null,
+    "status": "unsupported"
+  },
+  "26_N11_p7_mod2.json": {
+    "curve": "11a1",
+    "p": 7,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 12,
+    "status": "certified"
+  },
+  "27_N11_p7_mod2.json": {
+    "curve": "11.a1",
+    "p": 7,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 11,
+    "status": "certified"
+  },
+  "28_N11_p7_mod2.json": {
+    "curve": "[0,-1,1,0,0]",
+    "p": 7,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 22,
+    "status": "certified"
+  },
+  "29_N14_p13_mod2.json": {
+    "curve": "[1,0,1,4,-6]",
+    "p": 13,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 148,
+    "status": "certified"
+  },
+  "30_N14_p13_mod2.json": {
+    "curve": "[1,0,1,-1,0]",
+    "p": 13,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 162,
+    "status": "certified"
+  },
+  "31_N14_p13_mod2.json": {
+    "curve": "[1,0,1,-171,-874]",
+    "p": 13,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 106,
+    "status": "certified"
+  },
+  "32_N14_p13_mod2.json": {
+    "curve": "[1,0,1,-36,-70]",
+    "p": 13,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 148,
+    "status": "certified"
+  },
+  "33_N14_p13_mod2.json": {
+    "curve": "[1,0,1,-11,12]",
+    "p": 13,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 162,
+    "status": "certified"
+  },
+  "34_N14_p13_mod2.json": {
+    "curve": "[1,0,1,-2731,-55146]",
+    "p": 13,
+    "k": 2,
+    "r": 0,
+    "engine": "fricke",
+    "direct": true,
+    "c": 106,
+    "status": "certified"
+  }
+}

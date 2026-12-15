@@ -495,6 +495,15 @@ The comparison tests the basis change of the residual determinant, a square-clas
 - **[VERIFIED IN LEAN]** Hypothesis: the depth-3 collapse correction term is never exercised by the package witness. Confirmed (`witnessParent7` gives 0 ≡ 0); `parentNondeg` (S_b = 8) gives a direct depth-3 sum ≡ 7 (mod 49), matching the theorem, while the constant term alone is 0.
 - **[OBSERVATION]** Both package witnesses use non-curve parameters (a₇ = 8 violates Hasse); witnesses from actual curve heights remain an open lead.
 
+## 2026-12-15 [CODEX] Season 2 Experiment 9, standalone Hecke rows
+
+[Questions](../tools/hecke_row/PLAN.md) · [CLI](../tools/hecke_row/hecke_row.py) · [Method](../tools/hecke_row/METHOD.md) · [Test driver](../tools/hecke_row/suite.py) · [Certificates](../tools/hecke_row/suite.json)
+
+- **[VERIFIED NUMERICALLY]** Both precisions, ranks 0–4, and shifted degrees passed in 34 runs. All 29 direct coefficient comparisons and 28 available numerical BSD products agreed. Projective classes over prime powers worked at 664 and 944. On 709a1/7 the two-digit zero is unresolved and 98 mod 343 gives zero slack. Bad, supersingular and nonintegral cases produced no Sha certificate. The anomalous, Tamagawa-divisible and wrong-degree controls also withheld certification.
+- **[FALSIFIED / CORRECTION]** The torsion-only rounding grid failed the first trace at 11.a3/7. The connected symbol at 0 is 1/25. Allowing the isogeny-degree multiplier reproduced all three members of the conductor-11 class at 7 and all six at 14/13. The latter class was supersingular at 5 and 11.
+- **[VERIFIED NUMERICALLY]** The [fresh-process measurements](../tools/hecke_row/benchmark.json) at 7 mod 49 show lower peak memory and faster total time on 5077a1 and 8699a1. A uniform speed advantage is false. Exact PARI won on the four smaller levels. The fast method batches all final cusp values by denominator.
+- **[CONJECTURE / LEAD]** Can one bound the non-semistable optimal Manin factor sharply enough for a similarly certified unitary grid? Use the general exact backend as a control.
+
 ## 2026-12-15 [CODEX] Season 2 Experiment 7, ordinary Hecke rows modulo p³
 
 [Questions](../experiments/mod_p3_depth_reduction/plan.md) · [Proof](../experiments/mod_p3_depth_reduction/proof.md) · [GP integrator](../experiments/mod_p3_depth_reduction/integrator.gp) · [GP checks](../experiments/mod_p3_depth_reduction/check.gp) · [Replay](../experiments/mod_p3_depth_reduction/verify.py) · [Results](../experiments/mod_p3_depth_reduction/results.json) · [Parents](../experiments/mod_p3_depth_reduction/parents.json)

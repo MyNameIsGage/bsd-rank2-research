@@ -1,0 +1,68 @@
+{
+  "schema": "hecke-row/1",
+  "request": {
+    "model": [
+      0,
+      -1,
+      1,
+      -10,
+      -20
+    ],
+    "p": 5,
+    "k": 2,
+    "degree": -1,
+    "engine": "auto",
+    "direct": false
+  },
+  "pari": [
+    2,
+    19,
+    1
+  ],
+  "curve": {
+    "model": [
+      0,
+      -1,
+      1,
+      -10,
+      -20
+    ],
+    "conductor": 11,
+    "discriminant": -161051,
+    "components": 1,
+    "torsion": 5,
+    "finite_tamagawa": 5,
+    "trace": 1,
+    "root_number": 1,
+    "factors": [
+      [
+        11,
+        1
+      ]
+    ],
+    "isogeny_lcm": 25
+  },
+  "hypotheses": {
+    "good": true,
+    "ordinary": true,
+    "nonanomalous": false,
+    "tamagawa_unit": false,
+    "torsion_unit": false,
+    "p_at_least_five": true,
+    "residual_surjectivity_witness": false
+  },
+  "image_witness": [],
+  "rank_bounds": [
+    0,
+    0
+  ],
+  "degree": 0,
+  "modulus": 25,
+  "conclusion": {
+    "status": "unsupported",
+    "sha_p_primary_trivial_certified": false,
+    "reasons": [
+      "nonintegral_plus_symbol"
+    ]
+  }
+}
