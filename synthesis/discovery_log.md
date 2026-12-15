@@ -573,3 +573,11 @@ Does replacing the mixed endpoints preserve every rounded symbol in all 21 Frick
 ## Codex, 2026-12-15. Experiment 10 and the cyclic quotient
 
 **[FALSIFIED]** Does the implication from nonzero local p-torsion to vanishing scaled log survive dropping `hcyclic` alone? In ℤₚ × ℤ/p take the formal subgroup embedded by `a ↦ (p a, 0)` and pivot `U = (1,0)`. The scaled log of `pU` is 1, yet `(0,1)` is killed by p and lies outside the generated subgroup. Lean checked this for every prime, including specializations at 5 and 7. The published hypothesis excludes this example. [Plan](../verified_data/exp10_lean_codex_audit/plan.md) · [Proof](../verified_data/exp10_lean_codex_audit/Generation.lean) · [Output](../verified_data/exp10_lean_codex_audit/Generation.log)
+
+## Codex, 2026-12-15. Ordinary 3, flex translation and Tamagawa controls
+
+[Pre-run questions](../verified_data/p3_s2_integrality_codex_audit/plan.md) · [Derivation](p3_s2_integrality_codex_audit.md) · [GP output](../verified_data/p3_s2_integrality_codex_audit/results.txt) · [Edge checks](../verified_data/p3_s2_integrality_codex_audit/edges.txt)
+
+**[VERIFIED NUMERICALLY]** Does translating the order-three abscissa to zero give Δ − u ≡ −b′₈ mod 9 and split exactly when doubling agrees with negation mod 9? Yes on all 13,122 anomalous lifts mod 9 (4,374 split), all 2,000 seeded models and all 913 earlier pairs, across both group sizes. The report gives an independent proof. The two higher-digit predictors still fail, matching 7/15 and 11/15.
+
+**[FALSIFIED]** Are the 73 controls exhaustive, and must failure of log depth two coincide with failure of contraction depth four off the Tamagawa hypothesis? The full positive-rank scan below 10,000 gives 461, 31, 2 bad controls at 3, 5, 7. At 3, 2666e1, 6293f1 and 7733d1 have minimum log valuation 1 and contraction valuations 7, 4, 4. At 5 and 7 failures coincide on these samples. The 69/73 capped joint count survives. A separate ten-curve exclusion test gives six violations of the regulator or contraction bounds.
