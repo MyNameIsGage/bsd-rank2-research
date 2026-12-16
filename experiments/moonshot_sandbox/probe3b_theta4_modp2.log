@@ -1,0 +1,6 @@
+MODP2|1613a1|p=5|cinf=2|Rw=10|Rpw=7|obs_p=20|pred_p=20|match_p=1|obs_m=16|pred_m_neg=16|pred_m_pos=9|match_m=1
+MODP2|1483a1|p=5|cinf=1|Rw=11|Rpw=24|obs_p=9|pred_p=9|match_p=1|obs_m=24|pred_m_neg=24|pred_m_pos=1|match_m=1
+MODP2|2117a1|p=5|cinf=2|Rw=17|Rpw=17|obs_p=1|pred_p=1|match_p=1|obs_m=18|pred_m_neg=18|pred_m_pos=7|match_m=1
+MODP2|2059a1|p=7|cinf=1|Rw=44|Rpw=10|obs_p=12|pred_p=12|match_p=1|obs_m=21|pred_m_neg=21|pred_m_pos=28|match_m=1
+MODP2|1933a1|p=7|cinf=1|Rw=46|Rpw=44|obs_p=10|pred_p=10|match_p=1|obs_m=25|pred_m_neg=25|pred_m_pos=24|match_m=1
+Elapsed: 0.36s
