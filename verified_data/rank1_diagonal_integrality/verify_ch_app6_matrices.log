@@ -1,0 +1,12 @@
+[Brandt389] h=33, mass=97/3, built in 1.15s (buckets=5)
+[Brandt389] Verified B_2..B_13 eigenfunction phi_f in 10.38s! <phi,phi>_B = 40
+Diagonal pi = 3 - sqrt(-2): u1=68 (mod 121), u2=105 (mod 121)
+Origin-shift multiplier c = u1/u2 = 994 (mod 1331); discrete log of <c> base (1+11) = 84 (mod 121)
+[PROVED/VERIFIED] Exact ideal-class identity P_k^a (printed r_k(a)) == tilde_P_k^(a * c^k) for k=1,2: 12/12 PASS
+T_11 Hecke on printed P_1^a with SAME a in P_2^(a+mq): 0/10
+T_11 Hecke on printed P_1^a with SHIFTED a*c^-1 in P_2: 10/10
+CASE tilde_unshifted__printed      : theta[:5]=[0, 0, 43, 4, 118], dist_mismatches(n1->n2)=6/11, CH_Table1_matches=[{'m': 1, 'scalar_mod_121': 34, 'shift_s': 78}, {'m': 120, 'scalar_mod_121': 34, 'shift_s': 83}]
+CASE tilde_unshifted__fixed        : theta[:5]=[0, 0, 73, 49, 54], dist_mismatches(n1->n2)=0/11, CH_Table1_matches=[{'m': 1, 'scalar_mod_121': 25, 'shift_s': 78}, {'m': 120, 'scalar_mod_121': 25, 'shift_s': 83}]
+CASE printed_ch_matrix__printed    : theta[:5]=[0, 0, 43, 14, 23], dist_mismatches(n1->n2)=10/11, CH_Table1_matches=[]
+CASE printed_ch_matrix__fixed      : theta[:5]=[0, 0, 73, 34, 70], dist_mismatches(n1->n2)=10/11, CH_Table1_matches=[]
+Wrote C:\Users\BanyAI\Documents\BSD_Gemini\verified_data\rank1_diagonal_integrality\verify_ch_app6_matrices.json
