@@ -1,0 +1,3 @@
+﻿[PROVED] Fresh build + strict Audit.lean passed: 43/43 axiom reports standard-only (29 prior + 14 new).
+[PROVED] Forbidden-token scan across 19 Lean files: 0 hits.
+[PROVED] TameWitness.lean (pre-factorization + Ota-Rubin headers) and SplitHeight.lean unchanged; BullachHonnor.lean cleanly isolated.

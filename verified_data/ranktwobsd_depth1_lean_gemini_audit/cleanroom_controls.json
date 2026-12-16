@@ -1,0 +1,166 @@
+[
+  {
+    "curve": "389a1",
+    "q": 7,
+    "r": 281,
+    "disc": 389,
+    "c_inf": 2,
+    "a_q": -5,
+    "ord_E_Fq": 13,
+    "anomalous_at_q": false,
+    "a_r": -12,
+    "E_Fr_group": [
+      42,
+      7
+    ],
+    "fully_split_Eq": true,
+    "v_q_r_minus_1": 1,
+    "least_prim_root_g": 3,
+    "ms_denominator": 1,
+    "raw_numerator_bins": [
+      0,
+      -2,
+      2,
+      2,
+      -2,
+      0,
+      0
+    ],
+    "normalized_bins": [
+      0,
+      -2,
+      2,
+      2,
+      -2,
+      0,
+      0
+    ],
+    "raw_quadratic_sum": -4,
+    "c0_mod_q": 0,
+    "c1_mod_q": 0,
+    "c2_mod_q": 3,
+    "w_squared_mod_q": 2,
+    "predicted_h_neg_cinf_w2": 3,
+    "generator_scaling_invariant": true
+  },
+  {
+    "curve": "389a1",
+    "q": 5,
+    "r": 1171,
+    "disc": 389,
+    "c_inf": 2,
+    "a_q": -3,
+    "ord_E_Fq": 9,
+    "anomalous_at_q": false,
+    "a_r": -3,
+    "E_Fr_group": [
+      235,
+      5
+    ],
+    "fully_split_Eq": true,
+    "v_q_r_minus_1": 1,
+    "least_prim_root_g": 2,
+    "ms_denominator": 1,
+    "raw_numerator_bins": [
+      -8,
+      8,
+      -8,
+      4,
+      4
+    ],
+    "normalized_bins": [
+      -8,
+      8,
+      -8,
+      4,
+      4
+    ],
+    "raw_quadratic_sum": 28,
+    "c0_mod_q": 0,
+    "c1_mod_q": 0,
+    "c2_mod_q": 3,
+    "w_squared_mod_q": 1,
+    "predicted_h_neg_cinf_w2": 3,
+    "generator_scaling_invariant": true
+  },
+  {
+    "curve": "433a1",
+    "q": 5,
+    "r": 10711,
+    "disc": -433,
+    "c_inf": 1,
+    "a_q": -4,
+    "ord_E_Fq": 10,
+    "anomalous_at_q": true,
+    "a_r": 137,
+    "E_Fr_group": [
+      2115,
+      5
+    ],
+    "fully_split_Eq": true,
+    "v_q_r_minus_1": 1,
+    "least_prim_root_g": 3,
+    "ms_denominator": 2,
+    "raw_numerator_bins": [
+      24,
+      -58,
+      68,
+      -58,
+      24
+    ],
+    "normalized_bins": [
+      12,
+      -29,
+      34,
+      -29,
+      12
+    ],
+    "raw_quadratic_sum": 38,
+    "c0_mod_q": 0,
+    "c1_mod_q": 0,
+    "c2_mod_q": 4,
+    "w_squared_mod_q": 1,
+    "predicted_h_neg_cinf_w2": 4,
+    "generator_scaling_invariant": true
+  },
+  {
+    "curve": "389a1",
+    "q": 5,
+    "r": 1831,
+    "disc": 389,
+    "c_inf": 2,
+    "a_q": -3,
+    "ord_E_Fq": 9,
+    "anomalous_at_q": false,
+    "a_r": 7,
+    "E_Fr_group": [
+      365,
+      5
+    ],
+    "fully_split_Eq": true,
+    "v_q_r_minus_1": 1,
+    "least_prim_root_g": 3,
+    "ms_denominator": 1,
+    "raw_numerator_bins": [
+      2,
+      -8,
+      -8,
+      2,
+      12
+    ],
+    "normalized_bins": [
+      2,
+      -8,
+      -8,
+      2,
+      12
+    ],
+    "raw_quadratic_sum": 70,
+    "c0_mod_q": 0,
+    "c1_mod_q": 0,
+    "c2_mod_q": 0,
+    "w_squared_mod_q": 0,
+    "predicted_h_neg_cinf_w2": 0,
+    "generator_scaling_invariant": true
+  }
+]

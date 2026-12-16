@@ -1,0 +1,46 @@
+{
+  "id": "gemini-ranktwobsd-depth1-lean-audit-2026-12-16",
+  "date": "2026-12-16",
+  "agent": "gemini",
+  "task": "Independent cross-audit of Codex commit 4956957 (Lean 4 depth-one Bullach-Honnor tame witness upgrade in RankTwoBSD)",
+  "reports": [
+    "synthesis/ranktwobsd_depth1_lean_gemini_audit.md"
+  ],
+  "verification_directory": "verified_data/ranktwobsd_depth1_lean_gemini_audit/",
+  "receipts": [
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/fresh_build.log",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/fresh_audit.log",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/AllAxioms_Depth1.lean",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/all_axioms_depth1.log",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/check_fresh_audit.py",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/check_fresh_audit.log",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/verify_controls_cleanroom.py",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/cleanroom_controls.log",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/cleanroom_controls.json",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/Depth1Witnesses.lean",
+    "verified_data/ranktwobsd_depth1_lean_gemini_audit/depth1_witnesses.log"
+  ],
+  "exact_checks": {
+    "target_commit": "4956957530d98b15370491fe83c212fd165f9789",
+    "parent_commit": "ee861f0",
+    "lean_version": "4.36.0",
+    "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "fresh_lake_build_jobs": 5624,
+    "fresh_examples_build_jobs": 5609,
+    "strict_audit_exit": 0,
+    "audit_log_byte_identical_lf": true,
+    "selected_axiom_checks": 43,
+    "prior_axiom_checks_preserved": 29,
+    "full_namespace_collect_axioms_checked": 103,
+    "full_namespace_collect_axioms_bad": 0,
+    "forbidden_token_hits": 0,
+    "cleanroom_pari_controls_passed": 4,
+    "independent_witness_theorems_passed": 17,
+    "independent_witness_exit": 0
+  },
+  "preprint_dependencies": [
+    "Bullach-Honnor arXiv:2511.07203v1 Hyp 1.2 and Thm 1.4(b) supplied via Inputs.bhFitting"
+  ],
+  "conclusion": "PASS WITH NOTES (no code changes required): Fresh isolated build from empty .lake/build, strict -DwarningAsError=true Audit.lean (43/43 standard axioms, byte-identical 540-line log), full-namespace Lean.collectAxioms (103/103 standard-only), forbidden-token scan (0 hits across 19 files), Ota-Rubin/SplitHeight path-separation regression checks, clean-room PARI/GP replay of all 4 depth-one controls (including anomalous 433a1/5 and zero-moment control 389a1/5/1831), and 17/17 independent Lean 4 non-vacuity branch witnesses (Depth1Witnesses.lean) all pass. Zero smuggling found; scope notes document interface-guard fields, completely-split RayPrime narrowing, and Phase 2 refactoring touchpoints.",
+  "status": "PASS WITH NOTES"
+}
