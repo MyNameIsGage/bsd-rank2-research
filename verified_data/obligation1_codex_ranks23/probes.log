@@ -1,0 +1,21 @@
+[VERIFIED NUMERICALLY] [389, 7, 281] U=[7, 14; -14, 14] index/#D=1 denominators=[3, 4; 0, 3] Tate=[4, 3; 0, 4] weighted=2
+[VERIFIED NUMERICALLY] [389, 5, 1171] U=[30, -5; 25, 35] index/#D=1 denominators=[4, 0; 4, 4] Tate=[1, 0; 1, 1] weighted=1
+[VERIFIED NUMERICALLY] [433, 5, 10711] U=[30, 235; -15, 235] index/#D=1 denominators=[4, 2; 4, 1] Tate=[1, 3; 1, 4] weighted=1
+[VERIFIED NUMERICALLY] 433a1/5 order of 2P mod 5 and v5(t(10P)) [5, 1]
+[VERIFIED NUMERICALLY] q a F(P,Q,S) Rmodq^2 c2modq chi(PQ) nonsquare_shears
+5 -3 [0, 1, 0] 16 4 0 0
+7 -5 [2, 4, 5] 48 5 1 3
+11 -4 [10, 7, 8] 4 9 1 6
+13 -3 [2, 1, 6] 113 3 -1 6
+17 -6 [6, 4, 3] 208 13 -1 8
+19 5 [15, 6, 11] 155 8 -1 9
+23 -4 [4, 6, 0] 431 5 1 11
+29 -6 [3, 9, 23] 676 5 -1 14
+31 4 [10, 15, 5] 559 18 -1 16
+37 -8 [21, 28, 9] 1101 10 1 18
+41 -3 [19, 20, 6] 225 31 -1 20
+43 12 [35, 33, 2] 986 36 -1 22
+47 -2 [31, 34, 26] 119 21 -1 24
+16231 128 [1906, 6860, 10486] 31325830 0(archive) 1 0
+[VERIFIED NUMERICALLY] product identities: 13 analytic, 14 regulator
+seconds 3.37

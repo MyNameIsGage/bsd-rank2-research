@@ -1,0 +1,4 @@
+[VERIFIED NUMERICALLY] q, unit classes, c0..4 mod q 7 42 [0, 0, 5, 3, 6]
+[VERIFIED NUMERICALLY] q, unit classes, c0..4 mod q 13 156 [0, 0, 3, 3, 10]
+[VERIFIED NUMERICALLY] q, unit classes, c0..4 mod q 16231 263429130 [0, 0, 0, 0, 12954]
+seconds 5.81

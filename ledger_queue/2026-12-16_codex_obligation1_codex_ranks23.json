@@ -1,0 +1,45 @@
+{
+  "id": "codex-obligation1-ranks23-2026-12-16",
+  "date": "2026-12-16",
+  "agent": "codex",
+  "task": "Cross-audit 21ecc13, tame depth one and the varying-prime obstruction",
+  "curve": "389a1, 433a1",
+  "report": "synthesis/obligation1_codex_audit_and_ranks23.md",
+  "verification_directory": "verified_data/obligation1_codex_ranks23/",
+  "receipts": [
+    "verified_data/obligation1_codex_ranks23/audit.log",
+    "verified_data/obligation1_codex_ranks23/audit.py",
+    "verified_data/obligation1_codex_ranks23/digits.gp",
+    "verified_data/obligation1_codex_ranks23/geometry.gp",
+    "verified_data/obligation1_codex_ranks23/layer.log",
+    "verified_data/obligation1_codex_ranks23/layer.py",
+    "verified_data/obligation1_codex_ranks23/local.gp",
+    "verified_data/obligation1_codex_ranks23/plan.md",
+    "verified_data/obligation1_codex_ranks23/probes.log",
+    "verified_data/obligation1_codex_ranks23/probes.py",
+    "verified_data/obligation1_codex_ranks23/rows.csv"
+  ],
+  "sha_assumption": false,
+  "normalization": "Component-period tame sums, inverse log. Full-period cyclotomic coefficients with gamma=1+q.",
+  "exact_checks": {
+    "pin": "21ecc1373287b4fe16f3c19a68b79b53c99d8a1c",
+    "depth_one": 97,
+    "nonzero": 82,
+    "deeper": 9,
+    "geometric_controls": 3,
+    "analytic_products": 13,
+    "regulator_products": 14,
+    "layer16231": [
+      0,
+      0,
+      0,
+      0,
+      12954
+    ]
+  },
+  "preprint_dependencies": [
+    "Bullach-Honnor arXiv:2511.07203v1 Hyp 1.2 and Thm 1.4(b) for the forward implication"
+  ],
+  "conclusion": "[PROVED] Full density q^(-2d) persists at depth one. [CITED] BH implies the forward criterion under the checklist. [VERIFIED NUMERICALLY] 106 rows agree. [CONJECTURE / LEAD] Infinitely many unit c2 remain open.",
+  "status": "Ready for cross-audit"
+}
