@@ -8,7 +8,9 @@
   "verification_directory": "verified_data/obligation1_uniformity/",
   "receipts": [
     "verified_data/obligation1_uniformity/check_13790a1.log",
-    "verified_data/obligation1_uniformity/zhang_setup_389a1.log"
+    "verified_data/obligation1_uniformity/zhang_setup_389a1.log",
+    "verified_data/obligation1_uniformity/find_kol.log",
+    "verified_data/obligation1_uniformity/rerun_kolyvagin_p5.log"
   ],
   "sha_assumption": false,
   "results": {
@@ -16,12 +18,13 @@
     "proposition_B": "[PROVED] Every certificate type used in the repo needs auxiliary primes with q dividing l-1, l+1, l+1-a_l or l+1+a_l, or analysis at q itself; a fixed finite set of auxiliary primes serves only finitely many q.",
     "proposition_C": "[PROVED from Zhang 2014 Thm 1.2, needs verbatim re-read] For 389a1, K=Q(sqrt(-7)), good ordinary p>=5, p not 7 or 389: Sha(E/Q)[p^inf] finite iff nu_inf(p) = 1.",
     "falsified": "[FALSIFIED] Destrempes-Malinin arXiv 1703.02215v2 Thm 5: 13790a1 at l=11 meets all hypotheses, analytic Sha = 121, Skinner-Urban Thm 2(a) gives #Sha[11^inf] = 121.",
-    "literature_status": "[CITED] No elliptic curve over Q of rank >= 2 is known to have finite Sha (Coates-Liang-Sujatha arXiv 0901.3832; Chang-Xiao arXiv 2611.38422, Nov 2026)."
+    "literature_status": "[CITED] No elliptic curve over Q of rank >= 2 is known to have finite Sha (Coates-Liang-Sujatha arXiv 0901.3832; Chang-Xiao arXiv 2611.38422, Nov 2026).",
+    "follow_up": "Zhang Thm 1.2 re-read and Kim arXiv 2203.12161 Thm 2.3 confirm Prop C. Replay of kappa_19 != 0 mod 5 (389a1, Q(sqrt(-7))) gives Sha(389a1)[5^inf]=0 by the length-one route (consistency check; known by SW). Minpoly method infeasible beyond p=5 (smallest Kolyvagin prime 593 at p=11). RankTwoBSD/EnoughIff.lean written, NOT compiled. Literature confirms no known algebraic object attached to L''(E,1) (Banwait 2609.08431; Kim 2203.12161)."
   },
   "next": [
-    "Lean lemma: PrimeTest fields except enough imply (enough <-> Sha[q]=0); prove translations from absolute irreducibility",
-    "Length-one Kolyvagin data on 389a1 over Q(sqrt(-7)) after auditing Prop C and Cor C' against Zhang and Kolyvagin 1991",
-    "Literature: integral or mod-p form of Darmon-Rotger Conj 3.12 / Castella-Hsieh with p-independent constants"
+    "lake build RankTwoBSD.EnoughIff on the Bany PC",
+    "Implement Gross-point localization of Kolyvagin classes (Zhang 2014 §4, §6) for 389a1 over Q(sqrt(-7)); validate at p=5, l=19; tabulate l(p) for p<=200",
+    "Cross-audit Theorem A, Prop C, and the 13790a1 counterexample"
   ],
   "status": "READY FOR CROSS-AUDIT"
 }

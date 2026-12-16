@@ -84,7 +84,7 @@ So a witness set with lower density above q^(-2) exists **if and only if** Sha[q
 
 **(b) Heegner / Kolyvagin over K = Q(√−7).**
 
-**Proposition C** [PROVED from Zhang Thm 1.2 as cited; Zhang needs a verbatim re-read]. Let E = 389a1, K = Q(√−7), and let p ≥ 5 be good ordinary with p ∤ 7·389. Then Sha(E/Q)[p^∞] is finite ⟺ ν∞(p) = 1.
+**Proposition C** [PROVED from Zhang Thm 1.2, re-read in the primary text (§9); also Kim arXiv 2203.12161 Thm 2.3]. Let E = 389a1, K = Q(√−7), and let p ≥ 5 be good ordinary with p ∤ 7·389. Then Sha(E/Q)[p^∞] is finite ⟺ ν∞(p) = 1.
 
 *Proof.*
 - *Zhang's hypotheses hold for every such p.* N = 389 is prime and splits in K, since (−7/389) = 1; so N⁻ = 1, which has zero (an even number of) prime factors. ρ̄ is surjective for every p (LMFDB; isogeny class trivial). Hypothesis ♠ needs ρ̄ ramified at 389 ∥ N⁺; since ord_389(Δ) = 1, this holds for every p.
@@ -93,7 +93,7 @@ So a witness set with lower density above q^(-2) exists **if and only if** Sha[q
 - *The curve over Q.* rank E(Q) = 2, so r⁺ ≥ 2.
 - *Conclusion.* Zhang Thm 1.2 gives ν∞ = max(r⁺, r⁻) − 1 = r⁺ − 1. Sha(E/Q)[p^∞] is finite ⟺ r⁺ = 2 ⟺ ν∞ = 1. ∎
 
-**Corollary C′** [CITED, second-hand: Zhang Rem. 18, quoting Kolyvagin 1991 Thm 1; needs audit]. If ν∞ = 1, the indivisible part of Sha(E/K)[p^∞] has order p^(2M_1), with M_∞ = 0 by Zhang. So one Kolyvagin prime ℓ for p with κ_ℓ ≢ 0 mod p gives Sha(E/Q)[p] = 0. This is a **length-one** criterion. The board's existing lead "κ_5 ≠ 0 mod 3, D = −7" is an instance of it.
+**Corollary C′** [CITED: Zhang Rem. 18 (Kolyvagin 1991 Thm 1) and Kim arXiv 2203.12161 Thm 2.3, second part; see §9 for the index caveat]. If ν∞ = 1, the indivisible part of Sha(E/K)[p^∞] has order p^(2M_1), with M_∞ = 0 by Zhang. So one Kolyvagin prime ℓ for p with κ_ℓ ≢ 0 mod p gives Sha(E/Q)[p] = 0. This is a **length-one** criterion. The board's existing lead "κ_5 ≠ 0 mod 3, D = −7" is an instance of it.
 
 *Why this is still not uniform.* Zhang's proof (rank lowering by level raising, then a mod-p special value formula) works for every p, but it shows κ∞ ≠ 0 at some unspecified length. Showing the length is 1 is the same as showing r⁺ = 2, which is the statement we want. A uniform proof would need indivisibility of D_ℓ y_ℓ along a sequence ℓ(p) ≡ −1 mod p, with ℓ inert in K. No method for this is known.
 
@@ -145,3 +145,31 @@ Not recommended: more fixed-prime certificates as progress toward obligation #1.
 - Finiteness.lean `PrimeTest.killsTorsion` docstring: add that `enough` is equivalent to Sha[q] = 0 given the other fields.
 - LITERATURE.md: add Chang–Xiao 2026, Coates–Liang–Sujatha, Castella–Hsieh, Darmon–Rotger, Zhang 2014, and the Destrempes–Malinin counterexample.
 - BOARD.md: obligation #1 to READY FOR CROSS-AUDIT under [CLAUDE]; leads 2 and 3 under EXPLORATION LEADS.
+
+## 9. Follow-up, same day: audit, Kolyvagin data, Lean, literature
+
+**Zhang re-read (primary text, via PDF extraction).**
+- Theorem 1.2 gives ν∞ = max{r⁺, r⁻} − 1, with r^± the Z_p-coranks of the ±1 eigenspaces of Sel_{p^∞}(E/K) under complex conjugation, assuming the hypotheses of Theorem 1.1. Those hypotheses are the ones checked in §5(b), so Proposition C stands. It only uses the max, so the sign bookkeeping (ε∞) is not needed.
+- Remark 18 bounds X̂(E/K)[p^∞], Sha modulo its divisible part, by #X̂ ≥ p^(2(M_ν − M_∞)), with equality when ν = r^(−ν). M_r is the minimal divisibility index over n with r prime factors, and M_∞ = 0 by Thm 9.3. When ν = 1, the coranks are (2, 1), so Sha(E/K)[p^∞] is finite and X̂ = X. The equality condition then reads ν = 1 = r⁻. The extracted text garbles some exponent indices; the reading above is the only one consistent with Theorem 1.2's conclusion r^(ε∞) = ν + 1.
+- Independent confirmation: Kim, arXiv 2203.12161, Thm 2.3 states ord(κ^Heeg) + 1 = max of the two Selmer coranks. When the coranks differ by 1, it gives 2(∂^(ord κ) − ∂^(∞)) = length of Sel(K, E[p^∞])/div. These are Proposition C and Corollary C′ respectively.
+
+**Kolyvagin data on 389a1 over Q(√−7)** [VERIFIED NUMERICALLY, replay of the repo's own code, not independent].
+- The repo's 1,500/2,500-digit run for ℓ = 19, p = 5 had finished but was never reported (frontier_heegner_and_twists.md still says "left running"). It gives κ₁₉ ≢ 0 mod 5: the minimal polynomials agree at both precisions (fit error 2^-8401), and P′ ∉ 5E(F_r) at 6 of 8 split primes.
+- Replayed here: identical output, 179 s ([rerun_kolyvagin_p5.log](../verified_data/obligation1_uniformity/rerun_kolyvagin_p5.log)). The freshly computed polynomial equals line 2 of the committed `minpoly_D7_l19_p5.txt`. Line 1 of that file is the stale, unconverged 400/800-digit polynomial, because `write` appends; it should be deleted on `claude-track`.
+- p = 5 is good ordinary (a_5 = −3), and ℓ = 19 is a Kolyvagin prime (inert in K, 5 | 20, a_19 = 5). So by Corollary C′, **Sha(389a1/Q)[5^∞] = 0 by the length-one route**. This was already known (Stein–Wuthrich), so it is a consistency check, and the first Zhang-route certificate at p ≥ 5 in the project.
+- **Scaling is infeasible by this method.**
+  - Smallest Kolyvagin primes ([find_kol.log](../verified_data/obligation1_uniformity/find_kol.log)): ℓ = 593 (p = 11), 727 (13), 2243 (17), 10639 (19), 3541 (23), 2957 (29), 9733 (31). p = 7 is excluded because 7 | D_K.
+  - At (19, 5) the reconstruction needed 2,500 digits and 330,056 series terms. Scaling linearly in ℓ and by p², p = 11 would need tens of thousands of digits and about 10⁷ terms for each of 594 conjugates.
+  - Extending the data needs a different algorithm: compute loc_{ℓ′}(κ_ℓ) at admissible ℓ′ through Zhang §4 (cohomological congruence of Heegner points) and §6 (special value formula mod p). These express the localization through Gross points on a definite quaternion algebra after level raising. That is combinatorial (Brandt matrices) and feasible for p in the hundreds. It is an implementation project, assigned below.
+
+**Lean.** `RankTwoBSD/EnoughIff.lean` contains `enough_iff_auxiliaryKernel_trivial` (the formal core of Theorem A) and two helper lemmas. This session's network blocks the Lean toolchain and the mathlib cache, so the file is **not compiled**. It is not imported by the root module, so the default build is unaffected.
+
+**Integral Darmon–Rotger: answer is no.**
+- [Banwait, arXiv 2609.08431](https://arxiv.org/pdf/2609.08431) (already in LITERATURE.md) states that no construction is known that attaches an algebraic number to L″(E,1). It also says the rank-two classes giving finite Sha[p^∞] are constructed one prime at a time, and that Darmon and Rotger say their Euler system does not yield finiteness of Selmer or Sha.
+- [Kim, arXiv 2203.12161](https://arxiv.org/pdf/2203.12161) §1.1 says the only higher-rank Gross–Zagier work is Yun–Zhang's, over function fields. Its own refinements are p-adic for one fixed p.
+- So the missing input of §5(d) is confirmed absent from the literature [CITED].
+
+**Revised next steps.**
+1. Build `EnoughIff.lean` on the Bany PC (`lake build RankTwoBSD.EnoughIff`) and fix any errors; then decide whether to import it from the root module.
+2. Implement the Gross-point localization of Kolyvagin classes (Zhang §4/§6) for 389a1 over Q(√−7); validate against κ₁₉ at p = 5; then tabulate ℓ(p) for good ordinary p ≤ 200 with p ∤ 7·389.
+3. Cross-audit this report (Theorem A steps 1–5; Prop. C; §6).
