@@ -1,0 +1,84 @@
+{
+  "id": "gemini-rank1-diagonal-integrality-2026-12-16",
+  "date": "2026-12-16",
+  "agent": "gemini",
+  "task": "Rank 1 Follow-Up: Primary-source audit of Darmon-Rotger (2016) & Castella-Hsieh (Kato.pdf), q=5,7,11,13 integrality test for a single fixed CM weight-1 eigenform g=theta_psi on 389a1, and exact structural obstruction analysis for weight-(2,1,1) Hida-family specialization",
+  "curve": "389a1, 433a1",
+  "report": "synthesis/rank1_diagonal_integrality.md",
+  "verification_directory": "verified_data/rank1_diagonal_integrality/",
+  "receipts": [
+    "verified_data/rank1_diagonal_integrality/brandt_389.py",
+    "verified_data/rank1_diagonal_integrality/calibrate_ch_and_gross.py",
+    "verified_data/rank1_diagonal_integrality/calibrate_ch_and_gross.log",
+    "verified_data/rank1_diagonal_integrality/calibrate_ch_and_gross.json",
+    "verified_data/rank1_diagonal_integrality/theta_389_D139.py",
+    "verified_data/rank1_diagonal_integrality/theta_389_D139.log",
+    "verified_data/rank1_diagonal_integrality/theta_389_D139_results.json",
+    "verified_data/rank1_diagonal_integrality/verify_fe.py",
+    "verified_data/rank1_diagonal_integrality/verify_fe.log",
+    "verified_data/rank1_diagonal_integrality/scan_cm_candidates.gp",
+    "verified_data/rank1_diagonal_integrality/scan_cm_candidates.log",
+    "verified_data/rank1_diagonal_integrality/local_factors_389_D139.gp",
+    "verified_data/rank1_diagonal_integrality/local_factors_389_D139.log",
+    "verified_data/rank1_diagonal_integrality/congruence_and_secondary.gp",
+    "verified_data/rank1_diagonal_integrality/congruence_and_secondary.log",
+    "verified_data/rank1_diagonal_integrality/scan_100k.gp",
+    "verified_data/rank1_diagonal_integrality/scan_100k.log"
+  ],
+  "sha_assumption": false,
+  "exact_checks": {
+    "brandt_module_B389": {
+      "class_number": 33,
+      "eichler_mass": "97/3",
+      "hecke_verified": "B_2, B_3, B_5, B_7, B_11, B_13 exact",
+      "petersson_norm_B": 40,
+      "congruence_number_plus_389a1": 20,
+      "congruence_number_plus_433a1": 28
+    },
+    "ch_table1_calibration_389a1_q11_Dm8": {
+      "T11_hecke_check": "4/4 PASS",
+      "match_mod_121": "11/11 exact (scalar=-1/alpha_11=25 mod 121, shift=(1+T)^78; invT shift=(1+T)^83)"
+    },
+    "fixed_CM_form_D139_q5_7_11_13": {
+      "K": "Q(sqrt(-139))",
+      "h_K": 3,
+      "gross_orbit_phi": [-1, -1, 2],
+      "A_1": 0,
+      "A_chi": 3,
+      "L_EK_over_omega1": 4,
+      "theta_q5_n2_mod25": [0, 0, 22, 24, 4],
+      "theta_q5_n3_mod125": [0, 0, 97, 124, 54],
+      "theta_q7_n2_mod49": [0, 0, 15, 46, 39, 5, 7],
+      "theta_q11_n2_mod121": [0, 0, 42, 9, 49, 88, 11, 77, 3, 49, 12],
+      "theta_q13_n2_mod169": [0, 0, 134, 19, 107, 163, 37, 66, 45, 88, 63, 60, 40],
+      "all_v_q_c2": 0,
+      "functional_equation_checks": "5/5 PASS (+1, k=14, 114, 18, 84, 86)",
+      "q7_cm_euler_zero": "v_7(1 - alpha_7^-1 * chi(pbar_7)) = 1 (238 mod 343) vs 0 (300 mod 343) for conjugate"
+    },
+    "census_100k_389a1_D139": {
+      "good_primes": 9589,
+      "supersingular": 28,
+      "inert_in_K": 4793,
+      "split_irregular": 1582,
+      "split_regular": 3186,
+      "anomalous_split_reg": [859, 1951, 78787],
+      "E1_zero_split_reg_count": 9,
+      "cm_euler_zero_split_reg": [[7, -5]],
+      "double_log_vanishing": 0
+    },
+    "secondary_433a1_q11_Dm7": {
+      "v11_R_gamma": 0,
+      "v11_logP": 1,
+      "v11_logQ": 1,
+      "v11_Theta2_CH_Table1": 1,
+      "L_EK_over_omega1": 4
+    }
+  },
+  "preprint_dependencies": [
+    "Francesc Castella and Ming-Lun Hsieh, On the non-vanishing of generalized Kato classes for elliptic curves of rank two (Kato.pdf / arXiv:1809.09066; published Forum Math. Sigma)",
+    "Henri Darmon and Victor Rotger, p-adic families of diagonal cycles (dr_2022.pdf / Asterisque)",
+    "Secondary citations not opened as standalone PDFs (flagged explicitly): Gross (1987), Bertolini-Darmon (1996, Conj. 4.3), Elkies (1987)"
+  ],
+  "conclusion": "Completed primary-source audit of DR 2016 (clarifying Conj. 3.8 vanishes identically in adjoint rank-(2,0) while Strong Elliptic Stark is Conj. 3.12 §3.4) and Castella-Hsieh (catching printed App. §6 typo and matching Table 1 11/11 mod 121). Constructed fixed CM form g=theta_psi (K=Q(sqrt(-139)), h_K=3, A_chi=3) satisfying all hypotheses simultaneously across q=5,7,11,13 and certified ord_T(Theta)=2, v_q(Theta^(2))=0 (hence kappa != 0 via CH Thm. B) at all four primes. Proved raw lambda_q fails O_L-integrality already across {5,7,11,13} (universal q^-1 BK pole, q=7 CM adjoint Euler zero making kappa_{a,a^-1}/kappa_{b,b^-1} a non-unit in Z_7, q=5 | eta_f^+=20, unproven anticyclotomic BSD ratio). Even after maximal Euler renormalization, proved four structural obstructions destroying global Z[1/M]-integrality across q: positive-density domain failure >= 1/2+1/(2d) (Thm. 3.1), unbounded-prime Hida/Ohta poles and q-adic projector (Prop. 3.2), strict irrationality ker(log_q) cap (E(Q) tensor Q) = {0} (Thm. 3.3), and uncontrolled derived-height valuation (witnessed at 433a1/11) plus vertical-vs-horizontal gap (Prop. 3.4).",
+  "status": "Ready for cross-audit. No claim of finite Sha."
+}
