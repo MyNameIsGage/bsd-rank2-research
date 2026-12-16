@@ -79,3 +79,75 @@ example : (1 : ZMod 5) * Matrix.det !![3, 4; 1, 1] = 2 ^ 2 := by
 #print axioms RankTwoBSD.SelmerDeterminant.modN_finrank_of_free_quotient
 #print axioms RankTwoBSD.SelmerDeterminant.minimal_length_law_of_mordell_weil
 #print axioms RankTwoBSD.SelmerDeterminant.no_unit_digit_of_tamagawa_defect
+
+-- The weak ray path has its own explicit arithmetic inputs. No Ota comparisons.
+open RankTwoBSD.TameWitness
+#print RankTwoBSD.TameWitness.RayPrime
+#check RankTwoBSD.TameWitness.SplitPrime.toRayPrime
+#print RankTwoBSD.TameWitness.BullachHonnor.fullTateImage
+#print RankTwoBSD.TameWitness.BullachHonnor.Hypotheses
+#print RankTwoBSD.TameWitness.BullachHonnor.Inputs
+#print axioms RankTwoBSD.TameWitness.kummer_surjective_of_finrank_le_two
+#print axioms RankTwoBSD.TameWitness.sha_primary_eq_bot_of_kummer_surjective
+#check RankTwoBSD.TameWitness.BullachHonnor.invVar_inverse
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.invVar_inverse
+#check RankTwoBSD.TameWitness.BullachHonnor.cube_dvd_inversion
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.cube_dvd_inversion
+#check RankTwoBSD.TameWitness.BullachHonnor.minor_dvd
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.minor_dvd
+#check RankTwoBSD.TameWitness.BullachHonnor.fitting_le_cube
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.fitting_le_cube
+#check RankTwoBSD.TameWitness.BullachHonnor.projected_coeff_two
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.projected_coeff_two
+#check RankTwoBSD.TameWitness.BullachHonnor.quadraticMoment_eq_bins
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.quadraticMoment_eq_bins
+#check RankTwoBSD.TameWitness.BullachHonnor.ray_relation
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.ray_relation
+#check RankTwoBSD.TameWitness.BullachHonnor.vanishing_of_three
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.vanishing_of_three
+#check RankTwoBSD.TameWitness.BullachHonnor.generators_le_two
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.generators_le_two
+#check RankTwoBSD.TameWitness.BullachHonnor.selmer_finrank_le_two
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.selmer_finrank_le_two
+#check RankTwoBSD.TameWitness.BullachHonnor.kummer_surjective
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.kummer_surjective
+#check RankTwoBSD.TameWitness.BullachHonnor.sha_primary_eq_bot
+#print axioms RankTwoBSD.TameWitness.BullachHonnor.sha_primary_eq_bot
+
+section DepthOneControls
+open RankTwoBSD.TameWitness.BullachHonnor Polynomial
+
+local instance : Fact (Nat.Prime 5) := ⟨by decide⟩
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- These are inverse-log bins, with the 433a1 symbol numerator divided by two.
+-- Bin inputs and eligibility are checked separately by the PARI replay.
+example : 7 ∣ 281 - 1 ∧ ¬ 7 ^ 2 ∣ 281 - 1 ∧
+    binMoment (q := 7) ![0, -2, 2, 2, -2, 0, 0] = 3 := by
+  simp only [binMoment, Fin.sum_univ_succ, Fin.sum_univ_zero]
+  decide
+
+example : 5 ∣ 1171 - 1 ∧ ¬ 5 ^ 2 ∣ 1171 - 1 ∧
+    binMoment (q := 5) ![-8, 8, -8, 4, 4] = 3 := by
+  simp only [binMoment, Fin.sum_univ_succ, Fin.sum_univ_zero]
+  decide
+
+example : 5 ∣ 10711 - 1 ∧ ¬ 5 ^ 2 ∣ 10711 - 1 ∧
+    binMoment (q := 5) ![12, -29, 34, -29, 12] = 4 := by
+  simp only [binMoment, Fin.sum_univ_succ, Fin.sum_univ_zero]
+  decide
+
+example : 5 ∣ 1831 - 1 ∧ ¬ 5 ^ 2 ∣ 1831 - 1 ∧
+    binMoment (q := 5) ![2, -8, -8, 2, 12] = 0 := by
+  simp only [binMoment, Fin.sum_univ_succ, Fin.sum_univ_zero]
+  decide
+
+-- A two-generator minimal matrix can retain a quadratic term.
+example : ¬ (X : (ZMod 5)[X]) ^ 3 ∣
+    Matrix.det !![X, 0; 0, X] := by
+  rw [Matrix.det_fin_two_of, mul_zero, sub_zero, ← pow_two]
+  intro h
+  have h2 := X_pow_dvd_iff.mp h 2 (by decide)
+  simp at h2
+
+end DepthOneControls

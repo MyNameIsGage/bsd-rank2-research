@@ -1,0 +1,53 @@
+{
+  "id": "codex-depth-one-tame-lean-2026-12-16",
+  "date": "2026-12-16",
+  "agent": "codex",
+  "task": "Formalize the conditional depth-one Bullach-Honnor tame witness implication in RankTwoBSD",
+  "curve": "General rank two with 389a1 and 433a1 bin controls",
+  "report": "synthesis/depth_one_tame_lean.md",
+  "verification_directory": "verified_data/depth_one_tame_lean/",
+  "receipts": [
+    "verified_data/depth_one_tame_lean/audit.log",
+    "verified_data/depth_one_tame_lean/bins.log",
+    "verified_data/depth_one_tame_lean/bins.py",
+    "verified_data/depth_one_tame_lean/build.log",
+    "verified_data/depth_one_tame_lean/plan.md",
+    "verified_data/depth_one_tame_lean/verify.py"
+  ],
+  "sha_assumption": false,
+  "normalization": "Inverse-log binomial moment with component periods, 433a1 raw sums divided by two.",
+  "exact_checks": {
+    "base": "ee861f0",
+    "lean": "4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "selected_axiom_checks": 43,
+    "prior_checks": 29,
+    "rows_q_r_h": [
+      [
+        7,
+        281,
+        3
+      ],
+      [
+        5,
+        1171,
+        3
+      ],
+      [
+        5,
+        10711,
+        4
+      ],
+      [
+        5,
+        1831,
+        0
+      ]
+    ]
+  },
+  "preprint_dependencies": [
+    "Bullach-Honnor arXiv:2511.07203v1 Hyp 1.2, projected Thm 1.4(b) supplied via Inputs.bhFitting"
+  ],
+  "conclusion": "[PROVED] Conditional classical primary Sha vanishing under explicit arithmetic inputs. [VERIFIED NUMERICALLY] Four depth-one controls. Ota-Rubin path preserved.",
+  "status": "Ready for cross-audit"
+}

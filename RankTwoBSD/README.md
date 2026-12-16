@@ -6,6 +6,8 @@ The main Lean theorem is `RankTwoBSD.finite_classicalSha`. For an elliptic curve
 
 The fixed-prime upgrade adds the Ota–Rubin witness implication and the mixed height determinant. The audit lists their arithmetic hypotheses and checks the residual height arithmetic on two recorded rows. [Fixed-prime proof and replay](../synthesis/lean_witness_audit.md)
 
+**[PROVED] [CITED]** The separate [Bullach–Honnor path](RankTwoBSD/BullachHonnor.lean) accepts split primes with q dividing r − 1, including exact depth one. Its conditional conclusion is `RankTwoBSD.TameWitness.BullachHonnor.sha_primary_eq_bot`. The arithmetic restriction and projected Fitting inclusion remain inputs. The original Ota–Rubin theorem still requires q² dividing r − 1. [Depth-one proof, hypotheses and replay](../synthesis/depth_one_tame_lean.md)
+
 Use Lean 4.36.0 and its bundled Lake. The toolchain file and Lake manifest pin the compiler and all dependencies. From the package directory run
 
 ```sh
