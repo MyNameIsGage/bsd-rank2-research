@@ -1,0 +1,76 @@
+{
+  "field": "Q(i)",
+  "prime": 5,
+  "S_E": {
+    "coeffs": [
+      2,
+      6,
+      2,
+      0
+    ],
+    "pi_expansion": [
+      10,
+      10,
+      2,
+      0
+    ],
+    "v_pi": 2,
+    "lead_mod_pi": 2
+  },
+  "S_Ed": {
+    "coeffs": [
+      -2,
+      -4,
+      -8,
+      4
+    ],
+    "pi_expansion": [
+      -10,
+      -8,
+      4,
+      4
+    ],
+    "v_pi": 1,
+    "lead_mod_pi": 2
+  },
+  "S_E_times_S_Ed": {
+    "coeffs": [
+      -4,
+      -28,
+      -52,
+      -56
+    ],
+    "pi_expansion": [
+      -140,
+      -300,
+      -220,
+      -56
+    ],
+    "v_pi": 3,
+    "lead_mod_pi": 4
+  },
+  "A_chip_conjtau": {
+    "coeffs": [
+      8,
+      -4,
+      4,
+      2
+    ],
+    "pi_expansion": [
+      10,
+      10,
+      10,
+      2
+    ],
+    "v_pi": 3,
+    "lead_mod_pi": 2
+  },
+  "alpha5_mod5": 2,
+  "euler_pbar_mod5": 4,
+  "L5_cyc_lead_mod5": 4,
+  "L5_chip_lead_mod5": 2,
+  "analytic_ratio_mod5": 3,
+  "rho_alg_mod5": 0,
+  "alg_predicted_ratio_mod5": 3,
+  "EXACT_MOD5_MATCH": true
+}
