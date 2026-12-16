@@ -1,0 +1,28 @@
+{
+  "curve": "389a1",
+  "field": "Q(sqrt(-3))",
+  "p": 7,
+  "parity_w_Ed": "+1 (definite, 389 inert, rk(E^-3)=0)",
+  "eps_mod_err": 3.800515457896836e-12,
+  "feq_diff": 2.4667196900132892e-14,
+  "L1": [
+    1.4322267633653047,
+    0.9322763099733685
+  ],
+  "gp_lines": [
+    "DEF_INFO|L(Ed,1)/om_Ed=4.000000000000|tam_Ed=2|ap=-5",
+    "ALG_DEF|S_E|den=1|coeffs=[6, 6, 0, 0, 2, 0]|err=0.e-37",
+    "ALG_DEF|S_Ed|den=1|coeffs=[-4, -4, -4, -4, 0, -8]|err=4.78 e-38",
+    "ALG_DEF|A_conjtau|den=1|coeffs=[4, 4, 0, 4, -2, 4]|err=1.80 e-11"
+  ],
+  "v_pi": {
+    "S_E": 2,
+    "S_Ed": 0,
+    "cyc": 2,
+    "A": 2
+  },
+  "analytic_ratio_mod7": 2,
+  "quadratic_pred_mod7": 2,
+  "EXACT_QUADRATIC_MATCH": true,
+  "elapsed_s": 4.909
+}

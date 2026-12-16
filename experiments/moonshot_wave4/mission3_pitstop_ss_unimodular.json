@@ -1,0 +1,13 @@
+{
+  "gp_lines": [
+    "UNIMOD|1613a1|p=5|sha=1|detM=-36|v_detM=0|vRw=1|vRpw=0|v_shaCp=1|v_shaCm=0|v_naiveCm=0|v_typoCm=0|min_correct=0|rhs=0|correct_ok=1|min_extra_p=0|extra_p_ok=1",
+    "UNIMOD|1483a1|p=5|sha=1|detM=-36|v_detM=0|vRw=0|vRpw=0|v_shaCp=0|v_shaCm=0|v_naiveCm=0|v_typoCm=0|min_correct=0|rhs=0|correct_ok=1|min_extra_p=0|extra_p_ok=1",
+    "UNIMOD|2117a1|p=5|sha=1|detM=-36|v_detM=0|vRw=0|vRpw=0|v_shaCp=0|v_shaCm=0|v_naiveCm=0|v_typoCm=0|min_correct=0|rhs=0|correct_ok=1|min_extra_p=0|extra_p_ok=1",
+    "UNIMOD|2059a1|p=7|sha=1|detM=-64|v_detM=0|vRw=0|vRpw=0|v_shaCp=0|v_shaCm=1|v_naiveCm=2|v_typoCm=0|min_correct=0|rhs=0|correct_ok=1|min_extra_p=1|extra_p_ok=0",
+    "UNIMOD|1933a1|p=7|sha=1|detM=-64|v_detM=0|vRw=0|vRpw=0|v_shaCp=0|v_shaCm=0|v_naiveCm=0|v_typoCm=0|min_correct=0|rhs=0|correct_ok=1|min_extra_p=0|extra_p_ok=1",
+    "UNIMOD|53295337a1|p=3|sha=9|detM=-16|v_detM=0|vRw=2|vRpw=0|v_shaCp=3|v_shaCm=2|v_naiveCm=0|v_typoCm=0|min_correct=2|rhs=2|correct_ok=1|min_extra_p=2|extra_p_ok=1",
+    "UNIMOD|1531_ctrl|p=3|sha=1|detM=-16|v_detM=0|vRw=0|vRpw=0|v_shaCp=0|v_shaCm=0|v_naiveCm=0|v_typoCm=1|min_correct=0|rhs=0|correct_ok=1|min_extra_p=0|extra_p_ok=1",
+    "THETA2059|th1_mod7=2|pred1=2|th2_div7_mod7=0|pred2=0|th3_div7_mod49=12|pred3=12|th4_div49_mod49=21|pred4_negCm=21|pred4_posCm=28|pred4_typo_neg=48|pred4_typo_pos=1|v7_o4=1"
+  ],
+  "elapsed_s": 0.447
+}

@@ -1,0 +1,33 @@
+{
+  "gp_lines": [
+    "SIGMA_CAL|p=5|v_reg_chk=9|diffQ_v=8|diffS_v=8",
+    "SELFTEST|389a1|d=19|p=5|v_hcP3=7|v_ha2=7|v_ha3=7|v_ortho13=7|v_ortho23=5|v_haP=7|v_haP3=7",
+    "CUBIC|389a1|d=19|p=5|P3_tw=[21781/100, 3035629/1000]|v_R3=0|v_Qc=0|v_rho=0|rho_mod_p=4|one_plus_rho_mod_p=0|rho=4 + 3*5 + 5^2 + 5^3 + O(5^4)",
+    "SIGMA_CAL|p=5|v_reg_chk=9|diffQ_v=8|diffS_v=8",
+    "SELFTEST|389a1|d=11|p=5|v_hcP3=5|v_ha2=7|v_ha3=7|v_ortho13=5|v_ortho23=5|v_haP=7|v_haP3=5",
+    "CUBIC|389a1|d=11|p=5|P3_tw=[-11/4, 77/8]|v_R3=0|v_Qc=0|v_rho=0|rho_mod_p=1|one_plus_rho_mod_p=2|rho=1 + 2*5 + 5^2 + 4*5^3 + O(5^4)",
+    "SIGMA_CAL|p=7|v_reg_chk=9|diffQ_v=8|diffS_v=7",
+    "SELFTEST|433a1|d=3|p=7|v_hcP3=7|v_ha2=7|v_ha3=7|v_ortho13=7|v_ortho23=7|v_haP=7|v_haP3=7",
+    "CUBIC|433a1|d=3|p=7|P3_tw=[4, 7]|v_R3=0|v_Qc=3|v_rho=3|rho_mod_p=0|one_plus_rho_mod_p=1|rho=4*7^3 + O(7^4)",
+    "SIGMA_CAL|p=7|v_reg_chk=9|diffQ_v=8|diffS_v=8",
+    "SELFTEST|389a1|d=19|p=7|v_hcP3=7|v_ha2=7|v_ha3=7|v_ortho13=7|v_ortho23=7|v_haP=7|v_haP3=7",
+    "CUBIC|389a1|d=19|p=7|P3_tw=[21781/100, 3035629/1000]|v_R3=0|v_Qc=0|v_rho=0|rho_mod_p=4|one_plus_rho_mod_p=5|rho=4 + 6*7^2 + 7^3 + O(7^4)",
+    "LFUNCOST|389_d4_p5|N_L=1513210000|bits=40|B=832327",
+    "LFUNCOST|389_d4_p5|N_L=1513210000|bits=48|B=1038121",
+    "LFUNCOST|389_d4_p5|N_L=1513210000|bits=56|B=1265932",
+    "LFUNCOST|389_d4_p5|N_L=1513210000|bits=64|B=1515703",
+    "LFUNCOST|433_d3_p7|N_L=4051449801|bits=40|B=1404684",
+    "LFUNCOST|433_d3_p7|N_L=4051449801|bits=48|B=1746224",
+    "LFUNCOST|433_d3_p7|N_L=4051449801|bits=56|B=2123776",
+    "LFUNCOST|433_d3_p7|N_L=4051449801|bits=64|B=2537249",
+    "LFUNCOST|389_d11_p5|N_L=11443650625|bits=40|B=2437735",
+    "LFUNCOST|389_d11_p5|N_L=11443650625|bits=48|B=3020255",
+    "LFUNCOST|389_d11_p5|N_L=11443650625|bits=56|B=3663274",
+    "LFUNCOST|389_d11_p5|N_L=11443650625|bits=64|B=4366646",
+    "LFUNCOST|389_d19_p5|N_L=34141800625|bits=40|B=4352794",
+    "LFUNCOST|389_d19_p5|N_L=34141800625|bits=48|B=5374432",
+    "LFUNCOST|389_d19_p5|N_L=34141800625|bits=56|B=6500529",
+    "LFUNCOST|389_d19_p5|N_L=34141800625|bits=64|B=7730837"
+  ],
+  "elapsed_s": 1.531
+}
