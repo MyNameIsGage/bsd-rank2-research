@@ -51,7 +51,7 @@
       "vanishing_forced_by_root_number": true
     },
     "chi_cyc_5": {
-      "description": "Cyclotomic character chi_{p_5} * chi_{pbar_5} = psi_5 o N_{F/Q} cutting out F * Q(zeta_25)^+ / F",
+      "description": "Cyclotomic character chi_{p_5} * chi_{pbar_5} = psi_5 o N_{F/Q} cutting out F * Q(zeta_25)^{mu_4} / F (where Q(zeta_25)^{mu_4} is the unique degree-5 subfield of Q(zeta_25)^+)",
       "hecke_conductor_ideal": "25 O_F = p_5^2 * pbar_5^2",
       "conductor_norm": 625,
       "sqrt_N_L": 4619375,
@@ -340,5 +340,5 @@
       "abs_diff_vs_wave4_numerical": 4.750208039694231e-12
     }
   ],
-  "elapsed_s": 0.029
+  "elapsed_s": 0.037
 }

@@ -1,0 +1,120 @@
+=== TASK 4(2): WIDE (2, 1) HEIGHT SCAN & SINGLE-PRIME L-VALUE DICHOTOMY TEST ===
+CURVE_OK|389a1|N=389|ainvs=[0, 1, 1, -2, 0]|gens=[[0, 0], [1, 0]]
+CURVE_OK|433a1|N=433|ainvs=[1, 0, 0, 0, 1]|gens=[[0, 1], [-1, 1]]
+CURVE_OK|446d1|N=446|ainvs=[1, -1, 0, -4, 4]|gens=[[2, 0], [1, 0]]
+CURVE_OK|563a1|N=563|ainvs=[1, 1, 1, -15, 16]|gens=[[2, -2], [4, 4]]
+CURVE_OK|571b1|N=571|ainvs=[0, 1, 1, -4, 2]|gens=[[1, 0], [0, 1]]
+CURVE_OK|643a1|N=643|ainvs=[1, 0, 0, -4, 3]|gens=[[1, 0], [2, 1]]
+CURVE_OK|681c1|N=681|ainvs=[0, -1, 1, 0, 2]|gens=[[0, 1], [3, 4]]
+CURVE_OK|707a1|N=707|ainvs=[0, 1, 1, -12, 12]|gens=[[3, 3], [1, 1]]
+CURVE_OK|709a1|N=709|ainvs=[0, -1, 1, -2, 0]|gens=[[0, 0], [-1, 0]]
+CURVE_OK|718b1|N=718|ainvs=[1, 0, 1, -5, 0]|gens=[[-1, 2], [3, 2]]
+CURVE_OK|794a1|N=794|ainvs=[1, 0, 1, -3, 2]|gens=[[1, 0], [-1, 2]]
+CURVE_OK|817a1|N=817|ainvs=[0, 1, 1, 1, 6]|gens=[[4, 9], [-3/4, 15/8]]
+CURVE_OK|997b1|N=997|ainvs=[0, -1, 1, -5, -3]|gens=[[-1, 0], [-3/4, -3/8]]
+CURVE_OK|1034a1|N=1034|ainvs=[1, 0, 1, -12, 14]|gens=[[2, -1], [1, 1]]
+CURVE_OK|1073a1|N=1073|ainvs=[0, -1, 1, -45, 132]|gens=[[-2, 14], [4, 0]]
+CURVE_OK|1094a1|N=1094|ainvs=[1, 0, 1, -7, 6]|gens=[[1, 0], [2, 0]]
+CURVE_OK|1141a1|N=1141|ainvs=[1, 0, 0, -27, 94]|gens=[[9, 20], [23, 97]]
+CURVE_OK|1477a1|N=1477|ainvs=[1, 0, 0, -6, 7]|gens=[[-1, 4], [1, 1]]
+CURVE_OK|1483a1|N=1483|ainvs=[0, 1, 1, 2, 2]|gens=[[-1, 0], [0, 1]]
+CURVE_OK|1613a1|N=1613|ainvs=[0, 1, 1, -3, 0]|gens=[[0, 0], [-2, 1]]
+CURVE_OK|1913a1|N=1913|ainvs=[1, 1, 0, -202, 1025]|gens=[[8, -3], [125/16, -245/64]]
+CURVE_OK|1933a1|N=1933|ainvs=[1, 0, 0, 1, -2]|gens=[[1, 0], [2, 2]]
+CURVE_OK|2031c1|N=2031|ainvs=[0, 1, 1, -130, 520]|gens=[[5, 4], [-13, 13]]
+CURVE_OK|2038a1|N=2038|ainvs=[1, 0, 0, -10, 36]|gens=[[4, 6], [-4, 6]]
+CURVE_OK|2059a1|N=2059|ainvs=[0, 1, 1, -36, 72]|gens=[[3, 0], [5, 6]]
+CURVE_OK|2117a1|N=2117|ainvs=[0, 1, 1, -8, 6]|gens=[[1, 0], [2, 1]]
+CURVE_OK|2251a1|N=2251|ainvs=[0, 0, 1, 1, 2]|gens=[[-1, 0], [0, 1]]
+CURVE_OK|2257a1|N=2257|ainvs=[0, 1, 1, -15, -20]|gens=[[10, 30], [-2, 2]]
+CURVE_OK|2406c1|N=2406|ainvs=[1, 0, 1, -33, 112]|gens=[[5, 6], [2, 6]]
+CURVE_OK|2455a1|N=2455|ainvs=[1, -1, 1, -3, 6]|gens=[[0, 2], [5, 7]]
+CURVE_OK|2534g1|N=2534|ainvs=[1, -1, 1, -312, 2235]|gens=[[-3, 57], [9, 5]]
+CURVE_OK|2623a1|N=2623|ainvs=[1, 0, 1, -144, 1175]|gens=[[17, 52], [-7, 46]]
+CURVE_OK|2678i1|N=2678|ainvs=[1, 0, 0, -35, 1]|gens=[[-2, 9], [14, 41]]
+CURVE_OK|2679b1|N=2679|ainvs=[0, -1, 1, -132, 332]|gens=[[-10, 23], [4/9, 433/27]]
+CURVE_OK|3086a1|N=3086|ainvs=[1, -1, 0, -1, 3]|gens=[[1, 1], [-1, 2]]
+CURVE_OK|1570b1|N=1570|ainvs=[1, 0, 1, -4, 6]|gens=[[3, 3], [-2, 3]]
+CURVE_OK|1591a1|N=1591|ainvs=[0, 0, 1, -71, 552]|gens=[[-9, 21], [91/9, 782/27]]
+CURVE_OK|1662a1|N=1662|ainvs=[1, 1, 0, -27, 45]|gens=[[2, 1], [3, 0]]
+CURVE_OK|1793b1|N=1793|ainvs=[0, 1, 1, 6, 6]|gens=[[2, 5], [0, 2]]
+SCAN|389a1|N=389|ainvs=[0, 1, 1, -2, 0]|d=4|p=5|ap=-3|v_R3=3|v_rho=1|rho_mod_p=0|rho_mod_p3=60|hit=0
+SCAN|389a1|N=389|ainvs=[0, 1, 1, -2, 0]|d=11|p=5|ap=-3|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=36|hit=0
+SCAN|389a1|N=389|ainvs=[0, 1, 1, -2, 0]|d=19|p=5|ap=-3|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=44|hit=1
+SCAN|389a1|N=389|ainvs=[0, 1, 1, -2, 0]|d=19|p=7|ap=-5|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=298|hit=0
+SCAN|433a1|N=433|ainvs=[1, 0, 0, 0, 1]|d=3|p=7|ap=-3|v_R3=3|v_rho=3|rho_mod_p=0|rho_mod_p3=0|hit=0
+SKIP_NONUNIT_R3|446d1|N=446|d=19|p=7|v_R3=4|v_rho=-1
+SCAN|571b1|N=571|ainvs=[0, 1, 1, -4, 2]|d=3|p=7|ap=-4|v_R3=3|v_rho=0|rho_mod_p=2|rho_mod_p3=317|hit=0
+SCAN|571b1|N=571|ainvs=[0, 1, 1, -4, 2]|d=19|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=54|hit=1
+SCAN|571b1|N=571|ainvs=[0, 1, 1, -4, 2]|d=19|p=7|ap=-4|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=262|hit=0
+SCAN|643a1|N=643|ainvs=[1, 0, 0, -4, 3]|d=3|p=7|ap=-3|v_R3=3|v_rho=1|rho_mod_p=0|rho_mod_p3=168|hit=0
+SCAN|643a1|N=643|ainvs=[1, 0, 0, -4, 3]|d=11|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=1|hit=0
+SKIP_NONUNIT_R3|643a1|N=643|d=19|p=5|v_R3=4|v_rho=-1
+SCAN|643a1|N=643|ainvs=[1, 0, 0, -4, 3]|d=19|p=7|ap=-3|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=333|hit=0
+SKIP_NONUNIT_R3|681c1|N=681|d=19|p=7|v_R3=5|v_rho=-2
+SCAN|707a1|N=707|ainvs=[0, 1, 1, -12, 12]|d=11|p=5|ap=-3|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=121|hit=0
+SCAN|707a1|N=707|ainvs=[0, 1, 1, -12, 12]|d=19|p=5|ap=-3|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=28|hit=0
+SKIP_NONUNIT_R3|709a1|N=709|d=3|p=7|v_R3=5|v_rho=-1
+SKIP_NONUNIT_R3|709a1|N=709|d=4|p=5|v_R3=6|v_rho=-3
+SKIP_NONUNIT_R3|709a1|N=709|d=11|p=5|v_R3=4|v_rho=-1
+SKIP_NONUNIT_R3|709a1|N=709|d=19|p=5|v_R3=5|v_rho=-2
+SKIP_NONUNIT_R3|709a1|N=709|d=19|p=7|v_R3=5|v_rho=-1
+SKIP_NONUNIT_R3|718b1|N=718|d=3|p=7|v_R3=4|v_rho=-1
+SCAN|718b1|N=718|ainvs=[1, 0, 1, -5, 0]|d=11|p=5|ap=-3|v_R3=3|v_rho=3|rho_mod_p=0|rho_mod_p3=0|hit=0
+SCAN|817a1|N=817|ainvs=[0, 1, 1, 1, 6]|d=3|p=7|ap=-4|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=74|hit=0
+SCAN|817a1|N=817|ainvs=[0, 1, 1, 1, 6]|d=4|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=96|hit=0
+SCAN|817a1|N=817|ainvs=[0, 1, 1, 1, 6]|d=11|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=2|rho_mod_p3=42|hit=0
+SCAN|997b1|N=997|ainvs=[0, -1, 1, -5, -3]|d=3|p=7|ap=-2|v_R3=3|v_rho=0|rho_mod_p=2|rho_mod_p3=23|hit=0
+SCAN|997b1|N=997|ainvs=[0, -1, 1, -5, -3]|d=19|p=7|ap=-2|v_R3=3|v_rho=1|rho_mod_p=0|rho_mod_p3=28|hit=0
+SCAN|1073a1|N=1073|ainvs=[0, -1, 1, -45, 132]|d=19|p=7|ap=-1|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=94|hit=0
+SCAN|1094a1|N=1094|ainvs=[1, 0, 1, -7, 6]|d=11|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=14|hit=1
+SCAN|1094a1|N=1094|ainvs=[1, 0, 1, -7, 6]|d=19|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=56|hit=0
+SCAN|1094a1|N=1094|ainvs=[1, 0, 1, -7, 6]|d=19|p=7|ap=-4|v_R3=3|v_rho=0|rho_mod_p=2|rho_mod_p3=170|hit=0
+SCAN|1477a1|N=1477|ainvs=[1, 0, 0, -6, 7]|d=4|p=5|ap=-1|v_R3=4|v_rho=0|rho_mod_p=3|rho_mod_p3=123|hit=0
+SCAN|1477a1|N=1477|ainvs=[1, 0, 0, -6, 7]|d=11|p=5|ap=-1|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=39|hit=1
+SCAN|1483a1|N=1483|ainvs=[0, 1, 1, 2, 2]|d=3|p=7|ap=-3|v_R3=4|v_rho=1|rho_mod_p=0|rho_mod_p3=91|hit=0
+SCAN|1483a1|N=1483|ainvs=[0, 1, 1, 2, 2]|d=19|p=7|ap=-3|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=179|hit=0
+SCAN|1613a1|N=1613|ainvs=[0, 1, 1, -3, 0]|d=19|p=7|ap=-4|v_R3=3|v_rho=0|rho_mod_p=4|rho_mod_p3=249|hit=0
+SCAN|1933a1|N=1933|ainvs=[1, 0, 0, 1, -2]|d=4|p=5|ap=-2|v_R3=4|v_rho=0|rho_mod_p=4|rho_mod_p3=4|hit=1
+SCAN|2031c1|N=2031|ainvs=[0, 1, 1, -130, 520]|d=19|p=7|ap=-4|v_R3=3|v_rho=1|rho_mod_p=0|rho_mod_p3=119|hit=0
+SKIP_NONUNIT_R3|2038a1|N=2038|d=3|p=7|v_R3=5|v_rho=-2
+SKIP_NONUNIT_R3|2038a1|N=2038|d=19|p=7|v_R3=5|v_rho=-2
+SCAN|2059a1|N=2059|ainvs=[0, 1, 1, -36, 72]|d=19|p=5|ap=-1|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=51|hit=0
+SKIP_NONUNIT_R3|2251a1|N=2251|d=3|p=7|v_R3=4|v_rho=-1
+SCAN|2251a1|N=2251|ainvs=[0, 0, 1, 1, 2]|d=19|p=5|ap=-3|v_R3=3|v_rho=0|rho_mod_p=2|rho_mod_p3=72|hit=0
+SKIP_NONUNIT_R3|2251a1|N=2251|d=19|p=7|v_R3=5|v_rho=-2
+SKIP_NONUNIT_R3|2257a1|N=2257|d=3|p=7|v_R3=5|v_rho=-2
+SCAN|2455a1|N=2455|ainvs=[1, -1, 1, -3, 6]|d=3|p=7|ap=-4|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=43|hit=0
+SCAN|2455a1|N=2455|ainvs=[1, -1, 1, -3, 6]|d=19|p=7|ap=-4|v_R3=3|v_rho=1|rho_mod_p=0|rho_mod_p3=161|hit=0
+SCAN|2623a1|N=2623|ainvs=[1, 0, 1, -144, 1175]|d=3|p=7|ap=-3|v_R3=3|v_rho=0|rho_mod_p=5|rho_mod_p3=264|hit=0
+SCAN|2623a1|N=2623|ainvs=[1, 0, 1, -144, 1175]|d=11|p=5|ap=-1|v_R3=3|v_rho=0|rho_mod_p=1|rho_mod_p3=26|hit=0
+SCAN|2623a1|N=2623|ainvs=[1, 0, 1, -144, 1175]|d=19|p=5|ap=-1|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=43|hit=0
+SCAN|2623a1|N=2623|ainvs=[1, 0, 1, -144, 1175]|d=19|p=7|ap=-3|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=150|hit=0
+SCAN|1570b1|N=1570|ainvs=[1, 0, 1, -4, 6]|d=3|p=7|ap=-3|v_R3=3|v_rho=0|rho_mod_p=2|rho_mod_p3=303|hit=0
+SCAN|1591a1|N=1591|ainvs=[0, 0, 1, -71, 552]|d=3|p=7|ap=-4|v_R3=4|v_rho=1|rho_mod_p=0|rho_mod_p3=28|hit=0
+SCAN|1662a1|N=1662|ainvs=[1, 1, 0, -27, 45]|d=19|p=7|ap=-2|v_R3=3|v_rho=0|rho_mod_p=5|rho_mod_p3=152|hit=0
+SCAN|1793b1|N=1793|ainvs=[0, 1, 1, 6, 6]|d=4|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=33|hit=0
+SCAN|1793b1|N=1793|ainvs=[0, 1, 1, 6, 6]|d=19|p=5|ap=-2|v_R3=3|v_rho=0|rho_mod_p=3|rho_mod_p3=18|hit=0
+SKIP_NONUNIT_R3|1793b1|N=1793|d=19|p=7|v_R3=4|v_rho=-1
+PHASE1_DONE|n_scanned=43
+
+Phase 1 Summary: scanned 43 integral-rho admissible (2,1) triples (+ 15 non-unit R3 skips); found 5 hits with 1 + rho_alg == 0 (mod p):
+  HIT: 389a1 (N=389) / Q(sqrt(-19)) / p=5 | rho mod p^3 = 44 | v_R3=3
+  HIT: 571b1 (N=571) / Q(sqrt(-19)) / p=5 | rho mod p^3 = 54 | v_R3=3
+  HIT: 1094a1 (N=1094) / Q(sqrt(-11)) / p=5 | rho mod p^3 = 14 | v_R3=3
+  HIT: 1477a1 (N=1477) / Q(sqrt(-11)) / p=5 | rho mod p^3 = 39 | v_R3=3
+  HIT: 1933a1 (N=1933) / Q(sqrt(-4)) / p=5 | rho mod p^3 = 4 | v_R3=4
+PHASE2_RES|389a1|d=19|p=5|hit=1|sqrt_NL=184775|feq=-63|abs_L1=7.701e-22|abs_Lp1=3.089e+00|abs_Lpp1=51.005585|v_SE=2|v_SEd=1|v_A=999|v_R=999|branch=B_CENTRAL_ZERO_ORD1|c_A=[]
+PHASE2_RES|1933a1|d=4|p=5|hit=1|sqrt_NL=193300|feq=-112|abs_L1=4.246e-33|abs_Lp1=3.132e-32|abs_Lpp1=113.098147|v_SE=4|v_SEd=1|v_A=999|v_R=999|branch=B_CENTRAL_ZERO_ORD2|c_A=[]
+PHASE2_RES|571b1|d=19|p=5|hit=1|sqrt_NL=271225|feq=-63|abs_L1=9.769e-23|abs_Lp1=3.227e+00|abs_Lpp1=73.038689|v_SE=2|v_SEd=1|v_A=999|v_R=999|branch=B_CENTRAL_ZERO_ORD1|c_A=[]
+PHASE2_RES|1094a1|d=11|p=5|hit=1|sqrt_NL=300850|feq=-63|abs_L1=4.536e-22|abs_Lp1=1.200e+01|abs_Lpp1=212.286797|v_SE=2|v_SEd=1|v_A=999|v_R=999|branch=B_CENTRAL_ZERO_ORD1|c_A=[]
+PHASE2_RES|1477a1|d=11|p=5|hit=1|sqrt_NL=406175|feq=-61|abs_L1=3.454e-21|abs_Lp1=3.515e+01|abs_Lpp1=573.213108|v_SE=2|v_SEd=1|v_A=999|v_R=999|branch=B_CENTRAL_ZERO_ORD1|c_A=[]
+PHASE2_RES|389a1|d=4|p=5|hit=0|sqrt_NL=38900|feq=-56|abs_L1=1.595e+00|abs_Lp1=1.593e+01|abs_Lpp1=167.550911|v_SE=2|v_SEd=1|v_A=3|v_R=0|branch=A_NONZERO|c_A=[8, -4, 4, 2]
+PHASE2_RES|433a1|d=3|p=7|hit=0|sqrt_NL=63651|feq=-112|abs_L1=7.236e+00|abs_Lp1=4.609e+01|abs_Lpp1=414.107984|v_SE=2|v_SEd=1|v_A=3|v_R=0|branch=A_NONZERO|c_A=[-2, -2, -4, -5, -2, 1]
+
+=== DICHOTOMY VERDICT ===
+  Total scanned integral-rho (2,1) triples: 43 (+ 15 non-unit R3 skips)
+  Total 1 + rho_alg == 0 (mod p) hits: 5
+  Hits evaluated in PARI lfun: 5
+    Branch A (L(1) != 0, sharp parity v_pi = 5): 0
+    Branch B (L(1) = 0, full central vanishing): 5

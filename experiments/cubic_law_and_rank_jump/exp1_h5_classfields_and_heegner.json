@@ -51,11 +51,13 @@
     "R_FIXED_BY_TAU": "1",
     "R_K5_X_DEG": "5",
     "BASE_EF_GEN": "x=-21781/1900|w=3045129/180500",
+    "BASE_KUMMER_CERT": "nF3=6|nF7=13|gcd=1|PQ_2indep=1|Ed_tors=1|PF3_nontors=1",
+    "DIHEDRAL_SPLIT_CERT": "tau_P1_neg=1|tau_g_tau_eq_ginv=1|eplus_fixed=1,1|eminus_neg=1",
     "HEIGHT_P1": "306.711772892291011164283317234926",
     "DET_HMAT4": "8.440538492332930492355789629249 e8",
     "DET_HMAT7": "1.290924709530363563427948996104 e12",
     "SP_TORSION": "1",
-    "SP_SMALL_BOX_HITS": "0|elapsed_ms=3593"
+    "SP_SMALL_BOX_HITS": "0|elapsed_ms=2921"
   },
-  "elapsed_s": 4.357
+  "elapsed_s": 3.52
 }

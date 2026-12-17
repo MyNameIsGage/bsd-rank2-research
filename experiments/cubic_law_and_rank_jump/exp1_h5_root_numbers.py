@@ -9,7 +9,7 @@ Compares:
   (C) Anticyclotomic dihedral ring-class character chi_{anti,5}^k = chi_{p_5}^k * chi_{pbar_5}^{-k}
       (conductor 25 O_F = p_5^2 pbar_5^2, norm 625, sqrt(N_L) = 4,619,375, cutting out H_5^+ / F)
   (D) Cyclotomic character chi_{cyc,5}^k = chi_{p_5}^k * chi_{pbar_5}^k = psi_5^k o N_{F/Q}
-      (conductor 25 O_F, norm 625, cutting out F * Q(zeta_25)^+ / F)
+      (conductor 25 O_F, norm 625, cutting out F * Q(zeta_25)^{mu_4} / F, Galois group C_10)
 
 Strictly exact algebraic / PARI-GP class-field & cyclotomic computations (separated from floating-point checks).
 """
@@ -343,7 +343,7 @@ def main() -> None:
                 "vanishing_forced_by_root_number": True,
             },
             "chi_cyc_5": {
-                "description": "Cyclotomic character chi_{p_5} * chi_{pbar_5} = psi_5 o N_{F/Q} cutting out F * Q(zeta_25)^+ / F",
+                "description": "Cyclotomic character chi_{p_5} * chi_{pbar_5} = psi_5 o N_{F/Q} cutting out F * Q(zeta_25)^{mu_4} / F (where Q(zeta_25)^{mu_4} is the unique degree-5 subfield of Q(zeta_25)^+)",
                 "hecke_conductor_ideal": "25 O_F = p_5^2 * pbar_5^2",
                 "conductor_norm": 625,
                 "sqrt_N_L": 4619375,

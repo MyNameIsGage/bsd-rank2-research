@@ -299,6 +299,36 @@ def run_deliverable4_heegner_and_heights() -> dict:
   my(P_F3 = [Mod(x_F3, pH5), (-1 + Mod(inc_F, pH5) * Mod(w_F3, pH5)) / 2]);
   if(!ellisoncurve(EH5, P_Q1) || !ellisoncurve(EH5, P_Q2) || !ellisoncurve(EH5, P_F3), error("Base points not on E(H5+)"));
 
+  /* Exact 3-line Kummer-image & torsion certification [PROVED]:
+     1. E(Q)_tors = {O} via gcd(#E(F_3), #E(F_7)) = gcd(6, 13) = 1.
+     2. Linear independence of (-2,0), (0,0) in E(Q)/2E(Q) via exact F_2-rank of Kummer images (u - theta) in L_3 = Q[u]/(u^3+4u^2-32u+16) mod primes.
+     3. Non-torsion of P_{F,3} in E^(-19)(Q) via elltors(Ed_min)[1] == 1 and exact curve check. */
+  my(nF3 = ellcard(E, 3), nF7 = ellcard(E, 7), tors_gcd = gcd(nF3, nF7));
+  my(L3 = nfinit('t^3 + 4*'t^2 - 32*'t + 16), k_u1 = Mod(-8 - 't, L3.pol), k_u2 = Mod(0 - 't, L3.pol));
+  my(k_indep = (#nffactor(L3, 'x^2 - lift(k_u1))[,1] == 1 && #nffactor(L3, 'x^2 - lift(k_u2))[,1] == 1 && #nffactor(L3, 'x^2 - lift(k_u1*k_u2))[,1] == 1));
+  my(ed_tors = elltors(Ed_min)[1], pF3_nontors = (ed_tors == 1 && ellisoncurve(Ed_min, gen_Ed) && gen_Ed != [0]));
+  printf("BASE_KUMMER_CERT|nF3=%d|nF7=%d|gcd=%d|PQ_2indep=%d|Ed_tors=%d|PF3_nontors=%d\n",
+         nF3, nF7, tors_gcd, k_indep, ed_tors, pF3_nontors);
+  if(tors_gcd != 1 || !k_indep || !pF3_nontors, error("Base Kummer/torsion certification failed"));
+
+  /* Verify explicit dihedral D_5 action: tau(P1) == -P1, tau*g^j*tau^-1 == g^-j, and explicit tau=+1 / tau=-1 splitting of W_4! */
+  my(tau_P1 = [Mod(subst(lift(P1_H5[1]), 'x, tau_aut), pH5), Mod(subst(lift(P1_H5[2]), 'x, tau_aut), pH5)]);
+  my(tau_P1_is_neg = (tau_P1 == ellneg(EH5, P1_H5)));
+  my(conj_ok = 1);
+  for(k = 1, 5,
+    my(lhs_k = lift(Mod(subst(lift(Mod(subst(tau_aut, 'x, g_pows[k]), pH5)), 'x, tau_aut), pH5)));
+    my(inv_idx = if(k == 1, 1, 7 - k));
+    if(lhs_k != g_pows[inv_idx], conj_ok = 0);
+  );
+  my(eplus1 = ellsub(EH5, orbit5[2], orbit5[5]), eplus2 = ellsub(EH5, orbit5[3], orbit5[4]));
+  my(eminus1 = orbit5[1], eminus2 = elladd(EH5, orbit5[2], orbit5[5]));
+  my(ep1_fix = ([Mod(subst(lift(eplus1[1]), 'x, tau_aut), pH5), Mod(subst(lift(eplus1[2]), 'x, tau_aut), pH5)] == eplus1));
+  my(ep2_fix = ([Mod(subst(lift(eplus2[1]), 'x, tau_aut), pH5), Mod(subst(lift(eplus2[2]), 'x, tau_aut), pH5)] == eplus2));
+  my(em2_neg = ([Mod(subst(lift(eminus2[1]), 'x, tau_aut), pH5), Mod(subst(lift(eminus2[2]), 'x, tau_aut), pH5)] == ellneg(EH5, eminus2)));
+  printf("DIHEDRAL_SPLIT_CERT|tau_P1_neg=%d|tau_g_tau_eq_ginv=%d|eplus_fixed=%d,%d|eminus_neg=%d\n",
+         tau_P1_is_neg, conj_ok, ep1_fix, ep2_fix, em2_neg);
+  if(!tau_P1_is_neg || !conj_ok || !ep1_fix || !ep2_fix || !em2_neg, error("Dihedral splitting cert failed"));
+
   /* Full 7-point Mordell-Weil independent set over H_5^+: [P_Q1, P_Q2, P_F3, P1, g(P1), g^2(P1), g^3(P1)] */
   my(basis7 = [P_Q1, P_Q2, P_F3, orbit5[1], orbit5[2], orbit5[3], orbit5[4]]);
   my(Hmat7 = ellheightmatrix(EH5, basis7));

@@ -213,22 +213,47 @@ analyze_pair(tag, q, lam0, a0, a2, gens2, phi2_rows, phi2_mods, n_c1, n_c2) = {
       B2[j] += mseval(M2, s2, [oo, lift(u)/r]);
       u *= g;
     );
-    my(maxk = min(q2, 8));
+    my(maxk = min(q2, 9));
     my(c0_vec = vector(q2, k, sum(j=0, q2-1, binomial(j, k-1) * B0[j+1])));
     my(c2_vec = vector(q2, k, sum(j=0, q2-1, binomial(j, k-1) * B2[j+1])));
     my(c0_q = vector(q2, k, lift(Mod(numerator(c0_vec[k]), q) / Mod(denominator(c0_vec[k]), q))));
     my(c2_q = vector(q2, k, lift(Mod(numerator(c2_vec[k]), q) / Mod(denominator(c2_vec[k]), q))));
-    my(c0_q2 = vector(maxk, k, lift(Mod(numerator(c0_vec[k]), q2) / Mod(denominator(c0_vec[k]), q2))));
-    my(c2_q2 = vector(maxk, k, lift(Mod(numerator(c2_vec[k]), q2) / Mod(denominator(c2_vec[k]), q2))));
+    my(c0_q2_full = vector(q2, k, lift(Mod(numerator(c0_vec[k]), q2) / Mod(denominator(c0_vec[k]), q2))));
+    my(c2_q2_full = vector(q2, k, lift(Mod(numerator(c2_vec[k]), q2) / Mod(denominator(c2_vec[k]), q2))));
+    my(c0_q2 = c0_q2_full[1..maxk]);
+    my(c2_q2 = c2_q2_full[1..maxk]);
     my(c0_0_q3 = lift(Mod(numerator(c0_vec[1]), q3) / Mod(denominator(c0_vec[1]), q3)));
     my(c2_0_q3 = lift(Mod(numerator(c2_vec[1]), q3) / Mod(denominator(c2_vec[1]), q3)));
     my(ord_q_0 = q2, ord_q_2 = q2);
     for(k = 1, q2, if(c0_q[k] != 0, ord_q_0 = k - 1; break));
     for(k = 1, q2, if(c2_q[k] != 0, ord_q_2 = k - 1; break));
-    /* In (Z/q^2Z)[C_{q^2}], I^k/I^{k+1} = Z/q^2Z for k = 0..q-1! */
-    my(ord_q2_0 = q, ord_q2_2 = q);
-    for(k = 1, q, if(c0_q2[k] != 0, ord_q2_0 = k - 1; break));
-    for(k = 1, q, if(c2_q2[k] != 0, ord_q2_2 = k - 1; break));
+    /* First nonzero naive degree of reduced polynomial mod q^2 */
+    my(naive_deg_0 = q2, naive_deg_2 = q2);
+    for(k = 1, q2, if(c0_q2_full[k] != 0, naive_deg_0 = k - 1; break));
+    for(k = 1, q2, if(c2_q2_full[k] != 0, naive_deg_2 = k - 1; break));
+    /* True I-adic augmentation order in R = (Z/q^2Z)[Y] / ((1+Y)^(q^2) - 1) [PROVED]:
+       Eliminate q-multiples at degrees k >= q using f_{q^2}(Y) = (1+Y)^(q^2) - 1 == q*Y^q + ... (mod q^2). */
+    my(f_rel = vector(q2, k, lift(Mod(binomial(q2, k - 1), q2))));
+    my(ord_q2_0 = q2, ord_q2_2 = q2);
+    my(w0 = c0_q2_full, w2 = c2_q2_full);
+    for(k = 0, q2 - 1,
+      my(ck = w0[k + 1] % q2);
+      if(ck == 0, next);
+      if(k < q || ck % q != 0, ord_q2_0 = k; break);
+      my(m = ck / q);
+      for(j = q, q2 - 1 - (k - q),
+        w0[k - q + j + 1] = (w0[k - q + j + 1] - m * f_rel[j + 1]) % q2;
+      );
+    );
+    for(k = 0, q2 - 1,
+      my(ck = w2[k + 1] % q2);
+      if(ck == 0, next);
+      if(k < q || ck % q != 0, ord_q2_2 = k; break);
+      my(m = ck / q);
+      for(j = q, q2 - 1 - (k - q),
+        w2[k - q + j + 1] = (w2[k - q + j + 1] - m * f_rel[j + 1]) % q2;
+      );
+    );
     my(B0_q2 = vector(q2, k, lift(Mod(numerator(B0[k]), q2) / Mod(denominator(B0[k]), q2))));
     my(B2_q2 = vector(q2, k, lift(Mod(numerator(B2[k]), q2) / Mod(denominator(B2[k]), q2))));
     my(prop_q = ((B0_q2 - lam0 * B2_q2) % q == vector(q2, k, 0)));
@@ -245,9 +270,9 @@ analyze_pair(tag, q, lam0, a0, a2, gens2, phi2_rows, phi2_mods, n_c1, n_c2) = {
     my(ht = mt_height_pred_M(E2, a2, gens2, phi2_rows, phi2_mods, r, q2, g));
     my(ht_ok = if(ht[1] < 0, -1, ht[1] == c2_q2[3]));
     my(ratio_c2_q2 = if(c2_q2[3] % q != 0, Str(lift(Mod(c0_q2[3], q2) / Mod(c2_q2[3], q2))), "q_div_c2"));
-    printf("C2|%s|r=%d|g=%d|ap0=%d|ap2=%d|prop_q=%d|prop_q2=%d|c0_0_q3=%d|c2_0_q3=%d|ord_q=%d/%d|ord_q2=%d/%d|c0_0..4=%s|c2_0..4=%s|ratio_c2_q2=%s|vpi2=%d/%d|vdiff=%d|ht2_pred_q2=%d|ht2_ok=%d\n",
+    printf("C2|%s|r=%d|g=%d|ap0=%d|ap2=%d|prop_q=%d|prop_q2=%d|c0_0_q3=%d|c2_0_q3=%d|ord_q=%d/%d|naive_q2=%d/%d|ord_q2=%d/%d|c0_0..4=%s|c2_0..4=%s|ratio_c2_q2=%s|vpi2=%d/%d|vdiff=%d|ht2_pred_q2=%d|ht2_ok=%d\n",
            tag, r, g, ellap(E0,r), ellap(E2,r), prop_q, prop_q2, c0_0_q3, c2_0_q3,
-           ord_q_0, ord_q_2, ord_q2_0, ord_q2_2, Str(c0_q2[1..min(5,maxk)]), Str(c2_q2[1..min(5,maxk)]),
+           ord_q_0, ord_q_2, naive_deg_0, naive_deg_2, ord_q2_0, ord_q2_2, Str(c0_q2[1..min(5,maxk)]), Str(c2_q2[1..min(5,maxk)]),
            ratio_c2_q2, v0, v2, vdiff, ht[1], ht_ok);
   );
 };
@@ -260,6 +285,20 @@ analyze_pair(tag, q, lam0, a0, a2, gens2, phi2_rows, phi2_mods, n_c1, n_c2) = {
   /* Bonus: Cyclotomic 5-adic L-series on 1058d1 vs 1058c1 */
   my(Ed = ellinit([1,-1,0,-332311,-73733731]), Ec = ellinit([1,0,1,0,2]));
   printf("CYC5|1058d1_L5_0=%s|1058c1_L5_0=%s\n", Str(ellpadicL(Ed, 5, 4, 0)), Str(ellpadicL(Ec, 5, 4, 0)));
+
+  /* Exact proof verification of r=271/151 constant obstructions and 19/24 separation density on 1058d1/c1 [PROVED] */
+  my(a3_d = ellap(Ed, 3), a3_c = ellap(Ec, 3), disc3 = (a3_d^2 - 4*3) % 5);
+  my(a151_d = ellap(Ed, 151), card151_d = ellcard(Ed, 151));
+  my(a271_d = ellap(Ed, 271), a271_c = ellap(Ec, 271));
+  my(sl2_cnt = 0, tr2_cnt = 0);
+  for(m11 = 0, 4, for(m12 = 0, 4, for(m21 = 0, 4, for(m22 = 0, 4,
+    if((m11*m22 - m12*m21) % 5 == 1,
+      sl2_cnt++;
+      if((m11 + m22) % 5 == 2, tr2_cnt++);
+    );
+  ))));
+  printf("DENSITY_19_24|a3_d=%d|a3_c=%d|disc3_mod5=%d|a151_d=%d|card151_d=%d|a271_d=%d|a271_c=%d|SL2_F5=%d|tr2_count=%d|sep_density=%s\n",
+         a3_d, a3_c, disc3, a151_d, card151_d, a271_d, a271_c, sl2_cnt, tr2_cnt, Str((sl2_cnt - tr2_cnt) / sl2_cnt));
 
   /* Secondary 70/30 Control Pair: 681b1 (rk 0, #Sha=9) vs 681c1 (rk 2) at q = 3! */
   /* Check Phi_ell on 681c1: N=681=3*227, tam=2 (c_3=2 or c_227=2? Check directly!) */
@@ -324,7 +363,7 @@ def main():
             "c2_c0_0_nonzero_mod_q3": sum(1 for x in r2 if x["c0_0_q3"] != "0"),
             "c2_c2_0_all_zero": all(x["c2_0_q3"] == "0" for x in r2),
             "c2_ord_q2_divergences": [
-                {"r": int(x["r"]), "ord_q": x["ord_q"], "ord_q2": x["ord_q2"], "c0": x["c0_0..4"], "c2": x["c2_0..4"]}
+                {"r": int(x["r"]), "ord_q": x["ord_q"], "naive_q2": x["naive_q2"], "ord_q2": x["ord_q2"], "c0": x["c0_0..4"], "c2": x["c2_0..4"]}
                 for x in r2
                 if x["ord_q2"].split("/")[0] != x["ord_q2"].split("/")[1]
             ],

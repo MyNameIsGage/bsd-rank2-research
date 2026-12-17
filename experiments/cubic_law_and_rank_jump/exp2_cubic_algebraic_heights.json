@@ -200,5 +200,5 @@
     "CASE|389a1|d=7|p=11|v_c21=10|v_c03=12|v_c30=12|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[2, 0, 10, 2, 8, 4, 0]",
     "CASE|389a1|d=4|p=13|v_c21=10|v_c03=10|v_c30=10|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[5, 4, 8, 1, 5, 11, 7]"
   ],
-  "elapsed_s": 1.196
+  "elapsed_s": 1.205
 }
