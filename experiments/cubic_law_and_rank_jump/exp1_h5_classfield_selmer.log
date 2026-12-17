@@ -1,0 +1,50 @@
+﻿   realprecision = 192 significant digits (180 digits displayed)
+[E_over_Q] deg(K)=1 (hK=1, certK=1) | deg(L)=3 (hL=1, certL=1_UNCOND) in 0 ms
+  #SK=2, #SL=3, dim_F2 L(S_L,2)=6
+  dim_F2 H_K = ker(N_{L/K}) = 3
+  [CERTIFIED] All 3 basis elements of H_K have exact square norms in K^*.
+  Local p=2 (deg=1, #P=1): dim E[2](K_p)=0, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+RESULT_SELMER|E_over_Q|dim_Sel2=2|elapsed_ms=16
+
+[E^(-19)_over_Q] deg(K)=1 (hK=1, certK=1) | deg(L)=3 (hL=1, certL=1_UNCOND) in 0 ms
+  #SK=3, #SL=4, dim_F2 L(S_L,2)=7
+  dim_F2 H_K = ker(N_{L/K}) = 3
+  [CERTIFIED] All 3 basis elements of H_K have exact square norms in K^*.
+  Local p=2 (deg=1, #P=1): dim E[2](K_p)=0, target dim=1, certified span=1
+  Local p=19 (deg=1, #P=1): dim E[2](K_p)=0, target dim=0, certified span=0
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+RESULT_SELMER|E^(-19)_over_Q|dim_Sel2=1|elapsed_ms=15
+
+[E_over_K5] deg(K)=5 (hK=5, certK=1) | deg(L)=15 (hL=5, certL=0_GRH) in 860 ms
+  #SK=8, #SL=13, dim_F2 L(S_L,2)=22
+  dim_F2 H_K = ker(N_{L/K}) = 11
+  [CERTIFIED] All 11 basis elements of H_K have exact square norms in K^*.
+  Local p=2 (deg=1, #P=1): dim E[2](K_p)=0, target dim=1, certified span=1
+  Local p=2 (deg=2, #P=1): dim E[2](K_p)=0, target dim=2, certified span=2
+  Local p=2 (deg=2, #P=1): dim E[2](K_p)=0, target dim=2, certified span=2
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+RESULT_SELMER|E_over_K5|dim_Sel2=4|elapsed_ms=9047
+
+[E^(-19)_over_K5] deg(K)=5 (hK=5, certK=1) | deg(L)=15 (hL=5, certL=0_GRH) in 735 ms
+  #SK=11, #SL=16, dim_F2 L(S_L,2)=25
+  dim_F2 H_K = ker(N_{L/K}) = 11
+  [CERTIFIED] All 11 basis elements of H_K have exact square norms in K^*.
+  Local p=2 (deg=1, #P=1): dim E[2](K_p)=0, target dim=1, certified span=1
+  Local p=2 (deg=2, #P=1): dim E[2](K_p)=0, target dim=2, certified span=2
+  Local p=2 (deg=2, #P=1): dim E[2](K_p)=0, target dim=2, certified span=2
+  Local p=19 (deg=1, #P=1): dim E[2](K_p)=0, target dim=0, certified span=0
+  Local p=19 (deg=2, #P=1): dim E[2](K_p)=0, target dim=0, certified span=0
+  Local p=19 (deg=2, #P=1): dim E[2](K_p)=0, target dim=0, certified span=0
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+  Local p=389 (deg=1, #P=2): dim E[2](K_p)=1, target dim=1, certified span=1
+RESULT_SELMER|E^(-19)_over_K5|dim_Sel2=3|elapsed_ms=9063
+
+SUMMARY_2SELMER|E/Q=2|E^(-19)/Q=1|E/K5=4|E^(-19)/K5=3|rk_bound_E_H5plus=7

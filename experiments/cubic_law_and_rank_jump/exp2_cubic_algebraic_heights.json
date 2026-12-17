@@ -1,0 +1,204 @@
+{
+  "description": "Exact O(p^8) verification of block height structure, Schur-complement rho_alg, GL_2 x GL_1 invariance, and Nekovar kernel-restriction identity",
+  "cases": [
+    {
+      "curve": "389a1",
+      "d": 4,
+      "p": 5,
+      "rho_alg_digits_mod_p7": [
+        0,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_alg_mod_p": 0,
+      "rho_alg_mod_p2": 10,
+      "valuations_at_least_p7": {
+        "v_c21": 10,
+        "v_c03": 12,
+        "v_c30": 12,
+        "v_c12": 10,
+        "v_schur": 7,
+        "v_inv": 7,
+        "v_nek": 10,
+        "v_single": 10
+      },
+      "matches_wave3_wave4_to_Op4": true
+    },
+    {
+      "curve": "389a1",
+      "d": 11,
+      "p": 5,
+      "rho_alg_digits_mod_p7": [
+        1,
+        2,
+        1,
+        4,
+        1,
+        0,
+        1
+      ],
+      "rho_alg_mod_p": 1,
+      "rho_alg_mod_p2": 11,
+      "valuations_at_least_p7": {
+        "v_c21": 10,
+        "v_c03": 12,
+        "v_c30": 10,
+        "v_c12": 10,
+        "v_schur": 7,
+        "v_inv": 7,
+        "v_nek": 10,
+        "v_single": 10
+      },
+      "matches_wave3_wave4_to_Op4": true
+    },
+    {
+      "curve": "389a1",
+      "d": 19,
+      "p": 5,
+      "rho_alg_digits_mod_p7": [
+        4,
+        3,
+        1,
+        1,
+        3,
+        2,
+        0
+      ],
+      "rho_alg_mod_p": 4,
+      "rho_alg_mod_p2": 19,
+      "valuations_at_least_p7": {
+        "v_c21": 10,
+        "v_c03": 12,
+        "v_c30": 12,
+        "v_c12": 10,
+        "v_schur": 7,
+        "v_inv": 7,
+        "v_nek": 10,
+        "v_single": 10
+      },
+      "matches_wave3_wave4_to_Op4": true
+    },
+    {
+      "curve": "433a1",
+      "d": 3,
+      "p": 7,
+      "rho_alg_digits_mod_p7": [
+        0,
+        0,
+        0,
+        4,
+        4,
+        5,
+        0
+      ],
+      "rho_alg_mod_p": 0,
+      "rho_alg_mod_p2": 0,
+      "valuations_at_least_p7": {
+        "v_c21": 10,
+        "v_c03": 10,
+        "v_c30": 10,
+        "v_c12": 10,
+        "v_schur": 7,
+        "v_inv": 7,
+        "v_nek": 10,
+        "v_single": 10
+      },
+      "matches_wave3_wave4_to_Op4": true
+    },
+    {
+      "curve": "389a1",
+      "d": 19,
+      "p": 7,
+      "rho_alg_digits_mod_p7": [
+        4,
+        0,
+        6,
+        1,
+        1,
+        1,
+        0
+      ],
+      "rho_alg_mod_p": 4,
+      "rho_alg_mod_p2": 4,
+      "valuations_at_least_p7": {
+        "v_c21": 12,
+        "v_c03": 12,
+        "v_c30": 12,
+        "v_c12": 12,
+        "v_schur": 9,
+        "v_inv": 9,
+        "v_nek": 12,
+        "v_single": 12
+      },
+      "matches_wave3_wave4_to_Op4": true
+    },
+    {
+      "curve": "389a1",
+      "d": 7,
+      "p": 11,
+      "rho_alg_digits_mod_p7": [
+        2,
+        0,
+        10,
+        2,
+        8,
+        4,
+        0
+      ],
+      "rho_alg_mod_p": 2,
+      "rho_alg_mod_p2": 2,
+      "valuations_at_least_p7": {
+        "v_c21": 10,
+        "v_c03": 12,
+        "v_c30": 12,
+        "v_c12": 10,
+        "v_schur": 7,
+        "v_inv": 7,
+        "v_nek": 10,
+        "v_single": 10
+      },
+      "matches_wave3_wave4_to_Op4": true
+    },
+    {
+      "curve": "389a1",
+      "d": 4,
+      "p": 13,
+      "rho_alg_digits_mod_p7": [
+        5,
+        4,
+        8,
+        1,
+        5,
+        11,
+        7
+      ],
+      "rho_alg_mod_p": 5,
+      "rho_alg_mod_p2": 57,
+      "valuations_at_least_p7": {
+        "v_c21": 10,
+        "v_c03": 10,
+        "v_c30": 10,
+        "v_c12": 10,
+        "v_schur": 7,
+        "v_inv": 7,
+        "v_nek": 10,
+        "v_single": 10
+      },
+      "matches_wave3_wave4_to_Op4": true
+    }
+  ],
+  "gp_raw_lines": [
+    "CASE|389a1|d=4|p=5|v_c21=10|v_c03=12|v_c30=12|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[0, 2, 2, 4, 4, 4, 4]",
+    "CASE|389a1|d=11|p=5|v_c21=10|v_c03=12|v_c30=10|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[1, 2, 1, 4, 1, 0, 1]",
+    "CASE|389a1|d=19|p=5|v_c21=10|v_c03=12|v_c30=12|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[4, 3, 1, 1, 3, 2, 0]",
+    "CASE|433a1|d=3|p=7|v_c21=10|v_c03=10|v_c30=10|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[0, 0, 0, 4, 4, 5, 0]",
+    "CASE|389a1|d=19|p=7|v_c21=12|v_c03=12|v_c30=12|v_c12=12|v_schur=9|v_inv=9|v_nek=12|v_single=12|digits=[4, 0, 6, 1, 1, 1, 0]",
+    "CASE|389a1|d=7|p=11|v_c21=10|v_c03=12|v_c30=12|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[2, 0, 10, 2, 8, 4, 0]",
+    "CASE|389a1|d=4|p=13|v_c21=10|v_c03=10|v_c30=10|v_c12=10|v_schur=7|v_inv=7|v_nek=10|v_single=10|digits=[5, 4, 8, 1, 5, 11, 7]"
+  ],
+  "elapsed_s": 1.196
+}

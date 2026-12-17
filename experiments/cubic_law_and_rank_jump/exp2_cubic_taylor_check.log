@@ -1,0 +1,4 @@
+﻿PASS_1_SYMBOLIC_SCHUR|(2,0),(2,1),(3,1),(2,2) verified identically
+PASS_2_SYMMETRIC_COORDINATE|2-power denominators, strict oddness, and (-1/2) exact ratio verified for p=5..19
+PASS_3_GAUSS_AND_TRACES|exact Gauss sums, local p_ideal/twist shifts, and Tr(pi^k)/Tr(delta^2k) verified
+ALL_SYMBOLIC_CHECKS_PASSED

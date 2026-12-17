@@ -1,0 +1,131 @@
+{
+  "experiment": "cubic_law_and_rank_jump",
+  "branch": "gemini-track",
+  "synthesis_report": {
+    "path": "synthesis/cubic_law_proof_and_h5_rank_jump.md",
+    "bytes": 50938,
+    "sha256": "ca81c3b11e9f14cf16ddf1b087d574e404eba16618a6a47b14475414d32f6afe"
+  },
+  "artifact_count": 17,
+  "artifacts": [
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_classfield_selmer.gp",
+      "filename": "exp1_h5_classfield_selmer.gp",
+      "bytes": 9552,
+      "sha256": "525b5e6535b1eb6618fb1cfdc311026b663ba57706f4014f4e797102f4dd9c5b",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_classfield_selmer.log",
+      "filename": "exp1_h5_classfield_selmer.log",
+      "bytes": 3078,
+      "sha256": "517b645ad7a3fd626cfc8a7e201df1f67d6d626fd1d98700943d59f618f2eba5",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_classfields_and_heegner.json",
+      "filename": "exp1_h5_classfields_and_heegner.json",
+      "bytes": 4677,
+      "sha256": "ae9baf8d9bec70fe2a5943506394ff0110f92c5172667292a39be26c95f81b7d",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_classfields_and_heegner.py",
+      "filename": "exp1_h5_classfields_and_heegner.py",
+      "bytes": 17632,
+      "sha256": "ab610411647433d73064645c5266b623ee7b08e829f16982a7c8d4b1f661c897",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_highprec_lval.json",
+      "filename": "exp1_h5_highprec_lval.json",
+      "bytes": 8990,
+      "sha256": "482116007cd6a4f0025c072e464ec6934e9b30c1b0e56491b6c15993dfa559f3",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_highprec_lval.py",
+      "filename": "exp1_h5_highprec_lval.py",
+      "bytes": 54679,
+      "sha256": "df69d506fdc1423f60ae773feea6d9de4a064a5cdb25bb4ddfbf5e01f99888fb",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_notes.md",
+      "filename": "exp1_h5_notes.md",
+      "bytes": 50287,
+      "sha256": "a38f71f1f1339135385ea084221378ba446e18eb3e0a86a2e67553c44a001dc7",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_results.json",
+      "filename": "exp1_h5_results.json",
+      "bytes": 27697,
+      "sha256": "8808ca529b87291e14d5d740093687610ccba52eea9b35e6ec9237240ba992ec",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_root_numbers.json",
+      "filename": "exp1_h5_root_numbers.json",
+      "bytes": 9239,
+      "sha256": "72daad22cd0899c82f812e5fb5ce0eed9ceacfba43f1b05d3769bda3217eeb71",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp1_h5_root_numbers.py",
+      "filename": "exp1_h5_root_numbers.py",
+      "bytes": 16808,
+      "sha256": "a6dd4f325e2619fda9e9c4a44bfe3154c588b1a0621c0253158914fcbf4cce43",
+      "worker_track": "Objective 1 (Worker A: h5-rankjump)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_algebraic_heights.json",
+      "filename": "exp2_cubic_algebraic_heights.json",
+      "bytes": 4587,
+      "sha256": "5b95dabe51f00e7aef08fcdf6baaab3a257f5c1214ef9ddd6b986c24c3693f63",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_algebraic_heights_verify.py",
+      "filename": "exp2_cubic_algebraic_heights_verify.py",
+      "bytes": 12831,
+      "sha256": "a0522056b31859b288cfeeb7a061d3793e142fb08b4e8d74c6e64b671cea0498",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_highprec_lval_modp2.py",
+      "filename": "exp2_cubic_highprec_lval_modp2.py",
+      "bytes": 45770,
+      "sha256": "d22282ee04432612cebb89ed2c37531b51c166ea5f7a85b2efae2c86b8018e9f",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_notes.md",
+      "filename": "exp2_cubic_notes.md",
+      "bytes": 55139,
+      "sha256": "b829a0820e6ea3b0c2338562fb6b5c1459dcb6c39044e2a3c6af83706fb8532c",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_results.json",
+      "filename": "exp2_cubic_results.json",
+      "bytes": 18555,
+      "sha256": "4540bf202c76c2473a7b512c9855e2fe2ca22254aa290d7b09c39215f302f7db",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_taylor_check.gp",
+      "filename": "exp2_cubic_taylor_check.gp",
+      "bytes": 7134,
+      "sha256": "652394b10ea246731e59a525192cca667894bc62b851af6c569824be92ceb004",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_taylor_check.log",
+      "filename": "exp2_cubic_taylor_check.log",
+      "bytes": 311,
+      "sha256": "d4a0f3a878d6be92f1af824ab9f1f05520dd81cc7e274c241ce73d783d714e2f",
+      "worker_track": "Objective 2 (Worker B: cubic-proof)"
+    }
+  ]
+}
