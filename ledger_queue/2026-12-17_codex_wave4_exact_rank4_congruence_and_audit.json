@@ -1,0 +1,69 @@
+{
+  "id": "codex-wave4-exact-rank4-congruence-and-audit-2026-12-17",
+  "date": "2026-12-17",
+  "agent": "codex",
+  "task": "Exact tame coefficients, congruent symbols, normalization audit and conditional Lean generalization",
+  "curve": "234446a1, 5077a1, 11197a1, 16811a1, 18562c1, 18745a1, 1058d1, 1058c1, 196794cd1, 196794bj1, 1088j1, 3264i2, 4123c1, 794a1, 446d1 and controls",
+  "report": "synthesis/wave4_exact_rank4_congruence_and_audit.md",
+  "verification_directory": "experiments/moonshot_wave4/",
+  "receipts": [
+    "experiments/moonshot_wave4/README.md",
+    "experiments/moonshot_wave4/tame.py",
+    "experiments/moonshot_wave4/234446a1.json",
+    "experiments/moonshot_wave4/1058d1.json",
+    "experiments/moonshot_wave4/1058c1.json",
+    "experiments/moonshot_wave4/196794cd1.json",
+    "experiments/moonshot_wave4/196794bj1.json",
+    "experiments/moonshot_wave4/1088j1.json",
+    "experiments/moonshot_wave4/3264i2.json",
+    "experiments/moonshot_wave4/5077a1.json",
+    "experiments/moonshot_wave4/11197a1.json",
+    "experiments/moonshot_wave4/16811a1.json",
+    "experiments/moonshot_wave4/18562c1.json",
+    "experiments/moonshot_wave4/18745a1.json",
+    "experiments/moonshot_wave4/shadow.txt",
+    "experiments/moonshot_wave4/sign.txt",
+    "experiments/moonshot_wave4/audit.txt",
+    "experiments/moonshot_wave4/calibrate.json",
+    "experiments/moonshot_wave4/local.txt",
+    "experiments/moonshot_wave4/summary.txt",
+    "experiments/moonshot_wave4/replay.py",
+    "experiments/moonshot_wave4/replay.txt",
+    "experiments/moonshot_wave4/lean/build.txt",
+    "experiments/moonshot_wave4/lean/audit.txt"
+  ],
+  "sha_assumption": false,
+  "normalization": "Inverse-log binomial coefficients, paired full real period. Supersingular audit uses connected period. Unit Sha multiplier in determinant comparisons is a test value only.",
+  "exact_checks": {
+    "base": "2bbb3d2",
+    "pari": "2.19.1",
+    "model_replays": 19,
+    "tame_rows": 402,
+    "rank_four_q_r_g_c": [
+      157,
+      1571,
+      2,
+      [
+        0,
+        0,
+        0,
+        0,
+        104
+      ]
+    ],
+    "rank_three_nonsplit_nonzero_total": [
+      191,
+      220
+    ],
+    "common_generators_mod_5": 277,
+    "determinant_comparisons": 12,
+    "calibration_checks": 18,
+    "lean": "4.36.0",
+    "selected_axiom_checks": 43
+  },
+  "preprint_dependencies": [
+    "Alternative conditional Lean application only. Bullach–Honnor arXiv:2511.07203v1 Theorem 1.4(b) and Bullach–Burns Corollary 9.6(i)."
+  ],
+  "conclusion": "[VERIFIED NUMERICALLY] Arithmetic replay matched all receipts. [PROVED] Common path-generator congruence on 1058d1 and 1058c1 modulo 5. [FALSIFIED] Bare determinant extension to torsion and first supersingular digit without Tamagawa units. [CITED] Fixed-prime applications of Ota (2018) in report.",
+  "status": "Ready for cross-audit"
+}

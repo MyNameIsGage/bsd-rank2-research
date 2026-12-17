@@ -1,0 +1,9 @@
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [234446, 157, 1571, [4, 4], 9, 149, 2, [2, 2], [11, -6, -8], [1616]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [5077, 661, 3967, [3, 3], 10, 652, 1, [5077, 1], [11, -6, -8], [3926]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [18562, 1553, 9319, [3, 3], 26, 1528, 2, [2, 2], [5, -3, -11], [3081, 3]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [16811, 2909, 52363, [3, 3], -16, 2926, 1, [16811, 1], [3, -3, -3], [26124, 2]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [18745, 21433, 85733, [3, 3], 58, 21376, 4, [5, 2], [19, -6, -40], [85203]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [196794, 5, 11, [1, 1], 2, 4, 4, [2, 9], [7, 1, -27], [10]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [1088, 11, 23, [2, 2], -2, 14, 4, [17, 1], [5, -4, -4], [32]]
+N q r rank a_q #Eq Tam multiplicative(v,ord) irreducible(p,ap,D) local_group [4123, 43, 173, [2, 2], -10, 54, 1, [7, 1], [13, -4, -36], [159]]
+END-LOCAL

@@ -23,7 +23,9 @@ open Arithmetic Polynomial
 
 variable {E : WeierstrassCurve ℚ} {q : ℕ} [Fact q.Prime]
 
-/-- The weak ray condition includes exact depth one and all higher depths. -/
+/-- The weak ray condition includes exact depth one and all higher depths.
+The coefficient model indexes the downstream Selmer data. No local triviality
+of its action at the auxiliary prime is required. -/
 structure RayPrime (T : ResidualCoefficients E q) where
   prime : Nat.Primes
   large : 3 < q
@@ -31,13 +33,11 @@ structure RayPrime (T : ResidualCoefficients E q) where
   goodQ : goodModelAt E q
   goodR : goodModelAt E prime.val
   ray : q ∣ prime.val - 1
-  split (σ : Field.absoluteGaloisGroup (Completion (some prime))) (x : T.rep) :
-    T.rep.ρ (decompositionMap (some prime) σ) x = x
 
-/-- Forget the extra cyclotomic digit without weakening the Ota–Rubin API. -/
+/-- Forget splitting and the extra cyclotomic digit from the Ota–Rubin data. -/
 def SplitPrime.toRayPrime {T : ResidualCoefficients E q} (r : SplitPrime T) : RayPrime T :=
   ⟨r.prime, r.large, r.away, r.goodQ, r.goodR,
-    dvd_trans (dvd_pow_self q (by decide : 2 ≠ 0)) r.ray, r.split⟩
+    dvd_trans (dvd_pow_self q (by decide : 2 ≠ 0)) r.ray⟩
 
 namespace BullachHonnor
 

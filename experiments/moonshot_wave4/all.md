@@ -1,0 +1,1 @@
+[CONJECTURE / LEAD] Is the factor two for 1058d1 versus 1058c1 already exact modulo five on every path generator? Test both integral lattices using all PARI paths, repeat the rank-one visibility Sturm comparison and confirm the exceptional rank-four image witnesses, under 80 seconds.

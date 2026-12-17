@@ -120,6 +120,22 @@ open RankTwoBSD.TameWitness.BullachHonnor Polynomial
 local instance : Fact (Nat.Prime 5) := ⟨by decide⟩
 local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
 
+-- The 389a1 ray prime 11 can be constructed for every residual model at 5.
+-- Only the good models and first ray digit are supplied. The count below
+-- includes the point at infinity and rules out even a subgroup of order 5.
+open RankTwoBSD RankTwoBSD.Examples in
+example (T : Arithmetic.ResidualCoefficients E389 5) :
+    ∃ r : TameWitness.RayPrime T, r.prime.val = 11 := by
+  refine ⟨⟨⟨11, by decide⟩, by decide, by decide, ?_, ?_, by decide⟩, rfl⟩
+  all_goals
+    unfold goodModelAt
+    rw [E389_discriminant]
+    simp [E389]
+
+example : 1 + ((List.range 11).flatMap fun x => (List.range 11).filter fun y =>
+    (y^2 + y + 2*x) % 11 == (x^3 + x^2) % 11).length = 16 ∧ ¬ 5 ∣ 16 ∧ ¬ 5 ^ 2 ∣ 11 - 1 := by
+  decide
+
 -- These are inverse-log bins, with the 433a1 symbol numerator divided by two.
 -- Bin inputs and eligibility are checked separately by the PARI replay.
 example : 7 ∣ 281 - 1 ∧ ¬ 7 ^ 2 ∣ 281 - 1 ∧

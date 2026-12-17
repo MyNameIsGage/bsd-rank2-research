@@ -1,0 +1,37 @@
+234446a1 inverse binomial sums before reduction ['0', '-157', '-46001', '-2311197', '-66011802']
+paired range -10 12 nonzero 709
+234446a1 rank 4 non-split (16, 21) deg 2 (0, 21) deg 3 (0, 21) polynomial zero 3 split (0, 0)
+by q [(5, 1, 4), (7, 3, 4), (11, 3, 4), (13, 4, 4), (17, 2, 2), (19, 2, 2), (157, 1, 1)]
+196794cd1 rank 1 non-split (0, 18) deg 2 (0, 18) deg 3 (17, 18) polynomial zero 1 split (0, 0)
+196794bj1 rank 3 non-split (17, 18) deg 2 (0, 18) deg 3 (17, 18) polynomial zero 1 split (0, 0)
+by q [(5, 17, 18)]
+5077a1 rank 3 non-split (41, 50) deg 2 (0, 50) deg 3 (41, 50) polynomial zero 8 split (0, 0)
+by q [(5, 13, 18), (7, 8, 11), (11, 7, 7), (13, 5, 5), (17, 4, 4), (19, 1, 2), (661, 3, 3)]
+11197a1 rank 3 non-split (45, 50) deg 2 (0, 50) deg 3 (45, 50) polynomial zero 2 split (0, 0)
+by q [(5, 17, 18), (7, 9, 11), (11, 5, 7), (13, 5, 5), (17, 4, 4), (19, 2, 2), (661, 3, 3)]
+16811a1 rank 3 non-split (44, 50) deg 2 (0, 50) deg 3 (44, 50) polynomial zero 4 split (1, 1)
+by q [(5, 13, 17), (7, 10, 11), (11, 6, 7), (13, 5, 5), (17, 4, 4), (19, 2, 2), (661, 3, 3), (2909, 1, 1)]
+18562c1 rank 3 non-split (43, 51) deg 2 (0, 51) deg 3 (43, 51) polynomial zero 7 split (0, 0)
+by q [(5, 14, 18), (7, 7, 11), (11, 7, 7), (13, 5, 5), (17, 4, 4), (19, 2, 2), (661, 3, 3), (1553, 1, 1)]
+18745a1 rank 3 non-split (1, 1) deg 2 (0, 1) deg 3 (1, 1) polynomial zero 0 split (0, 0)
+by q [(21433, 1, 1)]
+1058d1 rank 0 non-split (0, 18) deg 2 (16, 18) deg 3 (13, 18) polynomial zero 0 split (0, 0)
+1058c1 rank 2 non-split (16, 18) deg 2 (16, 18) deg 3 (13, 18) polynomial zero 0 split (0, 0)
+17a1 rank 0 non-split (3, 3) deg 2 (3, 3) deg 3 (2, 3) polynomial zero 0 split (0, 0)
+20a1 rank 0 non-split (3, 4) deg 2 (4, 4) deg 3 (2, 4) polynomial zero 0 split (0, 0)
+3264i2 rank 2 non-split (6, 6) deg 2 (6, 6) deg 3 (5, 6) polynomial zero 0 split (0, 0)
+N3219 rank 0 non-split (0, 18) deg 2 (13, 18) deg 3 (12, 18) polynomial zero 1 split (0, 0)
+1141a1 rank 2 non-split (16, 18) deg 2 (16, 18) deg 3 (16, 18) polynomial zero 2 split (0, 0)
+389a1 rank 2 non-split (12, 18) deg 2 (12, 18) deg 3 (8, 18) polynomial zero 3 split (0, 0)
+37a1 rank 1 non-split (19, 22) deg 2 (16, 22) deg 3 (16, 22) polynomial zero 2 split (0, 0)
+1088j1 rank 2 non-split (8, 10) deg 2 (8, 10) deg 3 (8, 10) polynomial zero 0 split (0, 0)
+4123c1 rank 2 non-split (5, 7) deg 2 (5, 7) deg 3 (5, 7) polynomial zero 2 split (0, 0)
+rows 402 rank three non-split (191, 220)
+proportional 1058d1 1058c1 factor 2 all cusp pairs 1625
+proportional 196794cd1 196794bj1 factor 1 all cusp pairs 1625
+1058d1 divided constants nonzero 0
+N3219 divided constants nonzero 14
+N q r Jdet actual implied_Sha [[1088, 11, 23, 6, 8, 6], [1088, 5, 11, 3, 1, 3], [4123, 5, 41, 1, 3, 2], [4123, 43, 173, 17, 23, 29], [37, 5, 11, 4, 1, 1], [389, 5, 11, 4, 1, 1], [5077, 5, 31, 3, 2, 1], [5077, 7, 113, 6, 1, 1], [234446, 11, 199, 9, 2, 1], [234446, 157, 1571, 53, 104, 1], [3264, 5, 11, 2, 2, 4], [3264, 5, 31, 3, 3, 4]]
+PASS
+[VERIFIED NUMERICALLY] Audit receipts match all 43 selected declaration names,
+only standard axioms, six RayPrime fields, strong SplitPrime fields preserved.
