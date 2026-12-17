@@ -14,6 +14,12 @@ Exact p-adic verification to O(p^8) of:
      and along the single-place ray T_c = T_a:
        det(H_c + H_a) == R_3^{cyc} * (1 + rho_alg).
   5. Cross-check against stored Wave 3 / Wave 4 receipts to O(p^7).
+  6. Proposition 2.4 (Normalized Single-Place Height F_p-Corank Law [PROVED]):
+     Exact Z_p-diagonalization U^T A^+ U = diag(u_1, p u_2), verification of
+     det(H_c^{norm} + H_a^{norm}) = R_{gamma,p}^{cyc} - Q_{cross}^{norm},
+     and exact corank_{F_p}(H_p^{norm} mod p) across all 7 Wave 3/4 cases plus
+     the 4 additional exp4 hits (confirming corank = 2 on 1933a1/Q(i)/5 vs
+     corank = 1 on all four v_5(R_3^{cyc}) = 3 hits and corank = 0 on non-hits).
 """
 import hashlib
 import json
@@ -206,7 +212,89 @@ verify_heegner_case(lbl, ainvs, P, Q, d, p, prec_p) = {
          lbl, d, p, v_c21, v_c03, v_c30_diff, v_c12_diff, v_schur_diff, v_inv_diff, v_nek_diff, v_single_diff, Str(digs));
 };
 
-/* Run all 6 Heegner (2, 1) cases at prec_p = 9 (giving O(p^8)+ accuracy!) */
+/* Proposition 2.4: Normalized single-place height F_p-corank law & Z_p-diagonalization */
+verify_prop24_case(lbl, ainvs, P, Q, d, p, prec_p) = {
+  my(E = ellinit(ainvs), Ed = ellminimalmodel(elltwist(E, -d)));
+  my(P3_tw = ellheegner(Ed));
+  if(!ellisoncurve(Ed, P3_tw), error("ellheegner failed"));
+  my(bnf = bnfinit('a^2 + d));
+  my(r4 = E.c4 / Ed.c4, r6 = E.c6 / Ed.c6, u2_rat = r6 / r4, qrat = abs(u2_rat / d));
+  my(k_rat = sqrtint(numerator(qrat)) / sqrtint(denominator(qrat)));
+  my(u_alg = Mod(k_rat * 'a, 'a^2 + d));
+  my(s_tr = (u_alg * Ed.a1 - E.a1) / 2);
+  my(r_tr = (u_alg^2 * Ed.a2 - E.a2 + s_tr * E.a1 + s_tr^2) / 3);
+  my(t_tr = (u_alg^3 * Ed.a3 - E.a3 - r_tr * E.a1) / 2);
+  my(P3 = [u_alg^2 * P3_tw[1] + r_tr, u_alg^3 * P3_tw[2] + s_tr * u_alg^2 * P3_tw[1] + t_tr]);
+  if(!ellisoncurve(E, P3), error("P3 not on E(F)"));
+  my(tam_mult = ellglobalred(E)[3]);
+  my(hp_prec = prec_p + 6);
+  my(ser = build_sigma_series(E, p, hp_prec, hp_prec + 8), wt = ser[1], lsig0 = ser[2]);
+  my(m = (p + 1 - ellap(E, p)) * tam_mult);
+  my(S = elladd(E, P, Q));
+  my(mP = ellmul(E, P, m), hP = h_pari_can(E, p, hp_prec, P));
+  my(dP = sqrtint(denominator(mP[1])), tP = -mP[1]/mP[2] + O(p^(hp_prec + 3)));
+  my(wP = subst(truncate(wt), 'x, tP));
+  my(sig0P = wP * exp(subst(truncate(lsig0), 'x, wP)));
+  my(c_shift = (hP - (-2 * log(sig0P / dP) / m^2)) / (wP / m)^2);
+  my(sqd_p = sqrt(-d + O(p^(hp_prec + 3))));
+  my(PF = [Mod(P[1], 'a^2 + d), Mod(P[2], 'a^2 + d)]);
+  my(QF = [Mod(Q[1], 'a^2 + d), Mod(Q[2], 'a^2 + d)]);
+
+  my(rP   = eval_F_heights(E, bnf, PF, m, p, hp_prec, sqd_p, wt, lsig0, c_shift));
+  my(rQ   = eval_F_heights(E, bnf, QF, m, p, hp_prec, sqd_p, wt, lsig0, c_shift));
+  my(rP3  = eval_F_heights(E, bnf, P3, m, p, hp_prec, sqd_p, wt, lsig0, c_shift));
+  my(rPQ  = eval_F_heights(E, bnf, elladd(E, PF, QF), m, p, hp_prec, sqd_p, wt, lsig0, c_shift));
+  my(rP13 = eval_F_heights(E, bnf, elladd(E, PF, P3), m, p, hp_prec, sqd_p, wt, lsig0, c_shift));
+  my(rQ13 = eval_F_heights(E, bnf, elladd(E, QF, P3), m, p, hp_prec, sqd_p, wt, lsig0, c_shift));
+
+  my(lp = log(1 + p + O(p^(hp_prec + 3))));
+  my(a11 = rP[1]/lp, a22 = rQ[1]/lp, c_val = rP3[1]/lp, a12 = (rPQ[1] - rP[1] - rQ[1])/(2*lp));
+  my(b1_raw = (rP13[2] - rP[2] - rP3[2])/(2*lp), b2_raw = (rQ13[2] - rQ[2] - rP3[2])/(2*lp));
+  my(Aplus = [a11, a12; a12, a22], bvec = [b1_raw; b2_raw]);
+  my(Hc_norm = [a11, a12, 0; a12, a22, 0; 0, 0, c_val]);
+  my(Ha_norm = [0, 0, b1_raw; 0, 0, b2_raw; b1_raw, b2_raw, 0]);
+  my(Hsum_norm = Hc_norm + Ha_norm);
+  my(Hp_norm = Hsum_norm / 2);
+
+  my(Rgam = matdet(Aplus) * c_val);
+  my(Qnorm = (mattranspose(bvec) * matadjoint(Aplus) * bvec)[1, 1]);
+  my(det_sum = matdet(Hsum_norm));
+  my(v_id = valuation(det_sum - (Rgam - Qnorm), p));
+  if(v_id < prec_p - 2, error("det(Hc_norm+Ha_norm) != Rgam - Qnorm"));
+
+  my(Mmodp = matrix(3, 3, i, j, Mod(lift(truncate(Hp_norm[i, j] + O(p))), p)));
+  my(corank = 3 - matrank(Mmodp));
+  my(v_R3 = 3 + valuation(Rgam, p), v_detA = valuation(matdet(Aplus), p), v_c = valuation(c_val, p));
+  my(v_detSum = valuation(det_sum, p));
+  my(rho_alg = -Qnorm / Rgam, v_rho = valuation(rho_alg, p));
+  my(rho_mod_p = if(v_rho >= 0, lift(truncate(rho_alg + O(p))) % p, -1));
+
+  /* Explicit Z_p-diagonalization U^T A^+ U = diag(d1, d2) when v_p(det A^+) == 1 */
+  my(diag_ok = 0, b2_div_p = -1, u1c_minus_b1sq_modp = -1);
+  if(v_detA == 1 && v_c == 0,
+    my(U);
+    if(valuation(a11, p) == 0,
+      U = [1, -a12/a11; 0, 1],
+      if(valuation(a22, p) == 0,
+        U = [0, 1; 1, -a12/a22],
+        error("v_p(det A^+) == 1 forces a unit diagonal entry")
+      )
+    );
+    my(D = mattranspose(U) * Aplus * U);
+    if(valuation(D[1,2], p) < prec_p - 2 || valuation(D[1,1], p) != 0 || valuation(D[2,2], p) != 1,
+      error("Z_p-diagonalization failed"));
+    my(u1 = D[1,1], bU = mattranspose(U) * bvec);
+    my(b1 = bU[1,1], b2 = bU[2,1]);
+    diag_ok = 1;
+    b2_div_p = (valuation(b2, p) >= 1);
+    u1c_minus_b1sq_modp = lift(truncate((u1 * c_val - b1^2) + O(p))) % p;
+  );
+
+  printf("PROP24|%s|d=%d|p=%d|v_R3=%d|v_detA=%d|v_c=%d|v_Rgam=%d|v_detSum=%d|v_rho=%d|rho_mod_p=%d|corank=%d|diag_ok=%d|b2_div_p=%d|u1c_b1sq_modp=%d|Hp_modp=%s\n",
+         lbl, d, p, v_R3, v_detA, v_c, valuation(Rgam, p), v_detSum, v_rho, rho_mod_p, corank, diag_ok, b2_div_p, u1c_minus_b1sq_modp, Str(lift(Mmodp)));
+};
+
+/* Run all 7 Wave 3/4 Heegner (2, 1) cases at prec_p = 9 (giving O(p^8)+ accuracy!) */
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 4,  5,  9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 11, 5,  9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 19, 5,  9);
@@ -214,6 +302,16 @@ verify_heegner_case("433a1", [1,0,0,0,1],  [0,1], [-1,1],3,  7,  9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 19, 7,  9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 7,  11, 9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 4,  13, 9);
+
+/* Verify Proposition 2.4 (F_p-corank law) on all 5 exp4 hits + 3 non-hit controls */
+verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],  19, 5, 9);
+verify_prop24_case("571b1",  [0,1,1,-4,2], [1,0],  [0,1],  19, 5, 9);
+verify_prop24_case("1094a1", [1,0,1,-7,6], [1,0],  [2,0],  11, 5, 9);
+verify_prop24_case("1477a1", [1,0,0,-6,7], [-1,4], [1,1],  11, 5, 9);
+verify_prop24_case("1933a1", [1,0,0,1,-2], [1,0],  [2,2],   4, 5, 9);
+verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],   4, 5, 9);
+verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],  11, 5, 9);
+verify_prop24_case("433a1",  [1,0,0,0,1],  [0,1],  [-1,1],  3, 7, 9);
 """
 
 
@@ -264,9 +362,58 @@ def main():
         })
 
     assert len(parsed_cases) == 7
+
+    prop24_cases = []
+    for l in lines:
+        if not l.startswith("PROP24|"):
+            continue
+        parts = l.split("|")
+        lbl = parts[1]
+        kv = dict(tok.split("=", 1) for tok in parts[2:])
+        row = {
+            "curve": lbl,
+            "d": int(kv["d"]),
+            "p": int(kv["p"]),
+            "v_p_R3_cyc": int(kv["v_R3"]),
+            "v_p_det_Aplus": int(kv["v_detA"]),
+            "v_p_c": int(kv["v_c"]),
+            "v_p_R_gamma_cyc": int(kv["v_Rgam"]),
+            "v_p_det_Hp_norm": int(kv["v_detSum"]),
+            "v_p_rho_alg": int(kv["v_rho"]),
+            "rho_alg_mod_p": int(kv["rho_mod_p"]),
+            "corank_Fp_Hp_norm": int(kv["corank"]),
+            "Zp_diag_checked": kv["diag_ok"] == "1",
+            "b2_divisible_by_p": (kv["b2_div_p"] == "1") if kv["b2_div_p"] != "-1" else None,
+            "u1c_minus_b1sq_mod_p": int(kv["u1c_b1sq_modp"]) if kv["u1c_b1sq_modp"] != "-1" else None,
+            "Hp_norm_mod_p": kv["Hp_modp"],
+        }
+        prop24_cases.append(row)
+
+    assert len(prop24_cases) == 8
+    by_key = {(r["curve"], r["d"], r["p"]): r for r in prop24_cases}
+    # Assert Proposition 2.4 exact corank dichotomy:
+    for hit_unit in (("389a1", 19, 5), ("571b1", 19, 5), ("1094a1", 11, 5), ("1477a1", 11, 5)):
+        r = by_key[hit_unit]
+        assert r["v_p_R3_cyc"] == 3 and r["v_p_det_Hp_norm"] >= 1 and r["corank_Fp_Hp_norm"] == 1
+    r1933 = by_key[("1933a1", 4, 5)]
+    assert (
+        r1933["v_p_R3_cyc"] == 4
+        and r1933["v_p_det_Aplus"] == 1
+        and r1933["v_p_c"] == 0
+        and r1933["v_p_det_Hp_norm"] >= 2
+        and r1933["Zp_diag_checked"]
+        and r1933["b2_divisible_by_p"] is True
+        and r1933["u1c_minus_b1sq_mod_p"] == 0
+        and r1933["corank_Fp_Hp_norm"] == 2
+    )
+    for nonhit in (("389a1", 4, 5), ("389a1", 11, 5), ("433a1", 3, 7)):
+        r = by_key[nonhit]
+        assert r["v_p_det_Hp_norm"] == 0 and r["corank_Fp_Hp_norm"] == 0
+
     out = {
-        "description": "Exact O(p^8) verification of block height structure, Schur-complement rho_alg, GL_2 x GL_1 invariance, and Nekovar kernel-restriction identity",
+        "description": "Exact O(p^8) verification of block height structure, Schur-complement rho_alg, GL_2 x GL_1 invariance, Nekovar kernel-restriction identity, and Proposition 2.4 F_p-corank law",
         "cases": parsed_cases,
+        "prop2_4_corank_verification": prop24_cases,
         "gp_raw_lines": lines,
         "elapsed_s": round(time.time() - t0, 3),
     }

@@ -3,10 +3,10 @@
   "branch": "gemini-track",
   "synthesis_report": {
     "path": "synthesis/cubic_law_proof_and_h5_rank_jump.md",
-    "bytes": 75822,
-    "sha256": "21a0342e7744f6b1b7a979bce7126461fb24b5f5948d22b371f31ee7e3a10387"
+    "bytes": 98361,
+    "sha256": "3c571bb307ab1980fd0fd91c5de902b915549d4f0c727f71576f690282848f3f"
   },
-  "artifact_count": 24,
+  "artifact_count": 29,
   "artifacts": [
     {
       "path": "experiments/cubic_law_and_rank_jump/exp1_h5_classfield_selmer.gp",
@@ -95,15 +95,15 @@
     {
       "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_algebraic_heights.json",
       "filename": "exp2_cubic_algebraic_heights.json",
-      "bytes": 4587,
-      "sha256": "db8ea3b70cc695ab35a1ebc3aeb6b0588fbcc07785dd1f9b5c29ff197457ad66",
+      "bytes": 9436,
+      "sha256": "1a8ae7570f622f8ac4f7eb8423b8475cced5c9be05006f2b269eb6356429d4c9",
       "worker_track": "Objective 2 (Worker B: cubic-law-proof)"
     },
     {
       "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_algebraic_heights_verify.py",
       "filename": "exp2_cubic_algebraic_heights_verify.py",
-      "bytes": 12831,
-      "sha256": "a0522056b31859b288cfeeb7a061d3793e142fb08b4e8d74c6e64b671cea0498",
+      "bytes": 20340,
+      "sha256": "cbcc0a91e0570e2cbf4ef9b4a0d75995d01f21c23c48319fee12d38017ba309e",
       "worker_track": "Objective 2 (Worker B: cubic-law-proof)"
     },
     {
@@ -116,8 +116,8 @@
     {
       "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_notes.md",
       "filename": "exp2_cubic_notes.md",
-      "bytes": 56192,
-      "sha256": "85cfd2e42bf2204fe6a0e7d4467b1167a1124ba3233a5e639e905ab5ce9d017d",
+      "bytes": 60587,
+      "sha256": "fc6f4c6fe35691fae362002936a0b0c30b0223ca9330ab55634f9b5fd570f269",
       "worker_track": "Objective 2 (Worker B: cubic-law-proof)"
     },
     {
@@ -175,6 +175,41 @@
       "bytes": 23305,
       "sha256": "9d2a42b1a54e844294e698c432bfdf7aa3c8b47ae833eee796fa0c82c3dbde2b",
       "worker_track": "Task 4 (v3 Extension: 571b1 Single-Prime & (2,1) Dichotomy)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp5_1933a1_h5_ord2_cert.json",
+      "filename": "exp5_1933a1_h5_ord2_cert.json",
+      "bytes": 8542,
+      "sha256": "28ea545ccd68b6af446cc20afd076eba5cbba897adc5499f6c2de9727654f591",
+      "worker_track": "Task 5 (v4 Extension: Prop. 2.4 Corank, 1933a1 Ord-2 Cert & Large-|D_F|/p=7 Dichotomy)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp5_1933a1_h5_ord2_cert.py",
+      "filename": "exp5_1933a1_h5_ord2_cert.py",
+      "bytes": 31512,
+      "sha256": "ff3b07a48733ec4efa70bdef8bcc45747565fe988d2b24e9926fa08c88b0b6ce",
+      "worker_track": "Task 5 (v4 Extension: Prop. 2.4 Corank, 1933a1 Ord-2 Cert & Large-|D_F|/p=7 Dichotomy)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp5_corank_and_large_disc_dichotomy.json",
+      "filename": "exp5_corank_and_large_disc_dichotomy.json",
+      "bytes": 43386,
+      "sha256": "866f51c0a139d3b4d8abfc9f8e1ccda7018a2130823b8cc7adce0cedc34a2ae5",
+      "worker_track": "Task 5 (v4 Extension: Prop. 2.4 Corank, 1933a1 Ord-2 Cert & Large-|D_F|/p=7 Dichotomy)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp5_corank_and_large_disc_dichotomy.log",
+      "filename": "exp5_corank_and_large_disc_dichotomy.log",
+      "bytes": 6859,
+      "sha256": "d68a76b77cf6d9969d675341a06ab917c12a89c8f28913a98e87aecce2c8c10c",
+      "worker_track": "Task 5 (v4 Extension: Prop. 2.4 Corank, 1933a1 Ord-2 Cert & Large-|D_F|/p=7 Dichotomy)"
+    },
+    {
+      "path": "experiments/cubic_law_and_rank_jump/exp5_corank_and_large_disc_dichotomy.py",
+      "filename": "exp5_corank_and_large_disc_dichotomy.py",
+      "bytes": 65068,
+      "sha256": "2b7576ba4a6394469f7111837aa9080fe87ea30e36e065ccad15ff8b1bb9d433",
+      "worker_track": "Task 5 (v4 Extension: Prop. 2.4 Corank, 1933a1 Ord-2 Cert & Large-|D_F|/p=7 Dichotomy)"
     }
   ]
 }

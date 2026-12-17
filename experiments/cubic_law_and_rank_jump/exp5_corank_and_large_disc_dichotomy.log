@@ -1,0 +1,59 @@
+=== TASK 2: PROP 2.4 CORANK AUDIT & LARGE-|D_F| / p=7 BRANCH-A vs BRANCH-B STRESS TEST ===
+
+[Part 1] Verified Prop 2.4 on 5/5 exp4 hits (1933a1 corank=2 vs 4x corank=1) & re-inspected 15/15 skipped non-unit R3 triples:
+  exp4_hit       | 389a1  d= 19 p=5 | v(detA,c,Rgam,Q,detHp)=(0,0,0,0,1) | corank=1 | hit=1
+  exp4_hit       | 571b1  d= 19 p=5 | v(detA,c,Rgam,Q,detHp)=(0,0,0,0,1) | corank=1 | hit=1
+  exp4_hit       | 1094a1 d= 11 p=5 | v(detA,c,Rgam,Q,detHp)=(0,0,0,0,1) | corank=1 | hit=1
+  exp4_hit       | 1477a1 d= 11 p=5 | v(detA,c,Rgam,Q,detHp)=(0,0,0,0,1) | corank=1 | hit=1
+  exp4_hit       | 1933a1 d=  4 p=5 | v(detA,c,Rgam,Q,detHp)=(1,0,1,1,2) | corank=2 | hit=1
+  exp4_skipped15 | 446d1  d= 19 p=7 | v(detA,c,Rgam,Q,detHp)=(1,0,1,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 643a1  d= 19 p=5 | v(detA,c,Rgam,Q,detHp)=(0,1,1,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 681c1  d= 19 p=7 | v(detA,c,Rgam,Q,detHp)=(0,2,2,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 709a1  d=  3 p=7 | v(detA,c,Rgam,Q,detHp)=(2,0,2,1,1) | corank=1 | hit=1
+  exp4_skipped15 | 709a1  d=  4 p=5 | v(detA,c,Rgam,Q,detHp)=(1,2,3,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 709a1  d= 11 p=5 | v(detA,c,Rgam,Q,detHp)=(1,0,1,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 709a1  d= 19 p=5 | v(detA,c,Rgam,Q,detHp)=(1,1,2,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 709a1  d= 19 p=7 | v(detA,c,Rgam,Q,detHp)=(2,0,2,1,1) | corank=1 | hit=1
+  exp4_skipped15 | 718b1  d=  3 p=7 | v(detA,c,Rgam,Q,detHp)=(1,2,3,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 2038a1 d=  3 p=7 | v(detA,c,Rgam,Q,detHp)=(2,0,2,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 2038a1 d= 19 p=7 | v(detA,c,Rgam,Q,detHp)=(2,0,2,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 2251a1 d=  3 p=7 | v(detA,c,Rgam,Q,detHp)=(1,0,1,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 2251a1 d= 19 p=7 | v(detA,c,Rgam,Q,detHp)=(1,1,2,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 2257a1 d=  3 p=7 | v(detA,c,Rgam,Q,detHp)=(1,1,2,0,0) | corank=0 | hit=0
+  exp4_skipped15 | 1793b1 d= 19 p=7 | v(detA,c,Rgam,Q,detHp)=(1,0,1,0,0) | corank=0 | hit=0
+
+[Part 2] Verified normalized heights, p-primitivity, and F_p-corank across all 13 stress-test triples:
+  p5_highscale_hit  | 1591a1 d= 56 (hF=4) p=5 | scale=13.34x | sqrtNL=2,227,400 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,0,0,2) | corank=1
+  p5_highscale_hit  | 817a1  d=111 (hF=8) p=5 | scale= 4.22x | sqrtNL=2,267,175 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,0,0,1) | corank=1
+  p5_highscale_hit  | 707a1  d=191 (hF=13) p=5 | scale= 5.66x | sqrtNL=3,375,925 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,0,0,1) | corank=1
+  p5_highscale_hit  | 2623a1 d= 59 (hF=3) p=5 | scale=17.34x | sqrtNL=3,868,925 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,0,0,1) | corank=1
+  p5_highscale_ctrl | 1591a1 d= 31 (hF=3) p=5 | scale= 9.92x | sqrtNL=1,233,025 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,1,1,0) | corank=0
+  p5_highscale_ctrl | 817a1  d=139 (hF=3) p=5 | scale= 4.72x | sqrtNL=2,839,075 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,2,2,0) | corank=0
+  p7_hit_skipped    | 709a1  d=  3 (hF=1) p=7 | scale= 0.60x | sqrtNL=  104,223 | pdiv=0 | v(detA,c,Rgam,detHp)=(2,0,2,1) | corank=1
+  p7_hit_skipped    | 709a1  d= 19 (hF=1) p=7 | scale= 1.50x | sqrtNL=  660,079 | pdiv=0 | v(detA,c,Rgam,detHp)=(2,0,2,1) | corank=1
+  p7_hit_new        | 433a1  d= 52 (hF=2) p=7 | scale= 2.23x | sqrtNL=1,103,284 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,2,2,1) | corank=1
+  p7_hit_new        | 997b1  d= 31 (hF=3) p=7 | scale= 2.29x | sqrtNL=1,514,443 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,0,0,1) | corank=1
+  p7_hit_new        | 389a1  d= 87 (hF=6) p=7 | scale= 3.00x | sqrtNL=1,658,307 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,1,1,2) | corank=1
+  p7_hit_new        | 709a1  d= 59 (hF=3) p=7 | scale= 2.65x | sqrtNL=2,049,719 | pdiv=0 | v(detA,c,Rgam,detHp)=(2,0,2,1) | corank=1
+  p7_hit_new        | 1613a1 d= 31 (hF=3) p=7 | scale= 2.23x | sqrtNL=2,450,147 | pdiv=0 | v(detA,c,Rgam,detHp)=(0,0,0,1) | corank=1
+
+[Part 3] Building 180-bit Taylor-20 Bessel tables and certifying all 13 triples (proved bound <= 1e-22)...
+  [BRANCH_A_NONZERO ] 1591a1/d= 56/p=5 (hF=4, scale=13.34x, B=77,486,681, bnd=5.0e-23, 94.11s) | v_pi(SE,SEd)=(2,1), v_pi(A1)=5, v_pi(R_sym)=2, N(A1)=253125/16 (D=2, gal_err=2.7e-31)
+  [BRANCH_A_NONZERO ] 817a1 /d=111/p=5 (hF=8, scale= 4.22x, B=78,908,810, bnd=5.0e-23, 56.25s) | v_pi(SE,SEd)=(2,1), v_pi(A1)=5, v_pi(R_sym)=2, N(A1)=3125 (D=1, gal_err=1.7e-31)
+  [BRANCH_A_NONZERO ] 707a1 /d=191/p=5 (hF=13, scale= 5.66x, B=118,789,832, bnd=5.0e-23, 70.76s) | v_pi(SE,SEd)=(2,1), v_pi(A1)=5, v_pi(R_sym)=2, N(A1)=64800000 (D=1, gal_err=2.7e-29)
+  [BRANCH_A_NONZERO ] 2623a1/d= 59/p=5 (hF=3, scale=17.34x, B=136,645,585, bnd=5.0e-23, 40.22s) | v_pi(SE,SEd)=(2,1), v_pi(A1)=5, v_pi(R_sym)=2, N(A1)=6050000 (D=1, gal_err=3.0e-30)
+  [CONTROL_A_NONZERO] 1591a1/d= 31/p=5 (hF=3, scale= 9.92x, B=42,198,820, bnd=5.0e-23, 13.42s) | v_pi(SE,SEd)=(2,5), v_pi(A1)=3, v_pi(R_sym)=-4, N(A1)=1225125 (D=1, gal_err=6.9e-31)
+  [CONTROL_A_NONZERO] 817a1 /d=139/p=5 (hF=3, scale= 4.72x, B=99,426,475, bnd=5.0e-23, 30.3s) | v_pi(SE,SEd)=(2,3), v_pi(A1)=3, v_pi(R_sym)=-2, N(A1)=105125 (D=1, gal_err=2.6e-31)
+  Running native 96-bit PARI lfun cross-check on 709a1/d=3/p=7 (sqrt_NL=104,223 <= 500,000)...
+  [BRANCH_B_ORD1    ] 709a1 /d=  3/p=7 (hF=1, scale= 0.60x, B=3,326,359, bnd=5.0e-23, 73.48s) | max|L(1)|=7.18e-32 | |L'(1)|=['14.196094633', '14.572014437', '26.163194481']
+  [BRANCH_B_ORD1    ] 709a1 /d= 19/p=7 (hF=1, scale= 1.50x, B=22,200,195, bnd=5.0e-23, 13.84s) | max|L(1)|=4.50e-32 | |L'(1)|=['14.517933603', '3.4705692199', '22.072808407']
+  [BRANCH_A_NONZERO ] 433a1 /d= 52/p=7 (hF=2, scale= 2.23x, B=37,642,131, bnd=5.0e-23, 16.58s) | v_pi(SE,SEd)=(2,3), v_pi(A1)=5, v_pi(R_sym)=0, N(A1)=16807 (D=1, gal_err=4.2e-31)
+  [BRANCH_A_NONZERO ] 997b1 /d= 31/p=7 (hF=3, scale= 2.29x, B=52,126,241, bnd=5.0e-23, 20.63s) | v_pi(SE,SEd)=(2,1), v_pi(A1)=5, v_pi(R_sym)=2, N(A1)=181784512 (D=1, gal_err=7.5e-31)
+  [BRANCH_A_NONZERO ] 389a1 /d= 87/p=7 (hF=6, scale= 3.00x, B=57,221,430, bnd=5.0e-23, 24.32s) | v_pi(SE,SEd)=(2,5), v_pi(A1)=5, v_pi(R_sym)=-2, N(A1)=1075648 (D=1, gal_err=2.5e-31)
+  [BRANCH_A_NONZERO ] 709a1 /d= 59/p=7 (hF=3, scale= 2.65x, B=71,142,412, bnd=5.0e-23, 27.14s) | v_pi(SE,SEd)=(4,1), v_pi(A1)=7, v_pi(R_sym)=2, N(A1)=52706752 (D=1, gal_err=2.6e-31)
+  [BRANCH_A_NONZERO ] 1613a1/d= 31/p=7 (hF=3, scale= 2.23x, B=85,459,406, bnd=5.0e-23, 28.52s) | v_pi(SE,SEd)=(2,1), v_pi(A1)=5, v_pi(R_sym)=2, N(A1)=1075648 (D=1, gal_err=3.6e-31)
+
+=== DECISIVE LARGE-|D_F| & p=7 BRANCH-A vs BRANCH-B VERDICT ===
+  High-scale p=5 hits (4 total, scale 4.22x-17.34x): Branch A = 4/4, Branch B = 0/4
+  p=7 hits (7 total: 2 small-|D_F| skipped + 5 |D_F|>=31): Branch A = 5/7, Branch B = 2/7
+  Single-curve phase transition on 709a1 / p=7: d=3,19 -> BRANCH B (L(1)=0) vs d=59 -> BRANCH A (L(1)!=0, v_pi(A1)>=5)!
