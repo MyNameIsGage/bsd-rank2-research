@@ -18,8 +18,10 @@ Exact p-adic verification to O(p^8) of:
      Exact Z_p-diagonalization U^T A^+ U = diag(u_1, p u_2), verification of
      det(H_c^{norm} + H_a^{norm}) = R_{gamma,p}^{cyc} - Q_{cross}^{norm},
      and exact corank_{F_p}(H_p^{norm} mod p) across all 7 Wave 3/4 cases plus
-     the 4 additional exp4 hits (confirming corank = 2 on 1933a1/Q(i)/5 vs
-     corank = 1 on all four v_5(R_3^{cyc}) = 3 hits and corank = 0 on non-hits).
+     the 4 additional exp4 hits, 709a1 (d = 3, 19, 59 at p = 7), and 389a1 (d = 87 at p = 7).
+  7. Modulo-p^2 adjugate upgrade lemmas (Case 1: invariant factors (1, p^k), k >= 2;
+     Case 2: invariant factors (p, p), A^+ == 0 mod p) and exact 7-adic formal-group
+     check on 709a1 at p = 7.
 """
 import hashlib
 import json
@@ -99,19 +101,21 @@ calibrate_sigma(E, P, Q, p, prec_p) = {
 eval_F_heights(E, bnf, X, m, p, prec_p, sqd_p, wt, lsig0, c_shift) = {
   my(mX = ellmul(E, X, m));
   my(xm = mX[1], ym = mX[2]);
+  my(hF = bnf.no);
   my(I_den = idealnumden(bnf.nf, xm)[2]);
-  my(pr = bnfisprincipal(bnf, I_den, 3));
+  my(I_h = if(hF == 1, I_den, idealpow(bnf.nf, I_den, hF)));
+  my(pr = bnfisprincipal(bnf, I_h, 3));
   if(pr[1] != 0, error("ideal not principal"));
   my(B_alg = nfbasistoalg(bnf.nf, pr[2]));
   my(t_alg = -xm / ym);
-  my(t1 = subst(lift(t_alg), variable(bnf.pol), sqd_p) + O(p^(prec_p + 3)));
-  my(t2 = subst(lift(t_alg), variable(bnf.pol), -sqd_p) + O(p^(prec_p + 3)));
-  my(B1 = subst(lift(B_alg), variable(bnf.pol), sqd_p) + O(p^(prec_p + 3)));
-  my(B2 = subst(lift(B_alg), variable(bnf.pol), -sqd_p) + O(p^(prec_p + 3)));
+  my(t1 = subst(lift(t_alg), variable(bnf.pol), sqd_p));
+  my(t2 = subst(lift(t_alg), variable(bnf.pol), -sqd_p));
+  my(B1 = subst(lift(B_alg), variable(bnf.pol), sqd_p));
+  my(B2 = subst(lift(B_alg), variable(bnf.pol), -sqd_p));
   my(sig1 = eval_sigma_p(t1, wt, lsig0, c_shift));
   my(sig2 = eval_sigma_p(t2, wt, lsig0, c_shift));
-  my(w1 = sig1^2 / B1, w2 = sig2^2 / B2);
-  return([-log(w1 * w2) / m^2, -log(w1 / w2) / m^2]);
+  my(w1 = sig1^(2*hF) / B1, w2 = sig2^(2*hF) / B2);
+  return([-log(w1 * w2) / (hF * m^2), -log(w1 / w2) / (hF * m^2)]);
 };
 
 padic_digits(x, p, n) = {
@@ -236,7 +240,7 @@ verify_prop24_case(lbl, ainvs, P, Q, d, p, prec_p) = {
   my(wP = subst(truncate(wt), 'x, tP));
   my(sig0P = wP * exp(subst(truncate(lsig0), 'x, wP)));
   my(c_shift = (hP - (-2 * log(sig0P / dP) / m^2)) / (wP / m)^2);
-  my(sqd_p = sqrt(-d + O(p^(hp_prec + 3))));
+  my(sqd_p = sqrt(-d + O(p^(hp_prec + 40))));
   my(PF = [Mod(P[1], 'a^2 + d), Mod(P[2], 'a^2 + d)]);
   my(QF = [Mod(Q[1], 'a^2 + d), Mod(Q[2], 'a^2 + d)]);
 
@@ -290,8 +294,33 @@ verify_prop24_case(lbl, ainvs, P, Q, d, p, prec_p) = {
     u1c_minus_b1sq_modp = lift(truncate((u1 * c_val - b1^2) + O(p))) % p;
   );
 
-  printf("PROP24|%s|d=%d|p=%d|v_R3=%d|v_detA=%d|v_c=%d|v_Rgam=%d|v_detSum=%d|v_rho=%d|rho_mod_p=%d|corank=%d|diag_ok=%d|b2_div_p=%d|u1c_b1sq_modp=%d|Hp_modp=%s\n",
-         lbl, d, p, v_R3, v_detA, v_c, valuation(Rgam, p), v_detSum, v_rho, rho_mod_p, corank, diag_ok, b2_div_p, u1c_minus_b1sq_modp, Str(lift(Mmodp)));
+  printf("PROP24|%s|d=%d|p=%d|v_R3=%d|v_detA=%d|v_c=%d|v_Rgam=%d|v_Qnorm=%d|v_detSum=%d|v_rho=%d|rho_mod_p=%d|corank=%d|diag_ok=%d|b2_div_p=%d|u1c_b1sq_modp=%d|Hp_modp=%s\n",
+         lbl, d, p, v_R3, v_detA, v_c, valuation(Rgam, p), valuation(Qnorm, p), v_detSum, v_rho, rho_mod_p, corank, diag_ok, b2_div_p, u1c_minus_b1sq_modp, Str(lift(Mmodp)));
+};
+
+/* Symbolic modulo-p^2 adjugate lemmas + exact 709a1 formal-group check at p = 7 */
+verify_709a1_p7_and_adjugate() = {
+  my(H1 = ['u1, 0, 'b1; 0, 'p^2*'u2, 'b2; 'b1, 'b2, 'c]);
+  my(ok1 = (subst(matdet(H1) - (-'u1*'b2^2), 'p, Mod('p, 'p^2)) == 0));
+  my(At = ['t11, 't12; 't12, 't22], bv = ['b1; 'b2]);
+  my(H2 = ['p*'t11, 'p*'t12, 'b1; 'p*'t12, 'p*'t22, 'b2; 'b1, 'b2, 'c]);
+  my(qt = (mattranspose(bv) * matadjoint(At) * bv)[1,1]);
+  my(ok2 = (subst(matdet(H2) - (-'p*qt), 'p, Mod('p, 'p^2)) == 0));
+  my(E = ellinit([0,-1,1,-2,0]), p = 7, m = p + 1 - ellap(E, p));
+  my(P1 = [-1, 0], P2 = [0, 0], lp = log(1 + p + O(p^14)));
+  my(mP1 = ellmul(E, P1, m), mP2 = ellmul(E, P2, m));
+  my(z1 = -mP1[1]/mP1[2] + O(p^8), z2 = -mP2[1]/mP2[2] + O(p^8));
+  my(r_ker = lift(truncate((-z1/z2) + O(p))) % p);
+  my(Qker = elladd(E, P1, ellmul(E, P2, r_ker)), mQ = ellmul(E, Qker, m));
+  my(zQ = -mQ[1]/mQ[2] + O(p^8));
+  my(h11 = 2*h_pari_can(E,p,12,P1)/lp, h22 = 2*h_pari_can(E,p,12,P2)/lp);
+  my(h12 = (2*h_pari_can(E,p,12,elladd(E,P1,P2)) - h11*lp - h22*lp)/(2*lp));
+  my(hQQ = 2*h_pari_can(E,p,12,Qker)/lp);
+  my(At7 = matrix(2,2,i,j, lift(truncate(([h11,h12;h12,h22][i,j]/p) + O(p))) % p));
+  my(detAt7 = lift(truncate((matdet([h11,h12;h12,h22])/p^2) + O(p))) % p);
+  printf("CHECK709|sym_case1_ok=%d|sym_case2_ok=%d|m=%d|v7_z1=%d|v7_z2=%d|r_ker=%d|Qker=%s|v7_zQ=%d|v7_h11=%d|v7_h12=%d|v7_h22=%d|v7_hQQ=%d|At7=%s|detAt7=%d\n",
+         ok1, ok2, m, valuation(z1,p), valuation(z2,p), r_ker, Str(Qker), valuation(zQ,p),
+         valuation(h11,p), valuation(h12,p), valuation(h22,p), valuation(hQQ,p), Str(At7), detAt7);
 };
 
 /* Run all 7 Wave 3/4 Heegner (2, 1) cases at prec_p = 9 (giving O(p^8)+ accuracy!) */
@@ -303,7 +332,7 @@ verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 19, 7,  9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 7,  11, 9);
 verify_heegner_case("389a1", [0,1,1,-2,0], [0,0], [1,0], 4,  13, 9);
 
-/* Verify Proposition 2.4 (F_p-corank law) on all 5 exp4 hits + 3 non-hit controls */
+/* Verify Proposition 2.4 (F_p-corank law) on all 5 exp4 hits, 3 controls, 709a1 (d=3,19,59; p=7), and 389a1 (d=87; p=7) */
 verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],  19, 5, 9);
 verify_prop24_case("571b1",  [0,1,1,-4,2], [1,0],  [0,1],  19, 5, 9);
 verify_prop24_case("1094a1", [1,0,1,-7,6], [1,0],  [2,0],  11, 5, 9);
@@ -312,6 +341,11 @@ verify_prop24_case("1933a1", [1,0,0,1,-2], [1,0],  [2,2],   4, 5, 9);
 verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],   4, 5, 9);
 verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],  11, 5, 9);
 verify_prop24_case("433a1",  [1,0,0,0,1],  [0,1],  [-1,1],  3, 7, 9);
+verify_prop24_case("709a1",  [0,-1,1,-2,0],[-1,0], [0,0],   3, 7, 9);
+verify_prop24_case("709a1",  [0,-1,1,-2,0],[-1,0], [0,0],  19, 7, 9);
+verify_prop24_case("709a1",  [0,-1,1,-2,0],[-1,0], [0,0],  59, 7, 9);
+verify_prop24_case("389a1",  [0,1,1,-2,0], [0,0],  [1,0],  87, 7, 9);
+verify_709a1_p7_and_adjugate();
 """
 
 
@@ -378,6 +412,7 @@ def main():
             "v_p_det_Aplus": int(kv["v_detA"]),
             "v_p_c": int(kv["v_c"]),
             "v_p_R_gamma_cyc": int(kv["v_Rgam"]),
+            "v_p_Q_cross_norm": int(kv["v_Qnorm"]),
             "v_p_det_Hp_norm": int(kv["v_detSum"]),
             "v_p_rho_alg": int(kv["v_rho"]),
             "rho_alg_mod_p": int(kv["rho_mod_p"]),
@@ -389,7 +424,7 @@ def main():
         }
         prop24_cases.append(row)
 
-    assert len(prop24_cases) == 8
+    assert len(prop24_cases) == 12
     by_key = {(r["curve"], r["d"], r["p"]): r for r in prop24_cases}
     # Assert Proposition 2.4 exact corank dichotomy:
     for hit_unit in (("389a1", 19, 5), ("571b1", 19, 5), ("1094a1", 11, 5), ("1477a1", 11, 5)):
@@ -409,11 +444,55 @@ def main():
     for nonhit in (("389a1", 4, 5), ("389a1", 11, 5), ("433a1", 3, 7)):
         r = by_key[nonhit]
         assert r["v_p_det_Hp_norm"] == 0 and r["corank_Fp_Hp_norm"] == 0
+    for d709 in (3, 19, 59):
+        r = by_key[("709a1", d709, 7)]
+        assert (
+            r["v_p_det_Aplus"] == 2
+            and r["v_p_c"] == 0
+            and r["v_p_R_gamma_cyc"] == 2
+            and r["v_p_Q_cross_norm"] == 1
+            and r["v_p_det_Hp_norm"] == 1
+            and r["corank_Fp_Hp_norm"] == 1
+        )
+    r389_87 = by_key[("389a1", 87, 7)]
+    assert (
+        r389_87["v_p_det_Aplus"] == 0
+        and r389_87["v_p_c"] == 1
+        and r389_87["v_p_R_gamma_cyc"] == 1
+        and r389_87["v_p_Q_cross_norm"] == 1
+        and r389_87["v_p_det_Hp_norm"] == 2
+        and r389_87["corank_Fp_Hp_norm"] == 1
+    )
+
+    chk709_lines = [l for l in lines if l.startswith("CHECK709|")]
+    assert len(chk709_lines) == 1
+    kv7 = dict(tok.split("=", 1) for tok in chk709_lines[0].split("|")[1:])
+    assert kv7["sym_case1_ok"] == "1" and kv7["sym_case2_ok"] == "1"
+    assert int(kv7["v7_z1"]) == 1 and int(kv7["v7_z2"]) == 1 and int(kv7["v7_zQ"]) == 2
+    assert int(kv7["v7_h11"]) == 1 and int(kv7["v7_h12"]) == 1 and int(kv7["v7_h22"]) == 1 and int(kv7["v7_hQQ"]) == 1
+    assert int(kv7["detAt7"]) == 4
+    check709_summary = {
+        "symbolic_case1_rank1_mod_p2_upgrade_proved": True,
+        "symbolic_case2_rank0_universal_mod_p_proved": True,
+        "curve": "709a1",
+        "p": 7,
+        "m_E_F7": int(kv7["m"]),
+        "generators": {"P1": [-1, 0], "P2": [0, 0]},
+        "v7_formal_z_mP1": int(kv7["v7_z1"]),
+        "v7_formal_z_mP2": int(kv7["v7_z2"]),
+        "formal_group_kernel_point": {"formula": f"P1 + {kv7['r_ker']}*P2", "coords": kv7["Qker"], "v7_formal_z_mQker": int(kv7["v7_zQ"]), "in_Ehat_49Z7": True},
+        "Aplus_entry_valuations_mod_log7_8": {"v7_h11": int(kv7["v7_h11"]), "v7_h12": int(kv7["v7_h12"]), "v7_h22": int(kv7["v7_h22"]), "v7_hQker": int(kv7["v7_hQQ"])},
+        "Aplus_invariant_factors": ["7", "7"],
+        "Aplus_div_7_mod_7": kv7["At7"],
+        "det_Aplus_div_7_mod_7": int(kv7["detAt7"]),
+        "mechanism_verdict": "Case 2 (A^+ == 0 mod 7, invariant factors (7,7)), NOT Case 1 (1,49): Qker = P1 + P2 lies in E_hat(49 Z_7), yet all four entries of A^+ already vanish mod 7 while b != 0 mod 7 and v_7(det H_{p7}^{norm}) = 1 (49 does not divide det H_{p7}^{norm}) across d = 3, 19, 59; thus universal 7 | det H_{p7}^{norm} follows from adj(A^+) == 0 mod 7 rather than 7 | b_2.",
+    }
 
     out = {
-        "description": "Exact O(p^8) verification of block height structure, Schur-complement rho_alg, GL_2 x GL_1 invariance, Nekovar kernel-restriction identity, and Proposition 2.4 F_p-corank law",
+        "description": "Exact O(p^8) verification of block height structure, Schur-complement rho_alg, GL_2 x GL_1 invariance, Nekovar kernel-restriction identity, Proposition 2.4 F_p-corank law, and modulo-p^2 adjugate / 709a1 formal-group check",
         "cases": parsed_cases,
         "prop2_4_corank_verification": prop24_cases,
+        "adjugate_mod_p2_and_709a1_formal_group_check": check709_summary,
         "gp_raw_lines": lines,
         "elapsed_s": round(time.time() - t0, 3),
     }

@@ -3,8 +3,8 @@
   "branch": "gemini-track",
   "synthesis_report": {
     "path": "synthesis/cubic_law_proof_and_h5_rank_jump.md",
-    "bytes": 98361,
-    "sha256": "3c571bb307ab1980fd0fd91c5de902b915549d4f0c727f71576f690282848f3f"
+    "bytes": 102571,
+    "sha256": "fc15c32da6300de5c587d11ee1d32953d0ed0baa4e160db94f61a1bb7ad39b7a"
   },
   "artifact_count": 29,
   "artifacts": [
@@ -95,15 +95,15 @@
     {
       "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_algebraic_heights.json",
       "filename": "exp2_cubic_algebraic_heights.json",
-      "bytes": 9436,
-      "sha256": "1a8ae7570f622f8ac4f7eb8423b8475cced5c9be05006f2b269eb6356429d4c9",
+      "bytes": 13708,
+      "sha256": "c1e3cf29c2a68f6e3f571afab4d7f6a9171e919855953cb2b6feb76357066945",
       "worker_track": "Objective 2 (Worker B: cubic-law-proof)"
     },
     {
       "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_algebraic_heights_verify.py",
       "filename": "exp2_cubic_algebraic_heights_verify.py",
-      "bytes": 20340,
-      "sha256": "cbcc0a91e0570e2cbf4ef9b4a0d75995d01f21c23c48319fee12d38017ba309e",
+      "bytes": 25040,
+      "sha256": "c5c79199a0bc2e9b41f5ac5053457649f8eac85f25b89dfee59294e181633a95",
       "worker_track": "Objective 2 (Worker B: cubic-law-proof)"
     },
     {
@@ -116,8 +116,8 @@
     {
       "path": "experiments/cubic_law_and_rank_jump/exp2_cubic_notes.md",
       "filename": "exp2_cubic_notes.md",
-      "bytes": 60587,
-      "sha256": "fc6f4c6fe35691fae362002936a0b0c30b0223ca9330ab55634f9b5fd570f269",
+      "bytes": 63732,
+      "sha256": "0ebc4688b41f759afa4427d82fe3894d7b95111be8bb779d010ec01573bdb8e0",
       "worker_track": "Objective 2 (Worker B: cubic-law-proof)"
     },
     {
