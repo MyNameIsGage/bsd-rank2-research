@@ -1,0 +1,52 @@
+{
+  "id": "codex-p3-s2-integrality-crossaudit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "codex",
+  "task": "Independent ordinary p=3 proof, literature and PARI/GP cross-audit of Gemini 2a3a21a",
+  "curve": "Good ordinary at 3, global torsion controls at 3,5,7",
+  "report": "synthesis/p3_s2_integrality_codex_audit.md",
+  "verification_directory": "verified_data/p3_s2_integrality_codex_audit/",
+  "receipts": [
+    "verified_data/p3_s2_integrality_codex_audit/plan.md",
+    "verified_data/p3_s2_integrality_codex_audit/local.gp",
+    "verified_data/p3_s2_integrality_codex_audit/heights.gp",
+    "verified_data/p3_s2_integrality_codex_audit/edges.gp",
+    "verified_data/p3_s2_integrality_codex_audit/replay.py",
+    "verified_data/p3_s2_integrality_codex_audit/results.txt",
+    "verified_data/p3_s2_integrality_codex_audit/edges.txt"
+  ],
+  "sha_assumption": false,
+  "normalization": "s=(b2-E2)/12. L=log_3(4). H=-6 h_MST/L. Half-polarization.",
+  "exact_checks": {
+    "target": "2a3a21acb4285e9c74cadefc00cb605625d9be32",
+    "pari": "2.19.1",
+    "ordinary_models": 108,
+    "flexes": 108,
+    "ratio_degree": 22,
+    "rank3": 15,
+    "rank2_torsion": 3,
+    "lifts": 27,
+    "active_lifts": 24,
+    "gram_absolute_digits": 29,
+    "eligible": 18,
+    "seeded": [
+      2000,
+      660
+    ],
+    "mod9": [
+      13122,
+      4374
+    ],
+    "census": [
+      913,
+      313
+    ],
+    "excluded_violations": "6/10",
+    "capped_joint_failures": "69/73",
+    "all_bad_tam_joint_failures": "433/494",
+    "all_bad_tam_log_failures": "436/494"
+  },
+  "conclusion": "PASS 2.1, 3.1, 4.1, 7.1. Theorem 6.1 over Q passes with the full rational kernel repair. Use the odd-prime height sources and explicit scaling. MT91 checked through Wuthrich. No number-field sign-off.",
+  "preprint_dependencies": [],
+  "status": "NEEDS FIX before integration. No merge."
+}

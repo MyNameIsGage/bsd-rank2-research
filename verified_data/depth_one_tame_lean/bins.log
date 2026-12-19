@@ -1,0 +1,4 @@
+[VERIFIED NUMERICALLY] 281 7 den 1 raw -4 bins [0, -2, 2, 2, -2, 0, 0] normalized [0, -2, 2, 2, -2, 0, 0] h 3
+[VERIFIED NUMERICALLY] 1171 5 den 1 raw 28 bins [-8, 8, -8, 4, 4] normalized [-8, 8, -8, 4, 4] h 3
+[VERIFIED NUMERICALLY] 10711 5 den 2 raw 38 bins [24, -58, 68, -58, 24] normalized [12, -29, 34, -29, 12] h 4
+[VERIFIED NUMERICALLY] 1831 5 den 1 raw 70 bins [2, -8, -8, 2, 12] normalized [2, -8, -8, 2, 12] h 0

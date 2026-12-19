@@ -1,0 +1,339 @@
+AnomalousE2Invariance.det_add_vecMulVec.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {R : Type u_2}
+  [CommRing R] (G : Matrix n n R) (u v : n → R) : (G + Matrix.vecMulVec u v).det = G.det + v ⬝ᵥ G.adjugate.mulVec u
+AnomalousE2Invariance.det_sub_smul_vecMulVec.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {R : Type u_2}
+  [CommRing R] (G : Matrix n n R) (c : R) (u v : n → R) :
+  (G - c • Matrix.vecMulVec u v).det = G.det - c * v ⬝ᵥ G.adjugate.mulVec u
+AnomalousE2Invariance.quadForm_adjugate_sub_smul_vecMulVec.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {R : Type u_2} [CommRing R] (G : Matrix n n R) (c : R) (u v : n → R) :
+  v ⬝ᵥ (G - c • Matrix.vecMulVec u v).adjugate.mulVec u = v ⬝ᵥ G.adjugate.mulVec u
+AnomalousE2Invariance.quadForm_adjugate_congr.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {R : Type u_2}
+  [CommRing R] (G S : Matrix n n R) (u v : n → R) :
+  S.transpose.mulVec v ⬝ᵥ (S.transpose * G * S).adjugate.mulVec (S.transpose.mulVec u) =
+    S.det ^ 2 * v ⬝ᵥ G.adjugate.mulVec u
+AnomalousE2Invariance.adjugate_inv_mul_mul_inv.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {R : Type u_2}
+  [CommRing R] (G₁ D D_inv : Matrix n n R) (hDD' : D_inv * D = 1) :
+  (D_inv * G₁ * D_inv).adjugate = D_inv.det ^ 2 • (D * G₁.adjugate * D)
+AnomalousE2Invariance.AnomalousE2Data (p : ℕ) [Fact (Nat.Prime p)] (r : ℕ) [NeZero r] : Type
+AnomalousE2Invariance.AnomalousE2Data.reg_add_eq {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e δ : ℤ_[p]) : d.R (e + δ) = d.R e - ↑δ / (12 * d.L) * d.kappa e
+AnomalousE2Invariance.AnomalousE2Data.kappa_const {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e₁ e₂ : ℤ_[p]) : d.kappa e₂ = d.kappa e₁
+AnomalousE2Invariance.AnomalousE2Data.gram_scaled_integral {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e : ℤ_[p]) (i j : Fin r) : ∃ a, ↑p ^ (2 * d.iota) * d.G e i j = ↑a
+AnomalousE2Invariance.AnomalousE2Data.reg_addValuation_ge {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e : ℤ_[p]) : ↑(-(2 * ↑d.iota)) ≤ Padic.addValuation (d.R e)
+AnomalousE2Invariance.AnomalousE2Data.reg_valuation_ge {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e : ℤ_[p]) (hR : d.R e ≠ 0) : -(2 * ↑d.iota) ≤ (d.R e).valuation
+AnomalousE2Invariance.AnomalousE2Data.kappa_mem_pow_zp {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e : ℤ_[p]) : ∃ b, d.kappa e = ↑p ^ (2 - 2 * ↑d.iota) * ↑b
+AnomalousE2Invariance.AnomalousE2Data.reg_shift_mem_pow_zp {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (e δ : ℤ_[p]) {k : ℕ} (hδ : ↑p ^ k ∣ δ) :
+  ∃ c, d.R (e + δ) - d.R e = ↑p ^ (↑k + 1 - 2 * ↑d.iota) * ↑c
+AnomalousE2Invariance.AnomalousE2Data.anomalous_reg_addValuation_ge {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 1) (e : ℤ_[p]) : ↑(-2) ≤ Padic.addValuation (d.R e)
+AnomalousE2Invariance.AnomalousE2Data.anomalous_leading_digit_invariant {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 1) (e₁ e₂ : ℤ_[p]) :
+  PadicInt.toZMod (d.scaledReg e₂) = PadicInt.toZMod (d.scaledReg e₁)
+AnomalousE2Invariance.AnomalousE2Data.anomalous_mod_Zp_of_congr_mod_p {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 1) {e₁ e₂ : ℤ_[p]}
+  (hcongr : PadicInt.toZMod e₁ = PadicInt.toZMod e₂) :
+  (∃ c, d.R e₂ - d.R e₁ = ↑c) ∧ (PadicInt.toZModPow 2) (d.scaledReg e₂) = (PadicInt.toZModPow 2) (d.scaledReg e₁)
+AnomalousE2Invariance.AnomalousE2Data.nonanomalous_reg_integral {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 0) (e : ℤ_[p]) :
+  d.R e = ↑(d.scaledReg e) ∧ ↑0 ≤ Padic.addValuation (d.R e)
+AnomalousE2Invariance.AnomalousE2Data.nonanomalous_mod_p2_of_congr_mod_p {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 0) {e₁ e₂ : ℤ_[p]}
+  (hcongr : PadicInt.toZMod e₁ = PadicInt.toZMod e₂) :
+  (∃ c, d.R e₂ - d.R e₁ = ↑p ^ 2 * ↑c) ∧
+    (PadicInt.toZModPow 2) (d.scaledReg e₂) = (PadicInt.toZModPow 2) (d.scaledReg e₁)
+AnomalousE2Invariance.AnomalousE2Data.adapted_scaled_gram_mod_p_rank_one {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 1) (e : ℤ_[p]) :
+  have i0 := ⟨0, ⋯⟩;
+  (d.scaledGfZp e).map ⇑PadicInt.toZMod =
+    PadicInt.toZMod (d.G1 e i0 i0) • Matrix.vecMulVec (Pi.single i0 1) (Pi.single i0 1)
+AnomalousE2Invariance.AnomalousE2Data.anomalous_kappa_dvd_p_iff {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 1) (e : ℤ_[p]) :
+  (∃ c, d.kappa e = ↑p * ↑c) ↔ PadicInt.toZMod (d.w ⬝ᵥ (d.G1 e).adjugate.mulVec d.w) = 0
+AnomalousE2Invariance.AnomalousE2Data.anomalous_extra_vanishing_shift {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (d : AnomalousE2Invariance.AnomalousE2Data p r) (hi : d.iota = 1) (e δ : ℤ_[p]) {k : ℕ} (hδ : ↑p ^ k ∣ δ)
+  (hvan : PadicInt.toZMod (d.w ⬝ᵥ (d.G1 e).adjugate.mulVec d.w) = 0) : ∃ c, d.R (e + δ) - d.R e = ↑p ^ k * ↑c
+AnomalousE2Invariance.hasse_lt_sq {p m : ℕ} (hp3 : 3 ≤ p) (hHasse : (↑m - (↑p + 1)) ^ 2 ≤ 4 * ↑p) : m < p ^ 2
+AnomalousE2Invariance.hasse_p_power_index_le_one {p m iota : ℕ} (hp3 : 3 ≤ p) (hm_pos : 0 < m)
+  (hHasse : (↑m - (↑p + 1)) ^ 2 ≤ 4 * ↑p) (hdvd : p ^ iota ∣ m) : iota = 0 ∨ iota = 1
+AnomalousE2Invariance.Examples.boundary_p5_m10_index {iota : ℕ} (hdvd : 5 ^ iota ∣ 10) : iota = 0 ∨ iota = 1
+AnomalousE2Invariance.Examples.modelRank2Anomalous_leading_digit (e : ℤ_[5]) :
+  PadicInt.toZMod (AnomalousE2Invariance.Examples.modelRank2Anomalous.scaledReg e) = 1
+AnomalousE2Invariance.quadForm_adjugate_of_first_col_approx.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {R : Type u_2} [CommRing R] (A : Matrix n n R) (hA : A.IsSymm) (i0 : n) (α π : R) (w u : n → R)
+  (hw : w = α • A.mulVec (Pi.single i0 1) + π • u) :
+  w ⬝ᵥ A.adjugate.mulVec w = A.det * (2 * α * w i0 - α ^ 2 * A i0 i0) + π ^ 2 * u ⬝ᵥ A.adjugate.mulVec u
+AnomalousE2Invariance.adjugate_mulVec_eq_zero_of_col_eq_unit_smul.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {R : Type u_2} [CommRing R] (A : Matrix n n R) (i0 : n) {c : R} (hc : IsUnit c) (w : n → R)
+  (hcol : A.mulVec (Pi.single i0 1) = c • w) (hdet : A.det = 0) : A.adjugate.mulVec w = 0
+AnomalousE2Invariance.AnomalousKappaData (p : ℕ) [Fact (Nat.Prime p)] (r : ℕ) [NeZero r] : Type
+AnomalousE2Invariance.AnomalousKappaData.exact_kappaZp_identity {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (K : AnomalousE2Invariance.AnomalousKappaData p r) :
+  K.kappaZp K.eStar =
+    K.data.scaledReg K.eStar * K.chi + ↑p ^ 2 * (K.data.S.det ^ 2 * K.uVec ⬝ᵥ K.A.adjugate.mulVec K.uVec)
+AnomalousE2Invariance.AnomalousKappaData.exact_kappa_identity {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (K : AnomalousE2Invariance.AnomalousKappaData p r) (e : ℤ_[p]) :
+  K.data.kappa e =
+    ↑(K.data.scaledReg K.eStar * K.chi + ↑p ^ 2 * (K.data.S.det ^ 2 * K.uVec ⬝ᵥ K.A.adjugate.mulVec K.uVec))
+AnomalousE2Invariance.AnomalousKappaData.toZMod_chi {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (K : AnomalousE2Invariance.AnomalousKappaData p r) :
+  PadicInt.toZMod K.chi = ↑K.c⁻¹ * PadicInt.toZMod (K.data.w AnomalousE2Invariance.AnomalousKappaData.i0)
+AnomalousE2Invariance.AnomalousKappaData.toZMod_kappaZp {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (K : AnomalousE2Invariance.AnomalousKappaData p r) (e : ℤ_[p]) :
+  PadicInt.toZMod (K.kappaZp e) =
+    PadicInt.toZMod (K.data.scaledReg e) *
+      (↑K.c⁻¹ * PadicInt.toZMod (K.data.w AnomalousE2Invariance.AnomalousKappaData.i0))
+AnomalousE2Invariance.AnomalousKappaData.anomalous_kappa_criterion {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (K : AnomalousE2Invariance.AnomalousKappaData p r) (e : ℤ_[p]) :
+  ↑1 ≤ Padic.addValuation (K.data.kappa e) ↔ ↑(-1) ≤ Padic.addValuation (K.data.R e) ∨ K.hasLocalPTorsion
+AnomalousE2Invariance.AnomalousKappaData.nonsplit_val_neg_one_imp_kappa_val_one {p : ℕ} [hp : Fact (Nat.Prime p)]
+  {r : ℕ} [NeZero r] (K : AnomalousE2Invariance.AnomalousKappaData p r) (e : ℤ_[p]) (hnonsplit : ¬K.hasLocalPTorsion)
+  (hR : Padic.addValuation (K.data.R e) = ↑(-1)) : Padic.addValuation (K.data.kappa e) = ↑1
+AnomalousE2Invariance.AnomalousKappaData.both_mechanisms_imp_kappa_val_ge_two {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (K : AnomalousE2Invariance.AnomalousKappaData p r) (e : ℤ_[p])
+  (hR : ↑(-1) ≤ Padic.addValuation (K.data.R e)) (hsplit : K.hasLocalPTorsion) :
+  ↑2 ≤ Padic.addValuation (K.data.kappa e)
+AnomalousE2Invariance.AnomalousKappaData.adapted_leading_part_zero_iff_split {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (K : AnomalousE2Invariance.AnomalousKappaData p r) :
+  (K.data.scaledGfZp K.eStar).map ⇑PadicInt.toZMod = 0 ↔ K.hasLocalPTorsion
+AnomalousE2Invariance.AnomalousKappaData.leading_part_zero_iff_split {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (K : AnomalousE2Invariance.AnomalousKappaData p r) :
+  (K.data.scaledGramZp K.eStar).map ⇑PadicInt.toZMod = 0 ↔ K.hasLocalPTorsion
+AnomalousE2Invariance.AnomalousKappaData.singular_adjugate_mulVec_w_eq_zero {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (K : AnomalousE2Invariance.AnomalousKappaData p r) (hsing : (K.A.map ⇑PadicInt.toZMod).det = 0) :
+  (K.A.map ⇑PadicInt.toZMod).adjugate.mulVec (⇑PadicInt.toZMod ∘ K.data.w) = 0
+AnomalousE2Invariance.Examples.modelRank2Kappa_not_dvd_five :
+  ¬↑1 ≤ Padic.addValuation (AnomalousE2Invariance.Examples.modelRank2Kappa.data.kappa 0)
+AnomalousE2Invariance.coeff_one_pow_charP.{u_1} {R : Type u_1} [CommRing R] (p : ℕ) [CharP R p] (σ : PowerSeries R) :
+  (PowerSeries.coeff 1) (σ ^ p) = 0
+AnomalousE2Invariance.charP_dlog_mul_pow_p_cross.{u_1} {R : Type u_1} [CommRing R] (p : ℕ) [CharP R p]
+  (F σ : PowerSeries R) :
+  (PowerSeries.coeff 1) (F * σ ^ p) * (PowerSeries.coeff 0) F =
+    (PowerSeries.coeff 1) F * (PowerSeries.coeff 0) (F * σ ^ p)
+AnomalousE2Invariance.charP_dlog_mul_pow_p.{u_2} {K : Type u_2} [Field K] (p : ℕ) [CharP K p] (F σ : PowerSeries K)
+  (hF0 : (PowerSeries.coeff 0) F ≠ 0) (hσ0 : (PowerSeries.coeff 0) σ ≠ 0) :
+  (PowerSeries.coeff 1) (F * σ ^ p) / (PowerSeries.coeff 0) (F * σ ^ p) =
+    (PowerSeries.coeff 1) F / (PowerSeries.coeff 0) F
+AnomalousE2Invariance.coeff_zero_prod_linear_factors.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2}
+  [DecidableEq ι] (I : Finset ι) (s : ι → R) (q : ι → PowerSeries R) :
+  (PowerSeries.coeff 0) (∏ k ∈ I, (1 + PowerSeries.C (s k) * PowerSeries.X + PowerSeries.X ^ 2 * q k)) = 1
+AnomalousE2Invariance.coeff_one_prod_linear_factors.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2}
+  [DecidableEq ι] (I : Finset ι) (s : ι → R) (q : ι → PowerSeries R) :
+  (PowerSeries.coeff 1) (∏ k ∈ I, (1 + PowerSeries.C (s k) * PowerSeries.X + PowerSeries.X ^ 2 * q k)) = ∑ k ∈ I, s k
+AnomalousE2Invariance.miller_product_coeff_zero.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2} [DecidableEq ι]
+  (I : Finset ι) (s : ι → R) (q : ι → PowerSeries R) (a1 : R) (qv : PowerSeries R) :
+  (PowerSeries.coeff 0)
+      ((∏ k ∈ I, (1 + PowerSeries.C (s k) * PowerSeries.X + PowerSeries.X ^ 2 * q k)) *
+        (1 + PowerSeries.C (-a1) * PowerSeries.X + PowerSeries.X ^ 2 * qv)) =
+    1
+AnomalousE2Invariance.miller_product_coeff_one.{u_1, u_2} {R : Type u_1} [CommRing R] {ι : Type u_2} [DecidableEq ι]
+  (I : Finset ι) (s : ι → R) (q : ι → PowerSeries R) (a1 : R) (qv : PowerSeries R) :
+  (PowerSeries.coeff 1)
+      ((∏ k ∈ I, (1 + PowerSeries.C (s k) * PowerSeries.X + PowerSeries.X ^ 2 * q k)) *
+        (1 + PowerSeries.C (-a1) * PowerSeries.X + PowerSeries.X ^ 2 * qv)) =
+    ∑ k ∈ I, s k - a1
+AnomalousE2Invariance.unit_series_neg_quot_mod_sq.{u_1} {R : Type u_1} [CommRing R] (π t1 r_t r₁ r₂ h₁ : R) (h₀ : Rˣ)
+  {t t_neg h_pos h_neg : R} (ht : t = π * t1) (htneg : t_neg = -t + π ^ 2 * r_t)
+  (hpos : h_pos = ↑h₀ + h₁ * t + π ^ 2 * r₁) (hneg : h_neg = ↑h₀ + h₁ * t_neg + π ^ 2 * r₂) :
+  ∃ err, h_neg - h_pos * (1 - 2 * h₁ * ↑h₀⁻¹ * t) = π ^ 2 * err
+AnomalousE2Invariance.isUnit_coeff_zero_one_of_miller_reduction.{u_2} {p : ℕ} [Fact (Nat.Prime p)] {ι : Type u_2}
+  [DecidableEq ι] (h : PowerSeries ℤ_[p]) (σbar : PowerSeries (ZMod p)) (hσ0 : (PowerSeries.coeff 0) σbar ≠ 0)
+  (I : Finset ι) (s : ι → ZMod p) (q : ι → PowerSeries (ZMod p)) (a1 : ZMod p) (qv : PowerSeries (ZMod p))
+  (hdlog : ∑ k ∈ I, s k - a1 ≠ 0)
+  (hred :
+    (PowerSeries.map PadicInt.toZMod) h =
+      (∏ k ∈ I, (1 + PowerSeries.C (s k) * PowerSeries.X + PowerSeries.X ^ 2 * q k)) *
+          (1 + PowerSeries.C (-a1) * PowerSeries.X + PowerSeries.X ^ 2 * qv) *
+        σbar ^ p) :
+  IsUnit ((PowerSeries.coeff 0) h) ∧ IsUnit ((PowerSeries.coeff 1) h)
+AnomalousE2Invariance.padicInt_unit_series_ratio_mod_p2 {p : ℕ} [Fact (Nat.Prime p)] (t1 r_t r₁ r₂ h₁ : ℤ_[p])
+  (h₀ : ℤ_[p]ˣ) {t t_neg h_pos h_neg : ℤ_[p]} (ht : t = ↑p * t1) (htneg : t_neg = -t + ↑p ^ 2 * r_t)
+  (hpos : h_pos = ↑h₀ + h₁ * t + ↑p ^ 2 * r₁) (hneg : h_neg = ↑h₀ + h₁ * t_neg + ↑p ^ 2 * r₂) :
+  IsUnit h_pos ∧ ∃ err, ↑h_neg / ↑h_pos = 1 - 2 * ↑h₁ * ↑↑h₀⁻¹ * ↑t + ↑p ^ 2 * ↑err
+AnomalousE2Invariance.HasLocalPTorsion.{u_1} (G : Type u_1) [AddCommGroup G] (p : ℕ) : Prop
+AnomalousE2Invariance.LocalProPGroup.{u_1} (p : ℕ) [Fact (Nat.Prime p)] : Type (u_1 + 1)
+AnomalousE2Invariance.LocalProPGroup.E1_p_torsion_free.{u_1} {p : ℕ} [hp : Fact (Nat.Prime p)]
+  (L : AnomalousE2Invariance.LocalProPGroup p) {x : L.G} (hx : x ∈ L.E1) (hpx : p • x = 0) : x = 0
+AnomalousE2Invariance.LocalProPGroup.zsmul_U_mem_E1_iff.{u_1} {p : ℕ} [hp : Fact (Nat.Prime p)]
+  (L : AnomalousE2Invariance.LocalProPGroup p) (k : ℤ) : k • L.U ∈ L.E1 ↔ ↑p ∣ k
+AnomalousE2Invariance.LocalProPGroup.hasLocalPTorsion_iff_toZMod_logDivP_eq_zero.{u_1} {p : ℕ} [hp : Fact (Nat.Prime p)]
+  (L : AnomalousE2Invariance.LocalProPGroup p) :
+  AnomalousE2Invariance.HasLocalPTorsion L.G p ↔ PadicInt.toZMod (L.logDivP ⟨p • L.U, ⋯⟩) = 0
+AnomalousE2Invariance.LocalProPGroup.toZMod_eq_zero_iff_hasLocalPTorsion.{u_1} {p : ℕ} [hp : Fact (Nat.Prime p)]
+  (L : AnomalousE2Invariance.LocalProPGroup p) (M : ℤ_[p]ˣ) (w0 : ℤ_[p]) (hlink : ↑M * w0 = L.logDivP ⟨p • L.U, ⋯⟩) :
+  PadicInt.toZMod w0 = 0 ↔ AnomalousE2Invariance.HasLocalPTorsion L.G p
+AnomalousE2Invariance.FirstColumnInputs (p : ℕ) [Fact (Nat.Prime p)] (r : ℕ) [NeZero r] : Type 1
+AnomalousE2Invariance.FirstColumnInputs.first_column_lemma {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (F : AnomalousE2Invariance.FirstColumnInputs p r) :
+  ((F.data.G1 F.eStar).map ⇑PadicInt.toZMod).mulVec (Pi.single AnomalousE2Invariance.FirstColumnInputs.i0 1) =
+    ↑F.cModP • ⇑PadicInt.toZMod ∘ F.data.w
+AnomalousE2Invariance.FirstColumnInputs.split_iff_local_p_torsion {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (F : AnomalousE2Invariance.FirstColumnInputs p r) :
+  PadicInt.toZMod (F.data.w AnomalousE2Invariance.FirstColumnInputs.i0) = 0 ↔
+    AnomalousE2Invariance.HasLocalPTorsion F.loc.G p
+AnomalousE2Invariance.FirstColumnInputs.anomalous_kappa_criterion {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (F : AnomalousE2Invariance.FirstColumnInputs p r) (e : ℤ_[p]) :
+  ↑1 ≤ Padic.addValuation (F.data.kappa e) ↔
+    ↑(-1) ≤ Padic.addValuation (F.data.R e) ∨ AnomalousE2Invariance.HasLocalPTorsion F.loc.G p
+AnomalousE2Invariance.FirstColumnInputs.nonsplit_val_neg_one_imp_kappa_val_one {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (F : AnomalousE2Invariance.FirstColumnInputs p r) (e : ℤ_[p])
+  (hnonsplit : ¬AnomalousE2Invariance.HasLocalPTorsion F.loc.G p) (hR : Padic.addValuation (F.data.R e) = ↑(-1)) :
+  Padic.addValuation (F.data.kappa e) = ↑1
+AnomalousE2Invariance.FirstColumnInputs.both_mechanisms_imp_kappa_val_ge_two {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (F : AnomalousE2Invariance.FirstColumnInputs p r) (e : ℤ_[p])
+  (hR : ↑(-1) ≤ Padic.addValuation (F.data.R e)) (hsplit : AnomalousE2Invariance.HasLocalPTorsion F.loc.G p) :
+  ↑2 ≤ Padic.addValuation (F.data.kappa e)
+AnomalousE2Invariance.FirstColumnInputs.adapted_leading_part_zero_iff_split {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (F : AnomalousE2Invariance.FirstColumnInputs p r) :
+  (F.data.scaledGfZp F.eStar).map ⇑PadicInt.toZMod = 0 ↔ AnomalousE2Invariance.HasLocalPTorsion F.loc.G p
+AnomalousE2Invariance.FirstColumnInputs.leading_part_zero_iff_split {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ} [NeZero r]
+  (F : AnomalousE2Invariance.FirstColumnInputs p r) :
+  (F.data.scaledGramZp F.eStar).map ⇑PadicInt.toZMod = 0 ↔ AnomalousE2Invariance.HasLocalPTorsion F.loc.G p
+AnomalousE2Invariance.FirstColumnInputs.singular_adjugate_mulVec_w_eq_zero {p : ℕ} [hp : Fact (Nat.Prime p)] {r : ℕ}
+  [NeZero r] (F : AnomalousE2Invariance.FirstColumnInputs p r)
+  (hsing : ((F.data.G1 F.eStar).map ⇑PadicInt.toZMod).det = 0) :
+  ((F.data.G1 F.eStar).map ⇑PadicInt.toZMod).adjugate.mulVec (⇑PadicInt.toZMod ∘ F.data.w) = 0
+AnomalousE2Invariance.Examples.nonsplitProP5_no_torsion :
+  ¬AnomalousE2Invariance.HasLocalPTorsion AnomalousE2Invariance.Examples.nonsplitProP5.G 5
+AnomalousE2Invariance.Examples.splitProP5_has_torsion :
+  AnomalousE2Invariance.HasLocalPTorsion AnomalousE2Invariance.Examples.splitProP5.G 5
+AnomalousE2Invariance.Examples.branch1Neither_kappa_unit :
+  ¬↑1 ≤ Padic.addValuation (AnomalousE2Invariance.Examples.branch1Neither.data.kappa 0)
+AnomalousE2Invariance.Examples.branch2PureReg_kappa_val_one :
+  Padic.addValuation (AnomalousE2Invariance.Examples.branch2PureReg.data.kappa 0) = ↑1
+AnomalousE2Invariance.Examples.branch3PureTorsion_kappa_ge_one_and_reg_neg_two :
+  ↑1 ≤ Padic.addValuation (AnomalousE2Invariance.Examples.branch3PureTorsion.data.kappa 0) ∧
+    ¬↑(-1) ≤ Padic.addValuation (AnomalousE2Invariance.Examples.branch3PureTorsion.data.R 0)
+AnomalousE2Invariance.Examples.branch4Both_kappa_val_ge_two :
+  ↑2 ≤ Padic.addValuation (AnomalousE2Invariance.Examples.branch4Both.data.kappa 0)
+AnomalousE2Invariance.Examples.miller_reduction_example_p5 :
+  have h := (1 + PowerSeries.C 2 * PowerSeries.X) * (1 + PowerSeries.X) ^ 5;
+  IsUnit ((PowerSeries.coeff 0) h) ∧ IsUnit ((PowerSeries.coeff 1) h)
+'AnomalousE2Invariance.det_add_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.det_sub_smul_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.quadForm_adjugate_sub_smul_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.quadForm_adjugate_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.adjugate_inv_mul_mul_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.reg_add_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.kappa_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.gram_scaled_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.reg_addValuation_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.reg_valuation_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.kappa_mem_pow_zp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.reg_shift_mem_pow_zp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.anomalous_reg_addValuation_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.anomalous_leading_digit_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.anomalous_mod_Zp_of_congr_mod_p' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.nonanomalous_reg_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.nonanomalous_mod_p2_of_congr_mod_p' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.adapted_scaled_gram_mod_p_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.anomalous_kappa_dvd_p_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousE2Data.anomalous_extra_vanishing_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.hasse_lt_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.hasse_p_power_index_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.boundary_p5_m10_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.modelRank2Anomalous_leading_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.quadForm_adjugate_of_first_col_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.adjugate_mulVec_eq_zero_of_col_eq_unit_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.exact_kappaZp_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.exact_kappa_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.toZMod_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.toZMod_kappaZp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.anomalous_kappa_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.nonsplit_val_neg_one_imp_kappa_val_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.both_mechanisms_imp_kappa_val_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.adapted_leading_part_zero_iff_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.leading_part_zero_iff_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.AnomalousKappaData.singular_adjugate_mulVec_w_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.Examples.modelRank2Kappa_not_dvd_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.coeff_one_pow_charP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.charP_dlog_mul_pow_p_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.charP_dlog_mul_pow_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.coeff_zero_prod_linear_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.coeff_one_prod_linear_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.miller_product_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.miller_product_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.unit_series_neg_quot_mod_sq' depends on axioms: [propext, Quot.sound]
+'AnomalousE2Invariance.isUnit_coeff_zero_one_of_miller_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.padicInt_unit_series_ratio_mod_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.LocalProPGroup.E1_p_torsion_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.LocalProPGroup.zsmul_U_mem_E1_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.LocalProPGroup.hasLocalPTorsion_iff_toZMod_logDivP_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.LocalProPGroup.toZMod_eq_zero_iff_hasLocalPTorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.first_column_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.split_iff_local_p_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.anomalous_kappa_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.nonsplit_val_neg_one_imp_kappa_val_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.both_mechanisms_imp_kappa_val_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.adapted_leading_part_zero_iff_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.leading_part_zero_iff_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.FirstColumnInputs.singular_adjugate_mulVec_w_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.Examples.nonsplitProP5_no_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.splitProP5_has_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.branch1Neither_kappa_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.branch2PureReg_kappa_val_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.branch3PureTorsion_kappa_ge_one_and_reg_neg_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AnomalousE2Invariance.Examples.branch4Both_kappa_val_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnomalousE2Invariance.Examples.miller_reduction_example_p5' depends on axioms: [propext, Classical.choice, Quot.sound]

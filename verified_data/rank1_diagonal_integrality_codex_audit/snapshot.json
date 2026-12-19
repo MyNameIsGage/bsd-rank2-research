@@ -1,0 +1,23 @@
+{
+ "synthesis/rank1_diagonal_integrality.md": "58436ab9c921d85066b583fe1c5172f87c5520e63d2cb62e8177bc03c556f31a",
+ "verified_data/rank1_diagonal_integrality/brandt_389.py": "edf7ad1fd618f2afbc812a9fa554cc3fbf57f73a3ac5c2fa7c33efeeb89f12a3",
+ "verified_data/rank1_diagonal_integrality/calibrate_ch_and_gross.json": "b00748f0e83ae60d027c3a1db117f3ab063293967809be3e349c1cd371fcafa4",
+ "verified_data/rank1_diagonal_integrality/calibrate_ch_and_gross.log": "1a17088a84a4a17396b2fced56fc1626a5a414966c0196ed6b087daa81fdfa8d",
+ "verified_data/rank1_diagonal_integrality/calibrate_ch_and_gross.py": "e077daf122de547a8a07174f8ed300b02ead78563292dc5e5729d8f78ec0f33b",
+ "verified_data/rank1_diagonal_integrality/congruence_and_secondary.gp": "09abb9397f834def7a4c957ed750678f6203ed159897c7bdf708d38bb5fbb59f",
+ "verified_data/rank1_diagonal_integrality/congruence_and_secondary.log": "146bdbf7b59ae30b4f069bca28dfb726ee38a8fa50e6eb1567e6226cefc0d370",
+ "verified_data/rank1_diagonal_integrality/local_factors_389_D139.gp": "c48c8661b4bfc4f3a8290820feca49b3994222eebb2ad1943874987314f0c17e",
+ "verified_data/rank1_diagonal_integrality/local_factors_389_D139.log": "a6e93e8339f739e2d112af6f2b28c42abda9f011de40ac268097247aef1348b6",
+ "verified_data/rank1_diagonal_integrality/scan_100k.gp": "a692cb25b6638052a3ba6d02f746fb263c5cbff2f8a19e8887a003e27f727476",
+ "verified_data/rank1_diagonal_integrality/scan_100k.log": "b9f41ff25c9bd4a6ccf5313aeec5978bcdad50a81489d4525eecde1f93e90962",
+ "verified_data/rank1_diagonal_integrality/scan_cm_candidates.gp": "863795d20bddec71daf10e159f65e834e1f0bf1ca2402c982fa1cab31db45236",
+ "verified_data/rank1_diagonal_integrality/scan_cm_candidates.log": "7a9170756b60eb84c34173ec8d9205edda7a74fafd6e8c122691f4dac37027fd",
+ "verified_data/rank1_diagonal_integrality/theta_389_D139.log": "1997b16bb5e0634a0c5e9b5fbaee58222f0d4679859a3ac3cd178898beea98f1",
+ "verified_data/rank1_diagonal_integrality/theta_389_D139.py": "0ff976d2d4187d8a4b87e6f90a62b7fc3712a79cbbfacb4b9f5737a588d82103",
+ "verified_data/rank1_diagonal_integrality/theta_389_D139_results.json": "fe08d0653c2c8fe3aea626394b3fa05dd8e580b4d0f860820bd9c373e7a99f29",
+ "verified_data/rank1_diagonal_integrality/verify_ch_app6_matrices.json": "59da864ac4673b7f151e2e79b502114fb3b0d299d55304ba5d3f1bdccc6bdc30",
+ "verified_data/rank1_diagonal_integrality/verify_ch_app6_matrices.log": "deaceb33178c8971ad1801deea87ee79c881fe380a12551f0f1f6d2e000ac7e5",
+ "verified_data/rank1_diagonal_integrality/verify_ch_app6_matrices.py": "f36e6f6f92f1cc43d993127c49512e5704b8be4c17694fda742064d3d73545b5",
+ "verified_data/rank1_diagonal_integrality/verify_fe.log": "9383ba8fb212af650e8ee6d1a22ff1a7ec3a96d84ec0d431ed146d4deb297917",
+ "verified_data/rank1_diagonal_integrality/verify_fe.py": "781ddc40c8c401e5cbe265cc803e51eb6ca63d25d6d2876528a4ac5801cf2eb8"
+}

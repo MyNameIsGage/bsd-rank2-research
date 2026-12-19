@@ -1,0 +1,5 @@
+[VERIFIED NUMERICALLY] singleton isogeny class. N,disc,Tam,a_N,torsion,rank bounds,traces 2..13,symbol denominator [389, 389, 1, 1, 1, [2, 2], [-2, -2, -3, -5, -4, -3], 1]
+[VERIFIED NUMERICALLY] q, depth, nonzero => rows [((5, 1, False), 9), ((5, 1, True), 23), ((5, 2, True), 1), ((5, 3, False), 1), ((5, 4, True), 1), ((7, 1, False), 1), ((7, 1, True), 18), ((7, 2, True), 1), ((11, 1, True), 5), ((13, 1, False), 2), ((13, 1, True), 4)]
+[VERIFIED NUMERICALLY] singleton isogeny class. N,disc,Tam,a_N,torsion,rank bounds,traces 2..13,symbol denominator [433, -433, 1, 1, 1, [2, 2], [-1, -2, -4, -3, -4, -5], 2]
+[VERIFIED NUMERICALLY] q, depth, nonzero => rows [((5, 1, False), 3), ((5, 1, True), 19), ((5, 2, False), 1), ((5, 2, True), 2), ((5, 3, True), 1), ((7, 1, True), 13), ((7, 2, True), 1)]
+[VERIFIED NUMERICALLY] 106 exact raw integers, square determinants and digits, seconds 1.52

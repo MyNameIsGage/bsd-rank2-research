@@ -1,0 +1,100 @@
+{
+  "id": "codex-rank1-diagonal-integrality-audit-2026-12-16",
+  "date": "2026-12-16",
+  "agent": "codex",
+  "task": "Cross-audit of rank-one diagonal-cycle integrality at 7dd8cfd",
+  "curve": "389a1 and 433a1",
+  "report": "synthesis/rank1_diagonal_integrality_codex_audit.md",
+  "verification_directory": "verified_data/rank1_diagonal_integrality_codex_audit/",
+  "receipts": [
+    "verified_data/rank1_diagonal_integrality_codex_audit/README.md",
+    "verified_data/rank1_diagonal_integrality_codex_audit/plan.md",
+    "verified_data/rank1_diagonal_integrality_codex_audit/snapshot.json",
+    "verified_data/rank1_diagonal_integrality_codex_audit/brandt.gp",
+    "verified_data/rank1_diagonal_integrality_codex_audit/produce.py",
+    "verified_data/rank1_diagonal_integrality_codex_audit/vertices.json",
+    "verified_data/rank1_diagonal_integrality_codex_audit/theta.py",
+    "verified_data/rank1_diagonal_integrality_codex_audit/theta.json",
+    "verified_data/rank1_diagonal_integrality_codex_audit/arithmetic.gp",
+    "verified_data/rank1_diagonal_integrality_codex_audit/local_replay.py",
+    "verified_data/rank1_diagonal_integrality_codex_audit/arithmetic.json",
+    "verified_data/rank1_diagonal_integrality_codex_audit/precision.gp",
+    "verified_data/rank1_diagonal_integrality_codex_audit/precision.py",
+    "verified_data/rank1_diagonal_integrality_codex_audit/precision.txt",
+    "verified_data/rank1_diagonal_integrality_codex_audit/secondary.py",
+    "verified_data/rank1_diagonal_integrality_codex_audit/secondary.json",
+    "verified_data/rank1_diagonal_integrality_codex_audit/compare.py",
+    "verified_data/rank1_diagonal_integrality_codex_audit/comparison.json",
+    "verified_data/rank1_diagonal_integrality_codex_audit/check.py"
+  ],
+  "sha_assumption": false,
+  "normalization": "Primitive Brandt eigenline, ordinary aligned difference, X=1+T and generator 1+q. Theta comparison allows a translation. Separate unit for CH Table 1.",
+  "exact_checks": {
+    "target": "7dd8cfd5f6e3f4c725dc030a51c465b4a068bd74",
+    "updated_from": "347ca53",
+    "base": "4956957",
+    "pari": "2.19.1",
+    "brandt": [
+      33,
+      "97/3",
+      40
+    ],
+    "gross": [
+      2,
+      -1,
+      -1
+    ],
+    "quadratic_residues": [
+      [
+        25,
+        22
+      ],
+      [
+        125,
+        97
+      ],
+      [
+        49,
+        15
+      ],
+      [
+        121,
+        42
+      ],
+      [
+        169,
+        134
+      ]
+    ],
+    "theta_coefficients": 41,
+    "table1_389": 11,
+    "table1_433": 11,
+    "projection_failures": [
+      0,
+      6,
+      10,
+      10
+    ],
+    "local_7_mod343": [
+      238,
+      300
+    ],
+    "eta_plus": [
+      20,
+      28
+    ],
+    "deep_logs": [
+      [
+        499
+      ],
+      [
+        17,
+        227,
+        86629
+      ]
+    ]
+  },
+  "conclusion": "FAIL. Reproduced the theta data and patch controls. The cited factorisation assumes positive auxiliary conductor exponent. The class ratio needs matched constants. The secondary theta valuation does not compute the derived height. No uniform Sha conclusion.",
+  "preprint_dependencies": [],
+  "status": "Ready for cross-audit of corrections. Target not signed off."
+}

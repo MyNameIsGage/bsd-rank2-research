@@ -1,0 +1,9 @@
+{
+  "gp_lines": [
+    "CAL|p=7|diffQ=8|diffS=8",
+    "PREREG|571b1|d=3|p=7|v_hcP3=7|v_ha2=5|v_ortho13=5|v_ortho23=7|rho_mod_p=2|pred_ratio_mod_p=4|rho=2 + 3*7 + 6*7^2 + 6*7^3 + O(7^4)",
+    "CAL|p=5|diffQ=7|diffS=8",
+    "PREREG|571b1|d=19|p=5|v_hcP3=5|v_ha2=7|v_ortho13=5|v_ortho23=3|rho_mod_p=4|pred_ratio_mod_p=0|rho=4 + O(5^2)"
+  ],
+  "elapsed_s": 0.621
+}

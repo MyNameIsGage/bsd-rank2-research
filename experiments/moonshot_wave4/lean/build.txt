@@ -1,0 +1,5 @@
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+✔ [5622/5626] Built RankTwoBSD.BullachHonnor (40s)
+✔ [5624/5626] Built RankTwoBSD (6.6s)
+Build completed successfully (5626 jobs).

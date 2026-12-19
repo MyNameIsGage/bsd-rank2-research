@@ -1,0 +1,52 @@
+{
+  "id": "codex-exp10-lean-audit-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "codex",
+  "task": "Independent Experiment 10 Lean audit of the first-column lemma and local torsion equivalence",
+  "curve": "Abstract LocalProPGroup p and FirstColumnInputs p r, with rank-two models at 5",
+  "report": "synthesis/exp10_lean_codex_audit.md",
+  "verification_directory": "verified_data/exp10_lean_codex_audit/",
+  "receipts": [
+    "verified_data/exp10_lean_codex_audit/Generation.lean",
+    "verified_data/exp10_lean_codex_audit/Generation.log",
+    "verified_data/exp10_lean_codex_audit/Inventory.lean",
+    "verified_data/exp10_lean_codex_audit/Inventory.log",
+    "verified_data/exp10_lean_codex_audit/audit.log",
+    "verified_data/exp10_lean_codex_audit/build.log",
+    "verified_data/exp10_lean_codex_audit/plan.md",
+    "verified_data/exp10_lean_codex_audit/verify.py"
+  ],
+  "sha_assumption": false,
+  "normalization": "L = p u_L, c = -(M u_L)^(-1) h1 / h0 mod p. The scaled log identifies E1 with the additive p-adic integers.",
+  "exact_checks": {
+    "base": "7430f2e",
+    "peer": "45191a3",
+    "lean": "4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "clean_project_build_exit": 0,
+    "strict_audit_exit": 0,
+    "errors": 0,
+    "warnings": 0,
+    "sorry": 0,
+    "custom_axioms": 0,
+    "selected": 66,
+    "previous": 37,
+    "new_series": 10,
+    "new_local_group": 4,
+    "new_first_column_inputs": 8,
+    "new_examples": 7,
+    "public_theorem_commands": 81,
+    "public_lemma_commands": 30,
+    "private_lemma_commands": 11,
+    "project_declarations_checked": 391,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "missing_generation_counterexample": "Lean proof for every prime, specialized at 5 and 7"
+  },
+  "conclusion": "PASS for the abstract group equivalence and the conditional first-column and kappa results. Curve realization, geometric and analytic inputs, division polynomials, PARI/GP and Iwasawa Main Conjecture inputs remain external.",
+  "preprint_dependencies": [],
+  "status": "VERIFIED"
+}

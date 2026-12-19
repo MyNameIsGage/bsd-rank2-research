@@ -96,21 +96,20 @@ variable [E.IsElliptic] {D : FullPointLocalization E}
 variable [FiniteDimensional (ZMod q) (T.selmer δ)]
 
 /-- The rational Kummer image exhausts the residual Selmer group. -/
-theorem kummer_surjective (seq : ArithmeticKummerSequence T δ D)
+theorem kummer_surjective_of_finrank_le_two (seq : ArithmeticKummerSequence T δ D)
     (rankTwo : Module.finrank (ZMod q) (RationalPointQuotient E q) = 2)
-    (witness : quadraticMoment b.inverseLog b.symbol ≠ 0) : Function.Surjective seq.kummer := by
+    (upper : Module.finrank (ZMod q) (T.selmer δ) ≤ 2) : Function.Surjective seq.kummer := by
   apply LinearMap.range_eq_top.mp
   apply Submodule.eq_top_of_finrank_eq
   rw [LinearMap.finrank_range_of_inj seq.kummer_injective]
   have lower := LinearMap.finrank_le_finrank_of_injective seq.kummer_injective
-  have upper := selmer_finrank_le_two b witness
   omega
 
+omit [FiniteDimensional (ZMod q) (T.selmer δ)] in
 /-- Exactness kills Sha[q]. Injectivity at zero of multiplication by q then
 kills each element annihilated by a power of q, with no common exponent bound. -/
-theorem sha_primary_eq_bot (seq : ArithmeticKummerSequence T δ D)
-    (rankTwo : Module.finrank (ZMod q) (RationalPointQuotient E q) = 2)
-    (witness : quadraticMoment b.inverseLog b.symbol ≠ 0) :
+theorem sha_primary_eq_bot_of_kummer_surjective (seq : ArithmeticKummerSequence T δ D)
+    (surj : Function.Surjective seq.kummer) :
     AddCommGroup.primaryComponent D.sha q = ⊥ := by
   have kills : ∀ x : D.sha, q • x = 0 → x = 0 := by
     intro x hx
@@ -118,12 +117,26 @@ theorem sha_primary_eq_bot (seq : ArithmeticKummerSequence T δ D)
       change (q : ℤ) • x = 0
       simpa using hx⟩
     obtain ⟨s, hs⟩ := seq.quotient_surjective y
-    obtain ⟨m, hm⟩ := kummer_surjective b seq rankTwo witness s
+    obtain ⟨m, hm⟩ := surj s
     have hy : y = 0 := by rw [← hs, ← hm, seq.quotient_kummer]
     exact congrArg Subtype.val hy
   apply le_antisymm _ bot_le
   intro x hx
   obtain ⟨n, hn⟩ := AddCommGroup.mem_primaryComponent.mp hx
   exact AddSubgroup.mem_bot.mpr (eq_zero_of_prime_power_nsmul kills n x hn)
+
+/-- The rational Kummer image exhausts the residual Selmer group. -/
+theorem kummer_surjective (seq : ArithmeticKummerSequence T δ D)
+    (rankTwo : Module.finrank (ZMod q) (RationalPointQuotient E q) = 2)
+    (witness : quadraticMoment b.inverseLog b.symbol ≠ 0) : Function.Surjective seq.kummer := by
+  exact kummer_surjective_of_finrank_le_two seq rankTwo (selmer_finrank_le_two b witness)
+
+/-- Exactness kills Sha[q]. Injectivity at zero of multiplication by q then
+kills each element annihilated by a power of q, with no common exponent bound. -/
+theorem sha_primary_eq_bot (seq : ArithmeticKummerSequence T δ D)
+    (rankTwo : Module.finrank (ZMod q) (RationalPointQuotient E q) = 2)
+    (witness : quadraticMoment b.inverseLog b.symbol ≠ 0) :
+    AddCommGroup.primaryComponent D.sha q = ⊥ := by
+  exact sha_primary_eq_bot_of_kummer_surjective seq (kummer_surjective b seq rankTwo witness)
 
 end RankTwoBSD.TameWitness

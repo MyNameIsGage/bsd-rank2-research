@@ -1,0 +1,13 @@
+Phi3 identity exact
+excluded 1028a1 [3, -2, 1]
+excluded 1132a1 [3, -2, 1]
+excluded 1324a1 [3, -3, -1]
+excluded 1325e1 [3, -3, -1]
+excluded 1436a1 [3, -3, -1]
+excluded 1732a1 [3, -3, -1]
+excluded 1862a1 [6, -1, 2]
+excluded 2035c1 [6, -3, -1]
+excluded 2038a1 [9, -4, -2]
+excluded 26284a1 [3, -2, 0]
+[extra columns,excluded violations,split,match j,match disc] [18, 6, 15, 7, 11]
+PASS

@@ -1,0 +1,1 @@
+[CONJECTURE / LEAD] For each of three exceptional regulator primes from the local RC-5 census, does the first good ray prime already give a nonzero degree-three digit? Include 11197a1 and check the rank guard that rejected the provisional 8699a1 model. Bound each curve run at 85 s.
