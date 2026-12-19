@@ -1,0 +1,25 @@
+{
+  "rank2_exceptional_count": 26,
+  "rank4_sha_count": 22,
+  "modp3_709a1_7_parts": [
+    336,
+    154,
+    49,
+    294,
+    294,
+    0
+  ],
+  "modp3_709a1_7_centered": [
+    336,
+    301,
+    0,
+    196,
+    294,
+    0
+  ],
+  "exp8_distinct": {
+    "total": 1178,
+    "p_ge_5": 265,
+    "p_eq_3": 913
+  }
+}

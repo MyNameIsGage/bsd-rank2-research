@@ -1,0 +1,2072 @@
+\documentclass[11pt]{amsart}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage{amssymb,booktabs,array,enumitem,graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+\newcommand{\Sha}{\mathop{\mathrm{Sha}}\nolimits}
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\Reg}{\operatorname{Reg}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Tam}{\operatorname{Tam}}
+\newcommand{\charL}{\operatorname{char}_\Lambda}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\AGM}{\operatorname{AGM}}
+\newcommand{\arch}[1]{\nolinkurl{#1}}
+\newcommand{\lean}[1]{{\small\nolinkurl{#1}}}
+\newcommand{\cmd}[1]{\nolinkurl{#1}}
+\newcommand{\tier}[1]{\textup{[\textsc{#1}]}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{2em}
+\input{tables/macros.tex}
+\makeatletter\newcommand{\tablerows}[1]{\@@input #1 }\makeatother
+
+\begin{document}
+
+\title[Arbitrary-rank Hecke rows, anomalous heights and \(\Sha\)]
+{Arbitrary-rank Hecke-row evaluation of \(p\)-adic \(L\)-functions,
+anomalous height invariance, and machine-checked verification}
+
+\author{Gage Selmes}
+\address{North Vancouver, British Columbia, Canada}
+
+\subjclass[2020]{Primary 11G40; Secondary 11R23, 11F67, 11Y40, 68V20}
+\keywords{Tate--Shafarevich group, Birch and Swinnerton-Dyer conjecture,
+\(p\)-adic \(L\)-function, \(p\)-adic regulator, modular symbols,
+anomalous primes, supersingular primes, Lean 4 formalization}
+
+\begin{abstract}
+Stein and Wuthrich bound the \(p\)-primary Tate--Shafarevich group
+\(\Sha(E/\Q)[p^\infty]\) of an elliptic curve \(E/\Q\) of rank \(r\) by the
+\(p\)-adic valuation of the leading Taylor coefficient \(c_r\) of its cyclotomic
+\(p\)-adic \(L\)-function. When \(v_p(R_\gamma)\ge1\) or \(v_p(R_\gamma)\ge2\),
+certifying \(\Sha(E/\Q)[p^\infty]=0\) requires \(c_r\) modulo \(p^2\) or \(p^3\),
+naively a Riemann sum over \(p^3\) or \(p^4\) modular symbols. Building on the
+rank-two and rank-three Hecke-row framework of our earlier manuscript, we develop
+an arbitrary-rank, multi-precision reduction theory backed by standalone software
+and machine-checked Lean~4 proofs, using strictly published peer-reviewed
+external results (zero unrefereed preprints).
+
+First, we prove arbitrary-degree depth reduction modulo \(p^2\) and modulo
+\(p^3\) with sharp pointwise freezing depths \(3+\lfloor\log_p r\rfloor\) and
+\(4+\lfloor\log_p r\rfloor\), exact Stirling conversions to raw moments, and
+shifted-depth formulas for \(r\ge p\). Applying the rank-four reduction to the
+optimal curve \(234446\mathrm{a}1\) at \(p=157\) yields
+\(c_4\equiv5\,338=34\cdot157\pmod{157^2}\) and proves
+\(\Sha(234446\mathrm{a}1/\Q)[157^\infty]=0\), while the mod-\(p^3\) reduction
+resolves the third \(7\)-adic digit \(c_2\equiv98=2\cdot7^2\pmod{343}\) for
+\(709\mathrm{a}1\) at \(p=7\). Second, we complete the anomalous height theory
+in arbitrary rank: we prove the First-Column Lemma and exact criterion
+\(v_p(\kappa)\ge1\iff v_p(R_\gamma)\ge-1\text{ or }E(\Q_p)[p]\neq0\) for good
+ordinary anomalous \(p\ge5\), extend both the \(E_2\)-invariance theorem and
+the \(\kappa\)-criterion analytically to \(p=3\) in Katz \(s_2\)-coordinates
+(together with a global \(p\)-torsion barrier \(v_p(\kappa)\ge4\) and an
+\(X_0(3)\) local splitting criterion \(j\equiv\pm1\pmod9\)), and verify the
+criterion across \(982\) primary/holdout pairs (\(p\ge5\)) and \(1\,178\)
+distinct rank-two and rank-three census pairs (\(265\) at \(p\ge5\), \(913\) at
+\(p=3\)) with zero exceptions. Third, we test the converse direction on
+rank-two curves with \(\#\Sha_{\mathrm{an}}=p^2\), summarize the \(28\) signed
+supersingular certificates for \(389\mathrm{a}1\) (\(p\le10^5\)) together with
+split-multiplicative \(s_2^{\mathrm{MTT}}\) and functional-equation rigidity,
+and package the general-level and directed-AGM Fricke engines into a standalone
+CLI tool. Finally, we formalize the \(p\ge5\) anomalous height and exact
+\(\kappa\) theory (\(66\) audited theorems) and the \(1\le r<p\) depth-reduction,
+Stirling, and freezing-depth theory (\(28\) audited theorems) in Lean~4.36.0
+(\(94\) theorems total, standard axioms only).
+\end{abstract}
+
+\maketitle
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Background and scope}
+Let \(E/\Q\) be an elliptic curve of Mordell--Weil rank \(r\ge2\). No instance
+of the Birch and Swinnerton-Dyer conjecture is known in rank at least two, and
+the finiteness of the full Tate--Shafarevich group \(\Sha(E/\Q)\) remains open
+for every curve of rank \(r\ge2\). Nevertheless, Kato's Euler system
+\cite{Kato2004} and its algorithmic realization by Stein and Wuthrich
+\cite{SteinWuthrich2013} certify \(\Sha(E/\Q)[p^\infty]=0\) one prime at a
+time: at a good ordinary or multiplicative prime \(p\ge5\) with surjective
+mod-\(p\) Galois representation \(\bar\rho_{E,p}\),
+\[
+ v_p\bigl(\#\Sha(E/\Q)[p^\infty]\bigr)
+ \le v_p(c_r)-v_p\bigl(\varepsilon_p R_\gamma\Tam(E)\bigr)
+ +2v_p\bigl(\#E(\Q)_{\mathrm{tors}}\bigr),
+\]
+where \(c_r=[T^r]L_p(E,T)\) is the \(r\)th Taylor coefficient of the cyclotomic
+\(p\)-adic \(L\)-function, \(\varepsilon_p\) is the Euler factor, and
+\(R_\gamma\) is the normalized \(p\)-adic regulator
+(Proposition~\ref{prop:bound}).
+
+Stein and Wuthrich \cite[Thms.~1.1 and 12.3]{SteinWuthrich2013} proved
+\(\Sha(E/\Q)[p]=0\) for all good ordinary \(p<1000\) with surjective residual
+image on non-CM curves of rank \(\ge2\) and conductor \(N\le30\,000\), and for
+\(389\mathrm{a}1\) at \(p=2\) and every good ordinary \(p<48\,859\) except
+\(p=16\,231\), where \(v_p(R_\gamma)=1\) forces a mod-\(p^2\) evaluation of
+\(c_2\). The first version of this work \cite{SelmesV1} resolved
+\((389\mathrm{a}1,16\,231)\) by collapsing the depth-three Riemann sum to
+Hecke rows of Manin symbols. The unified second version \cite{SelmesV2}
+extended this to ranks two and three (26 exceptional rank-two pairs, three
+rank-three pairs above \(1000\), and all \(28\) odd supersingular primes of
+\(389\mathrm{a}1\) up to \(10^5\)) and proved anomalous \(E_2\)-invariance for
+\(p\ge5\).
+
+This paper (version 3, targeting Zenodo record \texttt{10.5281/zenodo.25246486}
+v2.0 and \emph{Mathematics of Computation}) completes the cyclotomic Hecke-row,
+anomalous-height, and machine-checked verification program across arbitrary
+rank and higher \(p\)-adic precision.
+
+\subsection{Epistemic standards and strict zero-preprint guarantee}\label{sec:epistemic}
+Every main theorem, proposition, and table in this paper is tagged explicitly
+with its verification tier:
+\begin{itemize}[leftmargin=1.5em]
+\item \tier{Lean 4 Machine-Verified}: checked mechanically in Lean~4.36.0 with
+Mathlib (commit \texttt{fc4f59e5}), compiling with \texttt{-DwarningAsError=true},
+zero \texttt{sorry}s, and only the standard axioms
+\texttt{[propext, Classical.choice, Quot.sound]}. Exact theorem names and file
+paths are listed in Section~\ref{sec:lean} and Table~\ref{tab:artifact-map}.
+\item \tier{Analytically Proved}: proved by complete human mathematical
+argument in this paper, relying solely on peer-reviewed published literature
+(plus the standard expository reference \cite{Conrad} for Theorem~5.5 on
+minimal Weierstrass models, flagged explicitly as expository notes).
+\item \tier{Computationally Verified}: executed in PARI/GP~2.19.1 \cite{PARI},
+Python~3.13, or Clang~23 with exact integer/modular-symbol receipts or outward
+interval enclosures, reproducible via the commands in Appendix~\ref{app:repro}.
+\end{itemize}
+Three strict boundaries are maintained throughout:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \emph{Zero unrefereed preprints.} Every external arithmetic input used in
+any proof or certificate is a published peer-reviewed theorem
+(\cite{Balakrishnan2015,BalakrishnanCiperianiStein,Cremona1997,GreenbergStevens1993,IovitaPollack2006,Kato2004,Katz1976,KimBD2013,Mazur1978,MazurTate1991,MST2006,MTT1986,Pollack2003,Serre1968,Serre1972,Sprung2012,SteinWuthrich2013})
+or the expository minimal-model reference \cite{Conrad}. No unrefereed preprint
+is cited or relied upon anywhere in this paper.
+\item \emph{Exact Lean~4 boundary.} Lean~4 Packages~1--2 formalize the \(p\ge5\)
+algebraic/Miller/pro-\(p\) core of Theorem~\ref{thm:D} and the \(1\le r<p\)
+depth-reduction, Stirling, and freezing-depth core of Theorem~\ref{thm:B}. The
+extension to \(p=3\) in Katz \(s_2\)-coordinates (Section~\ref{sec:p3}) is
+\tier{Analytically Proved} and \tier{Computationally Verified}, and is
+\emph{not} formalized in Lean~4.
+\item \emph{Global non-claim.} Nothing in this paper proves the unconditional
+finiteness of the full group \(\Sha(E/\Q)\) for any elliptic curve of rank
+\(r\ge2\), nor proves the Birch and Swinnerton-Dyer conjecture in rank
+\(\ge2\).
+\end{enumerate}
+
+\subsection{Main results}
+
+\begin{mainthm}[Ordinary certificates in ranks two and three \tier{Analytically Proved + Computationally Verified}]\label{thm:A}
+Let \((E,p)\) be one of the following:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item one of the \(26\) rank-two pairs in Table~\ref{tab:rank2}, comprising
+every exceptional good ordinary pair (\(v_p(R_\gamma)\ge1\)) with
+\(N\le1000\) and \(5\le p<50\,000\) together with \((433\mathrm{a}1,78\,467)\)
+and \((643\mathrm{a}1,91\,513)\);
+\item \(E=389\mathrm{a}1\) and one of the twelve primes
+\(48\,859\le p\le49\,003\) of Table~\ref{tab:twelve}, or the split
+multiplicative prime \(p=389\);
+\item one of the three rank-three pairs \((18562\mathrm{c}1,1553)\),
+\((16811\mathrm{a}1,2909)\), \((18745\mathrm{a}1,21\,433)\) in
+Table~\ref{tab:rank3}.
+\end{enumerate}
+Then \(\Sha(E/\Q)[p^\infty]=0\).
+\end{mainthm}
+
+\begin{mainthm}[Arbitrary-rank mod-\(p^2\) reduction and rank-four certificate \tier{Lean 4 Machine-Verified + Analytically Proved + Computationally Verified}]\label{thm:B}
+Let \(p\) be an odd good ordinary prime for \(E/\Q\) with \(p\)-integral
+connected-period plus symbol \(s\), and let \(r\ge1\) with
+\(m=\lfloor\log_p r\rfloor\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The sharp uniform depth at which \(F_r(\eta(x))=\binom{\eta(x)}{r}\bmod p^2\)
+is constant on residue discs is \(3+m\). For \(1\le r<p\), the depth-three
+Riemann sum for \(c_r\bmod p^2\) collapses to a paired sum over
+\(p(p-1)/2\) depth-two discs using universal Hecke rows
+(Theorem~\ref{thm:arb-rank}), and converts invertibly to raw moments \(M_j\)
+via Stirling numbers (Proposition~\ref{prop:stirling}). For \(r\ge p\), the
+shifted-depth formula at \(d=m+2\) and an aggregate \(L_Q\) correction preserve
+exactness modulo \(p^2\) (Theorem~\ref{thm:shifted-p2} and
+Proposition~\ref{prop:LQ}). The \(1\le r<p\) collapse, Stirling identities, and
+sharp freezing threshold \(3+m\) are machine-checked in Lean~4
+(\(28\) theorems, Section~\ref{sec:lean-pkg2}).
+\item For the optimal rank-four curve \(E=234446\mathrm{a}1\) and \(p=157\),
+\(M_0\equiv\dots\equiv M_3\equiv0\), \(M_4\equiv9\,734\), and
+\(c_4\equiv5\,338=34\cdot157\pmod{157^2}\), matching
+\(2\varepsilon_{157}R_\gamma\) with \(v_{157}(R_\gamma)=1\) and surjective
+\(\bar\rho_{E,157}\). Hence \(\Sha(234446\mathrm{a}1/\Q)[157^\infty]=0\)
+(Theorem~\ref{thm:rank4-cert}).
+\end{enumerate}
+\end{mainthm}
+
+\begin{mainthm}[Modulo-\(p^3\) depth reduction and third-digit resolution \tier{Analytically Proved + Computationally Verified}]\label{thm:C}
+For any odd good ordinary prime \(p\) and integer \(r\ge1\) with
+\(m=\lfloor\log_p r\rfloor\):
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The sharp uniform depth for pointwise constancy of \(F_r(\eta)\bmod p^3\)
+is \(4+m\). The scaled Taylor coefficients \(p^{km}F_r^{(k)}(y)/k!\) are
+\(p\)-integral, and the depth-\((m+4)\) integral collapses to depth \(d=m+2\)
+via first, quadratic, and nested first moments
+(Theorem~\ref{thm:modp3-main}), while evenness and additivity alone cannot
+recover the third digit from depth-three masses.
+\item For \(E=709\mathrm{a}1\) at \(p=7\), where \(v_7(R_\gamma)=2\), the
+reduced depth-two formula, unpaired raw-moment path, direct depth-four sum, and
+\(p\)-adic BSD product all yield \(c_2\equiv98=2\cdot7^2\pmod{343}\)
+(Section~\ref{sec:modp3-bench} and Table~\ref{tab:modp3}).
+\end{enumerate}
+\end{mainthm}
+
+\begin{mainthm}[Anomalous height invariance and exact \(\kappa\)-criterion for all odd \(p\ge3\) \tier{Lean 4 Machine-Verified (\(p\ge5\)) + Analytically Proved (\(p\ge3\)) + Computationally Verified}]\label{thm:D}
+Let \(E/\Q\) be in global minimal Weierstrass form, let \(P_1,\dots,P_r\in E(\Q)\)
+be independent points, and let \(p\ge3\) be a good ordinary prime with
+\(p\nmid\Tam(E)\) and index \([\mathcal L:\mathcal L_1]=p^\iota\)
+(\(\iota\in\{0,1\}\)). Parameterize the \(p\)-adic sigma function by Katz's
+splitting parameter \(s\in\Z_p\) (with \(e=b_2-12s\) for \(p\ge5\)), and write
+\(R(s)=\det G_s\) and \(\kappa=\mathbf z_P^{\mathsf T}\operatorname{adj}(G_s)\mathbf z_P\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \emph{Invariance} (Theorems~\ref{thm:e2} and~\ref{thm:p3-main}):
+\(s^\ast\in\Z_p\) (with \(s^\ast\equiv b_4/b_2\pmod3\) at \(p=3\)),
+\(R(s+\delta_s)=R(s)+(\delta_s/L)\kappa\) with \(\kappa\) independent of \(s\),
+\(v_p(R(s))\ge-2\iota\), and \(\kappa\in p^{2-2\iota}\Z_p\). Thus when
+\(\iota=1\), the \(p^{-2}\) digit of \(R(s)\) is invariant for all
+\(s\in\Z_p\) (and for all \(e\in\Z_p\) when \(p\ge5\)), while \(R(s)\bmod\Z_p\)
+depends only on \(s\bmod p\).
+\item \emph{Exact \(\kappa\)-criterion} (Theorems~\ref{thm:kappa-p5}
+and~\ref{thm:p3-fc}): If \(\iota=1\), then in every rank \(r\ge1\),
+\[
+ v_p(\kappa)\ge1 \quad\Longleftrightarrow\quad
+ v_p(R_\gamma)\ge-1 \quad\text{or}\quad E(\Q_p)[p]\neq0.
+\]
+In the nonsplit case \(v_p(R_\gamma)=-1\) forces \(v_p(\kappa)=1\), and when
+both conditions hold \(v_p(\kappa)\ge2\). For \(p=5\) and \(\#E(\F_5)=10\),
+\(\min(2,v_5(\kappa))=\min(2,v_5(25R_\gamma)+v_5(c_6)-1)\)
+(Theorem~\ref{thm:order10}). The \(p\ge5\) algebraic/Miller/pro-\(p\) core is
+machine-checked in Lean~4 (\(66\) theorems, Section~\ref{sec:lean-pkg1}); the
+\(p=3\) extension is proved analytically in Section~\ref{sec:p3}.
+\item \emph{Global torsion barrier and \(X_0(3)\) splitting}
+(Theorems~\ref{thm:global-tors} and~\ref{thm:x03-split}): If \(E(\Q)[p]\neq0\)
+and \(p\nmid\Tam(E)\) for odd good ordinary \(p\ge3\), then
+\(\lambda_E(P)\in p^2\Z_p\) for all \(P\in E(\Q)\), forcing
+\(G_s\in M_r(\Z_p)\), \(v_p(R_\gamma)\ge0\), and \(v_p(\kappa)\ge4\). At
+anomalous \(p=3\), \(E(\Q_3)[3]\neq0\iff j(E)\equiv\pm1\pmod9\iff\Delta_E\equiv\pm1\pmod9\)
+(\(+1\) if \(m=3\), \(-1\) if \(m=6\)).
+\item \emph{Verification}: The criterion holds on \(982/982\) primary and
+holdout pairs at \(p\ge5\) (Figure~\ref{fig:exp1}) and \(1\,178/1\,178\)
+distinct census pairs across ranks two and three (\(265\) at \(p\ge5\), \(913\)
+at \(p=3\); Figure~\ref{fig:census}), with zero exceptions.
+\end{enumerate}
+\end{mainthm}
+
+\begin{mainthm}[Supersingular signed certificates and split-multiplicative rigidity]\label{thm:E}
+\tier{Analytically Proved + Computationally Verified}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For \(E=389\mathrm{a}1\) and each of its \(28\) odd supersingular
+primes \(p\le10^5\) (Table~\ref{tab:ss}), both signed \(p\)-adic
+\(L\)-functions satisfy \(L_p^\pm(E,T)=T^2 u^\pm(T)\) with
+\(u^\pm\in\Lambda^\times\); consequently \(\Sha(E/\Q)[p^\infty]=0\),
+\(X^\pm\cong(\Lambda/(T))^2\), and \(\charL(X^\pm)=(L_p^\pm(E,T))\).
+Combined with Theorem~\ref{thm:A} and \cite[Thm.~12.3]{SteinWuthrich2013},
+\(\Sha(389\mathrm{a}1/\Q)[p^\infty]=0\) for every prime \(p<49\,009\) and for
+the \(11\) supersingular primes of \(389\mathrm{a}1\) in \((49\,009,10^5]\).
+\item For any split-multiplicative rank-two curve \(E/\Q\) of conductor
+\(N=pM\) (\(p\nmid M\), \(a_p=1\), \(w(E)=+1\)), the symmetrized series
+\((1+T)^{\lambda_M/2}L_p(E,T)\) is odd in \(\log(1+T)\), forcing
+\(c_4=-\frac{3+\lambda_M}{2}c_3\) identically in \(\Z_p\)
+(Proposition~\ref{prop:feq-rigidity}). Together with the universal Tate
+splitting \(s_2^{\mathrm{MTT}}=u^{-2}\log_p(q_p)^{-1}+(E_2(q_p)-u^2b_2)/(12u^2)\)
+(checked to \(O(p^{10})\) on \(10\) curves), Layer-3 mod-\(p^2\) evaluation
+certifies \(c_3\equiv41\,027\pmod{433^2}\) on \(433\mathrm{a}1/433\) and
+\(c_3\equiv59\,094\pmod{389^2}\) on \(389\mathrm{a}1/389\).
+\end{enumerate}
+\end{mainthm}
+
+\section{Preliminaries, Iwasawa bounds, and directed AGM enclosures}\label{sec:prelim}
+
+\subsection{Notation and modular-symbol normalizations}\label{sec:normalization}
+Throughout, \(E/\Q\) is given by a global minimal Weierstrass model of
+conductor \(N\) and minimal discriminant \(\Delta_E\), named by Cremona's label
+\cite{Cremona1997}; unless stated otherwise (as in the non-optimal probes of
+Section~\ref{sec:exp8}), curves are \(\Gamma_0(N)\)-optimal. We write:
+\begin{itemize}[leftmargin=1.5em]
+\item \(\Tam_\ell(E)\) for the local Tamagawa number at \(\ell\) and
+\(\Tam(E)=\prod_\ell\Tam_\ell(E)\);
+\item \(c_\infty\in\{1,2\}\) for \(\#\pi_0(E(\R))\), \(\Omega^+\) for the
+least positive real N\'eron period, and \(\Omega_E=c_\infty\Omega^+\);
+\item \(p\) for an odd prime, \(\alpha\in\Z_p^\times\) for the unit root of
+\(X^2-a_pX+p\) when \(p\) is good ordinary, and
+\(\varepsilon_p=(1-\alpha^{-1})^2\);
+\item \(\omega\) for the Teichm\"uller character, \(\langle x\rangle=x/\omega(x)\),
+\(\gamma=1+p\), \(L=\log_p\gamma\), \(\Lambda=\Z_p[[T]]\) with \(T=[\gamma]-1\),
+and \(\eta(x)=\log_p\langle x\rangle/L\) for \(x\in\Z_p^\times\);
+\item \(\Reg_p(E)\) for the cyclotomic \(p\)-adic regulator \cite{MST2006} and
+\(R_\gamma=\Reg_p(E)/L^r\) for the normalized regulator on \(r\) generators.
+\end{itemize}
+The letter \(c\) with a numerical subscript denotes a Taylor coefficient of a
+\(p\)-adic \(L\)-function (except the Weierstrass invariants \(c_4,c_6\) in
+Section~\ref{sec:anomalous}, which are always explicitly named).
+
+For \(x\in\Q\) let \(s(x)\) be the plus modular symbol on \(\{\infty\to x\}\)
+divided by \(\Omega^+\) (the \emph{connected-period} normalization), computed
+via PARI's \texttt{msfromell(E,1)} and \texttt{mseval} \cite{PARI} or by the
+certified Fricke Fourier evaluator of Section~\ref{sec:agm}. Write
+\(s(\{a\to b\})=s(b)-s(a)\) and \(D_0=\{\infty\to0\}\). On every curve for
+which we compute \(c_r\bmod p^2\) or \(p^3\), \(s\) takes values in
+\(d_E^{-1}\Z\) with \(p\nmid d_E\). For good ordinary \(p\), the
+Mazur--Tate--Teitelbaum measure \cite{MTT1986} normalized by \(\Omega_E\)
+\cite[\S3]{SteinWuthrich2013} is
+\[
+ \mu_E(b+p^k\Z_p)=\frac{\alpha^{-k}s(b/p^k)-\alpha^{-k-1}s(b/p^{k-1})}{c_\infty}
+ \qquad(p\nmid b,\ k\ge1),
+\]
+with \(\mu_0=c_\infty\mu_E\) the connected-period measure, and
+\[
+ L_p(E,T)=\int_{\Z_p^\times}(1+T)^{\eta(x)}\,d\mu_E(x)=\sum_{j\ge0}c_jT^j,
+ \qquad c_j=\int_{\Z_p^\times}\binom{\eta(x)}{j}\,d\mu_E(x).
+\]
+For the Manin constant \(c_E\), Cremona's tables give \(c_E=1\) on our optimal
+curves \cite{Cremona1997}, and independently \(p\nmid c_E\) for every odd prime
+\(p\nmid N\) by \cite[Cor.~4.1]{Mazur1978} (since \(c_E\in\Z[1/2m]^\times\)
+where \(m^2\mid N\) is maximal).
+
+\subsection{The Stein--Wuthrich bound and Galois surjectivity}
+Let \(f_E(T)\in\Lambda\) be a characteristic series of the Pontryagin dual of
+the \(p\)-primary cyclotomic Selmer group. By \cite[Prop.~7.2]{SteinWuthrich2013}
+(lifting via \cite[IV-23, Lem.~3]{Serre1968}), surjectivity of
+\(\bar\rho_{E,p}\) for \(p\ge5\) implies surjectivity of \(\rho_{E,p}\). By
+\cite[Thm.~17.4]{Kato2004} and \cite[Thm.~7.3]{SteinWuthrich2013},
+\(L_p(E,T)=f_E(T)g(T)\) with \(g\in\Lambda\) (and \(T\mid g\) in the split
+multiplicative case). By \cite[Thm.~6.1]{SteinWuthrich2013}, \(\ord_Tf_E\ge r\),
+with equality iff the \(p\)-adic height pairing is nondegenerate and
+\(\Sha(E/\Q)[p^\infty]\) is finite, in which case the leading coefficient of
+\(f_E\) has valuation
+\(v_p(\varepsilon_p R_\gamma\#\Sha(E/\Q)[p^\infty]\Tam(E)/\#E(\Q)_{\mathrm{tors}}^2)\).
+None of these published theorems restricts the rank \(r\).
+
+\begin{proposition}[\tier{Analytically Proved} from \cite{Kato2004,SteinWuthrich2013}]\label{prop:bound}
+Let \(p\ge5\), let \(E\) have good ordinary or multiplicative reduction at \(p\)
+with \(\bar\rho_{E,p}\) surjective, let \(r=\operatorname{rank}E(\Q)\), and let
+\(R_\gamma\) be the normalized regulator of points \(P_1,\dots,P_r\) generating
+a subgroup of \(E(\Q)/E(\Q)_{\mathrm{tors}}\) of finite index prime to \(p\).
+If \(c_r\neq0\) (or \(c_{r+1}\neq0\) in the split multiplicative case), then
+\(\Sha(E/\Q)[p^\infty]\) is finite and
+\[
+ 0\le v_p\bigl(\#\Sha(E/\Q)[p^\infty]\bigr)
+ \le v_p(c_r)-v_p(\varepsilon_p)-v_p(R_\gamma)-v_p(\Tam(E))
+ +2v_p\bigl(\#E(\Q)_{\mathrm{tors}}\bigr)
+\]
+(with \(c_{r+1}\) and the normalized \(\mathcal L\)-invariant replacing \(c_r\)
+and \(\varepsilon_p\) in the split multiplicative case).
+\end{proposition}
+
+\begin{proof}
+Since \(L_p=f_Eg\) and \(\ord_Tf_E\ge r\), nonvanishing of \(c_r\) forces
+\(\ord_Tf_E=\ord_TL_p=r\) and \(g(0)\neq0\). Comparing leading coefficients
+with \(g(0)\in\Z_p\) gives the inequality; changing to a \(p\)-saturated
+subgroup scales \(R_\gamma\) by a \(p\)-adic unit. The split multiplicative
+clause follows identically after factoring out \(T\mid g\) via
+\cite[\S6 and Thm.~7.3]{SteinWuthrich2013}.
+\end{proof}
+
+\begin{lemma}[\tier{Analytically Proved} via \cite{Serre1972}]\label{lem:image}
+Let \(p\ge5\). If \(E\) has multiplicative reduction at a prime \(\ell\)
+(possibly \(\ell=p\)) with \(p\nmid\ord_\ell(\Delta_E)\), and if for some good
+prime \(\ell'\neq p\) the Frobenius discriminant \(a_{\ell'}^2-4\ell'\) is a
+nonsquare modulo \(p\), then \(\bar\rho_{E,p}\) is surjective.
+\end{lemma}
+
+\begin{proof}
+Tate uniformization at \(\ell\) supplies a transvection in inertia;
+irreducibility of Frobenius at \(\ell'\) gives irreducibility of the image. By
+\cite[\S2.4, Prop.~15]{Serre1972}, the image contains \(\SL_2(\F_p)\), and the
+cyclotomic determinant is surjective.
+\end{proof}
+
+\begin{remark}[Conventions and BSD diagnostics]\label{rem:conventions}
+Changing \(\gamma\) to another topological generator \(\gamma'\) scales both
+\(c_r\) and \(R_\gamma\) by \((\log_p\gamma/\log_p\gamma')^r\) when
+\(c_0=\dots=c_{r-1}=0\), leaving all valuations in Proposition~\ref{prop:bound}
+unchanged. Throughout, agreement of \(c_r\) with the conjectural \(p\)-adic BSD
+product \(\Tam(E)\varepsilon_p\#\Sha_{\mathrm{an}}R_\gamma/\#E(\Q)_{\mathrm{tors}}^2\)
+serves as an independent normalization diagnostic and is never used in any proof
+of \(\Sha[p^\infty]=0\).
+\end{remark}
+
+\subsection{General-level transport and directed AGM Fricke enclosures}\label{sec:agm}
+In the standalone CLI \arch{tools/hecke_row/} (Section~\ref{sec:cli}), two
+modular-symbol backends are supported without assuming prime level. For
+arbitrary conductor \(N\), cosets \(\Gamma_0(N)\backslash\SL_2(\Z)\) are
+indexed by projective coordinates of bottom rows over each prime power
+\(\ell^e\parallel N\) (storing \(d/c\bmod\ell^e\) when \(\ell\nmid c\) and
+\(c/d\bmod\ell^e\) with a chart tag otherwise), which by the Chinese Remainder
+Theorem identifies \(gv^{-1}\in\Gamma_0(N)\) in constant time with no
+squarefree assumption.
+
+For squarefree \(N\) and \(\gcd(M,N)=1\), splitting the period integral at
+\(a/M+i/(M\sqrt N)\) gives the Fricke series
+\[
+ \Omega^+ s(a/M)=F(a)+w(E)F(u),\qquad
+ F(j)=\sum_{l\ge1}\frac{a_l}{l}e^{-2\pi l/(M\sqrt N)}\cos(2\pi jl/M),
+\]
+where \(u\equiv(Na)^{-1}\pmod M\) and \(w(E)\in\{\pm1\}\) is the global root
+number. To certify exact rational recognition of \(s(a/M)\) on a grid of
+denominator \(2D\cdot\#E(\Q)_{\mathrm{tors}}\) (with \(D\) the LCM of the
+isogeny-degree matrix from \texttt{ellisomat}), we require a rigorous outward
+interval enclosure of \(\Omega^+\).
+
+\begin{proposition}[Directed AGM period enclosures \tier{Analytically Proved + Computationally Verified}]\label{prop:agm}
+Let \(P(t)=t^3+b_2t^2+8b_4t+16b_6\) have largest real root \(e\), and put
+\(A=3e+b_2\), \(B=P'(e)>0\). Then
+\(\Omega^+=2\pi/\AGM(B^{1/4},\tfrac12\sqrt{A+2\sqrt B})\). Suppose
+\(0<s_0\le a_0\le u_0\) and \(0<t_0\le b_0\le v_0\) are scaled integer brackets
+for the two inputs. Iterating simultaneously
+\[
+ (s_{k+1},t_{k+1})=\bigl(\lfloor\sqrt{s_kt_k}\rfloor,\lfloor(s_k+t_k)/2\rfloor\bigr),
+ \qquad
+ (u_{k+1},v_{k+1})=\bigl(\lceil\sqrt{u_kv_k}\rceil,\lceil(u_k+v_k)/2\rceil\bigr)
+\]
+produces, for every \(k\ge0\), a rigorous outward enclosure
+\(\min(s_k,t_k)\le\AGM(a_0,b_0)\le\max(u_k,v_k)\), and hence a rigorous outward
+interval for \(\Omega^+\) after enclosing \(\pi\) via alternating Machin bounds.
+\end{proposition}
+
+\begin{proof}
+Both the geometric mean \((x,y)\mapsto\sqrt{xy}\) and arithmetic mean
+\((x,y)\mapsto(x+y)/2\) are monotone increasing in each argument on
+\(\R_{>0}^2\). By induction, \(s_k\le a_k\le u_k\) and \(t_k\le b_k\le v_k\)
+for the exact AGM iterates \((a_k,b_k)\). Since \(\min(a_k,b_k)\le\AGM(a_0,b_0)\le\max(a_k,b_k)\),
+rounding both means down on the lower pair and both means up on the upper pair
+preserves outward containment at every step. (By contrast, a single mixed AGM
+pair can drift inside the true value by \(1\) scale unit.)
+\end{proof}
+
+At fixed-point scale \(S=2^{104}\) and truncation \(T=4M(\lfloor\sqrt N\rfloor+1)\),
+combining Proposition~\ref{prop:agm} with \(|a_l|\le2l\) gives an explicit
+rigorous error bound \(<2^{20}(T+1)^2/S\) per series. In
+\arch{tools/hecke_row/fricke.py}, this enclosure was verified against
+120-digit PARI \texttt{ellperiods} on \(20/20\) audit curves and \(4/4\)
+regression controls (including \((0,0,1,2,0)\), \((0,0,1,4,14)\),
+\((0,0,1,7,-1)\), \((0,0,1,8,17)\)), with zero missed enclosures.
+
+\section{Arbitrary-rank depth reduction modulo \texorpdfstring{\(p^2\)}{p2} and the rank-four certificate}\label{sec:arb-rank}
+
+Fix an odd good ordinary prime \(p\) and an integer \(r\ge1\) (not required to
+equal the rank of \(E\)). Put \(F_r(y)=\binom{y}{r}\) and
+\(S_{b,d}=\sum_{t=0}^{p-1}t\,s((b+p^dt)/p^{d+1})\).
+
+\subsection{Depth-three to depth-two collapse for \texorpdfstring{\(1\le r<p\)}{1 <= r < p}}\label{sec:collapse-p2}
+
+\begin{theorem}[\tier{Lean 4 Machine-Verified + Analytically Proved}]\label{thm:arb-rank}
+Let \(F\in\Q[y]\) be any polynomial whose Taylor coefficients \(F^{(k)}(y)/k!\)
+(\(k\ge1\)) lie in \(\Z_p[y]\) (in particular \(F=F_r\) for \(1\le r<p\)). For
+any integer \(b\) with \(p\nmid b\) and \(y=\eta(b)\),
+\begin{equation}\label{eq:depth2}
+ \int_{b+p^2\Z_p}F\bigl(\eta(x)\bigr)\,d\mu_E(x)
+ \equiv F(y)\,\mu_E(b+p^2\Z_p)
+ +\frac{p\alpha^{-3}}{c_\infty b}F'(y)\,S_{b,2}\pmod{p^2}.
+\end{equation}
+Both sides are invariant under \(b\mapsto b+kp^2\) and equal for \(\pm b\);
+summing over \(1\le b<p^2/2\) with \(p\nmid b\) and doubling yields
+\(\int_{\Z_p^\times}F(\eta)\,d\mu_E\bmod p^2\).
+\end{theorem}
+
+\begin{proof}
+On \(x=b+p^2t+p^3z\), \(\omega(x)=\omega(b)\),
+\(\log_p(1+p^2t/b)\equiv p^2t/b\pmod{p^4}\), and \(L/p\equiv1\pmod p\), so
+\(\eta(x)\equiv y+pt/b\pmod{p^2}\). By \(p\)-integrality of \(F^{(k)}(y)/k!\),
+\(F(\eta(x))\equiv F(y)+(pt/b)F'(y)\pmod{p^2}\). Summing over \(t=0,\dots,p-1\)
+by measure additivity gives \(F(y)\mu_E(b+p^2\Z_p)\) plus
+\((p/b)F'(y)\sum_t t\,\mu_E(b+p^2t+p^3\Z_p)\). In the latter sum the
+depth-two symbol \(s((b+p^2t)/p^2)=s(b/p^2)\) is independent of \(t\), and
+\(\sum_{t=0}^{p-1}t=p(p-1)/2\equiv0\pmod p\), leaving
+\((p\alpha^{-3}/(c_\infty b))F'(y)S_{b,2}\bmod p^2\). Since \(s\) is even and
+\(1\)-periodic, \(\eta(-b)=\eta(b)\) and reindexing \(t\mapsto p-t\) gives
+\(S_{-b,2}\equiv-S_{b,2}\pmod p\), cancelling the sign of \(1/b\). Shift
+invariance under \(b\mapsto b+kp^2\) follows from equality with the integral
+(or directly from \(y\mapsto y+kp/b\) and
+\(S_{b+kp^2,2}\equiv S_{b,2}-k(a_ps(b/p^2)-s(b/p))\pmod p\)).
+\end{proof}
+
+To evaluate \(F_r(y)\) and \(F_r'(y)\) without dividing by a possibly vanishing
+\(y-j\), initialize \((u,v)=(1,0)\) and for \(j=0,\dots,r-1\) update
+\((u,v)\leftarrow((y-j)u,(y-j)v+u)\), then divide both by \(r!\in\Z_p^\times\)
+(retaining \(u\bmod p^2\) and \(v\bmod p\)). For rank four,
+\(F_4(y)=(y^4-6y^3+11y^2-6y)/24\) and
+\(F_4'(y)=(4y^3-18y^2+22y-6)/24\).
+
+\subsection{Universal Hecke rows and exact Stirling conversion}\label{sec:rows}
+Neither the degree \(r\) nor the depth \(d\) affects how \(S_{b,d}\bmod p\) is
+extracted. Fix a representative \(v\in\SL_2(\Z)\) for each of the
+\(\psi(N)=[\SL_2(\Z):\Gamma_0(N)]\) cosets in \(\Gamma_0(N)\backslash\SL_2(\Z)\).
+For \(u\in\mathbf P^1(\F_p)\), set
+\(\gamma_u=\bigl(\begin{smallmatrix}1&u\\0&p\end{smallmatrix}\bigr)\) (\(u\in\F_p\)),
+\(\gamma_\infty=\bigl(\begin{smallmatrix}p&0\\0&1\end{smallmatrix}\bigr)\),
+and \(B_u(v)=s(\gamma_uvD_0)\). After clearing \(d_E\), each row satisfies the
+exact integer identity \(U(v):=\sum_{u\in\mathbf P^1(\F_p)}B_u(v)=a_ps(vD_0)\),
+checked on all \(\psi(N)\) rows. Precompute \(J(v)=\sum_{u\in\F_p}uB_u(v)\) and
+the cyclic Cauchy convolution
+\[
+ H_x(v)=\sum_{u\in\F_p,\ u\neq x}\frac{B_u(v)}{u-x}\in\F_p\qquad(x\in\F_p).
+\]
+Decomposing \(\{\infty\to b/p^d\}\) into Farey edges \(gD_0\) via the continued
+fraction of \(b/p^d\), let \(v\) represent the coset of \(g\) and write
+\(gv^{-1}=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in\Gamma_0(N)\).
+Since \(p\nmid N\), \(\gamma_tgv^{-1}\gamma_u^{-1}\in\Gamma_0(N)\) for
+\(u=(B+tD)/(A+tC)\in\mathbf P^1(\F_p)\), so \(s(\gamma_tgD_0)=B_u(v)\).
+Inverting this M\"obius map yields
+\begin{equation}\label{eq:edge-moment}
+ \sum_{t=0}^{p-1}t\,s(\gamma_tgD_0)\equiv
+ \begin{cases}
+ (AJ(v)-B(U(v)-B_\infty(v)))/D, & C\equiv0\pmod p,\\
+ -(A/C)(U(v)-B_{D/C}(v))-H_{D/C}(v)/C^2, & C\not\equiv0\pmod p,
+ \end{cases}
+ \pmod p.
+\end{equation}
+Summing~\eqref{eq:edge-moment} over the continued-fraction edges gives
+\(S_{b,d}\bmod p\) in \(O(\log p)\) table lookups per parent.
+
+As an independent accumulation path, define the connected-period raw moments
+\(M_j=\int_{\Z_p^\times}\eta(x)^j\,d\mu_0(x)\), computed without pairing over
+all \(p(p-1)\) classes modulo \(p^2\) by applying Theorem~\ref{thm:arb-rank} to
+\(y^j\).
+
+\begin{proposition}[Exact Stirling conversion \tier{Lean 4 Machine-Verified + Analytically Proved}]\label{prop:stirling}
+Let \(s(r,j)\) and \(\genfrac{\{}{\}}{0pt}{}{j}{i}\) denote signed Stirling
+numbers of the first kind and unsigned Stirling numbers of the second kind.
+Then in \(\Q_p\),
+\[
+ c_\infty r!\,c_r=\sum_{j=1}^r s(r,j)M_j\quad(r\ge1),\qquad
+ M_j=c_\infty\sum_{i=0}^j \genfrac{\{}{\}}{0pt}{}{j}{i}i!\,c_i\quad(j\ge0).
+\]
+For \(r<p\), both coordinate changes are invertible modulo \(p^2\); in
+particular \(M_0\equiv\dots\equiv M_{r-1}\equiv0\pmod{p^2}\) iff
+\(c_0\equiv\dots\equiv c_{r-1}\equiv0\pmod{p^2}\), in which case
+\(M_r\equiv c_\infty r!\,c_r\pmod{p^2}\). For \(r=4\),
+\(24c_\infty c_4=M_4-6M_3+11M_2-6M_1\).
+\end{proposition}
+
+\begin{proof}
+Immediate by integrating the polynomial identities
+\(y^{\underline r}=\sum_{j=1}^r s(r,j)y^j\) and
+\(y^j=\sum_{i=0}^j\genfrac{\{}{\}}{0pt}{}{j}{i}y^{\underline i}\) against
+\(\mu_0=c_\infty\mu_E\), noting \(r!\in\Z_p^\times\) for \(r<p\).
+\end{proof}
+
+\subsection{The precision boundary at \texorpdfstring{\(r\ge p\)}{r >= p}: sharp freezing depth and shifted reduction}\label{sec:boundary-p2}
+When \(r\ge p\), \(r!\) is divisible by \(p\) and depth-three freezing fails.
+Write \(m=\lfloor\log_p r\rfloor\).
+
+\begin{theorem}[Sharp freezing depth and shifted reduction \tier{Lean 4 Machine-Verified (freezing) + Analytically Proved}]\label{thm:shifted-p2}
+Let \(p\) be an odd prime and \(r\ge1\) with \(m=\lfloor\log_p r\rfloor\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For every \(y\in\Z_p\) and \(h\in p^{m+2}\Z_p\),
+\(F_r(y+h)\equiv F_r(y)\pmod{p^2}\); conversely, for \(h=p^{m+1}\) there exists
+\(y\in\Z_{\ge0}\) with \(p^2\nmid(F_r(y+h)-F_r(y))\). Thus the sharp uniform
+pointwise freezing depth modulo \(p^2\) is \(3+m\).
+\item For \(s\ge m+1\) and \(v_p(h)=s\),
+\(F_r(y+h)-F_r(y)-hF_r'(y)\in p^{2(s-m)}\Z_p\) and
+\(p^mF_r'(y)\in\Z_p\). Setting \(d=m+2\), the depth-\((d+1)\) sum collapses to
+depth \(d\) via
+\[
+ \int_{b+p^d\Z_p}F_r(\eta)\,d\mu_E
+ \equiv F_r(y)\mu_E(b+p^d\Z_p)
+ +\frac{p\alpha^{-(d+1)}}{c_\infty b}\bigl(p^mF_r'(y)\bigr)S_{b,d}\pmod{p^2},
+\]
+with \(y=\eta(b)\) taken modulo \(p^{m+2}\) and \(F_r\) evaluated over \(\Z\)
+before reduction.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By Vandermonde, \(F_r(y+h)-F_r(y)=\sum_{j=1}^r\binom{h}{j}F_{r-j}(y)\) and
+\(F_r'(y)=\sum_{j=1}^r\frac{(-1)^{j-1}}{j}F_{r-j}(y)\). Writing
+\(\binom{h}{j}=\frac{(-1)^{j-1}h}{j}\prod_{i=1}^{j-1}(1-h/i)\), every index
+\(1\le i,j\le r\) has \(v_p(i),v_p(j)\le m\). Thus \(v_p(h)\ge m+2\) makes
+\(v_p(\binom{h}{j})\ge2\), proving freezing at depth \(3+m\). At \(h=p^{m+1}\),
+the \(j=p^m\) coefficient \(\binom{p^{m+1}}{p^m}\) has exact valuation \(1\)
+(every factor \(1-p^{m+1}/i\) is a unit); if \(F_r(y+p^{m+1})-F_r(y)\) were
+divisible by \(p^2\) for all \(y\in\Z_{\ge0}\), successive forward differences
+at \(0\) would force \(p^2\mid\binom{p^{m+1}}{p^m}\), a contradiction. For
+\(v_p(h)=s\ge m+1\), each factor \(1-h/i\equiv1\pmod{p^{s-m}}\), so
+\(\binom{h}{j}-(-1)^{j-1}h/j\in p^{2(s-m)}\Z_p\), and
+\(p^mF_r'(y)\equiv\sum_{a=1}^{\lfloor r/p^m\rfloor}(-1)^{a-1}a^{-1}F_{r-ap^m}(y)\pmod p\)
+lies in \(\Z_p\). Applying this with \(d=m+2\) and child increment
+\(h=p^{m+1}t/b+O(p^{m+2})\) gives (ii).
+\end{proof}
+
+\begin{proposition}[Aggregate \(L_Q\) option at depth three \tier{Analytically Proved}]\label{prop:LQ}
+Put \(Q=p^2\), \(\omega_Q=(1+T)^Q-1\), \(L_Q=QT/\omega_Q\in\Q_p[[T]]\), and let
+\(C(T)=\sum_{i=0}^{Q-1}\nu_i(1+T)^i\) be the depth-three projection of
+\(L_p(E,T)\) using canonical log representatives \(\eta\equiv i\pmod Q\). If
+\(L_p(E,T)\in T^r\Lambda\) with \(c_0=0\) exact, then
+\(c_r\equiv[T^r](L_Q C)\pmod{p^2}\), and keeping
+\(2+\lfloor(r-1)/(p-1)\rfloor\) \(p\)-adic digits in the masses \(\nu_i\) is
+both sufficient and sharp for general integral measures.
+\end{proposition}
+
+\begin{proof}
+Since \(C-L_p\in(\omega_Q)\), \(L_Q(C-L_p)\in p^2T\Lambda\); with
+\(L_p\in T^r\Lambda\) and \(L_Q(0)=1\), \([T^r](L_Q L_p)=c_r\). Now
+\([T^i]L_Q^{-1}=\binom{Q-1}{i}/(i+1)\) has valuation \(\ge-i/(p-1)\), attaining
+equality along \(i=p-1\), so geometric inversion gives
+\(v_p([T^i]L_Q)\ge-\lfloor i/(p-1)\rfloor\) with sharpness at
+\(k=t(p-1)\), \(t=\lfloor(r-1)/(p-1)\rfloor\); the integral polynomial
+\(p^{t+1}T^{r-k}-\omega_Q p^{t-1}T^{r-k-1}\sum_{i<k}([T^i]L_Q)T^i\) witnesses
+sharpness of \(t+2\) digits.
+\end{proof}
+
+\subsection{Carried-forward ordinary certificates in ranks two and three}\label{sec:v2-ordinary}
+Applying Theorem~\ref{thm:arb-rank} and Proposition~\ref{prop:bound} recovers
+all ordinary certificates of \cite{SelmesV1,SelmesV2} (proving
+Theorem~\ref{thm:A}; full tables are collected in Section~\ref{sec:tables}):
+\begin{itemize}[leftmargin=1.5em]
+\item \emph{Rank two (\(N\le1000\), \(p<50\,000\), plus \(p\le10^5\) on five
+curves):} Among \(91\,918\) good ordinary pairs on the \(18\) Cremona rank-two
+isogeny classes of conductor \(N\le1000\) with \(p<50\,000\), exactly \(24\)
+have \(v_p(R_\gamma)\ge1\) (Table~\ref{tab:rank2}), including
+\((389\mathrm{a}1,16\,231)\) where
+\(c_2\equiv154\,746\,354=9\,534\cdot16\,231\pmod{16\,231^2}\) (constant
+\(34\,442\,182\), correction \(7\,412p\), raw \(M_1\equiv0\),
+\(M_2\equiv92\,094\,694\), \(\mu=0,\lambda=4\)). Extending the census to
+\(p\le10^5\) on \(433\mathrm{a}1,446\mathrm{d}1,563\mathrm{a}1,571\mathrm{b}1,643\mathrm{a}1\)
+adds \((433\mathrm{a}1,78\,467)\) (\(c_2\equiv62\,204p\pmod{p^2}\)) and
+\((643\mathrm{a}1,91\,513)\) (\(c_2\equiv13\,534p\pmod{p^2}\)). All \(26\)
+pairs satisfy \(v_p(c_2)=v_p(R_\gamma)\) and Lemma~\ref{lem:image}, proving
+Theorem~\ref{thm:A}(i).
+\item \emph{\(389\mathrm{a}1\) at \(48\,859\le p\le49\,003\) and \(p=389\):}
+All twelve primes in \([48\,859,49\,003]\) (Table~\ref{tab:twelve}) are good
+ordinary with unit \(R_\gamma\) and unit \(c_2\bmod p\); at split
+multiplicative \(p=389\), \(c_3\equiv355\equiv191\cdot232\pmod{389}\) (full
+period), proving Theorem~\ref{thm:A}(ii).
+\item \emph{Rank three above \(1000\):} On eight rank-three curves of
+squarefree conductor \(<20\,000\) over \(5\le p\le10^5\)
+(Table~\ref{tab:census3}), the three exceptional primes above \(1000\) are
+\((18562\mathrm{c}1,1553)\) (\(c_3\equiv556p\)), \((16811\mathrm{a}1,2909)\)
+(\(c_3\equiv2\,090p\)), and \((18745\mathrm{a}1,21\,433)\)
+(\(c_3\equiv5\,039p\)) (Table~\ref{tab:rank3}), proving Theorem~\ref{thm:A}(iii).
+\end{itemize}
+
+\subsection{The rank-four certificate \texorpdfstring{\(234446\mathrm{a}1\)}{234446a1} at \texorpdfstring{\(p=157\)}{p=157}}\label{sec:rank4}
+Consider the optimal rank-four elliptic curve
+\(E=234446\mathrm{a}1\colon y^2+xy=x^3-x^2-79x+289\), of squarefree conductor
+\(N=234\,446=2\cdot117\,223\), minimal discriminant
+\(\Delta_E=468\,892=2^2\cdot117\,223\), \(c_\infty=2\), \(\Tam(E)=2\cdot1=2\),
+trivial rational torsion, and Cremona Mordell--Weil basis
+\(P_1=(6,-1)\), \(P_2=(4,3)\), \(P_3=(5,-2)\), \(P_4=(8,7)\) \cite{Cremona1997}.
+At \(p=157\), \(E\) has good ordinary nonanomalous reduction
+(\(a_{157}=9\), \(\#E(\F_{157})=149\), \(\alpha\equiv19\,163\pmod{157^2}\)).
+
+\begin{theorem}[\tier{Analytically Proved + Computationally Verified}]\label{thm:rank4-cert}
+For \(E=234446\mathrm{a}1\) and \(p=157\), \(M_0\equiv M_1\equiv M_2\equiv M_3\equiv0\)
+and \(M_4\equiv9\,734=62\cdot157\pmod{157^2}\), yielding
+\(c_4\equiv5\,338=34\cdot157\pmod{157^2}\). Moreover \(v_{157}(R_\gamma)=1\),
+the Cremona basis is \(157\)-saturated, and \(\bar\rho_{E,157}\) is surjective.
+Consequently \(\Sha(234446\mathrm{a}1/\Q)[157^\infty]=0\).
+\end{theorem}
+
+\begin{proof}
+Because \(r=4<157\), Theorem~\ref{thm:arb-rank} reduces the
+\(3\,845\,244\) depth-three units to \(12\,246\) parent pairs
+(\(24\,492\) parents) evaluated against \(111\,274\) visited Hecke rows
+(constructed via Atkin--Lehner Fourier evaluation on \(351\,672\) cosets with
+max rounding residual \(7.861\times10^{-9}\) and \(6\,244\) reproduced old
+cusps). As recorded in Table~\ref{tab:rank4}, the paired depth-two sum gives
+constant \(10\,990\) and correction \(18\,997\), totaling
+\(c_4\equiv5\,338=34\cdot157\pmod{157^2}\), in exact agreement with both the
+unpaired raw-moment conversion \((9\,734-0)/48\equiv5\,338\pmod{157^2}\) and a
+direct depth-three sum. Replacing \(F_4'\) by the cubic weight \(F_3'\) gives
+the wrong total \(14\,444\), confirming sensitivity to the quartic derivative
+correction.
+
+For the arithmetic hypotheses (verified in
+\arch{experiments/arbitrary_rank_reduction/cert_234446a1_157/arithmetic.txt}):
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \emph{\(157\)-saturation:} Evaluating the reduction map on
+\(P_1,\dots,P_4\) at the four auxiliary primes \(\{1\,429,1\,867,1\,901,2\,467\}\)
+yields reduction determinant \(92\not\equiv0\pmod{157}\), so
+\(157\nmid[E(\Q):\langle P_1,\dots,P_4\rangle]\).
+\item \emph{Galois surjectivity:} At \(\ell=117\,223\), \(E\) has
+multiplicative reduction with \(\ord_\ell(\Delta_E)=1\); at \(\ell'=11\),
+\(a_{11}=-6\) gives Frobenius discriminant \((-6)^2-44=-8\), which is a
+nonsquare modulo \(157\). Lemma~\ref{lem:image} gives surjectivity of
+\(\bar\rho_{E,157}\).
+\item \emph{Zero slack:} PARI \texttt{ellpadicregulator} gives
+\(R_\gamma\equiv19\,939=127\cdot157\pmod{157^2}\), so \(v_{157}(R_\gamma)=1\),
+while \(\varepsilon_{157}\equiv19\,525\pmod{157^2}\) and \(\Tam(E)=2\) are
+\(157\)-units (with BSD product \(2\varepsilon_{157}R_\gamma\equiv5\,338\pmod{157^2}\)).
+Proposition~\ref{prop:bound} yields \(v_{157}(\#\Sha(E/\Q)[157^\infty])\le1-1=0\).
+\end{enumerate}
+All \(22/22\) bundle and parent-proof SHA-256 digests are sealed and verified
+by \texttt{python -B verify.py}.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{Rank-four Hecke-row verification on \(234446\mathrm{a}1\) across
+small-prime controls (\(p=5,7,11,13\)) and the certificate prime \(p=157\)
+\tier{Computationally Verified}. At every row, \(M_0\equiv\dots\equiv M_3\equiv0\)
+and paired, raw-moment, and direct depth-three sums agree identically modulo
+\(p^2\). The last column shows the wrong total obtained if \(F_4'\) is replaced
+by the cubic derivative \(F_3'\).}
+\label{tab:rank4}
+\small
+\begin{tabular}{rrrrrrrr}
+\toprule
+\(p\) & \(a_p\) & Pairs & \(M_4\bmod p^2\) & Const. & Corr. & \(c_4\bmod p^2\) & Cubic ctrl\\
+\midrule
+\tablerows{tables/rank4_controls.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Modulo-\texorpdfstring{\(p^3\)}{p3} depth reduction and third-digit certificates}\label{sec:modp3}
+
+When \(v_p(R_\gamma)=2\) (as for \(709\mathrm{a}1\) at \(p=7\)) or when testing
+non-trivial \(\Sha[p^\infty]\) (Section~\ref{sec:exp6}), \(c_r\bmod p^2\)
+vanishes and third-digit precision modulo \(p^3\) is required.
+
+\subsection{Sharp freezing depth and the depth-four to depth-two formula}
+Let \(p\) be an odd good ordinary prime, \(U=p/L\in\Z_p^\times\) (so
+\(U\equiv1+p/2\pmod{p^2}\) for \(p\ge5\), whereas \(U\equiv4\pmod9\) at \(p=3\)
+due to the \(3^3/3\) term in \(L=\log_3 4\)), \(s_d(b)=s(b/p^d)\), and
+\(m_d(b)=\alpha^{-d}s_d(b)-\alpha^{-d-1}s_{d-1}(b)=c_\infty\mu_E(b+p^d\Z_p)\).
+Fix a complete residue system \(I\) modulo \(p\), and for a unit lift \(b\) at
+depth \(d\) set \(T_j=\sum_{t\in I}t^j\),
+\(S_{j,d}(b)=\sum_{t\in I}t^j s_{d+1}(b+p^dt)\), and
+\(D_d(b)=\sum_{t\in I}S_{1,d+1}(b+p^dt)\) (with inner digit \(0,\dots,p-1\)),
+and define
+\[
+ X_d=\alpha^{-d-1}S_{1,d}-\alpha^{-d-2}s_d(b)T_1,\qquad
+ Y_d=\alpha^{-d-1}S_{2,d}-\alpha^{-d-2}s_d(b)T_2,\qquad
+ Z_d=\alpha^{-d-2}D_d.
+\]
+
+\begin{theorem}[\tier{Analytically Proved}]\label{thm:modp3-main}
+Let \(r\ge1\) and \(m=\lfloor\log_p r\rfloor\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The sharp uniform depth for pointwise constancy of \(F_r(\eta)\bmod p^3\)
+is \(4+m\). Moreover, for every \(y\in\Z_p\), the polynomial
+\(F_r(y+p^mH)\) in \(H\) has coefficients in \(\Z_p\); in particular
+\(p^{km}F_r^{(k)}(y)/k!\in\Z_p\) for all \(k\ge0\).
+\item Set \(d=m+2\). For any unit lift \(b\) and \(y=\eta(b)\bmod p^{m+3}\),
+\begin{equation}\label{eq:modp3-d2}
+\begin{aligned}
+ c_\infty\int_{b+p^d\Z_p}F_r(\eta)\,d\mu_E
+ \equiv m_d(b)F_r(y)
+ &+\Bigl(\frac{pU}{b}X_d+\frac{p^2}{b}Z_d\Bigr)\bigl(p^mF_r'(y)\bigr)\\
+ &+\frac{p^2}{b^2}Y_d\Bigl(p^{2m}\frac{F_r''(y)}{2}\Bigr)
+ \pmod{p^3}.
+\end{aligned}
+\end{equation}
+The same formula holds for any polynomial in \(\Z_p[y]\). For \(1\le r<p\),
+\(m=0\), \(d=2\), and the single-step depth-four to depth-three collapse is
+\begin{equation}\label{eq:modp3-d3}
+ c_\infty\int_{a+p^3\Z_p}F_r(\eta)\,d\mu_E
+ \equiv m_3(a)F_r(\eta(a))+\frac{p^2\alpha^{-4}}{a}F_r'(\eta(a))S_{1,3}(a)
+ \pmod{p^3}.
+\end{equation}
+\item Evenness and measure additivity alone cannot recover \(c_2\bmod p^3\)
+from depth-three masses.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) For \(h\in p^{m+3}\Z_p\), \(\binom{h}{j}=(h/j)\binom{h-1}{j-1}\in p^3\Z_p\)
+for \(1\le j\le r\), giving freezing at depth \(4+m\). At \(h=p^{m+2}\),
+\(\binom{p^{m+2}}{p^m}\) has exact valuation \(2\), so forward differences at
+\(0\) refute uniform constancy at depth \(3+m\). Writing \(h=p^mH\), every
+factor \(p^m/i\) (\(1\le i\le r\)) in \(\binom{p^mH}{j}\) is \(p\)-integral,
+so \(F_r(y+p^mH)\in\Z_p[H]\).
+
+(ii) On \(x=b+p^d(t+pz)+p^{d+2}w\), \(H=(\eta(x)-y)/p^m\) satisfies
+\(H\equiv (pU/b)t+(p^2/b)z\pmod{p^3}\) and \(H^2\equiv(p^2/b^2)t^2\pmod{p^3}\),
+because the \(n\)th logarithm term (\(n\ge2\)) has scaled valuation
+\(\ge nd-v_p(n)-1-m\ge3\) (using \(v_p(n)\le n-2\) for odd \(p\)). Expanding
+\(F_r(y+p^mH)\) through degree \(2\) (since \(H^3\in p^3\Z_p\)) and summing
+over \((t,z)\) with depth-\((d+2)\) masses gives \(m_d(b)F_r(y)\) by
+additivity, turns \(t\) and \(t^2\) into \(X_d\) and \(Y_d\), and drops the
+old-symbol term of \(z\) since \(\sum_{z=0}^{p-1}z\equiv0\pmod p\), leaving
+\(Z_d\). At depth \(d=3\) for \(r<p\), the increment is \(p^2z/a\bmod p^3\),
+giving~\eqref{eq:modp3-d3}.
+
+(iii) The even atomic measures \(\frac12(\delta_1+\delta_{-1})\) and
+\(\frac12(\delta_{1+p^3}+\delta_{-1-p^3})\) have identical depth-three masses,
+yet their \(F_2\) integrals differ by \(-p^2/2\not\equiv0\pmod{p^3}\) since
+\(\eta(1+p^3)\equiv p^2\pmod{p^3}\).
+\end{proof}
+
+\begin{remark}[Cancellations, centered carries, and nested row extraction]\label{rem:modp3-carry}
+In~\eqref{eq:modp3-d2}, \(X_d,U,p^mF_r'\) are needed modulo \(p^2\) while
+\(Y_d,Z_d,p^{2m}F_r''/2\) are needed only modulo \(p\). With standard digits
+\(I=\{0,\dots,p-1\}\), \(T_1=p(p-1)/2\) has valuation \(1\), so the old-symbol
+term in \(X_d\) contributes to the third digit; with centered digits
+\(I=\{-(p-1)/2,\dots,(p-1)/2\}\), \(T_1=0\) identically, provided one includes
+the negative-lift carry
+\(S_{1,d+1}(a+kp^{d+1})\equiv S_{1,d+1}(a)-k(a_ps_{d+1}(a)-s_d(a))\pmod p\)
+when reducing a negative child modulo \(p^{d+1}\). Moreover \(T_2\equiv0\pmod p\)
+for \(p\ge5\) (while \(T_2\equiv2\pmod3\) at \(p=3\), where the total old
+square still cancels when \(s(0)=0\)). Each inner term \(S_{1,d+1}(a)\bmod p\)
+in \(D_d(b)\) is extracted using the exact same precomputed Hecke-row tables
+and edge formula~\eqref{eq:edge-moment} as in Section~\ref{sec:rows}, with no
+enumeration of depth-four units and total cost \(O(p^3\log p)\) edge operations
+after setup.
+\end{remark}
+
+\subsection{Third-digit resolution of \texorpdfstring{\(709\mathrm{a}1/7\)}{709a1/7} and benchmarks}\label{sec:modp3-bench}
+We verified Theorem~\ref{thm:modp3-main} in PARI/GP~2.19.1 across \(9\)
+rank-two curve--prime pairs (\arch{experiments/mod_p3_depth_reduction/},
+Table~\ref{tab:modp3}), \(26\) finite-measure boundary tests (\(12\,765\)
+scaled Taylor evaluations, confirming sharpness at depth \(3+m\) and factorial
+precision loss at \(r\ge p\)), and \(4\) shifted \((c_p,c_{p+1})\) pairs
+(Table~\ref{tab:modp3-shifted}), plus a clean-room check on composite squarefree
+level \(446\mathrm{d}1/5\) (\(100/100\) depth-three cusps across \(672\)
+\(\mathbf P^1(\Z/446\Z)\) cosets).
+
+On \(E=709\mathrm{a}1\) at \(p=7\), where \(v_7(R_\gamma)=2\)
+(\(R_\gamma/49\equiv36\pmod{343}\), \(\varepsilon_7\equiv310\pmod{343}\)), the
+paired depth-two formula~\eqref{eq:modp3-d2}, the unpaired raw-moment path via
+\eqref{eq:modp3-d3}, the direct depth-four sum over \(2\,058\) units, and the
+BSD product \(49\cdot36\cdot310\) all agree identically:
+\[
+ c_2(709\mathrm{a}1,7)\equiv 98 = 2\cdot 7^2 \pmod{343}.
+\]
+With standard digits, the six paired contributions to \(c_2\bmod343\) (constant,
+first new, first old, nested \(Z_2\), square new, square old) are
+\((336,154,49,294,294,0)\); with centered digits they are
+\((336,301,0,196,294,0)\), both summing to \(98\). Omitting either the nested
+term \(Z_2\) or the quadratic term \(Y_2\) gives \(147\neq98\), replacing \(U\)
+by \(1\) gives \(245\neq98\), and suppressing the centered negative-lift carry
+alters \(16\) of \(21\) half-parents and yields \(196\neq98\).
+
+\begin{table}[htbp]
+\centering
+\caption{Modulo-\(p^3\) rank-two benchmarks \tier{Computationally Verified}.
+At every row, \(M_0\equiv M_1\equiv c_0\equiv c_1\equiv0\pmod{p^3}\), and the
+reduced depth-two formula~\eqref{eq:modp3-d2}, raw-moment conversion
+\((M_2-M_1)/(2c_\infty)\), direct depth-four sum, and \(p\)-adic BSD product
+agree identically. Warm time is the mean of \(20\) evaluations after row setup.}
+\label{tab:modp3}
+\small
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Curve & \(p\) & \(p^3\) & \(v_p(R_\gamma)\) & \(M_2\) & \(c_2\bmod p^3\) & BSD & Setup ms & Warm ms & Direct ms\\
+\midrule
+\tablerows{tables/modp3_benchmarks.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Shifted-depth mod-\(p^3\) verification at degrees \(r=p,p+1\)
+(\(d=3\)) versus direct depth-five sums and failing canonical depth-four sums
+\tier{Computationally Verified}.}
+\label{tab:modp3-shifted}
+\small
+\begin{tabular}{lrlll}
+\toprule
+Curve & \(p\) & Shifted \((c_p,c_{p+1})\) & Direct depth 5 & Canonical depth 4\\
+\midrule
+\tablerows{tables/modp3_shifted.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Anomalous height invariance, exact \texorpdfstring{\(\kappa\)}{kappa}-criterion, and census}\label{sec:anomalous}
+
+At an anomalous good ordinary prime (\(p\mid m:=\#E(\F_p)\)), \(R_\gamma\) can
+have negative valuation, and computing it from the Mazur--Tate
+\(\sigma\)-function depends on Katz's splitting parameter \(s^\ast\) (or
+\(e^\ast=b_2-12s^\ast\) for \(p\ge5\)). We establish the complete invariance
+and \(\kappa\)-valuation theory for all odd \(p\ge3\) in arbitrary rank.
+
+\subsection{Anomalous \texorpdfstring{\(E_2\)}{E2}-invariance for \texorpdfstring{\(p\ge5\)}{p >= 5} and regulator censuses}\label{sec:e2}
+Let \(p\ge5\) be good ordinary for \(E/\Q\) with \(p\nmid\Tam(E)\),
+\(e^\ast=E_2(E,\omega_E)\in\Z_p\) \cite{Katz1976}, and \(\sigma_{e^\ast}\) the
+canonical \(p\)-adic sigma function \cite{MazurTate1991}. For \(e\in\Q_p\) put
+\(\sigma_e(z)=\sigma_{e^\ast}(z)\exp((e-e^\ast)z^2/24)\). For independent
+\(P_1,\dots,P_r\in E(\Q)\), let \(\mathcal L=\bigoplus_i\Z_pP_i\), let
+\(\Gamma_1=\ker(\bigoplus\Z P_i\to E(\F_p)\times\prod_{\ell\text{ bad}}E(\Q_\ell)/E^0(\Q_\ell))\),
+and let \(\mathcal L_1=\overline{\Gamma_1}\subset\mathcal L\) with
+\([\mathcal L:\mathcal L_1]=p^\iota\). For \(W\in\Gamma_1\) with
+\(x(W)=A_W/d_W^2\), \(y(W)=B_W/d_W^3\) in lowest terms and \(t_W=-x(W)/y(W)\),
+define \(H_e(W)=(2/L)\log_p(d_W/\sigma_e(t_W))\), extend quadratically to
+\(\mathcal L\), and let \(G_e\) be the associated Gram matrix,
+\(R(e)=\det G_e\) (so \(R(e^\ast)=R_\gamma\) \cite{MST2006}),
+\(\mathbf z_P=(\lambda_E(P_i))_i\), and
+\(\kappa=\mathbf z_P^{\mathsf T}\operatorname{adj}(G_e)\mathbf z_P\).
+
+\begin{theorem}[Anomalous \(E_2\)-invariance for \(p\ge5\) \tier{Lean 4 Machine-Verified + Analytically Proved}]\label{thm:e2}
+Assume \(p\ge5\) is good ordinary for \(E\) and \(p\nmid\Tam(E)\). For all
+\(e,\delta\in\Z_p\):
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \(G_{e+\delta}=G_e-\frac{\delta}{12L}\mathbf z_P\mathbf z_P^{\mathsf T}\),
+so \(R(e+\delta)=R(e)-\frac{\delta}{12L}\kappa\) with \(\kappa\) independent
+of \(e\);
+\item \(p^{2\iota}G_e\in M_r(\Z_p)\) and \(v_p(R(e))\ge-2\iota\);
+\item \(\kappa\in p^{2-2\iota}\Z_p\), hence
+\(R(e+\delta)-R(e)\in p^{v_p(\delta)+1-2\iota}\Z_p\);
+\item \(\iota\in\{0,1\}\), with \(\iota=1\) iff \(p\mid m\) and some \(P_i\)
+reduces to a point of order divisible by \(p\).
+\end{enumerate}
+Consequently, when \(\iota=1\), \(v_p(R_\gamma)\ge-2\), the \(p^{-2}\) digit
+of \(R(e)\) is invariant for all \(e\in\Z_p\), and \(R(e)\bmod\Z_p\) depends
+only on \(e\bmod p\); when \(\iota=0\), \(v_p(R_\gamma)\ge0\) and
+\(R(e)\bmod p^2\) depends only on \(e\bmod p\).
+\end{theorem}
+
+\begin{proof}
+On \(E_1(\Q_p)\), \(v_p(t_W)\ge1\) and \(\lambda_E(W)=t_W+\sum_{k\ge2}a_kt_W^k/k\)
+lies in \(p\Z_p\), so \(\lambda_E(\mathcal L_1)\subset p\Z_p\). Replacing \(e\)
+by \(e+\delta\) shifts \(H_e(W)\) by \(-\frac{\delta}{12L}\lambda_E(W)^2\), and
+the matrix determinant lemma yields (1). Because \(p\nmid\Tam(E)\),
+\(\mathcal L/\mathcal L_1\hookrightarrow E(\F_p)[p^\infty]\), which by Hasse's
+bound \(m<p^2\) is \(0\) or \(\Z/p\Z\), giving (4). On \(\Gamma_1\),
+\(d_W/t_W\in\Z_p^\times\), \(\sigma_{e^\ast}(t)/t\in1+t\Z_p[[t]]\)
+\cite{MazurTate1991,Katz1976}, and \(\exp((e-e^\ast)z^2/24)\in1+p^2\Z_p\), so
+\(H_e(\Gamma_1)\subset\Z_p\) and \(G_e\) is \(\Z_p\)-valued on \(\mathcal L_1\).
+Choosing an adapted \(\Z_p\)-basis \(f_1,\dots,f_r\) of \(\mathcal L\) with
+\(p^\iota f_1,f_2,\dots,f_r\) a basis of \(\mathcal L_1\) and
+\(D=\operatorname{diag}(p^\iota,1,\dots,1)\), we have
+\(G_f=D^{-1}G_1D^{-1}\) with \(G_1\in M_r(\Z_p)\), giving (2), and
+\(\kappa=p^{-2\iota}(D\mathbf z_f)^{\mathsf T}\operatorname{adj}(G_1)(D\mathbf z_f)\in p^{2-2\iota}\Z_p\),
+which with \(v_p(\delta/(12L))=v_p(\delta)-1\) proves (3).
+\end{proof}
+
+Theorem~\ref{thm:e2} enables rapid regulator censuses using only \(e^\ast\bmod p\)
+from the Cartier operator (Section~\ref{sec:tables}, Tables~\ref{tab:census2}
+and~\ref{tab:census3}): on \(389\mathrm{a}1\) over all \(78\,423\) good ordinary
+primes \(5\le p\le10^6\), \(p=16\,231\) is the unique prime with
+\(v_p(R_\gamma)\ge1\) (\(26\) anomalous primes all have \(v_p=-2\)); on the
+five rank-two curves and eight rank-three curves over \(5\le p\le10^5\), every
+anomalous prime has \(v_p(R_\gamma)\in\{-2,-1\}\).
+
+\subsection{First-Column Lemma, exact \texorpdfstring{\(\kappa\)}{kappa}-criterion (\texorpdfstring{\(p\ge5\)}{p >= 5}), and order-ten formula}\label{sec:exp1}
+In \cite[Rem.~4.2(c)]{SelmesV2}, three of twelve anomalous pairs
+(\(446\mathrm{d}1,563\mathrm{a}1,5077\mathrm{a}1\) at \(p=5,m=10\)) exhibited
+extra vanishing \(v_5(\kappa)=1\). We now explain this completely in every
+rank. Assume \(p\ge5\) is good ordinary anomalous with \(p\nmid\Tam(E)\) and
+\(\iota=1\). Choose unimodular \(S\in\GL_r(\Z)\) so that \(f=PS\) has
+\(f_2,\dots,f_r\in\mathcal L_1\) and \(pf_1\in\mathcal L_1\), and put
+\(D=\operatorname{diag}(p,1,\dots,1)\), \(A=DS^{\mathsf T}G_eSD\in M_r(\Z_p)\),
+\(w=DS^{\mathsf T}\mathbf z_P/p\in\Z_p^r\), and \(d=\det A=p^2R(e)\). Then
+\(\kappa=w^{\mathsf T}\operatorname{adj}(A)w\), and both \(A\bmod p\) and
+\(d\bmod p\) are independent of \(e\in\Z_p\). Call \((E,p)\) \emph{split} if
+\(E(\Q_p)[p]\neq0\).
+
+\begin{lemma}[First-Column Lemma \tier{Lean 4 Machine-Verified (Miller/pro-\(p\) core) + Analytically Proved}]\label{lem:first-col}
+Let \(M=\operatorname{lcm}(m/p,\{c_\ell\})\in\Z_p^\times\), \(U=Mf_1\),
+\(\bar T=-\bar U\in E(\F_p)[p]\setminus\{O\}\), and let \(s_k\) be the slope
+of the line through \(k\bar T,\bar T\) on \(E_{\F_p}\) (tangent for \(k=1\)).
+Then for every \(e\in\Z_p\),
+\[
+ Ae_1\equiv c\,w\pmod p,\qquad
+ c=-M^{-1}\Bigl(\sum_{k=1}^{p-2}s_k-a_1\Bigr)\in\F_p^\times.
+\]
+\end{lemma}
+
+\begin{proof}
+Since \(A\bmod p\) is independent of \(e\), work at \(e=e^\ast\). By the
+group law, the divisor \(p[-U]-[-pU]-(p-1)[O]\) is principal; choose
+\(F\in\Q(E)^\times\) with this divisor, scaled to have vertical order \(0\) at
+\(p\). For \(V\in\Gamma_1\setminus\{O,\pm pU\}\), every point in the divisor
+and \(\pm V\) lies in the smooth identity locus of the minimal Weierstrass
+model at every rational prime \(\ell\) \cite[Thm.~5.5]{Conrad} (expository
+notes). Comparing valuations at all finite primes and subtracting \(V\) from
+\(-V\) gives the global denominator identity
+\[
+ \frac{d_{pU+V}}{d_{pU-V}}
+ =\pm\left(\frac{d_{U+V}}{d_{U-V}}\right)^p\frac{F(-V)}{F(V)}.
+\]
+On the open formal disk \(|t|_p<1\) over \(\C_p\),
+\(h(X):=F(X)\sigma(X+pU)\sigma(X)^{p-1}\) has neither zeros nor poles: \(F\)
+has no zeros on the disk, a simple pole at \(-pU\) cancelled by the
+Weierstrass-degree-\(1\) factor \(\sigma(F_G(t,t_{pU}))\), and a pole of order
+\(p-1\) at \(O\) cancelled by \(\sigma(t)^{p-1}\). By Weierstrass preparation
+and our vertical scaling, \(h\in\Z_p[[t]]^\times\). Because \(\sigma\) is odd
+and \(p-1\) is even, polarizing the height at \(pU\pm V\) gives
+\[
+ 2\langle pU,V\rangle
+ =\frac{p}{L}\log_p\frac{d_{U+V}}{d_{U-V}}+\frac{1}{L}\log_p\frac{h(-V)}{h(V)}
+ \equiv -2\frac{h'(0)}{h(0)}\frac{t_V}{L}\pmod p,
+\]
+using \(\log_p(\Q_p^\times)\subset p\Z_p\), \(t_{-V}\equiv-t_V\pmod{p^2}\),
+and \(\lambda_E(V)\equiv t_V\pmod{p^2}\) (for \(V=\pm pU\), replace \(V\) by
+\(2V\) by bilinearity).
+
+On the smooth special fiber \(E_{\F_p}\), \(\operatorname{div}(\bar F)=p[\bar T]-p[O]\),
+so \(d\bar F/\bar F\) is regular. If \(d\bar F/\bar F=0\), then since
+\([\F_p(E):\F_p(E)^p]=p\) with separating coordinate \(x\), \(\bar F\) would be
+a \(p\)th power, making \([\bar T]-[O]\) principal, impossible. A nonzero
+regular differential on a genus-one curve has no zeros, and
+\(d(\bar\sigma^p)=0\) in characteristic \(p\), so \(h'(0)/h(0)\bmod p\) is the
+nonzero leading coefficient of \(d\bar F/\bar F\) in \(dt\) at \(O\). Expanding
+the \(p-2\) chord/tangent quotients \(-t^{-1}(1+s_kt+O(t^2))\) and final
+vertical line \(x-x_{\bar T}=t^{-2}(1-a_1t+O(t^2))\) in Miller's product for
+\(\bar F\) yields \(h'(0)/h(0)\equiv\sum_{k=1}^{p-2}s_k-a_1\pmod p\).
+Evaluating at \(V=M(fD)_i\in\Gamma_1\) and dividing by \(2M^2\in\Z_p^\times\)
+gives \(Ae_1\equiv cw\pmod p\) with \(c\in\F_p^\times\).
+\end{proof}
+
+\begin{theorem}[Exact anomalous-\(\kappa\) criterion for \(p\ge5\) \tier{Lean 4 Machine-Verified + Analytically Proved}]\label{thm:kappa-p5}
+Under the hypotheses of Lemma~\ref{lem:first-col}, lift \(\alpha=c^{-1}\) to
+\(\Z_p^\times\) and write \(w=\alpha Ae_1+pu\) (\(u\in\Z_p^r\)). Then
+\begin{equation}\label{eq:exact-kappa}
+ \kappa=d\chi+p^2 u^{\mathsf T}\operatorname{adj}(A)u,\qquad
+ \chi=2\alpha w_1-\alpha^2 A_{11},\qquad
+ \chi\equiv w_1/c\pmod p,
+\end{equation}
+and \(w_1\equiv0\pmod p\iff E(\Q_p)[p]\neq0\). Consequently, in every rank
+\(r\ge1\):
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \(v_p(\kappa)\ge1\iff v_p(R_\gamma)\ge-1\text{ or }E(\Q_p)[p]\neq0\);
+\item if \(E(\Q_p)[p]=0\) and \(v_p(R_\gamma)=-1\), then \(v_p(\kappa)=1\);
+\item if \(E(\Q_p)[p]\neq0\) and \(v_p(R_\gamma)\ge-1\), then \(v_p(\kappa)\ge2\);
+\item \(p^2G_e\bmod p\) has rank \(0\) in the split case and rank \(1\) in the
+nonsplit case; whenever \(\bar A\) is singular, \(\operatorname{adj}(\bar A)\bar w=0\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Expanding \(w^{\mathsf T}\operatorname{adj}(A)w\) with \(w=\alpha Ae_1+pu\)
+and using \(A\operatorname{adj}(A)=dI_r\) gives~\eqref{eq:exact-kappa}
+identically (also for singular \(A\)). Since \(\lambda_E\colon E_1(\Q_p)\xrightarrow{\sim}p\Z_p\)
+is an isomorphism, \(w_1=\lambda_E(U)/M\equiv0\pmod p\iff pU\in pE_1(\Q_p)\iff E(\Q_p)[p]\neq0\)
+(as local \(p\)-torsion injects into \(E(\F_p)[p]\)). Reducing~\eqref{eq:exact-kappa}
+modulo \(p\) yields \(\bar\kappa=\bar d\bar w_1/c\), proving (1)--(3);
+(4) follows from \(A_{11}\equiv cw_1\pmod p\) and \(\bar A e_1=c\bar w\).
+\end{proof}
+
+\begin{theorem}[Order-ten \(p=5\) formula \tier{Analytically Proved + Computationally Verified}]\label{thm:order10}
+When \(p=5\) and \(m=\#E(\F_5)=10\) (with \(5\nmid\Tam(E)\) and \(\iota=1\)),
+\[
+ E(\Q_5)[5]\neq0\iff 25\mid c_6,\qquad
+ \min\bigl(2,v_5(\kappa)\bigr)=\min\bigl(2,v_5(25R_\gamma)+v_5(c_6)-1\bigr),
+\]
+where \(c_6\) is the minimal-model Weierstrass invariant. The truncation at
+valuation \(2\) is essential.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+Over \(\Z_5\), completing the square and scaling by a unique \(u\equiv1\pmod5\)
+puts \(E\) in normalized short form \(Y^2=X^3-2X+B\) with
+\(B=-c_6/(864u^6)\in5\Z_5\), \(\bar U=(1,2)\) of order \(5\), and
+\(c\equiv M^{-1}\pmod5\). Evaluating the \(5\)-division polynomials
+\(\psi_2,\dots,\psi_7,\phi_5,\omega_5\) at \((1,2)\) gives
+\(\psi_5(U)\equiv B\pmod{25}\) and formal parameter
+\(-\phi_5\psi_5/\omega_5\equiv2B\pmod{25}\), whence
+\(Mw_1=\lambda_E(U)\equiv2B/5\equiv2c_6/5\pmod5\). This proves
+\(E(\Q_5)[5]\neq0\iff25\mid c_6\) and \(\chi\equiv2c_6/5\pmod5\), settling
+both \(5\nmid d\) nonsplit and \(5\mid d\). When \(25\mid c_6\) and
+\(5\nmid d\), adjust \(f_1\) by a kernel generator so that
+\(\lambda_E(f_1)\in25\Z_5\); then \(W=5U\) has \(v_5(t_W)\ge3\), and the
+division-polynomial denominator identity \cite[Prop.~5.2]{BalakrishnanCiperianiStein}
+gives \(a_W=d_U^{50}(u^{50}\phi_5(U)+r_0u^{48}\psi_5(U)^2)\). Modulo \(125\),
+the recurrences yield \(\phi_5(U)\equiv-1-75(B/25)\pmod{125}\), giving
+\(\chi\equiv2c_6/5\pmod{25}\). Complete details and exhaustive mod-\(125\)
+algebra checks (\(625/625\)) are archived in
+\arch{experiments/anomalous_kappa_anomaly/order10.md}.
+\end{proof}
+
+Theorem~\ref{thm:order10} resolves all three curves of \cite[Rem.~4.2(c)]{SelmesV2}:
+on \(446\mathrm{d}1\) and \(563\mathrm{a}1\) (\(v_5(c_6)=1\),
+\(v_5(25R_\gamma)=1\)) the determinant supplies the factor of \(5\), whereas on
+\(5077\mathrm{a}1\) (\(c_6=-5\,400\), \(v_5(c_6)=2\), \(v_5(25R_\gamma)=0\))
+local \(5\)-torsion supplies it. Across \(539\) primary and \(443\) holdout
+Cremona pairs (\(982\) pairs total, Table~\ref{tab:exp1} and
+Figure~\ref{fig:exp1}, verified via dual-precision PARI \(n=14,22\) and exact
+rational numerator checks), Theorem~\ref{thm:kappa-p5} holds on \(982/982\)
+pairs with zero exceptions, while \(14/443\) holdout order-ten pairs (e.g.,
+\(5678\mathrm{d}1\) and \(7566\mathrm{c}1\)) show that the untruncated
+\(v_5(\kappa)\) sum fails past valuation \(2\).
+
+\begin{table}[htbp]
+\centering
+\caption{Verification of Theorem~\ref{thm:kappa-p5} across \(982\) Cremona
+rank-two and rank-three pairs at \(p\in\{5,7,11,13\}\) \tier{Computationally Verified}.
+The column \(v_p(R_\gamma)\ge-1,\,p\nmid\kappa\) is identically zero.}
+\label{tab:exp1}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Stratum & Rank 2 & Rank 3 & \(v_R=-2,\,p\nmid\kappa\) & \(v_R=-2,\,p\mid\kappa\) & \(v_R\ge-1,\,p\nmid\kappa\) & \(v_R\ge-1,\,p\mid\kappa\)\\
+\midrule
+\tablerows{tables/exp1_sweep.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig3_exp1_kappa_verification.pdf}
+\caption{Verification matrix for Theorem~\ref{thm:kappa-p5} on \(982\) unified
+sweep and holdout pairs (\(798\) non-split, \(184\) split, \(0\) exceptions;
+generated deterministically by \arch{paper/figures/generate_figures.py}). Dashed
+cells are forbidden by Theorem~\ref{thm:kappa-p5} and are all empty.}
+\label{fig:exp1}
+\end{figure}
+
+\subsection{Analytic extension to \texorpdfstring{\(p=3\)}{p=3} in Katz \texorpdfstring{\(s_2\)}{s2}-coordinates}\label{sec:p3}
+Everything in this subsection is \tier{Analytically Proved} and
+\tier{Computationally Verified}; it is \emph{not} formalized in Lean~4.
+At \(p=3\), \(3\mid12\) breaks \(E_2\)-coordinate shifts: shifting \(e=b_2-12s\)
+by a unit \(\delta_e\in\Z_3^\times\) shifts \(s\) by \(-\delta_e/12\notin\Z_3\)
+and alters the \(3^{-2}\) digit of \(R_\gamma\) whenever \(v_3(\kappa)=0\).
+Switching to Katz's parameter \(s\) absorbs the factor of \(3\) completely.
+
+Let \(\mathcal E/\Z_3\) be a smooth integral Weierstrass model with good
+ordinary reduction at \(p=3\) (\(\Delta_E\in\Z_3^\times\),
+\(a_3(E)\equiv b_2\not\equiv0\pmod3\); anomalous iff \(b_2\equiv1\pmod3\),
+\(m\in\{3,6\}\)). Take the canonical \(3\)-adic \(\sigma\)-integrality
+\(\sigma_{s^\ast}(t)/t\in1+t\Z_3[[t]]\) \cite[Thm.~3.1]{MazurTate1991} and the
+explicit \(3\)-adic height formula on a minimal Weierstrass model
+\cite[\S\S2--4, Prop.~3.2, Alg.~4.6]{Balakrishnan2015} as published inputs.
+With \(L=\log_3(4)\equiv21\pmod{27}\) (\(3/L\equiv1\pmod3\)) and
+\(h_{\mathrm{MST}}(W)=\frac13\log_3(\sigma_{s^\ast}(t_W)/d_W)\), our cyclotomic
+normalization \cite[\S4]{SteinWuthrich2013} is
+\[
+ H_{s^\ast}(W)=-\frac{6}{L}\,h_{\mathrm{MST}}(W)
+ =\frac{2}{L}\log_3\frac{d_W}{\sigma_{s^\ast}(t_W)}.
+\]
+
+\begin{lemma}[Katz \(s_2\)-integrality at \(p=3\) \tier{Analytically Proved}]\label{lem:p3-s2}
+Let \(\omega=dx/(2y+a_1x+a_3)\) and \(\eta=x\omega\) on \(\mathcal E/\Z_3\).
+Then \(\{\omega,\eta\}\) is a \(\Z_3\)-basis of \(H^1_{\mathrm{dR}}(\mathcal E/\Z_3)\),
+the unit-root crystalline Frobenius eigenvector \(\eta+s^\ast\omega\) satisfies
+\(s^\ast\in\Z_3\), and the \([t^2],[t^4]\) coefficients of the odd ODE
+\(-(\omega^{-1}d/dt)^2\log\sigma_s=x+s\) yield
+\[
+ s^\ast\equiv\frac{b_4}{b_2}\pmod3,\qquad
+ e^\ast=b_2-12s^\ast\equiv b_2-3\frac{b_4}{b_2}\pmod9.
+\]
+\end{lemma}
+
+\begin{proof}
+Near \(O\) in \(t=-x/y\), \(\eta=x\omega=(t^{-2}+O(1))\,dt=d(-t^{-1})+\Z_3[[t]]\,dt\)
+has residue \(0\) and pairs with \(\omega\) via Serre duality as
+\(\Res_O((-t^{-1})\omega)=-1\in\Z_3^\times\), so \(\{\omega,\eta\}\) is an
+integral basis of \(M=H^1_{\mathrm{dR}}(\mathcal E/\Z_3)\cong H^1_{\mathrm{cris}}(\mathcal E_{\F_3}/\Z_3)\)
+(divided powers on \((3)\subset\Z_3\) require no \(p\ge5\) condition). Writing
+\(\phi(\omega)=\alpha_{11}\omega+\alpha_{21}\eta\) and
+\(\phi(\eta)=\alpha_{12}\omega+\alpha_{22}\eta\) (\(\alpha_{ij}\in\Z_3\)),
+Mazur's Hodge divisibility gives \(\alpha_{11},\alpha_{21}\in3\Z_3\), while
+ordinariness gives unit root \(u\equiv\alpha_{22}\equiv a_3(E)\in\Z_3^\times\).
+Solving \(\phi(\eta+s^\ast\omega)=u(\eta+s^\ast\omega)\) gives
+\(s^\ast=\alpha_{12}/(u-\alpha_{11})\in\Z_3\). Independently, expanding
+\(\sigma_s(t)=t(1+\sum_{k\ge1}c_kt^k)\) gives
+\(c_2=\frac38a_1^2+\frac12a_2-\frac12s\) and
+\(3c_4\equiv-b_2s+b_4\pmod3\); integrality of \(c_4\) at \(s=s^\ast\) forces
+\(s^\ast\equiv b_4/b_2\pmod3\).
+\end{proof}
+
+For any \(s\in\Q_3\) satisfying the convergence bound
+\(v_3((s-s^\ast)z_W^2)>\frac12\) for all nonzero \(W\in\Gamma_1\) (in
+particular every \(s\in\Z_3\), where \(v_3((s-s^\ast)z_W^2)\ge2\), and even
+unit shifts in \(e=b_2-12s\), where \(v_3\ge1>\frac12\)), define
+\(\sigma_s(z)=\sigma_{s^\ast}(z)\exp(-\frac{s-s^\ast}{2}z^2)\) and
+\(H_s(W)=-\frac6L h_{\mathrm{MST},s}(W)=\frac2L\log_3(d_W/\sigma_s(t_W))\).
+
+\begin{theorem}[Theorem~\ref{thm:e2} and exact \(\kappa\)-criterion at \(p=3\) \tier{Analytically Proved}]\label{thm:p3-main}\label{thm:p3-fc}
+Assume \(p=3\) is good ordinary for \(E/\Q\) and \(3\nmid\Tam(E)\).
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item For all \(s,\delta_s\in\Z_3\),
+\(G_{s+\delta_s}=G_s+(\delta_s/L)\mathbf z_P\mathbf z_P^{\mathsf T}\),
+\(R(s+\delta_s)=R(s)+(\delta_s/L)\kappa\) with \(\kappa\) independent of \(s\),
+\(3^{2\iota}G_s\in M_r(\Z_3)\), \(v_3(R(s))\ge-2\iota\),
+\(\kappa\in3^{2-2\iota}\Z_3\), and
+\(R(s+\delta_s)-R(s)\in3^{v_3(\delta_s)+1-2\iota}\Z_3\) (\(\iota\in\{0,1\}\)).
+\item If \(3\mid m\) and \(\iota=1\), then in adapted coordinates with
+\(M=\operatorname{lcm}(m/3,\{c_\ell\})\in\Z_3^\times\) and
+\(\bar T=-\overline{Mf_1}\in E(\F_3)[3]\setminus\{O\}\),
+\((s_1(\bar T)-a_1)^2\equiv b_2\equiv1\pmod3\), so
+\(c=-M^{-1}(s_1(\bar T)-a_1)\in\F_3^\times\), \(Ae_1\equiv cw\pmod3\) for
+every \(s\in\Z_3\), and in every rank \(r\ge1\),
+\[
+ v_3(\kappa)\ge1\iff v_3(R_\gamma)\ge-1\text{ or }E(\Q_3)[3]\neq0,
+\]
+with \(v_3(\kappa)=1\) in the nonsplit \(v_3(R_\gamma)=-1\) case and
+\(v_3(\kappa)\ge2\) when both conditions hold.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+On \(E_1(\Q_3)\), \(v_3(t_W)=v\ge1\) gives \(v_3(t_W^k/k)\ge v+1\) for all
+\(k\ge2\) (attaining \(2\) at \(k=3,v=1\)), so \(\lambda_E(W)\equiv t_W\pmod9\)
+and \(\lambda_E\colon E_1(\Q_3)\xrightarrow{\sim}3\Z_3\). For
+\(\delta_s\in\Z_3\) and \(u=-\frac{\delta_s}{2}z_W^2\),
+\(v_3(u)\ge2>\frac{1}{3-1}\), so \(\exp(u)\in1+9\Z_3\) and
+\(\log_3(\exp(u))=u\). Because non-canonical \(\sigma_s(t)/t\) has a pole at
+\(t^4\) (\(3c_4\equiv-b_2(s-s^\ast)\pmod3\)), integrality of \(H_s(W)\) on
+\(\Gamma_1\) is argued on \emph{values}: \(\sigma_{s^\ast}(t_W)/t_W\in1+3\Z_3\)
+multiplied by \(\exp(-\frac{s-s^\ast}{2}z_W^2)\in1+9\Z_3\) stays in
+\(1+3\Z_3\). By Hasse, \(m\le7<9\), so \(\iota\in\{0,1\}\), proving (1).
+
+For (2), completing the square over \(\F_3\) gives \(Y^2=f(x)=x^3+b_2x^2-b_4x+b_6\).
+Since \(\bar T=(x_0,Y_0)\) is an inflection point, the tangent slope \(\mu\)
+satisfies \(\mu^2=\frac12f''(x_0)=b_2\equiv1\pmod3\), and
+\(\mu=2s_1(\bar T)+a_1\equiv-(s_1(\bar T)-a_1)\pmod3\), giving
+\((s_1(\bar T)-a_1)^2\equiv1\pmod3\) directly. In the proof of
+Lemma~\ref{lem:first-col}, Conrad's Theorem~5.5 holds at all primes including
+\(3\), \(p-1=2\) is even, \(v_3(\delta^3/3)\ge2\) preserves
+\(\log_3(1+\delta)\equiv\delta\pmod9\), and \(3/L\equiv1\pmod3\), giving
+\(Ae_1\equiv cw\pmod3\). The algebraic consequences in Theorem~\ref{thm:kappa-p5}
+require no \(p\ge5\) condition.
+\end{proof}
+
+\begin{remark}[Exact \(p=3\) breakdown map]\label{rem:p3-breaks}
+Four auxiliary \(p\ge5\) formulas fail sharply at \(p=3\):
+(i) unit \(E_2\)-shifts \(\delta_e=1\) shift \(R\) at order \(3^{-2}\) when
+\(v_3(\kappa)=0\) (verified on rank-three ``neither'' curves
+\(25751\mathrm{a}1,30815\mathrm{a}1,31814\mathrm{a}1\));
+(ii) non-canonical \(\sigma_s(t)/t\) has a pole at \(t^4\) (\(108/108\) mod-\(3\)
+models);
+(iii) the mod-\(p^3\) formal-log truncation \(\lambda_E(W)\equiv t_W+\frac{a_1}{2}t_W^2\)
+fails on every \(v_3(t_W)=1\) point because \(\frac{a_1^2+a_2}{3}t_W^3\) has
+exact valuation \(2\);
+(iv) \(L=\log_3 4\equiv21\pmod{27}\) differs from \(3(1-3/2)\equiv12\pmod{27}\).
+\end{remark}
+
+Running the Miller argument directly on a global \(p\)-torsion point and using
+the \(X_0(3)\) Hauptmodul yields two structural companion theorems.
+
+\begin{theorem}[Global \(p\)-torsion barrier over \(\Q\) \tier{Analytically Proved + Computationally Verified}]\label{thm:global-tors}
+Let \(E/\Q\) be an elliptic curve, let \(p\ge3\) be good ordinary with
+\(p\nmid\Tam(E)\), and suppose \(E(\Q)[p]\neq0\). Then \(\lambda_E(P)\in p^2\Z_p\)
+for every \(P\in E(\Q)\). Consequently, for any independent
+\(P_1,\dots,P_r\in E(\Q)\) and any \(s\in\Z_p\),
+\[
+ G_s(P_1,\dots,P_r)\in M_r(\Z_p),\qquad v_p(R_\gamma)\ge0,\qquad
+ v_p(\kappa)\ge4,
+\]
+and \(R(s+\delta_s)-R(s)\in p^{v_p(\delta_s)+3}\Z_p\).
+\end{theorem}
+
+\begin{proof}
+Define the full rational kernel
+\(K=\ker(E(\Q)\to E(\F_p)\times\prod_{\ell\text{ bad}}E(\Q_\ell)/E^0(\Q_\ell))\).
+Fix \(T\in E(\Q)[p]\setminus\{O\}\) and \(M=\operatorname{lcm}(\{c_\ell\})\in\Z_p^\times\),
+so \(U=MT\in\bigcap_\ell E^0(\Q_\ell)\) satisfies \(pU=O\) globally. Because
+\(E_1(\Q_p)\) is \(p\)-torsion-free for odd \(p\), \(T\) injects into
+\(E(\F_p)[p]\), which by Hasse's bound \(m<p^2\) and \(p\nmid\Tam(E)\) accounts
+for the entire \(p\)-part of \(E(\F_p)\times\prod_\ell E(\Q_\ell)/E^0(\Q_\ell)\).
+Hence for any finite list \(P_1,\dots,P_r\in E(\Q)\), there exist \(n\in\Z\)
+with \(p\nmid n\) and integers \(b_i\) such that \(W_i:=nP_i-b_iT\in K\).
+
+Choose \(F\in\Q(E)^\times\) with \(\operatorname{div}(F)=p[-U]-p[O]\), scaled
+to vertical order \(0\) at \(p\). For nonzero \(V\in K\), Conrad's
+Theorem~5.5 with \(pU=O\) gives \(F(-V)/F(V)=\pm(d_{U+V}/d_{U-V})^{-p}\).
+Setting \(h(X)=F(X)\sigma_{s^\ast}(X)^p\in\Z_p[[t]]^\times\), oddness of
+\(\sigma_{s^\ast}\) gives
+\(h(-V)/h(V)=-F(-V)/F(V)=\pm(d_{U+V}/d_{U-V})^{-p}\). Taking \(\frac1L\log_p\),
+the right side is \(-\frac{p}{L}\log_p(d_{U+V}/d_{U-V})\equiv0\pmod p\) while
+the left side is \(\equiv-2(h'(0)/h(0))(\lambda_E(V)/L)\pmod p\). As in
+Lemma~\ref{lem:first-col}, \(h'(0)/h(0)\in\F_p^\times\) for every odd good
+ordinary \(p\ge3\), forcing \(\lambda_E(V)\in p^2\Z_p\) for all \(V\in K\).
+Since \(\lambda_E(T)=0\) and \(p\nmid n\), \(\lambda_E(P)\in p^2\Z_p\) for all
+\(P\in E(\Q)\). Finally, \(H_s\) is \(\Z_p\)-valued on \(K\) for all
+\(s\in\Z_p\) and \(2\in\Z_p^\times\), so dividing \(\langle W_i,W_j\rangle_s\in\Z_p\)
+by \(n^2\in\Z_p^\times\) and using torsion invariance of the height pairing
+gives \(G_s(P_1,\dots,P_r)\in M_r(\Z_p)\), \(v_p(R_\gamma)\ge0\), and
+\(\kappa=\mathbf z_P^{\mathsf T}\operatorname{adj}(G_s)\mathbf z_P\in p^4\Z_p\).
+\end{proof}
+
+By Mazur's torsion theorem \cite{Mazur1978}, \(p\in\{3,5,7\}\); inspection of
+Tate's normal forms for \(5\)- and \(7\)-torsion shows that \(p\nmid\Tam(E)\)
+forces rank \(0\) (\(11\mathrm{a}3\) at \(p=5\)), so over \(\Q\) with \(r\ge1\),
+Theorem~\ref{thm:global-tors} is non-vacuous specifically at \(p=3\) (no
+number-field extension is claimed). Across Cremona \(N<10\,000\) (\(r\ge1\),
+good ordinary \(p\in\{3,5,7\}\)), \(18/18\) curves with \(p\nmid\Tam(E)\)
+satisfy \(\lambda_E(P_i)\in9\Z_3\) and \(v_3(\kappa)\ge4\) (explaining
+\(4123\mathrm{c}1,7826\mathrm{f}1,9842\mathrm{d}1\) with
+\(v_3(\kappa)=6,4,5\)), whereas \(69/73\) curves in a capped negative-control
+sample with \(p\mid\Tam(E)\) (\(40\) at \(p=3\), \(31\) at \(p=5\), \(2\) at
+\(p=7\)) violate both bounds, and \(6/10\) excluded \(3\mid\Tam(E)\) curves in
+the census of Section~\ref{sec:exp8} violate \(v_3(R)\ge-2\) and
+\(v_3(\kappa)\ge0\) (while all \(10/10\) retain \(s^\ast\in\Z_3\)).
+
+\begin{theorem}[\(X_0(3)\) local splitting criterion \tier{Analytically Proved + Computationally Verified}]\label{thm:x03-split}
+Let \(E/\Q_3\) have good ordinary anomalous reduction at \(p=3\). Then
+\(m=3\iff\Delta_E\equiv1\pmod3\iff j(E)\equiv1\pmod3\) (and \(m=6\) iff
+\(\equiv-1\pmod3\)), and
+\[
+ E(\Q_3)[3]\neq0\;\Longleftrightarrow\; j(E)\equiv\pm1\pmod9
+ \;\Longleftrightarrow\; \Delta_E\equiv\pm1\pmod9
+\]
+(with \(+1\) for \(m=3\) and \(-1\) for \(m=6\)).
+\end{theorem}
+
+\begin{proof}
+Since \(c_4\equiv b_2^2\equiv1\pmod3\), \(c_4^3\equiv1\pmod9\), so
+\(j(E)=c_4^3/\Delta_E\equiv\Delta_E^{-1}\pmod9\), and \(\Delta_E\bmod9\) is
+invariant under \(\Z_3\)-Weierstrass changes since \(u^{12}\equiv1\pmod9\).
+Over \(\F_3\), \(\Delta_E\equiv1\pmod3\) iff \(2\nmid m\), giving the sign
+correspondence. Because inertia acts nontrivially on the canonical subgroup
+\(C=\widehat E[3]\) and trivially on \(E[3]/C\), \(E(\Q_3)[3]\neq0\) iff
+\(E[3]\) admits a non-canonical \(\Q_3\)-rational cyclic subgroup \(C'\neq C\).
+Since \(j(E)\in\Z_3^\times\) avoids \(0,1728\), the four cyclic \(3\)-subgroups
+correspond to the roots of the \(X_0(3)\) Hauptmodul polynomial
+\(P_j(t)=(t+27)(t+3)^3-jt=0\), whose Newton polygon has one root of valuation
+\(6\) (the canonical subgroup) and three unit roots. If \(t\in\Z_3^\times\) is
+a root, \(j=(1+27/t)(t+3)^3\equiv t^3\equiv\pm1\pmod9\). Conversely, if
+\(j=u+9a\) (\(u\in\{\pm1\}\)), putting \(t=u+3k\) gives
+\(h(k):=9^{-1}P_j(u+3k)/(u+3k)\equiv k+1-a\pmod3\) with
+\(h'(k)\equiv u^2=1\pmod3\), so Hensel's Lemma yields a unique unit root
+\(t\in\Z_3^\times\).
+\end{proof}
+
+Theorem~\ref{thm:x03-split} was verified on \(2\,000/2\,000\) random good
+ordinary anomalous \(p=3\) curves and all \(913/913\) census \(p=3\) pairs
+below (zero exceptions). By contrast, naive higher-digit analogues
+\(v_3(j^2-1)\ge3\) and \(v_3(\Delta^2-1)\ge3\) fail to characterize
+\(v_3(\chi)\ge2\) on \(7/15\) and \(11/15\) split edge cases.
+
+\subsection{The 1,178-pair anomalous-prime census in ranks two and three}\label{sec:exp8}
+We conducted a PARI/GP~2.19.1 census (\arch{experiments/anomalous_prime_census/})
+across \(p\in\{3,5,7,11,13\}\) with \(p\nmid\Tam(E)\), consisting of
+\begin{itemize}[leftmargin=1.5em]
+\item a primary smallest-conductor sample of \(225\) optimal pairs (\(30\)
+rank-two and \(15\) rank-three pairs per prime, all \(\iota=1\), skipping \(13\)
+smaller-conductor \(p\mid\Tam(E)\) candidates; Table~\ref{tab:exp8} and
+Figure~\ref{fig:census}), and
+\item \(953\) additional distinct probe pairs covering \(m=3\) and \(m=5\)
+(\(N<10\,000\)), \(108\) non-optimal rank-two curves, \(10\) rank-one curves
+with analytic \(\#\Sha_{\mathrm{an}}=p^2\) (\(N<50\,000\)), and \(511\)
+rank-two \(p=3\) pairs in \(10\,000\le N<20\,000\),
+\end{itemize}
+for \(1\,178\) distinct pairs in total (\(265\) at \(p\ge5\) backed by
+Theorem~\ref{thm:kappa-p5} and Lean~4 Package~1; \(913\) at \(p=3\) backed by
+Theorem~\ref{thm:p3-main}). Every rank-two and rank-three pair (\(1\,168\)
+pairs) was checked at dual \(p\)-adic precisions \(n=18,26\), cross-checking
+\(\kappa\) via both adjugate contraction and affine \(s_2\)-shift and
+\(E(\Q_p)[p]\neq0\) via both \texttt{polrootspadic} on \texttt{elldivpol} and
+\(v_p(w_1)\ge1\) (\(0\) disagreements across all \(1\,165\) applicable
+\(\iota_{\mathrm{gen}}=1\) pairs); the \(10\) rank-one probes were evaluated at
+\(n=22\) and independently confirmed at \(n=19,29\).
+
+The exact criterion holds on \(1\,178/1\,178\) pairs (\(0\) exceptions),
+including \(75/75\) rank-three pairs. Every \(v_p(\kappa)\ge2\) occurrence
+falls into four algebraic Mordell--Weil/local-height mechanisms:
+(1)~deeper nonsplit regulator vanishing \(v_p(R_\gamma)\ge0\) (\(8/21\) primary
+cases, with \(d\chi\) vs.\ error cancellation on e.g.\ \(794\mathrm{a}1/3\) and
+\(30064\mathrm{c}1/3\));
+(2)~pure local torsion with second-digit \(\chi\)-vanishing \(v_p(\chi)\ge2\)
+(\(9/21\) primary cases);
+(3)~both mechanisms simultaneously (\(4/21\) primary rank-three cases plus
+\(19\) rank-two probe cases, including two corank-two \(A\bmod3=0\) pairs
+\(15040\mathrm{bk}1/3\) and \(19844\mathrm{d}1/3\) where the error term
+dominates with \((v_3(d\chi),v_3(\mathrm{err}),v_3(\kappa))=(8,3,3)\) and
+\((5,3,3)\)); and
+(4)~zero generator-lift index \(\iota_{\mathrm{gen}}(B)=0\) (lift-dependent on
+the three rational \(3\)-torsion curves \(4123\mathrm{c}1,7826\mathrm{f}1,9842\mathrm{d}1\),
+where \(1\) of \(9\) lifts has \(\iota_{\mathrm{gen}}=0\) while \(R_\gamma\)
+and \(\kappa\) are invariant; canonical on non-optimal \(p\)-isogenous targets
+such as rank-two \(8710\mathrm{h}3,9709\mathrm{b}3\) and \(9/9\) non-optimal
+rank-one \(\#\Sha_{\mathrm{an}}=p^2\) curves).
+
+Crucially, among the \(10\) rank-one \(\#\Sha_{\mathrm{an}}=p^2\) probes, the
+sole optimal curve \(46462\mathrm{a}1\) at \(p=3\) (\(m=3,\Tam=2,\mathrm{tors}=1,
+\#\Sha_{\mathrm{an}}=9\)) has \(\iota=1\), \(v_3(R_\gamma)=-2\),
+\(E(\Q_3)[3]=0\), and \(v_3(\kappa)=0\), refuting any implication
+\(\#\Sha_{\mathrm{an}}=p^2\implies v_p(\kappa)\ge1\). (As Cremona's
+\(\#\Sha_{\mathrm{an}}\) is the analytic BSD prediction rather than an
+unconditional algebraic order, this diagnostic refutes sufficiency of the
+analytic marker without claiming statistical independence or algebraic orders.)
+
+\begin{table}[htbp]
+\centering
+\caption{Primary smallest-conductor anomalous-prime census (\(225\) optimal
+pairs, all \(\iota=1\), \(225/225\) passing) \tier{Computationally Verified}.}
+\label{tab:exp8}
+\small
+\begin{tabular}{rrrcrrrrr}
+\toprule
+Rank & \(p\) & Pairs & Conductor range & Neither & Pure reg. & Pure tor. & Both & \(v_p(\kappa)\ge2\)\\
+\midrule
+\tablerows{tables/exp8_census.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{../figures/fig1_anomalous_census.pdf}
+\caption{Primary rank-two and rank-three anomalous-prime census (\(225\) pairs)
+and fine drivers of \(v_p(\kappa)\ge2\), with explicit proof scope across all
+\(1\,178\) distinct pairs (\(265\) at \(p\ge5\), \(913\) at \(p=3\), \(0\)
+exceptions; generated by \arch{paper/figures/generate_figures.py}).}
+\label{fig:census}
+\end{figure}
+
+\section{Converse verification: detecting non-trivial \texorpdfstring{\(\Sha[p^\infty]\)}{Sha[p-infinity]} in rank two}\label{sec:exp6}
+
+Every certificate in Section~\ref{sec:arb-rank} verifies \(\Sha(E/\Q)[p^\infty]=0\).
+To verify that our paired Hecke-row engine genuinely detects non-trivial
+\(\Sha[p^\infty]\) rather than suffering systematic false nonvanishing, we test
+the converse direction on rank-two curves with analytic \(\#\Sha_{\mathrm{an}}=p^2\)
+at good ordinary, nonanomalous primes \(p\) with \(p\nmid\Tam(E)\), trivial
+rational torsion, and \(v_p(R_\gamma)=0\) (\arch{experiments/nontrivial_sha_rank2/}).
+
+\subsection{Cremona scan and Tamagawa-drop twist targets}
+An exhaustive scan of all \(50\) \texttt{allbsd} blocks in Cremona's database
+(\(N<500\,000\) \cite{Cremona1997}) finds exactly \(42\) rank-two elliptic
+curves with \(\#\Sha_{\mathrm{an}}>1\) (\(21\) of squarefree conductor,
+starting at \(194040\mathrm{co}6\) and \(194766\mathrm{c}4\)), and \emph{all}
+\(42\) satisfy \(\#\Sha_{\mathrm{an}}=4\); none has \(\#\Sha_{\mathrm{an}}\ge9\).
+To obtain clean odd-prime targets at \(p=5\) and \(p=3\), we twisted
+small-conductor \(p\)-isogeny classes with large \(p\)-Tamagawa drops by
+fundamental discriminants \(D\) satisfying
+\(\bigl(\frac{D}{p}\bigr)a_p(E_0)\not\equiv0,1\pmod p\) (forcing good ordinary,
+nonanomalous reduction and eliminating rational \(p\)-torsion), producing three
+rank-two targets with \(v_p(R_\gamma)=0\) and \(\#\Sha_{\mathrm{an}}=p^2\):
+\begin{itemize}[leftmargin=1.5em]
+\item \(10906\mathrm{l}^{(57)}\#2\) (\(p=5\), \(\#\Sha_{\mathrm{an}}=25\),
+\(N=1\,864\,926\), \(a_5=-1\), \(\Tam=4\), \(c_\infty=2\));
+\item \(8778\mathrm{x}^{(-143)}\#2\) (\(p=5\), \(\#\Sha_{\mathrm{an}}=25\),
+\(N=16\,318\,302\), \(a_5=-1\), \(\Tam=16\), \(c_\infty=1\));
+\item \(2590\mathrm{c}^{(44)}\#3\) (\(p=3\), \(\#\Sha_{\mathrm{an}}=9\),
+\(N=2\,507\,120\), \(a_3=2\), \(\Tam=8\), \(c_\infty=1\)),
+\end{itemize}
+paired against three \(\#\Sha_{\mathrm{an}}=1\) controls: \(389\mathrm{a}1\)
+(\(p=5, v_5(R_\gamma)=0\)), the same-family curve \(10906\mathrm{l}^{(77)}\#2\)
+(\(p=5, v_5(R_\gamma)=1\), separating a regulator zero \(v_5(c_2)=1\) from a
+\(\Sha\) zero \(v_5(c_2)=2\)), and \(563\mathrm{a}1\) (\(p=3, v_3(R_\gamma)=0\)).
+
+\subsection{Exact mod-\texorpdfstring{\(p^2,p^3,p^4\)}{p2, p3, p4} detection and full-degree Iwasawa scans}
+Modular symbols were evaluated via the Atkin--Lehner Fourier evaluator (max
+rounding residual \(\le4.11\times10^{-10}\), \(100\%\) exact integer evenness
+and \(T_p\) checks on all parents). Table~\ref{tab:exp6} summarizes the results.
+
+\begin{proposition}[Converse \(\Sha\) detection \tier{Computationally Verified}]\label{prop:exp6}
+Across all six curves of Table~\ref{tab:exp6}, \(M_0\equiv M_1\equiv0\), the
+paired depth-two, raw-moment depth-two, and direct depth-three integrators
+agree bit-for-bit modulo \(p^2\), and \(c_2\) matches the \(p\)-adic BSD
+product \(\Tam(E)\varepsilon_p\#\Sha_{\mathrm{an}}R_\gamma\) identically
+modulo \(p^2\), modulo \(p^3\), and (at \(p=3\)) modulo \(p^4\):
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \emph{Clean \(\Sha\)-vs.-regulator separation at \(p=5\):}
+\(v_5(c_2)=0\) on \(389\mathrm{a}1\) (\(24\bmod25\)), \(v_5(c_2)=1\) on
+\(10906\mathrm{l}^{(77)}\#2\) (\(10\bmod25\)), and \(v_5(c_2)=2\) on both
+\(\#\Sha_{\mathrm{an}}=25\) targets (\(0\bmod25\) and \(100=4\cdot5^2\bmod125\)).
+\item \emph{Nontrivial paired cancellation and full-degree \((\mu,\lambda)\):}
+On \(8778\mathrm{x}^{(-143)}\#2\), the modular symbols are primitive modulo
+\(5\) (equal real periods in the isogeny class), yet the depth-two constant
+term (\(10\bmod25\)) and Hecke-row derivative correction (\(15\bmod25\))
+cancel nontrivially (\(10+15\equiv0\pmod{25}\)). Full-degree scans over all
+\(k<p^{d-1}\) yield exact \((\mu,\lambda)=(0,10)\) on
+\(8778\mathrm{x}^{(-143)}\#2\) (since a \(5\)-adic unit appears at \(k=10<25\)),
+and finite-depth observations \((\mu,\lambda)=(1,8)\) on
+\(10906\mathrm{l}^{(57)}\#2\) (depth \(4\), \(k<125\)) and \((2,2)\) on
+\(2590\mathrm{c}^{(44)}\#3\) (depth \(5\), \(k<81\)).
+\item \emph{Two nonzero \(3\)-adic digits:} Depth-five integration on
+\(2590\mathrm{c}^{(44)}\#3\) yields \(c_2\equiv63=7\cdot3^2\pmod{81}\),
+matching \(\Tam\cdot\varepsilon_3\cdot9\cdot R_\gamma\) to two nonzero digits.
+\end{enumerate}
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{Converse \(\Sha[p^\infty]\) detection on rank-two targets and controls
+\tier{Computationally Verified}. At every row, paired, raw-moment, and direct
+integrators agree identically with the \(p\)-adic BSD product through all shown
+moduli. Entries marked \(^\dagger\) are finite-depth observations rather than
+all-layers proofs of \(\mu\).}
+\label{tab:exp6}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Curve & Role & \(N\) & \(p\) & \(\Tam\) & \(\#\Sha_{\mathrm{an}}\) & \(v_R\) & \(c_2\bmod p^2\) & \(\bmod p^3\) & \(\bmod p^4\) & \((\mu,\lambda)\)\\
+\midrule
+\tablerows{tables/exp6_sha.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Optimal prime-conductor supersingular probe}
+To contrast isogeny-induced \(\Sha\) with an optimal, prime-conductor,
+trivial-isogeny-class curve, we probed \(53295337.\mathrm{a}1\)
+(\([1,-1,0,94,9]\), \(N=53\,295\,337\), \(\Tam=1\), \(\mathrm{tors}=1\),
+\(\#\Sha_{\mathrm{an}}=9\), supersingular \(a_3=0\)) against the optimal
+\(\#\Sha_{\mathrm{an}}=1\) rank-two supersingular-\(3\) control of prime
+conductor \(1\,531\) (\([0,0,1,-14,20]\)) through layer \(\theta_3\)
+(\(m=81\), \(80/80\) evenness and \(26/26\) exact integer \(T_3\) checks).
+Whereas the control has \(\theta_1=[0,-3,-1]\) and \(\theta_3[2]=363=121\cdot3\)
+(\(\mu^\pm=0,\lambda^\pm=2\)), on \(53295337.\mathrm{a}1\) we find
+\(\theta_1=[0,-9,-3]\), \(\theta_3[2]=-2\,835=-35\cdot3^4\)
+(\(c_2^+\equiv0\pmod{27}\), matching \(v_3(\#\Sha\cdot R_{\gamma,\omega})=2+2=4\)),
+and
+\[
+ \theta_2(T)=9T^2+18T^3+15T^4+6T^5+T^6=T^2\Phi_3(1+T)^2,
+\]
+so dividing by \(\Phi_3(1+T)\) yields \(L_3^-(T)\equiv T^4\pmod3\), a pure
+\(\lambda\)-jump (\(\mu^-=0,\lambda^-=4\) through layer \(n=4\)) with primitive
+mod-\(3\) symbols.
+
+\section{Supersingular signed certificates and split-multiplicative rigidity}\label{sec:ss}
+
+\subsection{Signed supersingular certificates for \texorpdfstring{\(389\mathrm{a}1\)}{389a1} (\texorpdfstring{\(p\le10^5\)}{p <= 100000})}\label{sec:ss-389}
+Let \(E=389\mathrm{a}1\) and let \(p\ge5\) be one of its \(28\) odd
+supersingular primes \(p\le10^5\) (\(a_p=0\); Table~\ref{tab:ss}). Put
+\(\phi(x)=s(x)/2\) (full period \cite[\S5.2.1]{Pollack2003}),
+\(\alpha=\sqrt{-p}\), \(\beta=-\alpha\), \(P_i(T)=\Phi_{p^i}(1+T)\), and
+\(\log_p^+(T)=\frac1p\prod_{i\ge1}P_{2i}(T)/p\),
+\(\log_p^-(T)=\frac1p\prod_{i\ge1}P_{2i-1}(T)/p\). By
+\cite[Thms.~5.1 and 5.6]{Pollack2003},
+\(L_\alpha(E,T)=L_p^+(E,T)\log_p^+(T)+\alpha L_p^-(E,T)\log_p^-(T)\) with
+\(L_p^\pm(E,T)=\sum_{j\ge0}c_j^\pm T^j\in\Lambda\). Since \(s(0)=0\) and
+\(w(E)=+1\), Pollack's functional equation \cite[Thm.~5.13]{Pollack2003} gives
+\(c_0^\pm=c_1^\pm=0\) exactly in \(\Z_p\).
+
+Write \(\varpi_n(T)=(1+T)^{p^n}-1\), let
+\(\theta_n(T)=\sum_{a\in(\Z/p^{n+1}\Z)^\times}\phi(a/p^{n+1})(1+T)^{j_n(a)}\)
+be the layer-\(n\) Mazur--Tate element (\(\langle a\rangle\equiv\gamma^{j_n(a)}\pmod{p^{n+1}}\)),
+and put \(S_{n,k}=[T^k]2\theta_n(T)\). Evaluating \(L_\alpha\) and \(L_\beta\)
+at \(T=\zeta-1\) (\(\zeta^{p^n}=1\)) and applying Weierstrass division by
+\(\varpi_n\) \cite[Lem.~5.2]{SelmesV2} gives, for \(n\ge1\) (sign \(+\) for
+odd \(n\), \(-\) for even \(n\)),
+\begin{equation}\label{eq:ss-layers}
+ c_2^\pm\equiv\frac{(-1)^{1+\lfloor n/2\rfloor}S_{n,2}}{2p^{\lfloor n/2\rfloor}}
+ \pmod{p^{\lceil n/2\rceil}}.
+\end{equation}
+For \(n\ge2\), putting \(d=p^n\), \(h=p^{n-1}\), and writing
+\([r](1+p)^j\bmod pd=a+bd\) (\(0<a<d\), \(0\le b<p\)), the supersingular
+relation \(T_p=a_p=0\) gives \(\sum_{t=0}^{p-1}s((a+td)/(pd))=-s(a/h)\) and
+collapses layer \(n\) by a factor of \(p\) with a carry term \(b\,v\)
+\cite[Lem.~5.3]{SelmesV2}:
+\begin{equation}\label{eq:ss-reduce}
+ S_{n,2}\equiv 2\sum_{r=1}^{(p-1)/2}\sum_{j=0}^{h-1}
+ \Bigl[-\binom{j}{2}v+h\Bigl(j-\frac12\Bigr)a^{-1}\bigl(W(a)+bv\bigr)\Bigr]
+ \pmod d,
+\end{equation}
+where \(v=s(a/h)\) and \(W(a)=\sum_{t=0}^{p-1}t\,s((a+td)/(pd))\bmod p\) is
+extracted via the same Hecke rows of Section~\ref{sec:rows} (now with row sum
+\(U(v)=0\)).
+
+\begin{proposition}[Signed supersingular certificate \tier{Analytically Proved} from \cite{IovitaPollack2006,Kato2004,KimBD2013,Pollack2003,Sprung2012}]\label{prop:ss-cert}
+Fix \(\bullet\in\{+,-\}\) and a supersingular \(p\ge5\) of \(E=389\mathrm{a}1\).
+Let \(X^\bullet\) be the Pontryagin dual of the signed cyclotomic Selmer group
+(\(X^+=X^\sharp\), \(X^-=X^\flat\) in \cite[Rem.~6.16]{Sprung2012}). If
+\(c_2^\bullet\not\equiv0\pmod p\), then \(\Sha(E/\Q)[p^\infty]=0\),
+\(X^\bullet\cong(\Lambda/(T))^2\), and
+\(\charL(X^\bullet)=(T^2)=(L_p^\bullet)\).
+\end{proposition}
+
+\begin{proof}
+Since \(c_0^\bullet=c_1^\bullet=0\) and \(c_2^\bullet\in\Z_p^\times\),
+\(L_p^\bullet=T^2u\) with \(u\in\Lambda^\times\). By Lemma~\ref{lem:image} (and
+independently \cite[\S5.4, Prop.~21]{Serre1972}) together with
+\cite[Prop.~7.2]{SteinWuthrich2013}, \(\rho_{E,p}\) is surjective onto
+\(\GL_2(\Z_p)\). Thus Kato's hypothesis \cite[Thm.~12.5(4)]{Kato2004} holds
+(\(c_E=1\)), and Sprung's one-sided divisibility
+\cite[Thm.~1.4 = Thm.~7.16]{Sprung2012} yields \((L_p^\bullet)\subseteq\charL(X^\bullet)\),
+so \(\mu(X^\bullet)=0\) and \(\lambda(X^\bullet)\le2\). By
+\cite[Thm.~1.1]{KimBD2013}, \(X^\bullet\) has no nonzero finite
+\(\Lambda\)-submodule, so \(X^\bullet\cong\Z_p^\lambda\). By the control
+theorem of Iovita--Pollack \cite[Thm.~6.8]{IovitaPollack2006}, restriction
+\(\Sel_{p^\infty}(E/\Q)\to\Sel^\bullet(E/\Q_\infty)^\Gamma\) is injective with
+finite cokernel \(C\); dualizing and composing with Kummer gives surjections
+\(\Z_p^\lambda\cong X^\bullet\twoheadrightarrow X^\bullet/TX^\bullet
+\twoheadrightarrow\Sel_{p^\infty}(E/\Q)^\vee\twoheadrightarrow\Z_p^2\) whose
+last kernel is \(\Sha(E/\Q)[p^\infty]^\vee\). Hence \(\lambda=2\), every map
+is an isomorphism, \(\Sha(E/\Q)[p^\infty]=0\), \(TX^\bullet=0\), and
+\(\charL(X^\bullet)=(T^2)=(L_p^\bullet)\).
+\end{proof}
+
+\emph{Proof of Theorem~\ref{thm:E}\textup{(i)}.} Table~\ref{tab:ss} lists
+\(c_2^+\bmod p\) (from \(\theta_1\)) and \(c_2^-\bmod p\) (from \(\theta_2\)
+via~\eqref{eq:ss-reduce}) at all \(28\) supersingular primes \(p\le10^5\) of
+\(389\mathrm{a}1\); all \(56\) residues are nonzero units, so
+Proposition~\ref{prop:ss-cert} applies to both signs at every prime. (Second
+digits at \(107,599,1049\) are \(L_{107}^+\equiv1\,669T^2\),
+\(L_{107}^-\equiv8\,491T^2\pmod{(107^2,T^3)}\),
+\(c_2^+(599)\equiv303\,721\pmod{599^2}\),
+\(c_2^+(1049)\equiv380\,686\pmod{1049^2}\).) Combining the \(17\) supersingular
+primes \(<49\,009\) with Theorem~\ref{thm:A}(i)--(ii) and
+\cite[Thm.~12.3]{SteinWuthrich2013} (\(p=2\) and all \(5\,004\) good ordinary
+primes \(<48\,859\) other than \(16\,231\)) covers all \(5\,036\) primes below
+\(49\,009\). \qed
+
+\subsection{Split-multiplicative universal \texorpdfstring{\(s_2^{\mathrm{MTT}}\)}{s2-MTT}, Layer-3 certificates, and functional-equation rigidity}\label{sec:split-mult}
+To extend the split-multiplicative case \(389\mathrm{a}1/389\) of
+Theorem~\ref{thm:A}(ii) to higher precision and arbitrary
+\(\ord_p(q_p)\ge1\), let \(E/\Q\) have split multiplicative reduction at \(p\)
+(\(a_p=1\), Tate period \(q_p\in p\Z_p\) with \(\ord_p(q_p)=v_p(\Delta_E)\),
+Tate differential multiplier \(u\in\Z_p^\times\), and \(\mathcal L\)-invariant
+\(\mathcal L_p=\log_p(q_p)/\ord_p(q_p)\)). In the Mazur--Tate--Teitelbaum
+exceptional-zero regime \cite{MTT1986,GreenbergStevens1993}, the canonical
+splitting parameter for Schneider's \(p\)-adic height is
+\begin{equation}\label{eq:s2-mtt}
+ s_2^{\mathrm{MTT}}
+ =\frac{1}{u^2\log_p(q_p)}+\frac{E_2(q_p)-u^2b_2}{12u^2}
+ =\frac{1}{u^2\ord_p(q_p)\mathcal L_p}+\frac{E_2(q_p)-u^2b_2}{12u^2}.
+\end{equation}
+The factor \(\ord_p(q_p)\) in the denominator is essential: across \(10\)
+split-multiplicative rank-two curves (\(389\mathrm{a}1,433\mathrm{a}1,563\mathrm{a}1,
+571\mathrm{b}1,643\mathrm{a}1,997\mathrm{b}1,1613\mathrm{a}1\) with
+\(\ord_p(q_p)=1\), plus \(1615\mathrm{a}1/5\), \(1141\mathrm{a}1/7\),
+\(2023\mathrm{b}1/7\) with \(\ord_p(q_p)=4,5,3\)), formula~\eqref{eq:s2-mtt}
+matches PARI's canonical splitting and regulator to \(O(p^7)\)--\(O(p^{11})\)
+on \(10/10\) curves, whereas omitting \(\ord_p(q_p)\) fails at \(O(p^{-1})\) on
+all \(3/3\) curves with \(\ord_p(q_p)>1\).
+
+\begin{proposition}[Functional-equation rigidity \tier{Analytically Proved} via \cite{GreenbergStevens1993,MTT1986}]\label{prop:feq-rigidity}
+Let \(E/\Q\) be a rank-two curve with split multiplicative reduction at \(p\),
+conductor \(N=pM\) (\(p\nmid M\)), and global root number \(w(E)=+1\). Set
+\(z=\log(1+T)\) and \(\lambda_M=\log_p(M)/\log_p(\gamma)\). Then
+\(\widetilde L_p(E,z):=(1+T)^{\lambda_M/2}L_p(E,T)=\sum_{k\ge3}\widetilde a_k z^k\)
+is strictly odd in \(z\) (\(\widetilde a_4=\widetilde a_6=\dots=0\)).
+Consequently, in \(\Z_p\),
+\[
+ c_4=-\frac{3+\lambda_M}{2}\,c_3,
+\]
+and \(c_6\) is uniquely determined by \((c_3,c_5)\) (for prime \(N=p\),
+\(c_4=-\frac32 c_3\) and \(c_6=\frac52(c_3-c_5)\)).
+\end{proposition}
+
+\begin{proof}
+At split multiplicative \(p\), the local root number at \(p\) is \(-a_p=-1\),
+so the functional equation \cite[\S I.17]{MTT1986} reads
+\(L_p(E,(1+T)^{-1}-1)=-w(E)(1+T)^{\lambda_M}L_p(E,T)=-(1+T)^{\lambda_M}L_p(E,T)\).
+Since replacing \(T\) by \((1+T)^{-1}-1\) negates \(z=\log(1+T)\) and
+inverts \(1+T\), multiplying by \((1+T)^{\lambda_M/2}\) yields
+\(\widetilde L_p(E,-z)=-\widetilde L_p(E,z)\). Because \(c_0=c_1=c_2=0\)
+(by rank \(2\) plus the exceptional zero \cite{GreenbergStevens1993}),
+expanding \(L_p(E,T)=(1+T)^{-\lambda_M/2}(\widetilde a_3 z^3+\widetilde a_5 z^5+\cdots)\)
+with \(z=T-\frac12T^2+\frac13T^3-\cdots\) gives \(c_3=\widetilde a_3\) and
+\(c_4=(-\frac32-\frac{\lambda_M}{2})\widetilde a_3=-\frac{3+\lambda_M}{2}c_3\),
+while \([T^6]\) depends only on \((\widetilde a_3,\widetilde a_5)\), hence on
+\((c_3,c_5)\).
+\end{proof}
+
+Exact Layer-3 Mazur--Tate integration over all \(p^2(p-1)\) units
+(\(80\,995\,248\) units for \(433\mathrm{a}1/433\)) and Layers \(5,6\) at
+\(p=5,7\) (Table~\ref{tab:split-mult}) confirms \(c_0=c_1=c_2=0\), exact
+agreement of \(c_3\) with
+\((c_\infty\Tam(E)/\#E(\Q)_{\mathrm{tors}}^2)\mathcal L_{\gamma,p}R_{\gamma,p}\)
+through \(O(p^2)\) on \(389\mathrm{a}1,433\mathrm{a}1\) and through
+\(O(5^5)/O(7^4)\) on \(1615\mathrm{a}1/5,1141\mathrm{a}1/7,2023\mathrm{b}1/7\),
+and exact \(7/7\) satisfaction of Proposition~\ref{prop:feq-rigidity}, proving
+Theorem~\ref{thm:E}(ii).
+
+\begin{table}[htbp]
+\centering
+\caption{Split-multiplicative exceptional-zero verification
+\tier{Computationally Verified} (full-period \(c_3\) for prime conductors,
+connected-period \(c_3\) for composite \(N\); connected-period \(c_4\) matches
+Proposition~\ref{prop:feq-rigidity} identically on \(7/7\) rows;
+\(\kappa_5=\widetilde a_5/c_3\)).}
+\label{tab:split-mult}
+\small
+\begin{tabular}{lrrrrlrrr}
+\toprule
+Curve & \(p\) & \(\ord_p(q_p)\) & \(c_\infty\) & \(\Tam\) & Modulus & \(c_3\) & \(c_4\) & \(\kappa_5\)\\
+\midrule
+\tablerows{tables/split_mult.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Machine-checked Lean 4 formalizations}\label{sec:lean}
+
+To eliminate algebraic and combinatorial transcription errors in the core
+proofs of Theorems~\ref{thm:B} and~\ref{thm:D}, we built two standalone
+Lean~4.36.0 packages against Mathlib (commit \texttt{fc4f59e5}). Both packages
+compile cleanly with \texttt{lake build} and
+\texttt{lake env lean -DwarningAsError=true Audit.lean}, reporting zero errors,
+zero warnings, zero \texttt{sorry}/\texttt{admit}/\texttt{axiom} tokens, and
+only the three standard Lean axioms
+\texttt{[propext, Classical.choice, Quot.sound]} across all \(94\) audited
+theorems (\(66+28\)).
+
+\subsection{Package 1: \texttt{AnomalousE2Invariance} (66 audited theorems)}\label{sec:lean-pkg1}
+Located in \arch{formal/lean4/anomalous_e2_invariance/}, this package checks
+\(66\) selected theorems in \texttt{Audit.lean} (sweeping \(391\) module-wide
+declarations) covering Theorem~\ref{thm:e2}, Lemma~\ref{lem:first-col}'s
+Miller/pro-\(p\) layer, and Theorem~\ref{thm:kappa-p5} in arbitrary rank
+\(r\ge1\) for \(p\ge5\):
+\begin{itemize}[leftmargin=1.5em]\raggedright
+\item \lean{MatrixDetLemma.lean}, \lean{PadicValuations.lean},
+\lean{Theorem41.lean} (\(24\) audited theorems): proves the rank-one matrix
+determinant lemma (\lean{det_add_vecMulVec},
+\lean{quadForm_adjugate_sub_smul_vecMulVec}), affine regulator shift and
+\(\kappa\)-constancy (\lean{AnomalousE2Data.reg_add_eq},
+\lean{kappa_const}), valuation bounds (\lean{gram_scaled_integral},
+\lean{reg_valuation_ge}, \lean{kappa_mem_pow_zp},
+\lean{reg_shift_mem_pow_zp}), invariance corollaries
+(\lean{anomalous_leading_digit_invariant},
+\lean{anomalous_mod_Zp_of_congr_mod_p},
+\lean{nonanomalous_mod_p2_of_congr_mod_p}), and the Hasse index bound
+(\lean{hasse_p_power_index_le_one}).
+\item \lean{KappaCriterion.lean} (\(13\) audited theorems): proves the
+commutative-ring first-column expansion
+(\lean{quadForm_adjugate_of_first_col_approx}), exact \(\Z_p\) identity
+(\lean{AnomalousKappaData.exact_kappaZp_identity}), main equivalence
+(\lean{anomalous_kappa_criterion}), nonsplit valuation-one theorem
+(\lean{nonsplit_val_neg_one_imp_kappa_val_one}), double-mechanism
+bound (\lean{both_mechanisms_imp_kappa_val_ge_two}), leading-part rank
+dichotomy (\lean{leading_part_zero_iff_split}), and singular adjugate
+annihilation (\lean{singular_adjugate_mulVec_w_eq_zero}).
+\item \lean{FirstColumnLemma.lean} and \lean{Examples.lean} (\(29\) audited
+theorems): formalizes characteristic-\(p\) logarithmic derivatives and Miller
+product coefficients (\lean{charP_dlog_mul_pow_p},
+\lean{miller_product_coeff_zero}, \lean{miller_product_coeff_one},
+\lean{padicInt_unit_series_ratio_mod_p2}), defines concrete
+\lean{LocalProPGroup} \texttt{p} proving
+\lean{hasLocalPTorsion_iff_toZMod_logDivP_eq_zero}, derives
+\lean{FirstColumnInputs.first_column_lemma},
+\lean{split_iff_local_p_torsion}, and
+\lean{FirstColumnInputs.anomalous_kappa_criterion}, and constructs
+non-vacuity witnesses for all four mechanism branches
+(\lean{branch1Neither_kappa_unit} through
+\lean{branch4Both_kappa_val_ge_two}).
+\end{itemize}
+
+\subsection{Package 2: \texttt{ArbitraryRankReduction} (28 audited theorems)}\label{sec:lean-pkg2}
+Located in \arch{formal/lean4/arbitrary_rank_reduction/}, this package checks
+\(28\) theorems in \texttt{Audit.lean} covering the \(1\le r<p\) collapse,
+Stirling conversion, and sharp freezing depth of Theorems~\ref{thm:arb-rank},
+\ref{thm:shifted-p2}(i), and Proposition~\ref{prop:stirling}:
+\begin{itemize}[leftmargin=1.5em]\raggedright
+\item \lean{DepthReduction.lean}: proves polynomial quadratic Taylor
+linearization (\lean{poly_taylor_quadratic_rem}), division-free
+\((y^{\underline r},(y^{\underline r})')\) recurrence (\lean{binomRec_spec}),
+\(r!\in\Z_p^\times\) (\lean{isUnit_factorial_padicInt}), measure additivity
+(\lean{measure_additivity}), depth-3 to depth-2 parent collapse
+(\lean{ParentDepthData.parent_depth3_to_depth2_mod_p2},
+\lean{parent_binom_depth3_to_depth2_mod_p2}), \(\pm b\) pairing
+(\lean{parent_pairing_neg_eq_mod_p2}), and lift invariance
+(\lean{parent_shift_invariance_mod_p2}).
+\item \lean{StirlingConversion.lean}: proves signed and unsigned Stirling
+expansions over any \lean{CommRing} (\lean{descPochhammer_eq_sum_stirling1},
+\lean{X_pow_eq_sum_stirling2}), exact raw-moment conversion and inverse
+(\lean{factorial_mul_binomSum_eq_stirling1},
+\lean{rawMoment_eq_sum_stirling2}), lower-vanishing identity
+(\lean{lower_vanishing_imp_rawMoment_eq}), and the explicit rank-four
+conversion (\lean{rank4_stirling_conversion}).
+\item \lean{FreezingDepth.lean} and \lean{Examples.lean}: proves
+\lean{choose_add_congr_mod_p_sq},
+\lean{multiplicity_choose_pow_succ_pow}, forward-difference sharpness
+(\lean{freezing_depth_sharp}), and the exact threshold equivalence
+\lean{sharp_freezing_depth_iff} (\(3+\lfloor\log_p r\rfloor\)), together
+with concrete rank-four and freezing-depth witnesses.
+\end{itemize}
+
+\subsection{Explicit formalization boundary}\label{sec:lean-boundary}
+In strict accordance with Section~\ref{sec:epistemic}, we record what lies
+\emph{outside} Lean~4:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item In Package~1, elliptic-curve realization, formal-group convergence,
+Katz's \(e^\ast\in\Z_p\), Mazur--Tate \(\sigma\)-integrality, Conrad's
+Theorem~5.5 denominator identity, geometric nonvanishing of \(d\bar F/\bar F\),
+and the \(p=5,m=10\) division-polynomial calculation are supplied as explicit
+structure fields (\texttt{AnomalousE2Data}, \texttt{FirstColumnInputs}) or
+proved analytically in Section~\ref{sec:anomalous}. In particular, the
+\emph{\(p=3\) Katz \(s_2\)-integrality and criterion extension}
+(Section~\ref{sec:p3}) is \tier{Analytically Proved} and \emph{not} formalized
+in Lean~4.
+\item In Package~2, the measure-limit passage from the integral to the finite
+depth-three sum, the \(r\ge p\) shifted-depth formula
+(Theorem~\ref{thm:shifted-p2}(ii)), the mod-\(p^3\) reduction
+(Section~\ref{sec:modp3}), and Farey coset tables remain analytically proved
+outside Lean~4; \texttt{FreezingDepth.lean} formalizes freezing over
+\texttt{Nat.choose} on \(\mathbf N\).
+\item All Kato/Stein--Wuthrich/Sprung Iwasawa inputs and all PARI/GP, C, and
+Python certificate computations remain outside Lean~4.
+\end{enumerate}
+
+\section{Computational architecture, CLI benchmarks, and reproducibility}\label{sec:cli}
+
+\subsection{Production engines and the standalone \texttt{hecke\_row} CLI}
+Four software engines underpin the computational results:
+\begin{itemize}[leftmargin=1.5em]
+\item \emph{Evaluator~A} (\arch{verified_data/sw_exclusions/}): parent-disc
+rank-two evaluator for the \(24\) pairs with \(N\le1000, p<50\,000\).
+\item \emph{Engine~B} (\arch{experiments/hecke_row_general/}): compiled C
+(Clang~23, 128-bit intermediates, memory-mapped SHA-256-hashed row tables up to
+\(4.05\)\,GB) for large-prime rank-two and rank-three certificates
+(Tables~\ref{tab:rank2}, \ref{tab:rank3}, \ref{tab:hashes}).
+\item \emph{Engine~S} (\arch{experiments/supersingular_389a1/}): exact
+number-theoretic transform (\(M=29\cdot2^{57}+1\)) and Barrett-reduced
+continued-fraction evaluator for the \(28\) supersingular primes of
+\(389\mathrm{a}1\) (Table~\ref{tab:ss}).
+\item \emph{Standalone CLI \arch{tools/hecke_row/}}: unified Python~3.13 +
+PARI/GP~2.19.1 tool implementing arbitrary-rank mod-\(p^2\) and mod-\(p^3\)
+reductions, both general-level \(\mathbf P^1(\Z/N\Z)\) transport and
+outward-rounded directed-AGM Fricke enclosures (Proposition~\ref{prop:agm}),
+composite-prime input guards (rejecting \(p=2,9,15,4\,294\,967\,297\) with exit
+code \(2\)), tamper-detection guards, and deterministic JSON certificate replay
+across \(34/34\) bundled certificates (\texttt{python -B tools/hecke\_row/suite.py}).
+\end{itemize}
+
+\subsection{Standalone CLI vs.\ PARI/GP direct benchmarks}
+Table~\ref{tab:cli-bench} and Figure~\ref{fig:bench} compare fresh-process wall
+time and peak resident memory (Windows AMD64, Python~3.13.16, PARI/GP~2.19.1,
+median over \(3\) alternating launches) of the CLI's batched Fricke backend
+against PARI's full plus-space \texttt{msfromell} + unpaired direct
+\texttt{mseval} at \(p=7\pmod{49}\). While Python startup adds overhead at tiny
+conductors (\(389\mathrm{a}1\)--\(1873\mathrm{a}1\)), once the modular-symbol
+space grows (\(5077\mathrm{a}1\) and \(8699\mathrm{a}1\)), the Fricke
+Hecke-row path achieves a \(1.65\times\)--\(3.81\times\) wall-clock speedup and
+a \(10.4\times\)--\(29.2\times\) reduction in peak resident memory (holding
+memory flat at \(21\)--\(25\)\,MiB vs.\ \(736.3\)\,MiB on \(8699\mathrm{a}1\)).
+
+\begin{table}[htbp]
+\centering
+\caption{Fresh-process benchmark at \(p=7\pmod{49}\): \arch{tools/hecke_row/}
+CLI vs.\ direct PARI/GP \texttt{msfromell}/\texttt{mseval}
+\tier{Computationally Verified}. Ratios \(>1\) favor the CLI.}
+\label{tab:cli-bench}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Curve & \(r\) & \(c_r\) & CLI ms & Direct ms & Speedup & CLI MiB & Direct MiB & Mem ratio\\
+\midrule
+\tablerows{tables/exp9_benchmark.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig2_hecke_row_benchmark.pdf}
+\caption{Peak RSS memory (log scale) and wall-clock runtime comparison of
+\arch{tools/hecke_row/} against direct PARI/GP evaluation at \(p=7\pmod{49}\)
+(generated deterministically from \arch{tools/hecke_row/benchmark.json} by
+\arch{paper/figures/generate_figures.py}).}
+\label{fig:bench}
+\end{figure}
+
+\section{Consolidated certificate tables and theorem-to-artifact map}\label{sec:tables}
+
+Every table body below is extracted programmatically from committed receipts by
+\arch{verified_data/manuscript_v3/extract_v3.py}. Table~\ref{tab:artifact-map}
+maps every main theorem and proposition to its exact verification tier,
+Lean~4/proof source, and reproducible verification command.
+
+\begin{table}[htbp]
+\centering
+\caption{Exceptional ordinary rank-two pairs (\(N\le1000, p<50\,000\) plus
+\(p\le10^5\) on five curves; \(v=v_p(R_\gamma)=v_p(c_2)\), \(u=c_2/p^v\bmod p\))
+\tier{Computationally Verified}. \(^\ast\) marks pairs also in
+\cite[Thm.~1.1]{SteinWuthrich2013}.}
+\label{tab:rank2}
+\small
+\begin{tabular}{lrrrrrrl}
+\toprule
+Curve & \(p\) & \(a_p\) & \(v\) & \(u\) & \(\ell\) & \(\ell'\) & Eval.\\
+\midrule
+\tablerows{tables/rank2_exceptional.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{The twelve ordinary primes \(48\,859\le p\le49\,003\) for
+\(389\mathrm{a}1\) (residues modulo \(p\); \(\ell=389\) supplies the
+transvection) \tier{Computationally Verified}.}
+\label{tab:twelve}
+\small
+\begin{tabular}{rrrrrrr}
+\toprule
+\(p\) & \(a_p\) & \(c_2\) & \(R_\gamma\) & \(\varepsilon_p\) & \(c_2/(\varepsilon_pR_\gamma)\) & \(\ell'\)\\
+\midrule
+\tablerows{tables/twelve.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Rank-three ordinary certificates above \(1000\)
+(\(u=c_3/p\bmod p\), BSD quotient \(c_3/(\Tam(E)\varepsilon_pR_\gamma)\bmod p\))
+\tier{Computationally Verified}.}
+\label{tab:rank3}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Curve & \(N\) & \(p\) & \(a_p\) & \(c_\infty\) & \(\Tam\) & \(d_E\) & \(u\) & \(R_\gamma/p\) & BSD & \(\ell\) & \(\ell'\)\\
+\midrule
+\tablerows{tables/rank3.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{All \(28\) odd supersingular primes \(p\le10^5\) of \(389\mathrm{a}1\)
+with full-period \(c_2^\pm\bmod p\) and witness \(\ell'\)
+\tier{Computationally Verified}. Primes marked \(^\dagger\) also have verified
+second digits (Section~\ref{sec:ss-389}); the first \(17\) lie below \(49\,009\).}
+\label{tab:ss}
+\small
+\begin{tabular}{rrrr@{\qquad}rrrr}
+\toprule
+\(p\) & \(c_2^+\) & \(c_2^-\) & \(\ell'\) & \(p\) & \(c_2^+\) & \(c_2^-\) & \(\ell'\)\\
+\midrule
+\tablerows{tables/supersingular.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Regulator censuses over good ordinary \(5\le p\le10^5\) on five
+rank-two curves (top; anomalous counts show \((v=-2,v=-1)\)) and eight
+rank-three curves of squarefree conductor (bottom)
+\tier{Computationally Verified}.}
+\label{tab:census2}\label{tab:census3}
+\small
+\begin{tabular}{lrrll}
+\toprule
+Curve (rank 2) & Ordinary & Supersingular & Anomalous & Exceptional primes\\
+\midrule
+\tablerows{tables/rank2_census.tex}
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{lrrrl}
+\toprule
+Curve (rank 3) & Ordinary & Anomalous & Supersingular & Exceptional primes\\
+\midrule
+\tablerows{tables/rank3_census.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Small-prime Engine~B audits (\(c_r\bmod p^2\), top) and Engine~B
+row-table SHA-256 digests and wall times (bottom) \tier{Computationally Verified}.}
+\label{tab:audits}\label{tab:hashes}
+\small
+\begin{tabular}{lcll}
+\toprule
+Curve & \(r\) & \(p\) & \(c_r\bmod p^2\)\\
+\midrule
+\tablerows{tables/audits.tex}
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{lrrlr}
+\toprule
+Curve & \(p\) & Table (bytes) & SHA-256 prefix & Time (s)\\
+\midrule
+\tablerows{tables/hashes.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Master theorem-to-artifact and verification-tier summary for Paper~1.
+All external inputs are peer-reviewed published articles (plus expository notes
+\cite{Conrad}); zero unrefereed preprints are used.}
+\label{tab:artifact-map}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{2.85cm}>{\raggedright\arraybackslash}p{5.55cm}>{\raggedright\arraybackslash}p{4.35cm}}
+\toprule
+Result & Verification Tier & Formal / Proof / Receipt Artifacts & Verification Command\\
+\midrule
+Thm.~\ref{thm:A} (v2 ord.\ rk 2--3) & Analytically Proved + Comp.\ Verified & \arch{verified_data/sw_exclusions/}, \arch{experiments/hecke_row_general/}, \arch{verified_data/prime16231/} & \texttt{python -B }\cmd{verified_data/manuscript_v3/extract_v3.py}\\
+Prop.~\ref{prop:agm} (AGM / CLI) & Analytically Proved + Comp.\ Verified & \arch{tools/hecke_row/fricke.py}, \arch{tools/hecke_row/benchmark.json}, Fig.~\ref{fig:bench} & \texttt{python -B }\cmd{tools/hecke_row/suite.py}\\
+Thms.~\ref{thm:B}, \ref{thm:arb-rank}, \ref{thm:shifted-p2}, Prop.~\ref{prop:stirling} & Lean~4 (28 thms, \(1\le r<p\), Stirling, freezing) + Analytic (\(r\ge p,L_Q\)) & \arch{formal/lean4/arbitrary_rank_reduction/} (\cmd{DepthReduction}, \cmd{StirlingConversion}, \cmd{FreezingDepth}), \arch{experiments/arbitrary_rank_reduction/proof.md} & \texttt{lake env lean -DwarningAsError=true Audit.lean}\\
+Thm.~\ref{thm:rank4-cert} (\(234446\mathrm{a}1/157\)) & Analytically Proved + Comp.\ Verified & \arch{experiments/arbitrary_rank_reduction/cert_234446a1_157/} (22 SHA-256 files) & \texttt{python -B }\cmd{.../cert_234446a1_157/verify.py}\\
+Thm.~\ref{thm:C}, \ref{thm:modp3-main} (\(709\mathrm{a}1/7\) \(\bmod p^3\)) & Analytically Proved + Comp.\ Verified & \arch{experiments/mod_p3_depth_reduction/} (\cmd{proof.md}, \cmd{results.json}, 26 boundary tests) & \texttt{python -B }\cmd{experiments/mod_p3_depth_reduction/verify.py}\\
+Thms.~\ref{thm:D}, \ref{thm:e2}, \ref{thm:kappa-p5}, Lem.~\ref{lem:first-col} (\(p\ge5\)) & Lean~4 (66 thms, alg./Miller/pro-\(p\)) + Analytic + Comp.\ (982 pairs) & \arch{formal/lean4/anomalous_e2_invariance/} (\cmd{Theorem41}, \cmd{KappaCriterion}, \cmd{FirstColumnLemma}), \arch{experiments/anomalous_kappa_anomaly/}, Fig.~\ref{fig:exp1} & \texttt{lake env lean -DwarningAsError=true Audit.lean}; \texttt{python -B replay.py}\\
+Thm.~\ref{thm:order10} (\(p=5,m=10\)) & Analytically Proved + Comp.\ Verified & \arch{experiments/anomalous_kappa_anomaly/order10.md}, \arch{experiments/anomalous_kappa_anomaly/order10.gp} (625/625) & \texttt{gp -q -f order10.gp}\\
+Lem.~\ref{lem:p3-s2}, Thms.~\ref{thm:p3-main}, \ref{thm:global-tors}, \ref{thm:x03-split} (\(p=3\)) & Analytically Proved + Comp.\ Verified (\emph{not in Lean~4}) & \arch{synthesis/p3_s2_integrality_investigation.md}, \arch{verified_data/p3_s2_integrality/} (108 models, 2,000+913 split, 18+73+10 controls) & \texttt{gp -q -f }\cmd{verify_p3_theory.gp}\\
+\S\ref{sec:exp8} (1,178-pair census) & Comp.\ Verified & \arch{experiments/anomalous_prime_census/}, \arch{verified_data/exp8_codex_audit/pairs.csv}, Fig.~\ref{fig:census} & \texttt{python -B }\cmd{experiments/anomalous_prime_census/run_census.py}\\
+Prop.~\ref{prop:exp6} (Converse \(\Sha\)) & Comp.\ Verified & \arch{experiments/nontrivial_sha_rank2/} (\cmd{summary_nontrivial_sha.json}, \cmd{probe_53295337_ss3.json}) & \texttt{python -B }\cmd{hecke_sha_engine.py}\\
+Thm.~\ref{thm:E}(i), Prop.~\ref{prop:ss-cert} (SS \(389\mathrm{a}1\)) & Analytically Proved + Comp.\ Verified & \arch{experiments/supersingular_389a1/gemini_results/summary_certificates.json} (28 primes) & \texttt{python -B }\cmd{verified_data/manuscript_v3/extract_v3.py}\\
+Thm.~\ref{thm:E}(ii), Prop.~\ref{prop:feq-rigidity} (Split mult.) & Analytically Proved + Comp.\ Verified & \arch{experiments/moonshot_wave4/mission2a_split_mult_family.json}, \arch{experiments/moonshot_wave4/mission2b_prime_conductor_depth.json} & \texttt{python -B }\cmd{verified_data/manuscript_v3/extract_v3.py}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\appendix
+
+\section{Reproducibility and software provenance}\label{app:repro}
+
+All code, receipts, Lean~4 packages, and figure generators are archived at
+\begin{center}\url{https://github.com/MyNameIsGage/bsd-rank2-research}\end{center}
+at base revision
+\begin{center}\texttt{\repocommit}\end{center}
+(with v2 baseline data at \texttt{\vtwocommit}). Software versions used across
+all receipts: PARI/GP~2.19.1 \cite{PARI}, Python~3.13, Clang~23, Lean~4.36.0
+with Mathlib \texttt{fc4f59e5}, and LMFDB/Cremona data \cite{Cremona1997,LMFDB}.
+The principal directories are:
+\begin{itemize}[leftmargin=1.5em]\raggedright
+\item \arch{verified_data/prime16231/}, \arch{verified_data/sw_exclusions/},
+\arch{experiments/hecke_row_general/}, and \arch{experiments/supersingular_389a1/}
+(Manin SHA-256 \texttt{\ssmanin}): ordinary rank-two/three and supersingular
+\(389\mathrm{a}1\) certificates;
+\item \arch{experiments/arbitrary_rank_reduction/} and
+\arch{experiments/arbitrary_rank_reduction/cert_234446a1_157/} (Manin SHA-256
+\texttt{\rfourmanin}, row-table SHA-256 \texttt{\rfourrows}, \(22\) verified
+digests): arbitrary-rank mod-\(p^2\) reduction and rank-four certificate;
+\item \arch{experiments/mod_p3_depth_reduction/}: mod-\(p^3\) depth reduction,
+\(9\) rank-two benchmarks (\(709\mathrm{a}1/7\)), and \(26\) boundary tests;
+\item \arch{experiments/anomalous_kappa_anomaly/},
+\arch{verified_data/p3_s2_integrality/}, and
+\arch{experiments/anomalous_prime_census/}: exact \(\kappa\) sweeps (\(982\)
+pairs), \(p=3\) Katz \(s_2\)-integrality receipts, and the \(1\,178\)-pair
+census;
+\item \arch{experiments/nontrivial_sha_rank2/}: rank-two converse \(\Sha\)
+targets, controls, and supersingular \(53295337.\mathrm{a}1/3\) probe;
+\item \arch{tools/hecke_row/}: standalone CLI, directed-AGM Fricke enclosures,
+\(34\) bundled certificates, and benchmark receipts;
+\item \arch{formal/lean4/anomalous_e2_invariance/} and
+\arch{formal/lean4/arbitrary_rank_reduction/}: Lean~4 Packages~1--2 (\(66+28=94\)
+audited theorems);
+\item \arch{paper/figures/generate_figures.py} and
+\arch{verified_data/manuscript_v3/}: deterministic regeneration of
+Figures~\ref{fig:exp1}--\ref{fig:bench} (\texttt{uv run }\cmd{paper/figures/generate_figures.py})
+and programmatic table extraction/linting (\texttt{python -B }\cmd{verified_data/manuscript_v3/extract_v3.py}
+and \cmd{lint_v3.py}).
+\end{itemize}
+Previous versions of this work are archived on Zenodo at
+\url{https://doi.org/10.5281/zenodo.25055995} (focused \(389\mathrm{a}1/16\,231\)
+note \cite{SelmesV1}) and \url{https://doi.org/10.5281/zenodo.25246486}
+(unified v2 manuscript \cite{SelmesV2}).
+
+\section*{Acknowledgements and use of AI tools}
+
+The author is an independent researcher, not a professional mathematician.
+The computer code, Lean~4 formalizations, computations, and drafts of this
+paper were produced with the assistance of AI systems (OpenAI Codex, Anthropic
+Claude, and Google Gemini). External checks independent of project-written code
+include Lean~4 kernel verification against Mathlib, PARI's built-in
+\texttt{mspadicseries}, \texttt{ellpadicregulator}, and \texttt{ellperiods},
+and Sage's \texttt{padic\_lseries} at small primes. The arguments have not yet
+been reviewed by a specialist, and corrections are welcome. The author takes
+full responsibility for the content.
+
+\bibliographystyle{amsplain}
+\bibliography{../v3_references}
+
+\end{document}
