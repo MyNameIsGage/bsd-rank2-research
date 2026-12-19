@@ -5,7 +5,8 @@ import RankTwoBSD.Examples
 # Independent Branch-Witness & Non-Vacuity Tests for RankTwoBSD.TameWitness.BullachHonnor
 
 Tests every conditional branch and algebraic edge case not directly instantiated
-in `RankTwoBSD/Audit.lean`, compiled with `-DwarningAsError=true` against commit `4956957`.
+in `RankTwoBSD/Audit.lean`, compiled with `-DwarningAsError=true` against `codex-track`
+`4956957` and `c158b10` (6-field `RayPrime` without the superfluous `split` assumption).
 -/
 
 namespace GeminiAuditDepth1
@@ -432,6 +433,27 @@ theorem toRayPrime_preserves_prime (s : SplitPrime T) :
     s.toRayPrime.prime = s.prime ∧ 5 ∣ s.toRayPrime.prime.val - 1 :=
   ⟨rfl, s.toRayPrime.ray⟩
 
+/-- Branch 5 (`c158b10` 6-field `RayPrime`): concrete non-split depth-one ray prime `r = 11`
+for `E389` at `q = 5` constructed directly without any splitting hypothesis. -/
+def witnessNonSplitRay11 (T389 : ResidualCoefficients RankTwoBSD.Examples.E389 5) :
+    RayPrime T389 where
+  prime := ⟨11, by decide⟩
+  large := by decide
+  away := by decide
+  goodQ := by
+    unfold goodModelAt
+    rw [RankTwoBSD.Examples.E389_discriminant]
+    simp [RankTwoBSD.Examples.E389]
+  goodR := by
+    unfold goodModelAt
+    rw [RankTwoBSD.Examples.E389_discriminant]
+    simp [RankTwoBSD.Examples.E389]
+  ray := by decide
+
+theorem witnessNonSplitRay11_prime (T389 : ResidualCoefficients RankTwoBSD.Examples.E389 5) :
+    (witnessNonSplitRay11 T389).prime.val = 11 ∧ ¬ 5 ^ 2 ∣ (witnessNonSplitRay11 T389).prime.val - 1 :=
+  ⟨rfl, by change ¬ 5 ^ 2 ∣ 11 - 1; decide⟩
+
 end InputsWitnesses
 
 #print axioms invLog11_surjective
@@ -451,5 +473,6 @@ end InputsWitnesses
 #print axioms witnessExcess3_vanishes_below_three
 #print axioms witnessZeroControl
 #print axioms toRayPrime_preserves_prime
+#print axioms witnessNonSplitRay11_prime
 
 end GeminiAuditDepth1
