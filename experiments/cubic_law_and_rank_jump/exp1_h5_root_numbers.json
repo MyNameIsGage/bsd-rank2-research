@@ -1,0 +1,344 @@
+{
+  "deliverable": "1_conductors_tau_action_and_root_numbers",
+  "curve": "389a1",
+  "field": "Q(sqrt(-19))",
+  "p": 5,
+  "pari_class_groups": {
+    "CL_F": [
+      "[]",
+      "2"
+    ],
+    "BNR_5": [
+      "[4, 2]"
+    ],
+    "BNR_P5_SQ": [
+      "[10]"
+    ],
+    "BNR_PBAR_SQ": [
+      "[10]"
+    ],
+    "BNR_25": [
+      "[20, 10]"
+    ],
+    "RING_5": [
+      "4"
+    ],
+    "RING_25": [
+      "20"
+    ]
+  },
+  "characters_classified": {
+    "chi_p5": {
+      "description": "Wave-4 single-prime ray-class character mod p_5^2 where p_5 = (omega), omega = (1+sqrt(-19))/2",
+      "hecke_conductor_ideal": "p_5^2 = (omega^2)",
+      "conductor_norm": 25,
+      "rankin_selberg_N_L": "389^2 * 19^2 * 25^2",
+      "sqrt_N_L": 184775,
+      "tau_action": "tau(chi_{p_5}^k) = chi_{pbar_5}^k != chi_{p_5}^{+-k}",
+      "galois_over_Q": false,
+      "self_dual": false,
+      "vanishing_forced_by_root_number": false
+    },
+    "chi_anti_5": {
+      "description": "Anticyclotomic dihedral ring-class character chi_{p_5} * chi_{pbar_5}^{-1} cutting out H_5^+ / F inside Pic(Z + 25 O_F) = C_20",
+      "hecke_conductor_ideal": "25 O_F = p_5^2 * pbar_5^2",
+      "conductor_norm": 625,
+      "rankin_selberg_N_L": "389^2 * 19^2 * 625^2",
+      "sqrt_N_L": 4619375,
+      "tau_action": "tau(chi_{anti,5}^k) = chi_{anti,5}^{-k} = conj(chi_{anti,5}^k)",
+      "galois_over_Q": "Dihedral D_5 of order 10",
+      "self_dual": true,
+      "vanishing_forced_by_root_number": true
+    },
+    "chi_cyc_5": {
+      "description": "Cyclotomic character chi_{p_5} * chi_{pbar_5} = psi_5 o N_{F/Q} cutting out F * Q(zeta_25)^{mu_4} / F (where Q(zeta_25)^{mu_4} is the unique degree-5 subfield of Q(zeta_25)^+)",
+      "hecke_conductor_ideal": "25 O_F = p_5^2 * pbar_5^2",
+      "conductor_norm": 625,
+      "sqrt_N_L": 4619375,
+      "tau_action": "tau(chi_{cyc,5}^k) = chi_{cyc,5}^k",
+      "galois_over_Q": "Abelian C_10 = C_2 x C_5",
+      "L_factorization": "L(E/Q, psi_5^k, s) * L(E^(-19)/Q, psi_5^k, s) != 0 at s=1 (Wave 4 v_pi = 3)"
+    }
+  },
+  "gauss_sum_identities": {
+    "p=5": {
+      "k=1": {
+        "teichmuller_a_k": 1,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 1/25)"
+      },
+      "k=2": {
+        "teichmuller_a_k": 7,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 7/25)"
+      },
+      "k=3": {
+        "teichmuller_a_k": 18,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 18/25)"
+      },
+      "k=4": {
+        "teichmuller_a_k": 24,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 24/25)"
+      }
+    },
+    "p=7": {
+      "k=1": {
+        "teichmuller_a_k": 1,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 1/49)"
+      },
+      "k=2": {
+        "teichmuller_a_k": 30,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 30/49)"
+      },
+      "k=3": {
+        "teichmuller_a_k": 31,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 31/49)"
+      },
+      "k=4": {
+        "teichmuller_a_k": 18,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 18/49)"
+      },
+      "k=5": {
+        "teichmuller_a_k": 19,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 19/49)"
+      },
+      "k=6": {
+        "teichmuller_a_k": 48,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 48/49)"
+      }
+    },
+    "p=13": {
+      "k=1": {
+        "teichmuller_a_k": 1,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 1/169)"
+      },
+      "k=2": {
+        "teichmuller_a_k": 80,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 80/169)"
+      },
+      "k=3": {
+        "teichmuller_a_k": 146,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 146/169)"
+      },
+      "k=4": {
+        "teichmuller_a_k": 147,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 147/169)"
+      },
+      "k=5": {
+        "teichmuller_a_k": 70,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 70/169)"
+      },
+      "k=6": {
+        "teichmuller_a_k": 19,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 19/169)"
+      },
+      "k=7": {
+        "teichmuller_a_k": 150,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 150/169)"
+      },
+      "k=8": {
+        "teichmuller_a_k": 99,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 99/169)"
+      },
+      "k=9": {
+        "teichmuller_a_k": 22,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 22/169)"
+      },
+      "k=10": {
+        "teichmuller_a_k": 23,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 23/169)"
+      },
+      "k=11": {
+        "teichmuller_a_k": 89,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 89/169)"
+      },
+      "k=12": {
+        "teichmuller_a_k": 168,
+        "exact_gauss_sum_over_p": "exp(2*pi*i * 168/169)"
+      }
+    }
+  },
+  "single_prime_root_numbers_k1_to_4": [
+    {
+      "k": 1,
+      "teichmuller_a_k": 1,
+      "e_NE": 3,
+      "e_DF": 4,
+      "e_pbar": 1,
+      "kronecker_DF_NE": 1,
+      "local_phases_over_2pi": {
+        "infty": "0",
+        "ell=389": "3/5",
+        "ram_DF(19)": "3/10",
+        "p_5": "7/25",
+        "pbar_5": "0"
+      },
+      "global_phase_over_2pi": "9/50",
+      "global_phase_50ths": "9/50",
+      "w_real_imag": [
+        0.42577929156507266,
+        0.9048270524660196
+      ],
+      "is_plus_or_minus_one": false,
+      "vanishing_forced_by_root_number": false
+    },
+    {
+      "k": 2,
+      "teichmuller_a_k": 7,
+      "e_NE": 1,
+      "e_DF": 3,
+      "e_pbar": 2,
+      "kronecker_DF_NE": 1,
+      "local_phases_over_2pi": {
+        "infty": "0",
+        "ell=389": "1/5",
+        "ram_DF(19)": "1/10",
+        "p_5": "24/25",
+        "pbar_5": "0"
+      },
+      "global_phase_over_2pi": "13/50",
+      "global_phase_50ths": "13/50",
+      "w_real_imag": [
+        -0.0627905195293134,
+        0.9980267284282716
+      ],
+      "is_plus_or_minus_one": false,
+      "vanishing_forced_by_root_number": false
+    },
+    {
+      "k": 3,
+      "teichmuller_a_k": 18,
+      "e_NE": 4,
+      "e_DF": 2,
+      "e_pbar": 3,
+      "kronecker_DF_NE": 1,
+      "local_phases_over_2pi": {
+        "infty": "0",
+        "ell=389": "4/5",
+        "ram_DF(19)": "9/10",
+        "p_5": "1/25",
+        "pbar_5": "0"
+      },
+      "global_phase_over_2pi": "37/50",
+      "global_phase_50ths": "37/50",
+      "w_real_imag": [
+        -0.06279051952931321,
+        -0.9980267284282716
+      ],
+      "is_plus_or_minus_one": false,
+      "vanishing_forced_by_root_number": false
+    },
+    {
+      "k": 4,
+      "teichmuller_a_k": 24,
+      "e_NE": 2,
+      "e_DF": 1,
+      "e_pbar": 4,
+      "kronecker_DF_NE": 1,
+      "local_phases_over_2pi": {
+        "infty": "0",
+        "ell=389": "2/5",
+        "ram_DF(19)": "7/10",
+        "p_5": "18/25",
+        "pbar_5": "0"
+      },
+      "global_phase_over_2pi": "41/50",
+      "global_phase_50ths": "41/50",
+      "w_real_imag": [
+        0.4257792915650718,
+        -0.9048270524660199
+      ],
+      "is_plus_or_minus_one": false,
+      "vanishing_forced_by_root_number": false
+    }
+  ],
+  "anticyclotomic_root_numbers_k1_to_4": [
+    {
+      "k": 1,
+      "local_root_numbers": {
+        "infty": 1,
+        "ell=389": 1,
+        "ell=19": -1,
+        "p_5_individual_phase_over_2pi": "12/25",
+        "pbar_5_individual_phase_over_2pi": "13/25",
+        "ell=5_product": 1
+      },
+      "global_root_number": -1,
+      "dirichlet_coefficients_real": true,
+      "vanishing_forced_by_root_number": true
+    },
+    {
+      "k": 2,
+      "local_root_numbers": {
+        "infty": 1,
+        "ell=389": 1,
+        "ell=19": -1,
+        "p_5_individual_phase_over_2pi": "9/25",
+        "pbar_5_individual_phase_over_2pi": "16/25",
+        "ell=5_product": 1
+      },
+      "global_root_number": -1,
+      "dirichlet_coefficients_real": true,
+      "vanishing_forced_by_root_number": true
+    },
+    {
+      "k": 3,
+      "local_root_numbers": {
+        "infty": 1,
+        "ell=389": 1,
+        "ell=19": -1,
+        "p_5_individual_phase_over_2pi": "16/25",
+        "pbar_5_individual_phase_over_2pi": "9/25",
+        "ell=5_product": 1
+      },
+      "global_root_number": -1,
+      "dirichlet_coefficients_real": true,
+      "vanishing_forced_by_root_number": true
+    },
+    {
+      "k": 4,
+      "local_root_numbers": {
+        "infty": 1,
+        "ell=389": 1,
+        "ell=19": -1,
+        "p_5_individual_phase_over_2pi": "13/25",
+        "pbar_5_individual_phase_over_2pi": "12/25",
+        "ell=5_product": 1
+      },
+      "global_root_number": -1,
+      "dirichlet_coefficients_real": true,
+      "vanishing_forced_by_root_number": true
+    }
+  ],
+  "wave4_6case_crosscheck": [
+    {
+      "case": "389a1,d=4,p=5",
+      "exact_phase_over_2pi": "39/50",
+      "abs_diff_vs_wave4_numerical": 1.6358116475309243e-13
+    },
+    {
+      "case": "389a1,d=19,p=5",
+      "exact_phase_over_2pi": "9/50",
+      "abs_diff_vs_wave4_numerical": 3.182232944942239e-13
+    },
+    {
+      "case": "389a1,d=11,p=5",
+      "exact_phase_over_2pi": "39/50",
+      "abs_diff_vs_wave4_numerical": 2.0461215573847905e-12
+    },
+    {
+      "case": "433a1,d=3,p=7",
+      "exact_phase_over_2pi": "67/98",
+      "abs_diff_vs_wave4_numerical": 1.2432168171746679e-13
+    },
+    {
+      "case": "389a1,d=19,p=7",
+      "exact_phase_over_2pi": "67/98",
+      "abs_diff_vs_wave4_numerical": 4.770221125698193e-13
+    },
+    {
+      "case": "389a1,d=4,p=13",
+      "exact_phase_over_2pi": "225/338",
+      "abs_diff_vs_wave4_numerical": 4.750208039694231e-12
+    }
+  ],
+  "elapsed_s": 0.037
+}

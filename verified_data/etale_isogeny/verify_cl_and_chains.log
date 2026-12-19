@@ -1,0 +1,58 @@
+=== 1. Exact maximal-order splitting-at-3 class group quotient (Cl(O_L)/<[p_3]>)[3] ===
+  D= -23  Cl=[3]       h= 3  ord([p_3])= 3  dim_F3(Cl/<[p_3]>)=0
+  D= -59  Cl=[3]       h= 3  ord([p_3])= 3  dim_F3(Cl/<[p_3]>)=0
+  D= -83  Cl=[3]       h= 3  ord([p_3])= 3  dim_F3(Cl/<[p_3]>)=0
+  D=-107  Cl=[3]       h= 3  ord([p_3])= 3  dim_F3(Cl/<[p_3]>)=0
+  D=-239  Cl=[15]      h=15  ord([p_3])= 5  dim_F3(Cl/<[p_3]>)=1
+  D= 229  Cl=[3]       h= 3  ord([p_3])= 3  dim_F3(Cl/<[p_3]>)=0
+  D= 316  Cl=[3]       h= 3  ord([p_3])= 3  dim_F3(Cl/<[p_3]>)=0
+
+=== 2. Exact 2-step etale p^2-isogeny algebraic formula for s_2(E_2) mod p^2 ===
+  CHAIN 10051b1 -> 10051b2 -> 10051b3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 1015b1 -> 1015b2 -> 1015b3 (p=3): u=(1,1) s2(E2)=6 alg=6 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 1027a1 -> 1027a2 -> 1027a3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 10816bf1 -> 10816bf2 -> 10816bf3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 1183a1 -> 1183a2 -> 1183a3 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1216o1 -> 1216o2 -> 1216o3 (p=3): u=(1,1) s2(E2)=4 alg=4 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1216q1 -> 1216q2 -> 1216q3 (p=3): u=(1,1) s2(E2)=8 alg=8 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 13013a1 -> 13013a2 -> 13013a3 (p=3): u=(1,1) s2(E2)=8 alg=8 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 13351b1 -> 13351b2 -> 13351b3 (p=3): u=(1,1) s2(E2)=7 alg=7 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 1358b1 -> 1358b2 -> 1358b3 (p=3): u=(1,1) s2(E2)=1 alg=1 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1369a1 -> 1369a2 -> 1369a3 (p=3): u=(1,1) s2(E2)=1 alg=1 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 13760t1 -> 13760t2 -> 13760t3 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1430d1 -> 1430d2 -> 1430d3 (p=3): u=(1,1) s2(E2)=4 alg=4 (mod 9), v_modp2=4, v_exact=22
+  CHAIN 1495c1 -> 1495c2 -> 1495c3 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1526c1 -> 1526c2 -> 1526c3 (p=3): u=(1,1) s2(E2)=4 alg=4 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1570c1 -> 1570c2 -> 1570c3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=5, v_exact=22
+  CHAIN 1694f1 -> 1694f3 -> 1694f5 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 1694f2 -> 1694f4 -> 1694f6 (p=3): u=(1,1) s2(E2)=0 alg=0 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 1936g1 -> 1936g2 -> 1936g3 (p=5): u=(1,1) s2(E2)=3 alg=3 (mod 25), v_modp2=2, v_exact=22
+  CHAIN 19573a1 -> 19573a2 -> 19573a3 (p=3): u=(1,1) s2(E2)=6 alg=6 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 2093f1 -> 2093f2 -> 2093f3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 2110a1 -> 2110a2 -> 2110a3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 2135c1 -> 2135c2 -> 2135c3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 2170c1 -> 2170c2 -> 2170c3 (p=3): u=(1,1) s2(E2)=0 alg=0 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 254a1 -> 254a2 -> 254a3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 26110k1 -> 26110k2 -> 26110k3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 31040ba1 -> 31040ba2 -> 31040ba3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 35321c1 -> 35321c2 -> 35321c3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 37037e1 -> 37037e2 -> 37037e3 (p=3): u=(1,1) s2(E2)=1 alg=1 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 38570h1 -> 38570h2 -> 38570h3 (p=3): u=(1,1) s2(E2)=8 alg=8 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 39370e1 -> 39370e2 -> 39370e3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 39446l1 -> 39446l2 -> 39446l3 (p=3): u=(1,1) s2(E2)=1 alg=1 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 4123c1 -> 4123c2 -> 4123c3 (p=3): u=(1,1) s2(E2)=7 alg=7 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 430c1 -> 430c2 -> 430c3 (p=3): u=(1,1) s2(E2)=1 alg=1 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 682a1 -> 682a2 -> 682a3 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 7406d1 -> 7406d3 -> 7406d5 (p=3): u=(1,1) s2(E2)=0 alg=0 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 7406d2 -> 7406d4 -> 7406d6 (p=3): u=(1,1) s2(E2)=4 alg=4 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 7826f1 -> 7826f2 -> 7826f3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 784j1 -> 784j3 -> 784j5 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=7, v_exact=22
+  CHAIN 784j2 -> 784j4 -> 784j6 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 794d1 -> 794d2 -> 794d3 (p=3): u=(1,1) s2(E2)=3 alg=3 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 854b1 -> 854b2 -> 854b3 (p=3): u=(1,1) s2(E2)=5 alg=5 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 8710h1 -> 8710h2 -> 8710h3 (p=3): u=(1,1) s2(E2)=4 alg=4 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 91b1 -> 91b2 -> 91b3 (p=3): u=(1,1) s2(E2)=6 alg=6 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 9709b1 -> 9709b2 -> 9709b3 (p=3): u=(1,1) s2(E2)=4 alg=4 (mod 9), v_modp2=3, v_exact=22
+  CHAIN 973b1 -> 973b2 -> 973b3 (p=3): u=(1,1) s2(E2)=0 alg=0 (mod 9), v_modp2=2, v_exact=22
+  CHAIN 9842d1 -> 9842d2 -> 9842d3 (p=3): u=(1,1) s2(E2)=2 alg=2 (mod 9), v_modp2=4, v_exact=22
+ALL 47/47 2-step etale chains PASSED!

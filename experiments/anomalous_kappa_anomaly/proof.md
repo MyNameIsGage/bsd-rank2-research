@@ -51,11 +51,11 @@ $$
 =\pm\left(\frac{d_{U+V}}{d_{U-V}}\right)^p\frac{F(-V)}{F(V)} .
 $$
 
-**Formal calculation.** Remove the vertical order at $p$ by scaling $F$. On the formal disk at $O$,
+**Formal calculation.** Remove the vertical order at $p$ by scaling $F$. On the open formal disk $|t|_p < 1$ over $\mathbf C_p$,
 $$
 h(X)=F(X)\sigma(X+pU)\sigma(X)^{p-1}
 $$
-is a unit of $\mathbf Z_p[[t]]$. Indeed the two poles are cancelled by $t(X+pU)t(X)^{p-1}$, the zero at $-U$ lies off the disk, and $\sigma(t)/t$ is a unit series. Substitution of the formal translate is valid because $pU$ reduces to $O$. As $\sigma$ is odd under inversion and $p-1$ is even, polarizing the height at $pU\pm V$ gives
+is a unit of $\mathbf Z_p[[t]]$. Indeed, on the open disk over $\mathbf C_p$, $F$ has no zeros (the zero at $-U$ lies off the disk), a simple pole at $-pU$, and a pole of order $p-1$ at $O$. Since $\sigma(t)/t\in 1+t\mathbf Z_p[[t]]$ is a unit series and $pU$ reduces to $O$, the formal translate $\sigma(F_G(t,t_{pU}))$ has unit linear coefficient, hence Weierstrass degree $1$ with its unique zero in the open disk at $t_{-pU}$; similarly $\sigma(t)^{p-1}$ has a zero of order $p-1$ at $O$ and no other zeros on the open disk. Thus $h$ has neither zeros nor poles on the open disk over $\mathbf C_p$, so by Weierstrass preparation $h(t)$ is $p^k$ times a unit of $\mathbf Z_p[[t]]$; removing the vertical order at $p$ makes $k=0$, i.e. $h\in\mathbf Z_p[[t]]^\times$. As $\sigma$ is odd under inversion and $p-1$ is even, polarizing the height at $pU\pm V$ gives
 $$
 2\langle pU,V\rangle=
 \frac{p}{L}\log_p\frac{d_{U+V}}{d_{U-V}}+
@@ -103,4 +103,8 @@ $$
 $$
 The last step uses $a_W^{p-1}\equiv1\bmod p^2$. This tests the split second digit with exact rational group operations.
 
-The proof uses the manuscript's canonical Mazur–Tate height and sigma integrality, the standard group law and the cited minimal-model fact. It requires no BSD, main conjecture, finiteness of Sha or new preprint assumption. Independent cross-audit is pending.
+**External inputs.** The proof requires no BSD conjecture, Iwasawa main conjecture, finiteness of $\Sha$, or unrefereed preprint assumption. It relies solely on the standard elliptic group law and four explicit external results (checked in [the independent Claude audit](../../synthesis/kappa_anomaly_audit.md), verdict **PASS**):
+1. Mazur–Tate integrality of the canonical $p$-adic $\sigma$-function $\sigma(t)/t\in 1+t\mathbf Z_p[[t]]$ (Mazur–Tate, *Duke Math. J.* 62, 1991, Thm. 3.1) and the Mazur–Stein–Tate $p$-adic height formula (*Doc. Math.* 2006);
+2. Integrality of Katz's $p$-adic Eisenstein series $E_2\in\mathbf Z_p$ at good ordinary primes (Katz, *Ann. of Math.* 104, 1976);
+3. Smoothness and connectedness of the Néron identity component of a minimal Weierstrass model ([Brian Conrad, *Minimal models for elliptic curves*, Thm. 5.5](https://math.stanford.edu/~conrad/papers/minimalmodel.pdf#page=14), expository notes);
+4. Division-polynomial denominator scaling $d(mP)=f_m(P)d(P)^{m^2}$ up to units for non-torsion points in the bad identity components (Balakrishnan–Çiperiani–Stein, *Math. Comp.* 84, 2015, Prop. 5.2, used in the companion [order-ten calculation](order10.md)).

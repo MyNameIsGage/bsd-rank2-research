@@ -1,0 +1,16 @@
+Loaded 50 unique rank-2 curves (N<=2500, tors=1, sha=1) for supersingular scan.
+Total good SS pairs (N<=2500, p<=37): 31
+  v_p(R_w) >= 1:         1 -> [('1613a1', 1613, 1, 5, 1, 0, 0)]
+  v_p(R_phiw) >= 1:      0 -> []
+  v_p(2*R_w+R_phiw) >=1: 1 -> [('2059a1', 2059, 1, 7, 0, 0, 2)]
+
+=== PART B: Exact theta_1..theta_4 vs Dieudonne Regulators [R_w, R_phiw] (mod p & mod p^2) ===
+  EXACT|1613a1|N=1613|p=5|cinf=2|tam=1|prat=1|vw=1|vpw=0|Rw2=10|Rpw2=7|2Rw+Rpw2=2|th1_c2=0|th2_c2=20|th2_pp1=14|q2_c2=4|th3_c2=100|th3_sh=5|q3_c2=20
+  EXACT|2059a1|N=2059|p=7|cinf=1|tam=1|prat=1|vw=0|vpw=0|Rw2=44|Rpw2=10|2Rw+Rpw2=0|th1_c2=30|th2_c2=49|th2_pp1=42|q2_c2=28|th3_c2=84|th3_sh=5|q3_c2=12
+  EXACT|1483a1|N=1483|p=5|cinf=1|tam=1|prat=1|vw=0|vpw=0|Rw2=11|Rpw2=24|2Rw+Rpw2=21|th1_c2=11|th2_c2=80|th2_pp1=1|q2_c2=16|th3_c2=45|th3_sh=14|q3_c2=9
+  EXACT|1933a1|N=1933|p=7|cinf=1|tam=1|prat=1|vw=0|vpw=0|Rw2=46|Rpw2=44|2Rw+Rpw2=38|th1_c2=39|th2_c2=70|th2_pp1=45|q2_c2=10|th3_c2=70|th3_sh=38|q3_c2=10
+  EXACT|2117a1|N=2117|p=5|cinf=2|tam=1|prat=1|vw=0|vpw=0|Rw2=17|Rpw2=17|2Rw+Rpw2=1|th1_c2=14|th2_c2=85|th2_pp1=17|q2_c2=2|th3_c2=5|th3_sh=6|q3_c2=1
+
+=== PART C: First-ever theta_2 (c_2^- mod 107) computation on 389a1 at p = 107 ===
+  SS389_TH2|p=107|Rw=43|Rpw=59|2Rw+Rpw=38|th2_c0=0|th2_c1=0|th2_c2_mod_p2=8132|th2_c2_div_p=76|th2_cpp1_mod_p=76
+Part C elapsed: 1.54s (total 1.95s)

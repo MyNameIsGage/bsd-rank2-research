@@ -1,0 +1,18 @@
+{
+  "gp_lines": [
+    "S2MTT|389a1|N=389|p=389|cinf=2|tam=1|ordq=1|v_detH2=13|v_s2diff=7|v_Rdiff=10|v_L=0|v_R=0|LR_modp=355",
+    "S2MTT|433a1|N=433|p=433|cinf=1|tam=1|ordq=1|v_detH2=13|v_s2diff=8|v_Rdiff=11|v_L=0|v_R=0|LR_modp=325",
+    "S2MTT|563a1|N=563|p=563|cinf=1|tam=1|ordq=1|v_detH2=13|v_s2diff=8|v_Rdiff=11|v_L=0|v_R=0|LR_modp=120",
+    "S2MTT|571b1|N=571|p=571|cinf=1|tam=1|ordq=1|v_detH2=13|v_s2diff=8|v_Rdiff=11|v_L=0|v_R=0|LR_modp=186",
+    "S2MTT|643a1|N=643|p=643|cinf=1|tam=1|ordq=1|v_detH2=13|v_s2diff=8|v_Rdiff=11|v_L=0|v_R=0|LR_modp=393",
+    "S2MTT|997b1|N=997|p=997|cinf=2|tam=1|ordq=1|v_detH2=13|v_s2diff=7|v_Rdiff=10|v_L=0|v_R=0|LR_modp=74",
+    "S2MTT|1613a1|N=1613|p=1613|cinf=2|tam=1|ordq=1|v_detH2=13|v_s2diff=7|v_Rdiff=10|v_L=0|v_R=0|LR_modp=1413",
+    "S2MTT|1615a1|N=1615|p=5|cinf=2|tam=8|ordq=4|v_detH2=13|v_s2diff=-1|v_Rdiff=2|v_L=0|v_R=1|LR_modp=0",
+    "S2MTT|1141a1|N=1141|p=7|cinf=1|tam=5|ordq=5|v_detH2=13|v_s2diff=-1|v_Rdiff=2|v_L=0|v_R=0|LR_modp=3",
+    "S2MTT|2023b1|N=2023|p=7|cinf=2|tam=3|ordq=3|v_detH2=13|v_s2diff=-1|v_Rdiff=2|v_L=0|v_R=0|LR_modp=4",
+    "DEEPMT|1615a1|p=5|n=6|Q=3125|cinf=2|tam=8|ordq=4|M=323|c0=0|c1=0|c2=0|c3=1340|pred_cinf_tamaway=1340|pred_tamaway=670|pred_cinf_tam=2235|c4=1650|c4_plus=580|c4_minus=1650|s_sgn=1|c5=1115|c6=10|a3z=3*5 + 3*5^2 + 2*5^4 + O(5^5)|a4z=O(5^5)|a5z=4*5 + 5^2 + 3*5^3 + 5^4 + O(5^5)|a6z=O(5^5)",
+    "DEEPMT|1141a1|p=7|n=5|Q=2401|cinf=1|tam=5|ordq=5|M=163|c0=0|c1=0|c2=0|c3=176|pred_cinf_tamaway=1956|pred_tamaway=1956|pred_cinf_tam=176|c4=1014|c4_plus=859|c4_minus=1014|s_sgn=1|c5=2037|c6=498|a3z=1 + 4*7 + 3*7^2 + O(7^4)|a4z=O(7^4)|a5z=6*7 + 2*7^2 + 5*7^3 + O(7^4)|a6z=O(7^4)",
+    "DEEPMT|2023b1|p=7|n=5|Q=2401|cinf=2|tam=3|ordq=3|M=289|c0=0|c1=0|c2=0|c3=941|pred_cinf_tamaway=1114|pred_tamaway=557|pred_cinf_tam=941|c4=1121|c4_plus=858|c4_minus=1121|s_sgn=1|c5=2100|c6=1569|a3z=3 + 7 + 5*7^2 + 2*7^3 + O(7^4)|a4z=O(7^4)|a5z=1 + 5*7 + 5*7^2 + 2*7^3 + O(7^4)|a6z=O(7^4)"
+  ],
+  "elapsed_s": 0.425
+}

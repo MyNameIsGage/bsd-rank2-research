@@ -1,0 +1,11 @@
+KOLY_PRIMES|count=7|list=[71, 311, 461, 971, 1091, 1171, 1181]
+KUR_PAIR|l1=71|l2=311|n=22081|I_exp=1|delta_mod5=0
+KUR_PAIR|l1=71|l2=461|n=32731|I_exp=1|delta_mod5=0
+KUR_PAIR|l1=71|l2=971|n=68941|I_exp=1|delta_mod5=0
+KUR_PAIR|l1=71|l2=1091|n=77461|I_exp=1|delta_mod5=0
+KUR_PAIR|l1=71|l2=1171|n=83141|I_exp=1|delta_mod5=0
+KUR_PAIR|l1=71|l2=1181|n=83851|I_exp=1|delta_mod5=0
+KUR_PAIR|l1=311|l2=461|n=143371|I_exp=1|delta_mod5=0
+KUR_SUMMARY|pairs=7|nonzero_mod5=0
+CYCLOTOMIC|alpha_mod125=32|c0_mod25=0|c1_mod25=0|c2_mod25=0|c3_mod25=0
+Elapsed: 1.98s

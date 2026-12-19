@@ -1,0 +1,95 @@
+=== PART 3A: Rank-3 Curve 5077a1 (N = 5077, q in {5, 7, 11, 13, 661}) ===
+  R3_INFO|N=5077|tam=1|cinf=2|iso=1|ap661=10|disc=5077
+  R3_MS|Dden=1
+  R3_WIT|5|11|2|0|2|0|0|0|0
+  R3_WIT|5|31|6|0|3|0|0|0|4
+  R3_WIT|5|41|8|0|6|0|0|0|1
+  R3_WIT|5|61|12|0|2|0|0|0|1
+  R3_WIT|5|71|14|1|7|0|0|0|1
+  R3_WIT|7|29|4|0|2|0|0|0|0
+  R3_WIT|7|43|6|0|3|0|0|0|5
+  R3_WIT|7|71|10|0|7|0|0|0|0
+  R3_WIT|7|113|16|1|3|0|0|0|2
+  R3_WIT|7|127|18|0|3|0|0|0|5
+  R3_WIT|11|23|2|0|5|0|0|0|7
+  R3_WIT|11|67|6|0|2|0|0|0|2
+  R3_WIT|11|89|8|0|3|0|0|0|8
+  R3_WIT|11|199|18|0|3|0|0|0|10
+  R3_WIT|11|331|30|0|3|0|0|0|6
+  R3_WIT|13|53|4|0|2|0|0|0|11
+  R3_WIT|13|79|6|0|3|0|0|0|2
+  R3_WIT|13|131|10|0|2|0|0|0|2
+  R3_WIT|13|157|12|0|5|0|0|0|7
+  R3_WIT|13|313|24|0|10|0|0|0|2
+  R3_WIT|661|3967|6|0|6|0|0|0|114
+  R3_WIT|661|7933|12|0|2|0|0|0|395
+  R3_WIT|661|14543|22|0|5|0|0|0|212
+  R3_MT|5|11|0|1|0|0|0|0
+  R3_MT|5|31|0|1|3|4|1|4
+  R3_MT|5|41|0|1|2|1|4|1
+  R3_MT|5|101|0|1|1|3|2|3
+  R3_MT|7|29|0|1|0|0|0|0
+  R3_MT|7|43|0|1|1|5|2|5
+  R3_MT|7|113|1|1|6|2|5|2
+  R3_MT|7|127|0|1|1|5|2|5
+  R3_MT|11|23|0|1|2|7|4|7
+  R3_MT|11|67|0|1|10|2|9|2
+  R3_MT|11|89|0|1|7|8|3|8
+
+=== PART 3B: Rank-4 Curve 234446a1 (N = 234446, q in {5, 7, 11, 13, 157}) ===
+  OMEGA|1.486335923631667768
+  E0_2|P1|in_E0=0
+  E0_2|P2|in_E0=0
+  E0_2|P3|in_E0=1
+  E0_2|P4|in_E0=0
+  CAND|5|11|2|0
+  CAND|5|31|3|0
+  CAND|5|41|6|0
+  CAND|5|61|2|0
+  CAND|7|29|2|0
+  CAND|7|43|3|0
+  CAND|7|71|7|0
+  CAND|7|113|3|0
+  CAND|11|23|5|0
+  CAND|11|67|2|0
+  CAND|11|89|3|0
+  CAND|11|199|3|1
+  CAND|13|53|2|0
+  CAND|13|79|3|0
+  CAND|13|131|2|0
+  CAND|13|157|5|0
+  CAND|157|1571|2|0
+  Computed ellan(234446a1, 2400000) in 2.34s
+  Verified 32/32 holdout cusps against symbols.csv (m in 5,7,11,13) with 0 mismatches!
+  R4_WIT|q=  5|r=  11|k= 2|qr=0|c0..c3=0|c4_conn=  0|c4_full=  0|resid=1.6e-14 (0.000s)
+  R4_WIT|q=  5|r=  31|k= 6|qr=0|c0..c3=0|c4_conn=  0|c4_full=  0|resid=4.8e-14 (0.000s)
+  R4_WIT|q=  5|r=  41|k= 8|qr=0|c0..c3=0|c4_conn=  4|c4_full=  2|resid=4.6e-13 (0.000s)
+  R4_WIT|q=  5|r=  61|k=12|qr=0|c0..c3=0|c4_conn=  0|c4_full=  0|resid=3.7e-13 (0.000s)
+  R4_WIT|q=  7|r=  29|k= 4|qr=0|c0..c3=0|c4_conn=  3|c4_full=  5|resid=4.8e-14 (0.000s)
+  R4_WIT|q=  7|r=  43|k= 6|qr=0|c0..c3=0|c4_conn=  4|c4_full=  2|resid=5.2e-13 (0.000s)
+  R4_WIT|q=  7|r=  71|k=10|qr=0|c0..c3=0|c4_conn=  6|c4_full=  3|resid=7.6e-13 (0.000s)
+  R4_WIT|q=  7|r= 113|k=16|qr=0|c0..c3=0|c4_conn=  0|c4_full=  0|resid=8.1e-13 (0.001s)
+  R4_WIT|q= 11|r=  23|k= 2|qr=0|c0..c3=0|c4_conn=  7|c4_full=  9|resid=7.6e-14 (0.000s)
+  R4_WIT|q= 11|r=  67|k= 6|qr=0|c0..c3=0|c4_conn=  9|c4_full= 10|resid=2.4e-13 (0.000s)
+  R4_WIT|q= 11|r=  89|k= 8|qr=0|c0..c3=0|c4_conn=  0|c4_full=  0|resid=6.1e-13 (0.001s)
+  R4_WIT|q= 11|r= 199|k=18|qr=1|c0..c3=0|c4_conn=  4|c4_full=  2|resid=6.4e-13 (0.001s)
+  R4_WIT|q= 13|r=  53|k= 4|qr=0|c0..c3=0|c4_conn=  8|c4_full=  4|resid=3.7e-14 (0.000s)
+  R4_WIT|q= 13|r=  79|k= 6|qr=0|c0..c3=0|c4_conn=  1|c4_full=  7|resid=4.5e-13 (0.000s)
+  R4_WIT|q= 13|r= 131|k=10|qr=0|c0..c3=0|c4_conn=  5|c4_full=  9|resid=3.6e-13 (0.001s)
+  R4_WIT|q= 13|r= 157|k=12|qr=0|c0..c3=0|c4_conn=  3|c4_full=  8|resid=2.1e-13 (0.001s)
+  R4_WIT|q=157|r=1571|k=10|qr=0|c0..c3=0|c4_conn= 51|c4_full=104|resid=1.9e-09 (0.006s)
+  R4_MT|q=5|r=11|Jtot=1|detH=0|c4_full=0|Jdet=+0/-0|c4_conn=0|2Jdet=+0/-0
+  R4_MT|q=5|r=31|Jtot=1|detH=0|c4_full=0|Jdet=+0/-0|c4_conn=0|2Jdet=+0/-0
+  R4_MT|q=5|r=41|Jtot=1|detH=3|c4_full=2|Jdet=+3/-2|c4_conn=4|2Jdet=+1/-4
+  R4_MT|q=5|r=61|Jtot=1|detH=0|c4_full=0|Jdet=+0/-0|c4_conn=0|2Jdet=+0/-0
+  R4_MT|q=7|r=43|Jtot=1|detH=5|c4_full=2|Jdet=+5/-2|c4_conn=4|2Jdet=+3/-4
+  R4_MT|q=7|r=71|Jtot=1|detH=4|c4_full=3|Jdet=+4/-3|c4_conn=6|2Jdet=+1/-6
+  R4_MT|q=7|r=113|Jtot=1|detH=0|c4_full=0|Jdet=+0/-0|c4_conn=0|2Jdet=+0/-0
+  R4_MT|q=11|r=23|Jtot=1|detH=2|c4_full=9|Jdet=+2/-9|c4_conn=7|2Jdet=+4/-7
+  R4_MT|q=11|r=67|Jtot=1|detH=1|c4_full=10|Jdet=+1/-10|c4_conn=9|2Jdet=+2/-9
+  R4_MT|q=11|r=199|Jtot=1|detH=9|c4_full=2|Jdet=+9/-2|c4_conn=4|2Jdet=+7/-4
+  R4_MT|q=13|r=79|Jtot=1|detH=6|c4_full=7|Jdet=+6/-7|c4_conn=1|2Jdet=+12/-1
+  R4_MT|q=13|r=131|Jtot=1|detH=4|c4_full=9|Jdet=+4/-9|c4_conn=5|2Jdet=+8/-5
+  R4_MT|q=13|r=157|Jtot=1|detH=5|c4_full=8|Jdet=+5/-8|c4_conn=3|2Jdet=+10/-3
+
+Saved rank3_rank4_blitz_results.json (SHA-256: 6a8a14f80a620b94c7abff450ede012079d6500f5dcf2ce258f3695f7b1d2d61) in 3.40s

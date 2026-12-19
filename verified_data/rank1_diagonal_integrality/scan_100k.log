@@ -1,0 +1,9 @@
+Scan 389a1 + K=Q(sqrt(-139)) for 5 <= q <= 100,000 (q != 389):
+  Good ordinary: 9561 (inert=4792, ramified=1, split_irreg=1582, split_reg=3186)
+  Supersingular: 28 (inert=10, split_irreg=7, split_reg=11)
+  Anomalous (split reg): 3 -> [859, 1951, 78787]
+  E_1(f)=0 (split reg, a_q=+-1): 9 -> [[409, -1], [859, 1], [1229, -1], [1373, -1], [1951, 1], [2341, -1], [34501, -1], [78787, 1], [94309, -1]]
+  CM adjoint Euler zero (split reg): 1 -> [[7, -5]]
+  Single log vanishing v_q(logP)>=2: 1 -> [[499, 2]]
+  Single log vanishing v_q(logQ)>=2: 3 -> [[17, 2], [227, 2], [86629, 2]]
+  Double formal-log vanishing v_q(Log_q(P^Q))>=2: 0 -> []

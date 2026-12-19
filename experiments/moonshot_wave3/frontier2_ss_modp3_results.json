@@ -1,0 +1,82 @@
+{
+  "partA_modp3": [
+    "MODP3|1613a1|p=5|cinf=2|Rw=85|Rpw=32|obs_p=55|pred_p=55|diff_p=0|obs_m=84|pred_m=84|diff_m=0",
+    "MODP3|1483a1|p=5|cinf=1|Rw=86|Rpw=124|obs_p=41|pred_p=41|diff_p=0|obs_m=51|pred_m=51|diff_m=0",
+    "MODP3|2117a1|p=5|cinf=2|Rw=17|Rpw=67|obs_p=24|pred_p=24|diff_p=0|obs_m=32|pred_m=32|diff_m=0",
+    "MODP3|2059a1|p=7|cinf=1|Rw=240|Rpw=304|obs_p=135|pred_p=135|diff_p=0|obs_m=SKIPPED|pred_m=SKIPPED|diff_m=SKIPPED",
+    "MODP3|1933a1|p=7|cinf=1|Rw=340|Rpw=93|obs_p=88|pred_p=88|diff_p=0|obs_m=SKIPPED|pred_m=SKIPPED|diff_m=SKIPPED"
+  ],
+  "partB_389a1_107_theta3": {
+    "c0": 0,
+    "c1": 0,
+    "c2_mod_p3": 357166,
+    "obs_div_p_mod_p2": 3338,
+    "pred_coupled_mod_p2": 3338,
+    "pred_naive_mod_p2": 3231,
+    "coupled_exact_match": true,
+    "elapsed_s": 4.544
+  },
+  "partC_53295337a1_ss3": {
+    "gp_lines": [
+      "SS3_REG|53295337a1|sha=9|v3_Rw=2|v3_Rpw=0|v3_plus=1|v3_minus=0|sha_plus_mod81=54|sha_minus_mod27=9",
+      "SS3_REG|1531_ctrl|sha=1|v3_Rw=0|v3_Rpw=0|v3_plus=0|v3_minus=0|sha_plus_mod81=13|sha_minus_mod27=2"
+    ],
+    "layer_checks": {
+      "53295337a1": {
+        "sha": 9,
+        "th1_c2": -3,
+        "th2_c2": 9,
+        "th3_c2": -2835,
+        "th1_mod3_obs_vs_pred": [
+          0,
+          0,
+          true
+        ],
+        "th2_div3_mod3_obs_vs_pred": [
+          0,
+          0,
+          true
+        ],
+        "th3_div3_mod9_obs_vs_pred": [
+          0,
+          0,
+          true
+        ],
+        "th3_div3_mod81_obs_vs_pos_neg": [
+          27,
+          54,
+          27
+        ],
+        "note_theta4": "theta_4_m243 not stored in probe_53295337_ss3.json; theta_1..theta_3 verified."
+      },
+      "1531_ctrl": {
+        "sha": 1,
+        "th1_c2": -1,
+        "th2_c2": -3,
+        "th3_c2": 363,
+        "th1_mod3_obs_vs_pred": [
+          2,
+          2,
+          true
+        ],
+        "th2_div3_mod3_obs_vs_pred": [
+          2,
+          2,
+          true
+        ],
+        "th3_div3_mod9_obs_vs_pred": [
+          4,
+          4,
+          true
+        ],
+        "th3_div3_mod81_obs_vs_pos_neg": [
+          40,
+          13,
+          68
+        ],
+        "note_theta4": "theta_4_m243 not stored in probe_53295337_ss3.json; theta_1..theta_3 verified."
+      }
+    }
+  },
+  "elapsed_s": 9.755
+}

@@ -1,0 +1,5 @@
+TAMQ|1141a1|q=5|N=1141|tam=5|iso=1|bad_ell=7|P_in_E0=0|Q_in_E0=0|hits_Phi=1|nz=9/10|first5=[[11, 4], [31, 3], [41, 4], [61, 1], [71, 3]]
+TAMQ|2406c1|q=7|N=2406|tam=14|iso=1|bad_ell=3|P_in_E0=0|Q_in_E0=0|hits_Phi=1|nz=9/10|first5=[[29, 1], [43, 2], [71, 1], [113, 6], [127, 3]]
+TAMQ|2534g1|q=13|N=2534|tam=26|iso=1|bad_ell=2|P_in_E0=0|Q_in_E0=0|hits_Phi=1|nz=8/10|first5=[[53, 2], [79, 8], [131, 0], [157, 4], [313, 12]]
+TAMQ|2678i1|q=11|N=2678|tam=11|iso=1|bad_ell=2|P_in_E0=0|Q_in_E0=0|hits_Phi=1|nz=9/10|first5=[[23, 1], [67, 3], [89, 9], [199, 8], [331, 0]]
+Elapsed: 0.74s

@@ -1,0 +1,131 @@
+{
+  "class_group_witnesses_D_neg239": {
+    "class_group": [
+      15
+    ],
+    "dim_F3_Cl_mod_p3": 1,
+    "discriminant": -239,
+    "ord_p3_in_Cl": 5,
+    "witnesses": [
+      {
+        "N": 2113477,
+        "a": 1,
+        "iota_full": [
+          0,
+          0
+        ],
+        "name": "37b1^(-239)",
+        "p": 3,
+        "rank": 2,
+        "tam": [
+          2,
+          2
+        ],
+        "tors": [
+          1,
+          1
+        ],
+        "vG": [
+          0,
+          0
+        ],
+        "vK": [
+          4,
+          3
+        ],
+        "vR": [
+          0,
+          0
+        ]
+      },
+      {
+        "N": 5198011,
+        "a": 1,
+        "iota_full": [
+          1,
+          0
+        ],
+        "name": "91b1^(-239)",
+        "p": 3,
+        "rank": 2,
+        "tam": [
+          2,
+          2
+        ],
+        "tors": [
+          1,
+          1
+        ],
+        "vG": [
+          -1,
+          0
+        ],
+        "vK": [
+          5,
+          4
+        ],
+        "vR": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "cremona_corpus_distinct_edges": {
+    "anomalous_connected": 431,
+    "anomalous_connected_monotonicity_pass": 431,
+    "anomalous_etale": 431,
+    "anomalous_etale_by_rank_prime": {
+      "r1_p3": 169,
+      "r1_p5": 24,
+      "r1_p7": 4,
+      "r2_p3": 213,
+      "r2_p5": 17,
+      "r2_p7": 1,
+      "r3_p3": 3
+    },
+    "anomalous_etale_monotonicity_pass": 431,
+    "anomalous_etale_src_local_tor_true": 431,
+    "anomalous_total": 862,
+    "bad_target_iota0_count": 16,
+    "bad_target_iota0_vK_lt_2": 5,
+    "bad_target_iota0_vR_lt_0": 11,
+    "bad_target_tam_count": 314,
+    "exact_val_formula_pass": 898,
+    "good_both_tam_a0_count": 17,
+    "good_target_a_eq_iota_full_pass": 117,
+    "good_target_a_if_dist": {
+      "a0_if0": 92,
+      "a1_if1": 25
+    },
+    "good_target_tam_and_tors_count": 117,
+    "local_kummer_image_equiv_pass": 253,
+    "local_kummer_image_equiv_tested": 253,
+    "min_GRK_digits": 14,
+    "min_s2_log_digits": 21,
+    "nonanomalous_etale": 18,
+    "nonanomalous_etale_by_rank_prime": {
+      "r1_p3": 8,
+      "r2_p3": 8,
+      "r2_p5": 2
+    },
+    "nonanomalous_etale_src_local_tor_false": 18,
+    "nonanomalous_total": 36,
+    "total_directed": 898
+  },
+  "exp8_11_classes": {
+    "classes": 11,
+    "connected_edges": 16,
+    "curves": 27,
+    "directed_p_isogeny_edges": 32,
+    "etale_edges": 16,
+    "min_GRK_digits": 24,
+    "min_s2_log_digits": 27
+  },
+  "pari_version": "2.19.1",
+  "twostep_etale_s2_mod_p2": {
+    "chains_verified": 47,
+    "p3_chains": 46,
+    "p5_chains": 1
+  }
+}

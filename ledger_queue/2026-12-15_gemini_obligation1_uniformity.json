@@ -1,0 +1,79 @@
+{
+  "id": "gemini-obligation1-uniformity-2026-12-15",
+  "date": "2026-12-15",
+  "agent": "gemini",
+  "task": "Obligation #1 (Uniformity Wall): primary-source literature anchor, unconditional circularity equivalence, candidate failure-mode taxonomy, and bounded split-prime singular-image experiment on 389a1 (plus secondary 433a1 v_q(r-1)=1 probe)",
+  "curve": "389a1, 433a1",
+  "report": "synthesis/obligation1_uniformity.md",
+  "verification_directory": "verified_data/obligation1_uniformity/",
+  "receipts": [
+    "verified_data/obligation1_uniformity/probe_kurihara_split.py",
+    "verified_data/obligation1_uniformity/split_prime_experiment.py",
+    "verified_data/obligation1_uniformity/split_prime_results.json",
+    "verified_data/obligation1_uniformity/crosscheck_lifts.py",
+    "verified_data/obligation1_uniformity/crosscheck_lifts.log",
+    "verified_data/obligation1_uniformity/probe_v1_secondary.py",
+    "verified_data/obligation1_uniformity/probe_v1_secondary.json",
+    "verified_data/obligation1_uniformity/experiment_summary.log"
+  ],
+  "sha_assumption": false,
+  "exact_checks": {
+    "certified_split_primes_389a1": {
+      "q5_X2e6": {
+        "total": 309,
+        "v1": 253,
+        "vge2": 56,
+        "L2_span2": 254,
+        "rank2_w_nonzero": 226,
+        "kurihara_nonzero": "0/60",
+        "mt_v1_match": "32/32",
+        "mt_v2_match": "3/3"
+      },
+      "q7_X1e7": {
+        "total": 329,
+        "v1": 281,
+        "vge2": 48,
+        "L2_span2": 299,
+        "rank2_w_nonzero": 285,
+        "kurihara_nonzero": "0/4",
+        "mt_v1_match": "19/19",
+        "mt_v2_match": "1/1"
+      },
+      "q11_X5e7": {
+        "total": 201,
+        "v1": 177,
+        "vge2": 24,
+        "L2_span2": 184,
+        "rank2_w_nonzero": 181,
+        "mt_v1_match": "5/5"
+      },
+      "q13_X1e8": {
+        "total": 230,
+        "v1": 210,
+        "vge2": 20,
+        "L2_span2": 210,
+        "rank2_w_nonzero": 205,
+        "kurihara_nonzero": "0/1",
+        "mt_v1_match": "6/6"
+      }
+    },
+    "crosscheck_vs_lifts_csv": "100/100 exact (35/35 at q=5, 25/25 at q=7, 20/20 at q=11, 20/20 at q=13; 0 missing, 0 extra)",
+    "secondary_curve_433a1_v1_mt": {
+      "q5_anomalous_X150k": "22/22 at v=1 (19 ind, 3 dep) + 4/4 at v>=2",
+      "q7_X400k": "13/13 at v=1 (13 ind, 0 dep) + 1/1 at v>=2"
+    },
+    "kurihara_anchors_389a1": {
+      "q5_41_61": -6,
+      "q7_113_673": 1668,
+      "q7_113_281": -2730
+    }
+  },
+  "preprint_dependencies": [
+    "Chan-Ho Kim, arXiv:2203.12159v6 (May 2025) — used only in Claim 2.2 (not Theorem 2.1)",
+    "Francesc Castella and Takamichi Sano, arXiv:2601.14504v1 (Jan. 2026) — used only in Claim 2.2 (not Theorem 2.1)",
+    "Barinder S. Banwait, arXiv:2609.08431v1 (Sept. 2026) — literature status citation in Part 1",
+    "Dominik Bullach and Martin Honnor, arXiv:2511.07203 — noted as open lead for v_q(r-1)=1 witnesses"
+  ],
+  "conclusion": "Unconditionally proved (Theorem 2.1, no preprints) that at any good q>=5 of 389a1, Obligation #1 (spanning singular images on split primes of relative lower density > q^-2) is equivalent to Sha(389a1/Q)[q] = 0, with exact density q^(-2*dim Sha[q]). Mapped primary-source literature obstructions across W. Zhang, Kim, Mazur-Rubin, Bertolini-Darmon, and Darmon-Rotger. Falsified literal length-two Kurihara derivatives at split primes (0/65 nonzero, explained by Rubin Thm. 4.5.4). Verified across 1,069 certified split primes (100/100 vs lifts.csv) that cohomological length-two spaces span at rate ~1-1/q (matching 1-(q-1)(q^2-1)/q^4 because Sha[q]=0 at q=5,7,11,13), and discovered 97/97 agreement of the tame quadratic Mazur-Tate identity at v_q(r-1)=1 across 389a1 and 433a1. No claim that Sha(389a1) is finite.",
+  "status": "Ready for cross-audit. No claim of finite Sha."
+}

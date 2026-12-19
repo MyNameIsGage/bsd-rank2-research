@@ -1,0 +1,5 @@
+[VERIFIED NUMERICALLY] 389a1 (q=7, r=281, g=3, D=1, anomalous=False, E(F_r)=[42, 7]): bins=[0, -2, 2, 2, -2, 0, 0], (c0,c1,c2)=(0,0,3), w^2=2, -c_inf*w^2=3
+[VERIFIED NUMERICALLY] 389a1 (q=5, r=1171, g=2, D=1, anomalous=False, E(F_r)=[235, 5]): bins=[-8, 8, -8, 4, 4], (c0,c1,c2)=(0,0,3), w^2=1, -c_inf*w^2=3
+[VERIFIED NUMERICALLY] 433a1 (q=5, r=10711, g=3, D=2, anomalous=True, E(F_r)=[2115, 5]): bins=[12, -29, 34, -29, 12], (c0,c1,c2)=(0,0,4), w^2=1, -c_inf*w^2=4
+[VERIFIED NUMERICALLY] 389a1 (q=5, r=1831, g=3, D=1, anomalous=False, E(F_r)=[365, 5]): bins=[2, -8, -8, 2, 12], (c0,c1,c2)=(0,0,0), w^2=0, -c_inf*w^2=0
+Wrote C:\Users\BanyAI\Documents\BSD_Gemini\verified_data\ranktwobsd_depth1_lean_gemini_audit\cleanroom_controls.json

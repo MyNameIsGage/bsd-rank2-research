@@ -1,0 +1,26 @@
+=== Step 1: Load & Verify 390-entry Manin Table for 389a1 ===
+  Manin table verified (210/210 holdout cusps, SHA-256: cf38fbdf472c559c...)
+
+=== Step 2: Master Witness Hunt (Top 3 Ultra-Smooth Primes r < 9*10^8) ===
+  r=2156564411 |  8/ 8 primes CERTIFIED (exp 7.30) in 9.31s | cert=[5, 7, 11, 13, 17, 19, 23, 29] | zero=[]
+  r= 818007191 |  7/ 7 primes CERTIFIED (exp 6.33) in 3.47s | cert=[5, 7, 11, 13, 17, 19, 23] | zero=[]
+  r= 892371481 |  6/ 7 primes CERTIFIED (exp 6.33) in 3.68s | cert=[5, 11, 13, 17, 19, 23] | zero=[7]
+
+=== Step 3: Cross-Prime Independence Audit across 40 Smooth Primes r == 1 (mod 10010) ===
+  Completed 40 smooth primes (172 total (r, q) evaluations) in 0.14s
+  Overall across ALL 172 evaluations: 150 nonzero vs 151.21 expected (87.2% vs 87.9%)
+  Marginal nonzero rates on core primes {5, 7, 11, 13} (N = 40 smooth primes):
+    q= 5: 32/40 ( 80.0%) vs expected 32.00/40 ( 80.0%)
+    q= 7: 33/40 ( 82.5%) vs expected 34.29/40 ( 85.7%)
+    q=11: 36/40 ( 90.0%) vs expected 36.36/40 ( 90.9%)
+    q=13: 37/40 ( 92.5%) vs expected 36.92/40 ( 92.3%)
+  Pairwise joint nonvanishing rates vs independent (1-1/q1)(1-1/q2):
+    ( 5,  7): 26/40 vs exp 27.43/40 | phi = -0.066
+    ( 5, 11): 30/40 vs exp 29.09/40 | phi = +0.250
+    ( 5, 13): 30/40 vs exp 29.54/40 | phi = +0.095
+    ( 7, 11): 30/40 vs exp 31.17/40 | phi = +0.066
+    ( 7, 13): 30/40 vs exp 31.65/40 | phi = -0.131
+    (11, 13): 33/40 vs exp 33.57/40 | phi = -0.095
+  Simultaneous 4/4 core hits {5,7,11,13}: 23/40 vs expected 23.02/40
+
+Saved master_witness_389a1_results.json (SHA-256: 69e0ddb785dbe64c694c778bf9224f17329fb9ff91746a47284f4cceff00b82c) in 19.89s

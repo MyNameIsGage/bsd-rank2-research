@@ -1,0 +1,32 @@
+=== PART A: Unified Mazur-Tate height identity at non-split primes (qrank = 0, 1) ===
+  389a1 q= 5 r= 31 qrank=0 J=1 detH= 3 | h_r= 4, +c_inf*J*detH= 1, -c_inf*J*detH= 4 -> -1
+  389a1 q= 5 r= 61 qrank=1 J=1 detH= 0 | h_r= 0, +c_inf*J*detH= 0, -c_inf*J*detH= 0 -> 0
+  389a1 q= 5 r=151 qrank=0 J=3 detH= 1 | h_r= 4, +c_inf*J*detH= 1, -c_inf*J*detH= 4 -> -1
+  389a1 q= 7 r= 29 qrank=0 J=1 detH= 3 | h_r= 1, +c_inf*J*detH= 6, -c_inf*J*detH= 1 -> -1
+  389a1 q= 7 r= 43 qrank=0 J=1 detH= 5 | h_r= 4, +c_inf*J*detH= 3, -c_inf*J*detH= 4 -> -1
+  389a1 q=11 r= 23 qrank=0 J=1 detH= 3 | h_r= 5, +c_inf*J*detH= 6, -c_inf*J*detH= 5 -> -1
+  433a1 q= 5 r= 11 qrank=0 J=1 detH= 4 | h_r= 1, +c_inf*J*detH= 4, -c_inf*J*detH= 1 -> -1
+  433a1 q= 5 r= 31 qrank=0 J=1 detH= 0 | h_r= 0, +c_inf*J*detH= 0, -c_inf*J*detH= 0 -> 0
+  433a1 q= 5 r= 41 qrank=0 J=1 detH= 4 | h_r= 1, +c_inf*J*detH= 4, -c_inf*J*detH= 1 -> -1
+  433a1 q= 5 r=101 qrank=0 J=1 detH= 3 | h_r= 2, +c_inf*J*detH= 3, -c_inf*J*detH= 2 -> -1
+  433a1 q= 5 r=271 qrank=0 J=1 detH= 0 | h_r= 0, +c_inf*J*detH= 0, -c_inf*J*detH= 0 -> 0
+  433a1 q= 5 r=401 qrank=0 J=1 detH= 2 | h_r= 3, +c_inf*J*detH= 2, -c_inf*J*detH= 3 -> -1
+  433a1 q= 7 r= 29 qrank=1 J=1 detH= 3 | h_r= 4, +c_inf*J*detH= 3, -c_inf*J*detH= 4 -> -1
+  433a1 q= 7 r=127 qrank=0 J=1 detH= 0 | h_r= 0, +c_inf*J*detH= 0, -c_inf*J*detH= 0 -> 0
+  433a1 q= 7 r=379 qrank=0 J=2 detH= 1 | h_r= 5, +c_inf*J*detH= 2, -c_inf*J*detH= 5 -> -1
+
+=== PART B: Multi-Prime Smooth Conductors & Large-Prime Witnesses (q=16231, 48869) ===
+  SMOOTH_PRIMES|20021|680681|Dden=1
+  SMOOTH_RES|211|5|1|1|0|0|0
+  SMOOTH_RES|211|7|1|0|0|0|3
+  SMOOTH_RES|2311|5|1|0|0|0|3
+  SMOOTH_RES|2311|7|1|0|0|0|1
+  SMOOTH_RES|2311|11|1|0|0|0|4
+  SMOOTH_RES|20021|5|1|0|0|0|0
+  SMOOTH_RES|20021|7|1|0|0|0|3
+  SMOOTH_RES|20021|11|1|0|0|0|7
+  SMOOTH_RES|20021|13|1|0|0|0|0
+  LARGE_Q|16231|97387|1|0|0|0|15776
+  LARGE_Q|48869|390953|1|0|0|0|14592
+  LARGE_Q|100003|4200127|1|0|0|0|56933
+Part B elapsed: 10.54s (total 10.58s)

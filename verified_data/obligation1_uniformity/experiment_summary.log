@@ -1,0 +1,38 @@
+=== Split-Prime Experiment Summary (389a1) ===
+q=5 X=2,000,000 aux=[41, 61] dual_Pp=[1, 0] dual_Qp=[1, 1] time=30.205s
+  split=309 (v=1:253, v>=2:56)
+  L2_span2=254/309 (0.8220 vs theo 0.8464)
+  rank2(w!=0)=226/309 (0.7314 vs theo 0.7680) | q^-2=0.0400
+  q2_subset: total=56, rank2=36, L2_span2=44
+  MS: Kur_nonzero=0/60, MT_v1_match=32/32, MT_v2_match=3/3
+  sample v=1 rows: [(1171, 1, 28, 3, True), (1831, 0, 70, 0, True), (8161, 4, -308, 2, True), (15991, 0, -510, 0, True)]
+q=7 X=10,000,000 aux=[113, 673] dual_Pp=[3, 2] dual_Qp=[4, 1] time=1.738s
+  split=329 (v=1:281, v>=2:48)
+  L2_span2=299/329 (0.9088 vs theo 0.8800)
+  rank2(w!=0)=285/329 (0.8663 vs theo 0.8397) | q^-2=0.0204
+  q2_subset: total=48, rank2=39, L2_span2=41
+  MS: Kur_nonzero=0/2, MT_v1_match=19/19, MT_v2_match=1/1
+  sample v=1 rows: [(281, 2, -4, 3, True), (66977, 1, -856, 5, True), (131671, 4, -946, 6, True), (172999, 1, -2704, 5, True)]
+q=11 X=50,000,000 aux=[397, 991] dual_Pp=[7, 1] dual_Qp=[3, 4] time=1.722s
+  split=201 (v=1:177, v>=2:24)
+  L2_span2=184/201 (0.9154 vs theo 0.9180)
+  rank2(w!=0)=181/201 (0.9005 vs theo 0.9016) | q^-2=0.0083
+  q2_subset: total=24, rank2=23, L2_span2=23
+  MS: Kur_nonzero=0/0, MT_v1_match=5/5, MT_v2_match=0/0
+  sample v=1 rows: [(258919, 4, 15700, 3, True), (886667, 1, 13220, 9, True), (1394669, 9, -2922, 4, True), (1635041, 1, -24004, 9, True)]
+q=13 X=100,000,000 aux=[131, 911] dual_Pp=[7, 5] dual_Qp=[3, 7] time=1.46s
+  split=230 (v=1:210, v>=2:20)
+  L2_span2=210/230 (0.9130 vs theo 0.9294)
+  rank2(w!=0)=205/230 (0.8913 vs theo 0.9176) | q^-2=0.0059
+  q2_subset: total=20, rank2=16, L2_span2=18
+  MS: Kur_nonzero=0/0, MT_v1_match=6/6, MT_v2_match=0/0
+  sample v=1 rows: [(203659, 10, -4700, 6, True), (214033, 10, 28528, 6, True), (232571, 10, -18064, 6, True), (319931, 0, 9152, 0, True)]
+
+=== Secondary Probe Summary ===
+389a1 Kurihara q=7 l1=113 r=38711: D=-49630 mod_q=0
+389a1 Kurihara q=7 l1=113 r=66977: D=27398 mod_q=0
+389a1 Kurihara q=13 l1=131 r=203659: D=213174 mod_q=0
+433a1 q=5 X=150,000: v1_match=22/22 (ind=19, dep=3), v2_match=4/4
+  sample rows: [(7451, 'v=2', 'w^2=4', 'H_raw=62', 'h=1'), (10711, 'v=1', 'w^2=1', 'H_raw=38', 'h=4'), (12791, 'v=1', 'w^2=1', 'H_raw=538', 'h=4'), (19891, 'v=1', 'w^2=4', 'H_raw=-338', 'h=1'), (23741, 'v=1', 'w^2=4', 'H_raw=-28', 'h=1')]
+433a1 q=7 X=400,000: v1_match=13/13 (ind=13, dep=0), v2_match=1/1
+  sample rows: [(6917, 'v=1', 'w^2=2', 'H_raw=360', 'h=5'), (13693, 'v=1', 'w^2=4', 'H_raw=1056', 'h=3'), (21169, 'v=2', 'w^2=2', 'H_raw=1886', 'h=5'), (45389, 'v=1', 'w^2=1', 'H_raw=8818', 'h=6'), (121157, 'v=1', 'w^2=1', 'H_raw=-100', 'h=6')]
